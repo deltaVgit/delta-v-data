@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-01T05:02:56Z",
+  "updated": "2026-12-01T05:09:17Z",
   "rank": "popularity (log downloads) \u00d7 recency (30d half-life); families deduped",
+  "hw_tiers": {
+    "phone": {
+      "budget": 3.5,
+      "fits": 3
+    },
+    "laptop16": {
+      "budget": 9.0,
+      "fits": 4
+    },
+    "desktop32": {
+      "budget": 24.0,
+      "fits": 5
+    }
+  },
   "models": [
     {
       "id": "agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF",
