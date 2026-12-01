@@ -1,101 +1,29 @@
 {
- "picks": [
-  {
-   "title": "Models can exploit quantization awareness to sabotage distillation and evade probes",
-   "url": "https://www.lesswrong.com/posts/c4utcmnHJ8trf7wxi/models-can-exploit-quantization-awareness-to-sabotage-1",
-   "source": "LessWrong",
-   "published_at": "Tue, 01 Dec 2026 15:41:03 GMT",
-   "summary": "TL;DR Evaluations are only reliable if a model can t tell which stage of the pipeline it s in. But stages often run the same weights at different precisions, subtly perturbing the model s computation. Prior work shows that models can t reliably verbalize their numerical precision without few-shot pr",
-   "score": 48
-  },
-  {
-   "title": "Canada says AI-driven attack breached its export permit system",
-   "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-   "source": "BleepingComputer",
-   "published_at": "Tue, 01 Dec 2026 13:07:57 -0500",
-   "summary": "Canada s federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
-   "score": 38
-  },
-  {
-   "title": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack",
-   "url": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
-   "source": "The Block",
-   "published_at": "Tue, 01 Dec 2026 18:50:01 +0000",
-   "summary": "Binance s lawyers are using onchain transactions to serve legal notices to get back stolen crypto.",
-   "score": 34
-  },
-  {
-   "title": "Japan s largest power company JERA hacked, operations unaffected",
-   "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-   "source": "BleepingComputer",
-   "published_at": "Tue, 01 Dec 2026 09:18:36 -0500",
-   "summary": "JERA, Japan s largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
-   "score": 34
-  },
-  {
-   "title": "CISA warns of hackers using AI tools to target federal agencies",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
-   "source": "BleepingComputer",
-   "published_at": "Tue, 01 Dec 2026 05:47:28 -0500",
-   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies networks. [...]",
-   "score": 34
-  },
-  {
-   "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-   "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-   "source": "BleepingComputer",
-   "published_at": "Tue, 01 Dec 2026 15:35:25 -0500",
-   "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
-   "score": 30
-  },
-  {
-   "title": "Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote",
-   "url": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324",
-   "source": "The Block",
-   "published_at": "Tue, 01 Dec 2026 20:32:43 +0000",
-   "summary": "The Senate Banking Committee voted to send President Donald Trump s commissioner picks at the SEC to a full Senate vote.",
-   "score": 16
-  },
-  {
-   "title": "Amazon Releases Ergo AI Model With Downloadable Weights",
-   "url": "https://thedefiant.io/frontier/ai/amazon-releases-ergo-ai-model-with-downloadable-weights",
-   "source": "The Defiant",
-   "published_at": "Tue, 01 Dec 2026 17:53:57 GMT",
-   "summary": "The smallest download is 626 GB. Amazon allows commercial use but requires a separate deal for qualifying model-as-a-service providers above a $20 million group-wide gross revenue threshold.",
-   "score": 16
-  },
-  {
-   "title": "Bitcoin investor’s Caribbean enclave would allow only crypto-focused banks",
-   "url": "https://www.coindesk.com/business/2026/12/01/bitcoin-investor-s-caribbean-enclave-would-allow-only-crypto-focused-banks",
-   "source": "CoinDesk",
-   "published_at": "Tue, 01 Dec 2026 12:29:12 +0000",
-   "summary": "",
-   "score": 16
-  },
-  {
-   "title": "TerraFirma Raises $290M to Scale Robotic Construction",
-   "url": "https://thedefiant.io/frontier/technology/terrafirma-raises-290m-to-scale-robotic-construction",
-   "source": "The Defiant",
-   "published_at": "Tue, 01 Dec 2026 19:38:11 GMT",
-   "summary": "Felicis led the Series B at a $2.9 billion valuation. The Austin startup sells site preparation, not the robotic machines that do the work.",
-   "score": 12
-  },
-  {
-   "title": "Quantized Technologies Raises $5.5M to Enable Quantum Computers to Work Together",
-   "url": "https://www.hpcwire.com/off-the-wire/quantized-technologies-raises-5-5m-to-enable-quantum-computers-to-work-together/",
-   "source": "HPCwire",
-   "published_at": "Tue, 01 Dec 2026 15:57:37 +0000",
-   "summary": "CALGARY, Alberta, Dec. 1, 2026 — Quantized Technologies Inc. (QTi), a company building networking infrastructure for quantum technologies, announced the closing of a US$5.5 million Seed financing led by the Business Development Bank of Canada’s (BDC) Seed Venture Fund. The round also includes partic",
-   "score": 12
-  },
-  {
-   "title": "Quandela Raises €130M to Accelerate Its Roadmap to Fault-Tolerant Quantum Computing",
-   "url": "https://www.hpcwire.com/off-the-wire/quandela-raises-e130m-to-accelerate-its-roadmap-to-fault-tolerant-quantum-computing/",
-   "source": "HPCwire",
-   "published_at": "Tue, 01 Dec 2026 14:20:53 +0000",
-   "summary": "PARIS, Dec. 1, 2026 — Quandela, a leader in photonic quantum computing, today announced that it has raised €130 million with participation from new investors ALC Capital, Firgun Ventures, Equans, Habert Dassault Finance, King William Street, 574 Invest, and others, alongside existing investors Bpifr",
-   "score": 12
-  }
- ],
- "updatedAt": "2026-12-01T20:51:16.462139+00:00"
+  "picks": [
+    {
+      "title": "Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses",
+      "source": "The Block",
+      "category": "cyber",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
+      "published_at": "Tue, 01 Dec 2026 19:38:00 +0000",
+      "score": 252.0
+    },
+    {
+      "title": "Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life",
+      "source": "Decrypt",
+      "category": "macro",
+      "url": "https://decrypt.co/384358/anthropic-cryptography-breakthrough-academic-theory",
+      "published_at": "Tue, 01 Dec 2026 17:00:54 +0000",
+      "score": 213.0
+    },
+    {
+      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+      "source": "BleepingComputer",
+      "category": "macro",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "published_at": "Tue, 01 Dec 2026 08:08:08 -0500",
+      "score": 210.0
+    }
+  ],
+  "updatedAt": "2026-12-01T21:02:35.714606+00:00"
 }
