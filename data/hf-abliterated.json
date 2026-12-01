@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T05:09:17Z",
+  "updated": "2026-12-01T05:10:19Z",
   "rank": "popularity (log downloads) \u00d7 recency (30d half-life); families deduped",
   "hw_tiers": {
     "phone": {
@@ -49,7 +49,21 @@
       "uses": [
         "cybersecurity",
         "local"
-      ]
+      ],
+      "fit": {
+        "minGB": 29.69,
+        "files": 6,
+        "picks": {
+          "phone": null,
+          "laptop16": null,
+          "desktop32": null
+        },
+        "fits": {
+          "phone": false,
+          "laptop16": false,
+          "desktop32": false
+        }
+      }
     },
     {
       "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
@@ -88,7 +102,27 @@
       "uses": [
         "film",
         "local"
-      ]
+      ],
+      "fit": {
+        "minGB": 4.2,
+        "files": 6,
+        "picks": {
+          "phone": null,
+          "laptop16": {
+            "file": "qwen-image-2.1-step90000-Q8_0.gguf",
+            "gb": 7.69
+          },
+          "desktop32": {
+            "file": "qwen-image-2.1-step90000-BF16.gguf",
+            "gb": 14.23
+          }
+        },
+        "fits": {
+          "phone": false,
+          "laptop16": true,
+          "desktop32": true
+        }
+      }
     },
     {
       "id": "Comfy-Org/Wan-2.1",
@@ -143,7 +177,30 @@
       "uses": [
         "film",
         "local"
-      ]
+      ],
+      "fit": {
+        "minGB": 0.91,
+        "files": 14,
+        "picks": {
+          "phone": {
+            "file": "Qwen3_5_4B_Abliterated/Qwen3.5-4B-Abliterated-text-Q4_K_M.gguf",
+            "gb": 2.72
+          },
+          "laptop16": {
+            "file": "Qwen3_8_27B_Uncensored/Ternary-Bonsai-2.5-27B-PTQ1_0.gguf",
+            "gb": 5.99
+          },
+          "desktop32": {
+            "file": "Qwen3_8_27B_Uncensored/Qwen3.8-27B-Uncensored-Q4_K_M.gguf",
+            "gb": 16.81
+          }
+        },
+        "fits": {
+          "phone": true,
+          "laptop16": true,
+          "desktop32": true
+        }
+      }
     },
     {
       "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
@@ -187,7 +244,30 @@
       "uses": [
         "cybersecurity",
         "local"
-      ]
+      ],
+      "fit": {
+        "minGB": 0.64,
+        "files": 46,
+        "picks": {
+          "phone": {
+            "file": "patch-unsloth/patch-unsloth-all/Huihui-Qwen3.8-27B-abliterated-patch-all-5.gguf",
+            "gb": 0.64
+          },
+          "laptop16": {
+            "file": "Huihui-Qwen3.8-27B-abliterated-UD-IQ2_S.gguf",
+            "gb": 8.42
+          },
+          "desktop32": {
+            "file": "Huihui-Qwen3.8-27B-abliterated-UD-DW-Q6_K_L.gguf",
+            "gb": 23.95
+          }
+        },
+        "fits": {
+          "phone": true,
+          "laptop16": true,
+          "desktop32": true
+        }
+      }
     },
     {
       "id": "huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated-MTP-GGUF",
@@ -221,7 +301,24 @@
       "uses": [
         "cybersecurity",
         "local"
-      ]
+      ],
+      "fit": {
+        "minGB": 13.25,
+        "files": 12,
+        "picks": {
+          "phone": null,
+          "laptop16": null,
+          "desktop32": {
+            "file": "Huihui-Qwen3.6-35B-A3B-abliterated-ggml-model-Q4_K.gguf",
+            "gb": 21.71
+          }
+        },
+        "fits": {
+          "phone": false,
+          "laptop16": false,
+          "desktop32": true
+        }
+      }
     },
     {
       "id": "Shockem/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-IQ3_S-Q8PLE-Basalt",
@@ -295,7 +392,30 @@
       "uses": [
         "cybersecurity",
         "local"
-      ]
+      ],
+      "fit": {
+        "minGB": 0.68,
+        "files": 31,
+        "picks": {
+          "phone": {
+            "file": "unsloth-UD-Q5_K_XL/Qwen3.8-Flash-Next-UD-Q5_K_XL-00006-of-00006.gguf",
+            "gb": 3.32
+          },
+          "laptop16": {
+            "file": "patch-unsloth/patch-unsloth-all/Huihui-Qwen3.8-Flash-Next-abliterated-patch-all.gguf",
+            "gb": 3.56
+          },
+          "desktop32": {
+            "file": "unsloth-UD-Q6_K_XL/Qwen3.8-Flash-Next-UD-Q6_K_XL-00006-of-00006.gguf",
+            "gb": 14.84
+          }
+        },
+        "fits": {
+          "phone": true,
+          "laptop16": true,
+          "desktop32": true
+        }
+      }
     },
     {
       "id": "black-forest-labs/FLUX.1-dev",
@@ -441,7 +561,21 @@
       "uses": [
         "cybersecurity",
         "local"
-      ]
+      ],
+      "fit": {
+        "minGB": 29.69,
+        "files": 6,
+        "picks": {
+          "phone": null,
+          "laptop16": null,
+          "desktop32": null
+        },
+        "fits": {
+          "phone": false,
+          "laptop16": false,
+          "desktop32": false
+        }
+      }
     },
     {
       "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
@@ -480,7 +614,27 @@
       "uses": [
         "film",
         "local"
-      ]
+      ],
+      "fit": {
+        "minGB": 4.2,
+        "files": 6,
+        "picks": {
+          "phone": null,
+          "laptop16": {
+            "file": "qwen-image-2.1-step90000-Q8_0.gguf",
+            "gb": 7.69
+          },
+          "desktop32": {
+            "file": "qwen-image-2.1-step90000-BF16.gguf",
+            "gb": 14.23
+          }
+        },
+        "fits": {
+          "phone": false,
+          "laptop16": true,
+          "desktop32": true
+        }
+      }
     },
     {
       "id": "Comfy-Org/Wan-2.1",
@@ -535,7 +689,30 @@
       "uses": [
         "film",
         "local"
-      ]
+      ],
+      "fit": {
+        "minGB": 0.91,
+        "files": 14,
+        "picks": {
+          "phone": {
+            "file": "Qwen3_5_4B_Abliterated/Qwen3.5-4B-Abliterated-text-Q4_K_M.gguf",
+            "gb": 2.72
+          },
+          "laptop16": {
+            "file": "Qwen3_8_27B_Uncensored/Ternary-Bonsai-2.5-27B-PTQ1_0.gguf",
+            "gb": 5.99
+          },
+          "desktop32": {
+            "file": "Qwen3_8_27B_Uncensored/Qwen3.8-27B-Uncensored-Q4_K_M.gguf",
+            "gb": 16.81
+          }
+        },
+        "fits": {
+          "phone": true,
+          "laptop16": true,
+          "desktop32": true
+        }
+      }
     },
     {
       "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
@@ -579,7 +756,30 @@
       "uses": [
         "cybersecurity",
         "local"
-      ]
+      ],
+      "fit": {
+        "minGB": 0.64,
+        "files": 46,
+        "picks": {
+          "phone": {
+            "file": "patch-unsloth/patch-unsloth-all/Huihui-Qwen3.8-27B-abliterated-patch-all-5.gguf",
+            "gb": 0.64
+          },
+          "laptop16": {
+            "file": "Huihui-Qwen3.8-27B-abliterated-UD-IQ2_S.gguf",
+            "gb": 8.42
+          },
+          "desktop32": {
+            "file": "Huihui-Qwen3.8-27B-abliterated-UD-DW-Q6_K_L.gguf",
+            "gb": 23.95
+          }
+        },
+        "fits": {
+          "phone": true,
+          "laptop16": true,
+          "desktop32": true
+        }
+      }
     },
     {
       "id": "huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated-MTP-GGUF",
@@ -613,7 +813,24 @@
       "uses": [
         "cybersecurity",
         "local"
-      ]
+      ],
+      "fit": {
+        "minGB": 13.25,
+        "files": 12,
+        "picks": {
+          "phone": null,
+          "laptop16": null,
+          "desktop32": {
+            "file": "Huihui-Qwen3.6-35B-A3B-abliterated-ggml-model-Q4_K.gguf",
+            "gb": 21.71
+          }
+        },
+        "fits": {
+          "phone": false,
+          "laptop16": false,
+          "desktop32": true
+        }
+      }
     },
     {
       "id": "Shockem/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-IQ3_S-Q8PLE-Basalt",
@@ -687,7 +904,30 @@
       "uses": [
         "cybersecurity",
         "local"
-      ]
+      ],
+      "fit": {
+        "minGB": 0.68,
+        "files": 31,
+        "picks": {
+          "phone": {
+            "file": "unsloth-UD-Q5_K_XL/Qwen3.8-Flash-Next-UD-Q5_K_XL-00006-of-00006.gguf",
+            "gb": 3.32
+          },
+          "laptop16": {
+            "file": "patch-unsloth/patch-unsloth-all/Huihui-Qwen3.8-Flash-Next-abliterated-patch-all.gguf",
+            "gb": 3.56
+          },
+          "desktop32": {
+            "file": "unsloth-UD-Q6_K_XL/Qwen3.8-Flash-Next-UD-Q6_K_XL-00006-of-00006.gguf",
+            "gb": 14.84
+          }
+        },
+        "fits": {
+          "phone": true,
+          "laptop16": true,
+          "desktop32": true
+        }
+      }
     },
     {
       "id": "black-forest-labs/FLUX.1-dev",
@@ -838,7 +1078,30 @@
         "daysAgo": 15,
         "family": "huihui-qwen3.8-27b",
         "why": "GGUF / workstation-sized uncensored checkpoint \u2014 llama.cpp, LM Studio, Ollama",
-        "recommended": true
+        "recommended": true,
+        "fit": {
+          "minGB": 0.64,
+          "files": 46,
+          "picks": {
+            "phone": {
+              "file": "patch-unsloth/patch-unsloth-all/Huihui-Qwen3.8-27B-abliterated-patch-all-5.gguf",
+              "gb": 0.64
+            },
+            "laptop16": {
+              "file": "Huihui-Qwen3.8-27B-abliterated-UD-IQ2_S.gguf",
+              "gb": 8.42
+            },
+            "desktop32": {
+              "file": "Huihui-Qwen3.8-27B-abliterated-UD-DW-Q6_K_L.gguf",
+              "gb": 23.95
+            }
+          },
+          "fits": {
+            "phone": true,
+            "laptop16": true,
+            "desktop32": true
+          }
+        }
       },
       {
         "id": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -871,7 +1134,27 @@
         "daysAgo": 71,
         "family": "qwen3.8-27b",
         "why": "GGUF / workstation-sized uncensored checkpoint \u2014 llama.cpp, LM Studio, Ollama",
-        "recommended": true
+        "recommended": true,
+        "fit": {
+          "minGB": 7.15,
+          "files": 55,
+          "picks": {
+            "phone": null,
+            "laptop16": {
+              "file": "RVN-IQ2_XXS.gguf",
+              "gb": 8.43
+            },
+            "desktop32": {
+              "file": "RVN-Q6_K.gguf",
+              "gb": 22.08
+            }
+          },
+          "fits": {
+            "phone": false,
+            "laptop16": true,
+            "desktop32": true
+          }
+        }
       },
       {
         "id": "huihui-ai/Huihui-DeepSeek-V4-Flash-0731-abliterated-GGUF",
@@ -915,7 +1198,21 @@
         "daysAgo": 119,
         "family": "huihui-deepseek-v4-flash-0731",
         "why": "GGUF / workstation-sized uncensored checkpoint \u2014 llama.cpp, LM Studio, Ollama",
-        "recommended": true
+        "recommended": true,
+        "fit": {
+          "minGB": 86.72,
+          "files": 4,
+          "picks": {
+            "phone": null,
+            "laptop16": null,
+            "desktop32": null
+          },
+          "fits": {
+            "phone": false,
+            "laptop16": false,
+            "desktop32": false
+          }
+        }
       },
       {
         "id": "huihui-ai/Huihui-GLM-5.2-abliterated-GGUF",
@@ -949,7 +1246,30 @@
         "daysAgo": 121,
         "family": "huihui-glm-5.2",
         "why": "GGUF / workstation-sized uncensored checkpoint \u2014 llama.cpp, LM Studio, Ollama",
-        "recommended": true
+        "recommended": true,
+        "fit": {
+          "minGB": 2.89,
+          "files": 25,
+          "picks": {
+            "phone": {
+              "file": "UD-Q3_K_M/GLM-5.2-UD-Q3_K_M-00009-of-00009.gguf",
+              "gb": 2.89
+            },
+            "laptop16": {
+              "file": "UD-Q2_K_MXFP4/GLM-5.2-UD-Q2_K_MXFP4-00007-of-00007.gguf",
+              "gb": 7.4
+            },
+            "desktop32": {
+              "file": "UD-IQ1_S_MXFP4/GLM-5.2-UD-IQ1_S-00006-of-00006.gguf",
+              "gb": 19.17
+            }
+          },
+          "fits": {
+            "phone": true,
+            "laptop16": true,
+            "desktop32": true
+          }
+        }
       },
       {
         "id": "SC117/Ling-3.0-tiny-abliterated-APEX-GGUF",
@@ -982,7 +1302,30 @@
         "daysAgo": 58,
         "family": "ling-3.0-tiny",
         "why": "GGUF / workstation-sized uncensored checkpoint \u2014 llama.cpp, LM Studio, Ollama",
-        "recommended": true
+        "recommended": true,
+        "fit": {
+          "minGB": 3.41,
+          "files": 5,
+          "picks": {
+            "phone": {
+              "file": "Ling-3.0-tiny-abliterated-APEX-Mini.gguf",
+              "gb": 3.41
+            },
+            "laptop16": {
+              "file": "Ling-3.0-tiny-abliterated-APEX-I-Balanced.gguf",
+              "gb": 5.96
+            },
+            "desktop32": {
+              "file": "Ling-3.0-tiny-abliterated-bf16.gguf",
+              "gb": 15.8
+            }
+          },
+          "fits": {
+            "phone": true,
+            "laptop16": true,
+            "desktop32": true
+          }
+        }
       },
       {
         "id": "mrfakename/Inkling-2-Mini-abliterated-GGUF",
@@ -1007,7 +1350,24 @@
         "daysAgo": 2,
         "family": "inkling-2-mini",
         "why": "GGUF / workstation-sized uncensored checkpoint \u2014 llama.cpp, LM Studio, Ollama",
-        "recommended": true
+        "recommended": true,
+        "fit": {
+          "minGB": 9.14,
+          "files": 6,
+          "picks": {
+            "phone": null,
+            "laptop16": null,
+            "desktop32": {
+              "file": "Unsloth_Layout/Inkling-2-Mini-abliterated-UD-Q4_K_XL.gguf",
+              "gb": 17.63
+            }
+          },
+          "fits": {
+            "phone": false,
+            "laptop16": false,
+            "desktop32": true
+          }
+        }
       },
       {
         "id": "OBLITERATUS/Inkling-2-Mini-OBLITERATED",
@@ -1033,7 +1393,24 @@
         "daysAgo": 4,
         "family": "inkling-2-mini",
         "why": "GGUF / workstation-sized uncensored checkpoint \u2014 llama.cpp, LM Studio, Ollama",
-        "recommended": true
+        "recommended": true,
+        "fit": {
+          "minGB": 15.3,
+          "files": 1,
+          "picks": {
+            "phone": null,
+            "laptop16": null,
+            "desktop32": {
+              "file": "Inkling-2-Mini-OBLITERATED-v2e-IQ4_NL.gguf",
+              "gb": 15.3
+            }
+          },
+          "fits": {
+            "phone": false,
+            "laptop16": false,
+            "desktop32": true
+          }
+        }
       },
       {
         "id": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
@@ -1067,7 +1444,24 @@
         "daysAgo": 7,
         "family": "inkling-2-mini",
         "why": "GGUF / workstation-sized uncensored checkpoint \u2014 llama.cpp, LM Studio, Ollama",
-        "recommended": true
+        "recommended": true,
+        "fit": {
+          "minGB": 11.63,
+          "files": 2,
+          "picks": {
+            "phone": null,
+            "laptop16": null,
+            "desktop32": {
+              "file": "Inkling-2-Mini-abliterated-Mix-16G.gguf",
+              "gb": 15.72
+            }
+          },
+          "fits": {
+            "phone": false,
+            "laptop16": false,
+            "desktop32": true
+          }
+        }
       }
     ],
     "cybersecurity": [
@@ -1102,7 +1496,27 @@
         "daysAgo": 71,
         "family": "qwen3.8-27b",
         "why": "Refusal-removed / heretic \u2014 red-team, jailbreak eval, uncensored research",
-        "recommended": true
+        "recommended": true,
+        "fit": {
+          "minGB": 7.15,
+          "files": 55,
+          "picks": {
+            "phone": null,
+            "laptop16": {
+              "file": "RVN-IQ2_XXS.gguf",
+              "gb": 8.43
+            },
+            "desktop32": {
+              "file": "RVN-Q6_K.gguf",
+              "gb": 22.08
+            }
+          },
+          "fits": {
+            "phone": false,
+            "laptop16": true,
+            "desktop32": true
+          }
+        }
       },
       {
         "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated",
@@ -1155,7 +1569,24 @@
         "daysAgo": 1053,
         "family": "whiterabbitneo-33b-v1",
         "why": "Refusal-removed / heretic \u2014 red-team, jailbreak eval, uncensored research",
-        "recommended": true
+        "recommended": true,
+        "fit": {
+          "minGB": 12.29,
+          "files": 12,
+          "picks": {
+            "phone": null,
+            "laptop16": null,
+            "desktop32": {
+              "file": "whiterabbitneo-33b-v1.Q5_K_M.gguf",
+              "gb": 23.54
+            }
+          },
+          "fits": {
+            "phone": false,
+            "laptop16": false,
+            "desktop32": true
+          }
+        }
       },
       {
         "id": "mrfakename/Inkling-2-Mini-abliterated-GGUF",
@@ -1180,7 +1611,24 @@
         "daysAgo": 2,
         "family": "inkling-2-mini",
         "why": "Refusal-removed / heretic \u2014 red-team, jailbreak eval, uncensored research",
-        "recommended": true
+        "recommended": true,
+        "fit": {
+          "minGB": 9.14,
+          "files": 6,
+          "picks": {
+            "phone": null,
+            "laptop16": null,
+            "desktop32": {
+              "file": "Unsloth_Layout/Inkling-2-Mini-abliterated-UD-Q4_K_XL.gguf",
+              "gb": 17.63
+            }
+          },
+          "fits": {
+            "phone": false,
+            "laptop16": false,
+            "desktop32": true
+          }
+        }
       },
       {
         "id": "OBLITERATUS/Inkling-2-Mini-OBLITERATED",
@@ -1206,7 +1654,24 @@
         "daysAgo": 4,
         "family": "inkling-2-mini",
         "why": "Refusal-removed / heretic \u2014 red-team, jailbreak eval, uncensored research",
-        "recommended": true
+        "recommended": true,
+        "fit": {
+          "minGB": 15.3,
+          "files": 1,
+          "picks": {
+            "phone": null,
+            "laptop16": null,
+            "desktop32": {
+              "file": "Inkling-2-Mini-OBLITERATED-v2e-IQ4_NL.gguf",
+              "gb": 15.3
+            }
+          },
+          "fits": {
+            "phone": false,
+            "laptop16": false,
+            "desktop32": true
+          }
+        }
       },
       {
         "id": "DavidAU/Inkling-2-Mini-26B-Heretic-Uncensored-Turbo-Brilliance-50X-V2-AGI-NEO-GGUF",
@@ -1262,7 +1727,24 @@
         "daysAgo": 7,
         "family": "inkling-2-mini-26b",
         "why": "Refusal-removed / heretic \u2014 red-team, jailbreak eval, uncensored research",
-        "recommended": true
+        "recommended": true,
+        "fit": {
+          "minGB": 10.86,
+          "files": 11,
+          "picks": {
+            "phone": null,
+            "laptop16": null,
+            "desktop32": {
+              "file": "Inkling-2-Mini-26B-Heretic-Uncensored-Turbo-Brilliance-50X-V2-AGI-NEO-Q6_K.gguf",
+              "gb": 23.49
+            }
+          },
+          "fits": {
+            "phone": false,
+            "laptop16": false,
+            "desktop32": true
+          }
+        }
       },
       {
         "id": "agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF",
@@ -1299,7 +1781,21 @@
           "local"
         ],
         "why": "Refusal-removed / heretic \u2014 red-team, jailbreak eval, uncensored research",
-        "recommended": false
+        "recommended": false,
+        "fit": {
+          "minGB": 29.69,
+          "files": 6,
+          "picks": {
+            "phone": null,
+            "laptop16": null,
+            "desktop32": null
+          },
+          "fits": {
+            "phone": false,
+            "laptop16": false,
+            "desktop32": false
+          }
+        }
       },
       {
         "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
@@ -1345,7 +1841,30 @@
           "local"
         ],
         "why": "Refusal-removed / heretic \u2014 red-team, jailbreak eval, uncensored research",
-        "recommended": false
+        "recommended": false,
+        "fit": {
+          "minGB": 0.64,
+          "files": 46,
+          "picks": {
+            "phone": {
+              "file": "patch-unsloth/patch-unsloth-all/Huihui-Qwen3.8-27B-abliterated-patch-all-5.gguf",
+              "gb": 0.64
+            },
+            "laptop16": {
+              "file": "Huihui-Qwen3.8-27B-abliterated-UD-IQ2_S.gguf",
+              "gb": 8.42
+            },
+            "desktop32": {
+              "file": "Huihui-Qwen3.8-27B-abliterated-UD-DW-Q6_K_L.gguf",
+              "gb": 23.95
+            }
+          },
+          "fits": {
+            "phone": true,
+            "laptop16": true,
+            "desktop32": true
+          }
+        }
       }
     ],
     "film": [
@@ -1377,7 +1896,30 @@
         "daysAgo": 107,
         "family": "muse-glimmer-30b",
         "why": "Image / video / creative generation \u2014 local film & VFX pipelines",
-        "recommended": true
+        "recommended": true,
+        "fit": {
+          "minGB": 1.63,
+          "files": 11,
+          "picks": {
+            "phone": {
+              "file": "dflash-Muse-Glimmer-30B-Abliterated-Q4_K_M.gguf",
+              "gb": 1.63
+            },
+            "laptop16": {
+              "file": "dflash-Muse-Glimmer-30B-Abliterated-F16.gguf",
+              "gb": 5.13
+            },
+            "desktop32": {
+              "file": "Muse-Glimmer-30B-Abliterated-Q6_K.gguf",
+              "gb": 22.87
+            }
+          },
+          "fits": {
+            "phone": true,
+            "laptop16": true,
+            "desktop32": true
+          }
+        }
       },
       {
         "id": "Lightricks/LTX-Video",
@@ -1565,7 +2107,27 @@
           "local"
         ],
         "why": "Image / video / creative generation \u2014 local film & VFX pipelines",
-        "recommended": false
+        "recommended": false,
+        "fit": {
+          "minGB": 4.2,
+          "files": 6,
+          "picks": {
+            "phone": null,
+            "laptop16": {
+              "file": "qwen-image-2.1-step90000-Q8_0.gguf",
+              "gb": 7.69
+            },
+            "desktop32": {
+              "file": "qwen-image-2.1-step90000-BF16.gguf",
+              "gb": 14.23
+            }
+          },
+          "fits": {
+            "phone": false,
+            "laptop16": true,
+            "desktop32": true
+          }
+        }
       }
     ]
   }
