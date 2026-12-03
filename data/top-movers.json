@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T21:16:01Z",
+  "updated_at": "2026-12-03T21:31:01Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 931.51,
-        "change_24h": 17.35,
+        "price": 942.74,
+        "change_24h": 19.83,
         "asset": "crypto"
       },
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.06958,
-        "change_24h": 10.72,
+        "price": 0.07166,
+        "change_24h": 14.61,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.050543,
-        "change_24h": 7.35,
+        "price": 0.05125,
+        "change_24h": 8.67,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 3.47,
+        "change_24h": 5.04,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.6,
-        "change_24h": 2.28,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PI",
-        "name": "Pi Network",
-        "price": 0.049439,
-        "change_24h": 2.05,
+        "price": 1.63,
+        "change_24h": 4.47,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
+        "symbol": "ASTER",
+        "name": "Aster",
+        "price": 0.403378,
+        "change_24h": -14.89,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 2.6,
+        "change_24h": -10.51,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 2.17,
+        "change_24h": -10.48,
+        "asset": "crypto"
+      },
+      {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.42,
-        "change_24h": -13.8,
+        "price": 2.51,
+        "change_24h": -10.33,
         "asset": "crypto"
       },
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 52050.0,
-        "change_24h": -12.47,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.002561,
-        "change_24h": -11.82,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "WBT",
-        "name": "WhiteBIT Coin",
-        "price": 53.59,
-        "change_24h": -10.91,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEXO",
-        "name": "NEXO",
-        "price": 0.549062,
-        "change_24h": -10.49,
+        "price": 53680.0,
+        "change_24h": -9.6,
         "asset": "crypto"
       }
     ]
