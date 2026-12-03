@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T22:16:02Z",
+  "updated_at": "2026-12-03T22:31:01Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 954.82,
-        "change_24h": 22.53,
+        "price": 961.56,
+        "change_24h": 22.94,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.051752,
-        "change_24h": 9.41,
+        "price": 0.051465,
+        "change_24h": 8.36,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 3.49,
-        "change_24h": 7.14,
+        "price": 3.51,
+        "change_24h": 8.22,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.62,
-        "change_24h": 4.36,
+        "price": 1.63,
+        "change_24h": 4.7,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.050313,
+        "price": 0.050395,
         "change_24h": 3.86,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
+        "symbol": "ASTER",
+        "name": "Aster",
+        "price": 0.40723,
+        "change_24h": -14.16,
+        "asset": "crypto"
+      },
+      {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.48,
-        "change_24h": -10.89,
+        "price": 2.47,
+        "change_24h": -11.17,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 2.58,
-        "change_24h": -10.85,
+        "price": 2.6,
+        "change_24h": -10.46,
         "asset": "crypto"
       },
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 53714.0,
-        "change_24h": -9.47,
+        "price": 53899.0,
+        "change_24h": -9.0,
         "asset": "crypto"
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.002611,
-        "change_24h": -9.11,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 363.44,
-        "change_24h": -8.74,
+        "price": 0.002633,
+        "change_24h": -8.34,
         "asset": "crypto"
       }
     ]
