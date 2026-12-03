@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T14:01:01Z",
+  "updated_at": "2026-12-03T14:16:02Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.51,
-        "change_24h": 7.72,
+        "price": 2.52,
+        "change_24h": 9.37,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 3.27,
-        "change_24h": 5.13,
+        "price": 3.34,
+        "change_24h": 8.48,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "INJ",
+        "name": "Injective",
+        "price": 6.33,
+        "change_24h": 4.72,
         "asset": "crypto"
       },
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.066565,
-        "change_24h": 2.61,
+        "price": 0.066809,
+        "change_24h": 2.8,
         "asset": "crypto"
       },
       {
         "symbol": "PAXG",
         "name": "PAX Gold",
-        "price": 3734.59,
-        "change_24h": 2.28,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XAUT",
-        "name": "Tether Gold",
-        "price": 3732.17,
-        "change_24h": 2.23,
+        "price": 3722.72,
+        "change_24h": 2.24,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 21.58,
-        "change_24h": -13.65,
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "price": 1.45,
+        "change_24h": -12.61,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 2.47,
+        "change_24h": -12.31,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 336.6,
-        "change_24h": -12.98,
+        "price": 342.43,
+        "change_24h": -10.99,
         "asset": "crypto"
       },
       {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.45,
-        "change_24h": -12.68,
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 22.06,
+        "change_24h": -10.78,
         "asset": "crypto"
       },
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 52392.0,
-        "change_24h": -12.36,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "STX",
-        "name": "Stacks",
-        "price": 0.234599,
-        "change_24h": -11.56,
+        "price": 53200.0,
+        "change_24h": -10.27,
         "asset": "crypto"
       }
     ]
