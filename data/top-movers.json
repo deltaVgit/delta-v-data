@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T10:16:01Z",
+  "updated_at": "2026-12-03T10:31:01Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.5,
-        "change_24h": 10.99,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BDX",
-        "name": "Beldex",
-        "price": 0.066404,
-        "change_24h": 7.66,
+        "price": 2.53,
+        "change_24h": 9.59,
         "asset": "crypto"
       },
       {
         "symbol": "PAXG",
         "name": "PAX Gold",
-        "price": 3705.32,
-        "change_24h": 2.51,
+        "price": 3701.95,
+        "change_24h": 2.26,
         "asset": "crypto"
       },
       {
         "symbol": "XAUT",
         "name": "Tether Gold",
-        "price": 3702.36,
-        "change_24h": 2.31,
+        "price": 3697.33,
+        "change_24h": 2.08,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "price": 3.09,
-        "change_24h": 1.0,
+        "change_24h": 0.68,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.065189,
+        "change_24h": 0.36,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 21.34,
-        "change_24h": -14.2,
+        "symbol": "ASTER",
+        "name": "Aster",
+        "price": 0.407704,
+        "change_24h": -14.45,
         "asset": "crypto"
       },
       {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001875,
-        "change_24h": -12.35,
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 21.47,
+        "change_24h": -13.9,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 343.27,
-        "change_24h": -10.9,
+        "price": 342.91,
+        "change_24h": -10.91,
         "asset": "crypto"
       },
       {
         "symbol": "JUP",
         "name": "Jupiter",
-        "price": 0.215056,
-        "change_24h": -10.11,
+        "price": 0.215336,
+        "change_24h": -10.28,
         "asset": "crypto"
       },
       {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.00261,
-        "change_24h": -9.99,
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "price": 53583.0,
+        "change_24h": -10.1,
         "asset": "crypto"
       }
     ]
