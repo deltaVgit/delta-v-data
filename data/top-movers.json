@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-03T18:16:01Z",
+  "updated_at": "2026-12-03T18:31:02Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "NTSK",
         "name": "Netskope, Inc.",
-        "price": 36.04,
-        "change_24h": 27.26,
+        "price": 36.32,
+        "change_24h": 28.24,
         "asset": "equity"
       },
       {
         "symbol": "QNT",
         "name": "Quantinuum Inc.",
-        "price": 54.59,
-        "change_24h": 24.09,
-        "asset": "equity"
-      },
-      {
-        "symbol": "LSCC",
-        "name": "Lattice Semiconductor Corporati",
-        "price": 143.65,
-        "change_24h": 17.82,
-        "asset": "equity"
-      },
-      {
-        "symbol": "FFIV",
-        "name": "F5, Inc.",
-        "price": 389.52,
-        "change_24h": 17.39,
+        "price": 55.91,
+        "change_24h": 27.1,
         "asset": "equity"
       },
       {
         "symbol": "IONQ",
         "name": "IonQ, Inc.",
-        "price": 33.57,
-        "change_24h": 16.61,
+        "price": 34.03,
+        "change_24h": 18.22,
+        "asset": "equity"
+      },
+      {
+        "symbol": "FFIV",
+        "name": "F5, Inc.",
+        "price": 389.97,
+        "change_24h": 17.56,
+        "asset": "equity"
+      },
+      {
+        "symbol": "LSCC",
+        "name": "Lattice Semiconductor Corporati",
+        "price": 142.1,
+        "change_24h": 16.55,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "VSXY",
         "name": "Victorias Secret & Co.",
-        "price": 72.49,
-        "change_24h": -24.98,
+        "price": 71.52,
+        "change_24h": -25.99,
         "asset": "equity"
       },
       {
         "symbol": "MSTR",
         "name": "Strategy Inc",
-        "price": 70.57,
-        "change_24h": -15.96,
+        "price": 69.72,
+        "change_24h": -16.97,
         "asset": "equity"
       },
       {
         "symbol": "DXCM",
         "name": "DexCom, Inc.",
-        "price": 73.17,
-        "change_24h": -14.01,
+        "price": 73.41,
+        "change_24h": -13.73,
         "asset": "equity"
       },
       {
         "symbol": "HRL",
         "name": "Hormel Foods Corporation",
-        "price": 19.45,
-        "change_24h": -11.85,
+        "price": 19.34,
+        "change_24h": -12.39,
         "asset": "equity"
       },
       {
         "symbol": "COIN",
         "name": "Coinbase Global, Inc.",
-        "price": 97.25,
-        "change_24h": -10.04,
+        "price": 96.82,
+        "change_24h": -10.43,
         "asset": "equity"
       }
     ]
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "BDX",
-        "name": "Beldex",
-        "price": 0.071106,
-        "change_24h": 13.8,
-        "asset": "crypto"
-      },
-      {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 867.57,
-        "change_24h": 10.71,
+        "price": 872.08,
+        "change_24h": 11.15,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 3.35,
-        "change_24h": 7.97,
+        "price": 3.34,
+        "change_24h": 8.04,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.049751,
-        "change_24h": 4.58,
+        "price": 0.049412,
+        "change_24h": 4.74,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.064864,
+        "change_24h": 2.4,
         "asset": "crypto"
       },
       {
         "symbol": "PAXG",
         "name": "PAX Gold",
-        "price": 3729.04,
-        "change_24h": 2.34,
+        "price": 3729.17,
+        "change_24h": 2.38,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.43,
-        "change_24h": -13.09,
+        "price": 2.42,
+        "change_24h": -13.33,
         "asset": "crypto"
       },
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 51965.0,
-        "change_24h": -12.44,
+        "price": 51853.0,
+        "change_24h": -12.7,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 2.6,
+        "change_24h": -12.33,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.632029,
+        "change_24h": -12.03,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001874,
-        "change_24h": -11.79,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.002556,
-        "change_24h": -11.4,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "WBT",
-        "name": "WhiteBIT Coin",
-        "price": 53.36,
-        "change_24h": -11.23,
+        "price": 0.001873,
+        "change_24h": -11.82,
         "asset": "crypto"
       }
     ]
