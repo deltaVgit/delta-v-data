@@ -1,101 +1,29 @@
 {
- "picks": [
-  {
-   "title": "Foxconn confirms security breach after hackers demand $15 million",
-   "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
-   "source": "BleepingComputer",
-   "published_at": "Wed, 02 Dec 2026 14:28:48 -0500",
-   "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
-   "score": 72
-  },
-  {
-   "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-   "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-   "source": "BleepingComputer",
-   "published_at": "Wed, 02 Dec 2026 17:32:39 -0500",
-   "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
-   "score": 38
-  },
-  {
-   "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
-   "source": "BleepingComputer",
-   "published_at": "Wed, 02 Dec 2026 14:30:57 -0500",
-   "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
-   "score": 38
-  },
-  {
-   "title": "YUGA LABS CEO SAYS 138 MILLION APE IN COMPANY HOLDINGS WILL COVER APECHAIN HACK LOSSES",
-   "url": "https://www.tradingview.com/news/bloomingbit:7e0aa041c094b:0-yuga-labs-ceo-says-138-million-ape-in-company-holdings-will-cover-apechain-hack-losses/",
-   "source": "MarketNewsFeed [CRYPTO]",
-   "published_at": "2026-12-03T04:37:28Z",
-   "summary": "",
-   "score": 34
-  },
-  {
-   "title": "OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50",
-   "url": "https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test",
-   "source": "Decrypt",
-   "published_at": "Wed, 02 Dec 2026 22:46:05 +0000",
-   "summary": "The UK government’s toughest simulated hacking challenge took five months to build. OpenAI’s latest model beat it in just over five hours.",
-   "score": 34
-  },
-  {
-   "title": "Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI",
-   "url": "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
-   "source": "Decrypt",
-   "published_at": "Wed, 02 Dec 2026 20:36:04 +0000",
-   "summary": "The AI search company says its security controls blocked an automated campaign seeking access to advanced AI models, but two other companies weren t as fortunate, according to its own investigation.",
-   "score": 34
-  },
-  {
-   "title": "You ve Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
-   "url": "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust",
-   "source": "Decrypt",
-   "published_at": "Wed, 02 Dec 2026 17:36:03 +0000",
-   "summary": "The crypto exchange used tiny Bitcoin transactions to deliver legal notices to thousands of addresses linked to its October hack, but a court order cannot move the stolen coins itself.",
-   "score": 34
-  },
-  {
-   "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
-   "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
-   "source": "CoinDesk",
-   "published_at": "Wed, 02 Dec 2026 16:54:36 +0000",
-   "summary": "",
-   "score": 34
-  },
-  {
-   "title": "New TZRat Android malware silently livestreams victims’ screens",
-   "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
-   "source": "BleepingComputer",
-   "published_at": "Wed, 02 Dec 2026 15:57:23 -0500",
-   "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
-   "score": 26
-  },
-  {
-   "title": "California calls out Kalshi as illegal gambling operation in latest state lawsuit",
-   "url": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
-   "source": "CoinDesk",
-   "published_at": "Wed, 02 Dec 2026 19:41:58 +0000",
-   "summary": "",
-   "score": 18
-  },
-  {
-   "title": "Anthropic and OpenAI should release their secret internal models",
-   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-   "source": "Hacker News Frontpage",
-   "published_at": "Wed, 02 Dec 2026 20:28:54 +0000",
-   "summary": "",
-   "score": 16
-  },
-  {
-   "title": "Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence",
-   "url": "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence",
-   "source": "Decrypt",
-   "published_at": "Wed, 02 Dec 2026 19:18:03 +0000",
-   "summary": "The Vermont senator wants to halt advanced AI development and permanently outlaw superintelligence, as some of the industry s biggest names acknowledge the risks of building machines smarter than humans.",
-   "score": 16
-  }
- ],
- "updatedAt": "2026-12-03T04:51:39.335114+00:00"
+  "picks": [
+    {
+      "title": "Why the Clock Is Ticking on Trump s SEC Picks That Could Cement Crypto’s Rules",
+      "source": "Decrypt",
+      "category": "macro",
+      "url": "https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules",
+      "published_at": "Wed, 02 Dec 2026 18:36:03 +0000",
+      "score": 240.0
+    },
+    {
+      "title": "Foxconn confirms security breach after hackers demand $15 million",
+      "source": "BleepingComputer",
+      "category": "macro",
+      "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+      "published_at": "Wed, 02 Dec 2026 14:28:48 -0500",
+      "score": 210.0
+    },
+    {
+      "title": "Location Detection Using Quantum Mechanics",
+      "source": "Schneier on Security",
+      "category": "macro",
+      "url": "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html",
+      "published_at": "2026-12-02T12:04:37Z",
+      "score": 177.0
+    }
+  ],
+  "updatedAt": "2026-12-03T05:02:35.657023+00:00"
 }
