@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T06:15:54Z",
+  "updated_at": "2026-12-03T06:30:55Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "BDX",
-        "name": "Beldex",
-        "price": 0.067214,
-        "change_24h": 6.12,
-        "asset": "crypto"
-      },
-      {
         "symbol": "BTW",
         "name": "Bitway",
         "price": 2.43,
-        "change_24h": 5.41,
+        "change_24h": 8.34,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.067449,
+        "change_24h": 5.96,
         "asset": "crypto"
       },
       {
         "symbol": "PAXG",
         "name": "PAX Gold",
-        "price": 3640.06,
-        "change_24h": 1.36,
+        "price": 3652.62,
+        "change_24h": 1.53,
         "asset": "crypto"
       },
       {
         "symbol": "XAUT",
         "name": "Tether Gold",
-        "price": 3640.2,
-        "change_24h": 1.3,
+        "price": 3653.29,
+        "change_24h": 1.5,
         "asset": "crypto"
       },
       {
-        "symbol": "USD0",
-        "name": "Usual USD",
-        "price": 0.998886,
-        "change_24h": 0.07,
+        "symbol": "OUSD",
+        "name": "Open USD",
+        "price": 1.001,
+        "change_24h": 0.22,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 21.92,
-        "change_24h": -11.6,
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "price": 1.43,
+        "change_24h": -12.76,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.53,
-        "change_24h": -11.59,
+        "price": 2.59,
+        "change_24h": -9.54,
         "asset": "crypto"
       },
       {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 719.76,
-        "change_24h": -9.61,
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 22.47,
+        "change_24h": -9.29,
         "asset": "crypto"
       },
       {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "price": 60.69,
-        "change_24h": -8.9,
+        "symbol": "ASTER",
+        "name": "Aster",
+        "price": 0.441465,
+        "change_24h": -8.33,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.00199,
-        "change_24h": -8.47,
+        "price": 0.001992,
+        "change_24h": -8.23,
         "asset": "crypto"
       }
     ]
