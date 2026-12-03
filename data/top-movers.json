@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-03T19:16:02Z",
+  "updated_at": "2026-12-03T19:31:02Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
-        "symbol": "NTSK",
-        "name": "Netskope, Inc.",
-        "price": 36.78,
-        "change_24h": 29.85,
+        "symbol": "QNT",
+        "name": "Quantinuum Inc.",
+        "price": 57.04,
+        "change_24h": 29.67,
         "asset": "equity"
       },
       {
-        "symbol": "QNT",
-        "name": "Quantinuum Inc.",
-        "price": 56.27,
-        "change_24h": 27.93,
+        "symbol": "NTSK",
+        "name": "Netskope, Inc.",
+        "price": 36.27,
+        "change_24h": 28.07,
         "asset": "equity"
       },
       {
         "symbol": "IONQ",
         "name": "IonQ, Inc.",
-        "price": 34.66,
-        "change_24h": 20.39,
+        "price": 34.61,
+        "change_24h": 20.21,
         "asset": "equity"
       },
       {
         "symbol": "FFIV",
         "name": "F5, Inc.",
-        "price": 391.71,
-        "change_24h": 18.08,
+        "price": 391.58,
+        "change_24h": 18.05,
         "asset": "equity"
       },
       {
         "symbol": "RBRK",
         "name": "Rubrik, Inc.",
-        "price": 119.55,
-        "change_24h": 17.19,
+        "price": 119.34,
+        "change_24h": 16.99,
         "asset": "equity"
       }
     ],
@@ -43,15 +43,15 @@
       {
         "symbol": "VSXY",
         "name": "Victorias Secret & Co.",
-        "price": 71.53,
-        "change_24h": -25.98,
+        "price": 71.28,
+        "change_24h": -26.23,
         "asset": "equity"
       },
       {
         "symbol": "MSTR",
         "name": "Strategy Inc",
-        "price": 69.88,
-        "change_24h": -16.78,
+        "price": 69.86,
+        "change_24h": -16.81,
         "asset": "equity"
       },
       {
@@ -64,15 +64,15 @@
       {
         "symbol": "HRL",
         "name": "Hormel Foods Corporation",
-        "price": 19.41,
-        "change_24h": -12.08,
+        "price": 19.39,
+        "change_24h": -12.12,
         "asset": "equity"
       },
       {
-        "symbol": "COIN",
-        "name": "Coinbase Global, Inc.",
-        "price": 96.02,
-        "change_24h": -11.17,
+        "symbol": "BLSH",
+        "name": "Bullish",
+        "price": 17.6,
+        "change_24h": -11.56,
         "asset": "equity"
       }
     ]
@@ -82,73 +82,73 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 930.87,
-        "change_24h": 17.83,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 3.39,
-        "change_24h": 9.16,
+        "price": 908.01,
+        "change_24h": 15.29,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.050585,
-        "change_24h": 8.86,
+        "price": 0.050291,
+        "change_24h": 7.87,
         "asset": "crypto"
       },
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.066995,
-        "change_24h": 6.13,
+        "price": 0.068615,
+        "change_24h": 7.76,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 3.33,
+        "change_24h": 7.36,
         "asset": "crypto"
       },
       {
         "symbol": "PAXG",
         "name": "PAX Gold",
-        "price": 3743.16,
-        "change_24h": 2.56,
+        "price": 3739.02,
+        "change_24h": 2.42,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "ASTER",
-        "name": "Aster",
-        "price": 0.40616,
-        "change_24h": -14.44,
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "price": 51436.0,
+        "change_24h": -13.62,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 2.6,
-        "change_24h": -13.33,
+        "price": 2.61,
+        "change_24h": -13.0,
         "asset": "crypto"
       },
       {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "price": 51716.0,
-        "change_24h": -13.3,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.43,
-        "change_24h": -12.81,
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 2.44,
+        "change_24h": -12.64,
         "asset": "crypto"
       },
       {
         "symbol": "WBT",
         "name": "WhiteBIT Coin",
-        "price": 53.16,
-        "change_24h": -11.92,
+        "price": 52.83,
+        "change_24h": -12.35,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "price": 1.44,
+        "change_24h": -12.23,
         "asset": "crypto"
       }
     ]
