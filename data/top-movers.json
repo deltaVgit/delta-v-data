@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T09:31:01Z",
+  "updated_at": "2026-12-03T09:46:01Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.090329,
-        "change_24h": 12.09,
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 2.57,
+        "change_24h": 14.35,
         "asset": "crypto"
       },
       {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 2.44,
-        "change_24h": 11.11,
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.089941,
+        "change_24h": 11.81,
         "asset": "crypto"
       },
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.066175,
-        "change_24h": 3.58,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 3.12,
-        "change_24h": 1.14,
+        "price": 0.066809,
+        "change_24h": 7.33,
         "asset": "crypto"
       },
       {
         "symbol": "PAXG",
         "name": "PAX Gold",
-        "price": 3648.93,
-        "change_24h": 0.89,
+        "price": 3656.82,
+        "change_24h": 1.14,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XAUT",
+        "name": "Tether Gold",
+        "price": 3654.29,
+        "change_24h": 1.03,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 21.14,
-        "change_24h": -14.65,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.43,
-        "change_24h": -13.41,
-        "asset": "crypto"
-      },
-      {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001897,
-        "change_24h": -11.41,
+        "price": 0.001882,
+        "change_24h": -12.21,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 2.8,
-        "change_24h": -11.38,
+        "price": 2.76,
+        "change_24h": -10.83,
         "asset": "crypto"
       },
       {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 716.53,
-        "change_24h": -10.51,
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "price": 0.002599,
+        "change_24h": -10.32,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "QNT",
+        "name": "Quant",
+        "price": 134.33,
+        "change_24h": -10.28,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "JUP",
+        "name": "Jupiter",
+        "price": 0.214321,
+        "change_24h": -10.02,
         "asset": "crypto"
       }
     ]
