@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T12:31:01Z",
+  "updated_at": "2026-12-03T12:46:01Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.48,
-        "change_24h": 5.45,
+        "price": 2.51,
+        "change_24h": 7.64,
         "asset": "crypto"
       },
       {
         "symbol": "PAXG",
         "name": "PAX Gold",
-        "price": 3733.27,
-        "change_24h": 2.89,
+        "price": 3737.49,
+        "change_24h": 3.01,
         "asset": "crypto"
       },
       {
         "symbol": "XAUT",
         "name": "Tether Gold",
-        "price": 3729.31,
-        "change_24h": 2.8,
+        "price": 3734.72,
+        "change_24h": 2.93,
         "asset": "crypto"
       },
       {
-        "symbol": "OUSD",
-        "name": "Open USD",
-        "price": 1.02,
-        "change_24h": 2.1,
+        "symbol": "RLUSD",
+        "name": "Ripple USD",
+        "price": 1.0,
+        "change_24h": 0.01,
         "asset": "crypto"
       },
       {
-        "symbol": "USDY",
-        "name": "Ondo US Dollar Yield",
-        "price": 1.15,
-        "change_24h": 0.04,
+        "symbol": "JAAA",
+        "name": "Janus Henderson Anemoy AAA CLO Fund",
+        "price": 1.059,
+        "change_24h": 0.01,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "GRAM",
-        "name": "Gram (prev. Toncoin)",
-        "price": 0.862835,
-        "change_24h": -14.0,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 698.73,
-        "change_24h": -13.47,
-        "asset": "crypto"
-      },
-      {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 51876.0,
-        "change_24h": -13.42,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "price": 58.0,
-        "change_24h": -13.28,
+        "price": 51680.0,
+        "change_24h": -13.77,
         "asset": "crypto"
       },
       {
         "symbol": "WBT",
         "name": "WhiteBIT Coin",
-        "price": 52.74,
-        "change_24h": -13.0,
+        "price": 52.61,
+        "change_24h": -13.27,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 334.7,
+        "change_24h": -13.04,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "price": 58.06,
+        "change_24h": -12.98,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 699.93,
+        "change_24h": -12.97,
         "asset": "crypto"
       }
     ]
