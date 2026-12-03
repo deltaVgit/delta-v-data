@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T04:57:25Z",
+  "updated_at": "2026-12-03T05:00:54Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.4,
-        "change_24h": 4.8,
+        "price": 2.39,
+        "change_24h": 4.31,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 3.23,
-        "change_24h": 3.13,
+        "price": 3.22,
+        "change_24h": 2.82,
         "asset": "crypto"
       },
       {
         "symbol": "INJ",
         "name": "Injective",
-        "price": 6.12,
-        "change_24h": 1.81,
+        "price": 6.11,
+        "change_24h": 1.71,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XAUT",
+        "name": "Tether Gold",
+        "price": 3642.33,
+        "change_24h": 1.34,
         "asset": "crypto"
       },
       {
         "symbol": "ARB",
         "name": "Arbitrum",
-        "price": 0.118362,
-        "change_24h": 1.6,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PI",
-        "name": "Pi Network",
-        "price": 0.048902,
-        "change_24h": 1.51,
+        "price": 0.117907,
+        "change_24h": 1.33,
         "asset": "crypto"
       }
     ],
@@ -120,35 +120,35 @@
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.47,
-        "change_24h": -10.34,
+        "change_24h": -10.41,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 22.67,
-        "change_24h": -7.81,
+        "price": 22.65,
+        "change_24h": -7.86,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 2.67,
-        "change_24h": -7.19,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "GRAM",
-        "name": "Gram (prev. Toncoin)",
-        "price": 0.92458,
-        "change_24h": -5.63,
+        "change_24h": -7.27,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 762.27,
-        "change_24h": -5.47,
+        "price": 759.43,
+        "change_24h": -5.67,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "GRAM",
+        "name": "Gram (prev. Toncoin)",
+        "price": 0.922747,
+        "change_24h": -5.62,
         "asset": "crypto"
       }
     ]
