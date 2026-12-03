@@ -1,78 +1,78 @@
 {
-  "updated_at": "2026-12-03T14:16:02Z",
+  "updated_at": "2026-12-03T14:31:02Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "MAAS",
         "name": "Maase Inc.",
-        "price": 12.83,
-        "change_24h": 26.78,
+        "price": 12.51,
+        "change_24h": -2.49,
         "asset": "equity"
       },
       {
         "symbol": "SMMT",
         "name": "Summit Therapeutics Inc.",
-        "price": 27.69,
-        "change_24h": 17.93,
+        "price": 27.81,
+        "change_24h": 0.43,
         "asset": "equity"
       },
       {
         "symbol": "NWL",
         "name": "Newell Brands Inc.",
-        "price": 6.9,
-        "change_24h": 17.75,
+        "price": 6.865,
+        "change_24h": -0.51,
         "asset": "equity"
       },
       {
         "symbol": "ARGX",
         "name": "argenx SE",
-        "price": 1145.67,
-        "change_24h": 16.1,
+        "price": 1170.68,
+        "change_24h": 2.18,
         "asset": "equity"
       },
       {
         "symbol": "INFQ",
         "name": "Infleqtion, Inc.",
-        "price": 9.18,
-        "change_24h": 13.9,
+        "price": 9.95,
+        "change_24h": 8.39,
         "asset": "equity"
       }
     ],
     "losers": [
       {
-        "symbol": "MDB",
-        "name": "MongoDB, Inc.",
-        "price": 270.88,
-        "change_24h": -19.38,
-        "asset": "equity"
-      },
-      {
         "symbol": "M",
         "name": "Macy's Inc",
-        "price": 20.97,
-        "change_24h": -15.38,
+        "price": 20.86,
+        "change_24h": -0.5,
         "asset": "equity"
       },
       {
-        "symbol": "GRFS",
-        "name": "Grifols, S.A.",
-        "price": 6.85,
-        "change_24h": -10.98,
+        "symbol": "MSTR",
+        "name": "Strategy Inc",
+        "price": 72.88,
+        "change_24h": -13.21,
         "asset": "equity"
       },
       {
-        "symbol": "DNTH",
-        "name": "Dianthus Therapeutics, Inc.",
-        "price": 89.0,
-        "change_24h": -9.49,
+        "symbol": "DXCM",
+        "name": "DexCom, Inc.",
+        "price": 73.35,
+        "change_24h": -13.8,
         "asset": "equity"
       },
       {
-        "symbol": "ARE",
-        "name": "Alexandria Real Estate Equities",
-        "price": 40.15,
-        "change_24h": -8.65,
+        "symbol": "CRM",
+        "name": "Salesforce, Inc.",
+        "price": 170.99,
+        "change_24h": -11.01,
+        "asset": "equity"
+      },
+      {
+        "symbol": "COIN",
+        "name": "Coinbase Global, Inc.",
+        "price": 96.45,
+        "change_24h": -10.78,
         "asset": "equity"
       }
     ]
@@ -82,73 +82,73 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.52,
-        "change_24h": 9.37,
+        "price": 2.56,
+        "change_24h": 11.82,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 3.34,
-        "change_24h": 8.48,
+        "price": 3.43,
+        "change_24h": 11.12,
         "asset": "crypto"
       },
       {
         "symbol": "INJ",
         "name": "Injective",
-        "price": 6.33,
-        "change_24h": 4.72,
+        "price": 6.34,
+        "change_24h": 4.84,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 829.63,
+        "change_24h": 3.71,
         "asset": "crypto"
       },
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.066809,
-        "change_24h": 2.8,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PAXG",
-        "name": "PAX Gold",
-        "price": 3722.72,
-        "change_24h": 2.24,
+        "price": 0.065705,
+        "change_24h": 3.17,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 2.42,
+        "change_24h": -14.23,
+        "asset": "crypto"
+      },
+      {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.45,
-        "change_24h": -12.61,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 2.47,
-        "change_24h": -12.31,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 342.43,
-        "change_24h": -10.99,
+        "change_24h": -12.54,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 22.06,
-        "change_24h": -10.78,
+        "price": 22.16,
+        "change_24h": -11.16,
         "asset": "crypto"
       },
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 53200.0,
-        "change_24h": -10.27,
+        "price": 52818.0,
+        "change_24h": -11.07,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 343.47,
+        "change_24h": -10.48,
         "asset": "crypto"
       }
     ]
