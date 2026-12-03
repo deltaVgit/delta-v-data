@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T21:46:02Z",
+  "updated_at": "2026-12-03T22:01:01Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 934.09,
-        "change_24h": 20.38,
+        "price": 935.22,
+        "change_24h": 20.2,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.051159,
-        "change_24h": 8.92,
+        "price": 0.051335,
+        "change_24h": 9.01,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 3.46,
-        "change_24h": 6.29,
+        "price": 3.48,
+        "change_24h": 6.57,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.62,
-        "change_24h": 4.33,
+        "change_24h": 4.11,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.050275,
-        "change_24h": 4.14,
+        "price": 0.050317,
+        "change_24h": 3.89,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "ASTER",
-        "name": "Aster",
-        "price": 0.403295,
-        "change_24h": -14.59,
-        "asset": "crypto"
-      },
-      {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
         "price": 2.56,
-        "change_24h": -12.55,
+        "change_24h": -11.94,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.49,
-        "change_24h": -10.14,
+        "price": 2.46,
+        "change_24h": -11.5,
         "asset": "crypto"
       },
       {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 2.18,
-        "change_24h": -9.63,
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "price": 0.002601,
+        "change_24h": -9.39,
         "asset": "crypto"
       },
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 53764.0,
-        "change_24h": -9.07,
+        "price": 53674.0,
+        "change_24h": -9.25,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "POL",
+        "name": "POL (ex-MATIC)",
+        "price": 0.068068,
+        "change_24h": -8.9,
         "asset": "crypto"
       }
     ]
