@@ -1,101 +1,29 @@
 {
- "picks": [
-  {
-   "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-   "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "published_at": "Fri, 04 Dec 2026 02:37:14 -0500",
-   "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
-   "score": 104
-  },
-  {
-   "title": "Hackers now exploiting critical Veeam flaws patched in August",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-   "source": "BleepingComputer",
-   "published_at": "Fri, 04 Dec 2026 05:50:25 -0500",
-   "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
-   "score": 74
-  },
-  {
-   "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-   "source": "BleepingComputer",
-   "published_at": "Fri, 04 Dec 2026 09:15:23 -0500",
-   "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
-   "score": 60
-  },
-  {
-   "title": "Anthropic’s Claude Still Falls For Old Jailbreak Exploits",
-   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-   "source": "IEEE Spectrum",
-   "published_at": "Fri, 04 Dec 2026 14:00:01 +0000",
-   "summary": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particu",
-   "score": 40
-  },
-  {
-   "title": "OpenEMR healthcare software bugs exploited for credential theft",
-   "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-   "source": "BleepingComputer",
-   "published_at": "Fri, 04 Dec 2026 08:05:24 -0500",
-   "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
-   "score": 40
-  },
-  {
-   "title": "Exploiting Symmetry in Low-Rank Decomposition for LoRA Fusion",
-   "url": "https://arxiv.org/abs/2612.05001",
-   "source": "arXiv cs.CL",
-   "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
-   "summary": "arXiv:2612.05001v1 Announce Type: new Abstract: Low-Rank Adaptation (LoRA) is widely used to fine-tune Large Language Models across diverse downstream tasks, motivating model fusion as a way to integrate multiple task-specific LoRA adapters into a single model without access to the original training",
-   "score": 40
-  },
-  {
-   "title": "Woolworths discloses data breach affecting 14 million Australians",
-   "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-   "source": "BleepingComputer",
-   "published_at": "Fri, 04 Dec 2026 03:38:40 -0500",
-   "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of 14 million Australians. [...]",
-   "score": 38
-  },
-  {
-   "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-   "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-   "source": "BleepingComputer",
-   "published_at": "Fri, 04 Dec 2026 10:00:10 -0500",
-   "summary": "AI-assisted vibe hacking is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
-   "score": 34
-  },
-  {
-   "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
-   "url": "https://arxiv.org/abs/2612.04874",
-   "source": "arXiv cs.AI",
-   "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
-   "summary": "arXiv:2612.04874v1 Announce Type: new Abstract: Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as reward hacking ",
-   "score": 34
-  },
-  {
-   "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions Just in Case",
-   "url": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
-   "source": "Decrypt",
-   "published_at": "Fri, 04 Dec 2026 17:36:03 +0000",
-   "summary": "The billionaire investor says crypto never delivered the apps he expected, but he s keeping a smaller stake in case he s wrong.",
-   "score": 16
-  },
-  {
-   "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
-   "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-   "source": "Hacker News Frontpage",
-   "published_at": "Fri, 04 Dec 2026 12:37:52 +0000",
-   "summary": "Comments URL: Points: 404",
-   "score": 16
-  },
-  {
-   "title": "Japan s Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
-   "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
-   "source": "CoinDesk",
-   "published_at": "Fri, 04 Dec 2026 04:16:22 +0000",
-   "summary": "",
-   "score": 16
-  }
- ],
- "updatedAt": "2026-12-04T18:24:06.745619+00:00"
+  "picks": [
+    {
+      "title": "What Was the First Clue, Sherlock? : Senators Grill Jensen Huang Over China Chips",
+      "source": "Decrypt",
+      "category": "macro",
+      "url": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
+      "published_at": "Fri, 04 Dec 2026 10:36:15 +0000",
+      "score": 201.0
+    },
+    {
+      "title": "Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
+      "source": "The Block",
+      "category": "macro",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
+      "published_at": "Fri, 04 Dec 2026 15:41:36 +0000",
+      "score": 180.0
+    },
+    {
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "source": "BleepingComputer",
+      "category": "macro",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "published_at": "Fri, 04 Dec 2026 05:50:25 -0500",
+      "score": 105.0
+    }
+  ],
+  "updatedAt": "2026-12-04T18:32:45.562360+00:00"
 }
