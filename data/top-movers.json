@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T09:01:02Z",
+  "updated_at": "2026-12-04T09:16:02Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 885.77,
-        "change_24h": 22.99,
+        "price": 884.98,
+        "change_24h": 23.32,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.09985,
+        "change_24h": 8.81,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.049661,
-        "change_24h": 10.5,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BDX",
-        "name": "Beldex",
-        "price": 0.071281,
-        "change_24h": 9.39,
+        "price": 0.049286,
+        "change_24h": 8.77,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.026716,
-        "change_24h": 7.02,
+        "price": 0.026957,
+        "change_24h": 8.11,
         "asset": "crypto"
       },
       {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 3.31,
-        "change_24h": 5.47,
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.071713,
+        "change_24h": 7.92,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.628306,
-        "change_24h": -13.36,
+        "price": 0.628066,
+        "change_24h": -13.27,
         "asset": "crypto"
       },
       {
         "symbol": "GRAM",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.817425,
-        "change_24h": -10.47,
+        "price": 0.822925,
+        "change_24h": -9.63,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001748,
+        "change_24h": -9.36,
         "asset": "crypto"
       },
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 51026.0,
-        "change_24h": -8.69,
+        "price": 50937.0,
+        "change_24h": -8.74,
         "asset": "crypto"
       },
       {
-        "symbol": "NEXO",
-        "name": "NEXO",
-        "price": 0.533807,
-        "change_24h": -8.68,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XRP",
-        "name": "XRP",
-        "price": 0.823592,
-        "change_24h": -8.43,
+        "symbol": "WBT",
+        "name": "WhiteBIT Coin",
+        "price": 52.24,
+        "change_24h": -8.37,
         "asset": "crypto"
       }
     ]
