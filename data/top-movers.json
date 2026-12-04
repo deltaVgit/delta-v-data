@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-04T14:16:02Z",
+  "updated_at": "2026-12-04T14:31:04Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
-        "symbol": "NTSK",
-        "name": "Netskope, Inc.",
-        "price": 37.03,
-        "change_24h": 30.76,
-        "asset": "equity"
-      },
-      {
-        "symbol": "QNT",
-        "name": "Quantinuum Inc.",
-        "price": 56.15,
-        "change_24h": 27.64,
-        "asset": "equity"
-      },
-      {
         "symbol": "IONQ",
         "name": "IonQ, Inc.",
-        "price": 34.64,
-        "change_24h": 20.32,
+        "price": 34.02,
+        "change_24h": -1.79,
         "asset": "equity"
       },
       {
-        "symbol": "BIIB",
-        "name": "Biogen Inc.",
-        "price": 308.25,
-        "change_24h": 18.71,
+        "symbol": "PANW",
+        "name": "Palo Alto Networks, Inc.",
+        "price": 467.0,
+        "change_24h": 1.1,
         "asset": "equity"
       },
       {
-        "symbol": "FFIV",
-        "name": "F5, Inc.",
-        "price": 391.9,
-        "change_24h": 18.14,
+        "symbol": "S",
+        "name": "SentinelOne, Inc.",
+        "price": 31.14,
+        "change_24h": 17.23,
+        "asset": "equity"
+      },
+      {
+        "symbol": "SNDK",
+        "name": "Sandisk Corporation",
+        "price": 97.3,
+        "change_24h": -3.78,
+        "asset": "equity"
+      },
+      {
+        "symbol": "NBIS",
+        "name": "Nebius Group N.V.",
+        "price": 106.56,
+        "change_24h": -7.22,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "VSXY",
         "name": "Victorias Secret & Co.",
-        "price": 69.26,
-        "change_24h": -28.32,
+        "price": 74.88,
+        "change_24h": 7.96,
         "asset": "equity"
       },
       {
         "symbol": "DXCM",
         "name": "DexCom, Inc.",
-        "price": 71.54,
-        "change_24h": -15.92,
+        "price": 70.67,
+        "change_24h": -1.22,
         "asset": "equity"
       },
       {
         "symbol": "MSTR",
         "name": "Strategy Inc",
-        "price": 70.96,
-        "change_24h": -15.49,
+        "price": 69.72,
+        "change_24h": -1.74,
         "asset": "equity"
       },
       {
         "symbol": "BLSH",
         "name": "Bullish",
-        "price": 17.38,
-        "change_24h": -12.66,
+        "price": 17.11,
+        "change_24h": -1.67,
         "asset": "equity"
       },
       {
         "symbol": "HRL",
         "name": "Hormel Foods Corporation",
-        "price": 19.51,
-        "change_24h": -11.6,
+        "price": 19.77,
+        "change_24h": 1.33,
         "asset": "equity"
       }
     ]
@@ -82,73 +82,73 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 924.02,
-        "change_24h": 15.36,
+        "price": 926.78,
+        "change_24h": 12.31,
         "asset": "crypto"
       },
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.072312,
-        "change_24h": 8.45,
+        "price": 0.071931,
+        "change_24h": 9.36,
         "asset": "crypto"
       },
       {
-        "symbol": "XDC",
-        "name": "XDC Network",
-        "price": 0.026419,
-        "change_24h": 6.75,
+        "symbol": "CRO",
+        "name": "Cronos",
+        "price": 0.036683,
+        "change_24h": 6.09,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.55,
-        "change_24h": 6.43,
+        "change_24h": 6.07,
         "asset": "crypto"
       },
       {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.61,
-        "change_24h": 4.87,
+        "symbol": "XDC",
+        "name": "XDC Network",
+        "price": 0.026374,
+        "change_24h": 5.8,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.618224,
-        "change_24h": -11.47,
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001716,
+        "change_24h": -11.37,
         "asset": "crypto"
       },
       {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001731,
-        "change_24h": -10.73,
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.614256,
+        "change_24h": -10.44,
         "asset": "crypto"
       },
       {
         "symbol": "POL",
         "name": "POL (ex-MATIC)",
-        "price": 0.067446,
-        "change_24h": -7.26,
+        "price": 0.06721,
+        "change_24h": -7.69,
         "asset": "crypto"
       },
       {
         "symbol": "XRP",
         "name": "XRP",
-        "price": 0.825324,
-        "change_24h": -6.36,
+        "price": 0.823716,
+        "change_24h": -6.53,
         "asset": "crypto"
       },
       {
-        "symbol": "QNT",
-        "name": "Quant",
-        "price": 133.4,
-        "change_24h": -5.58,
+        "symbol": "UNI",
+        "name": "Uniswap",
+        "price": 4.28,
+        "change_24h": -5.91,
         "asset": "crypto"
       }
     ]
