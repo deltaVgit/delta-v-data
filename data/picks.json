@@ -1,29 +1,101 @@
 {
-  "picks": [
-    {
-      "title": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares",
-      "source": "The Block",
-      "category": "cyber",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
-      "published_at": "Thu, 03 Dec 2026 20:25:42 +0000",
-      "score": 216.0
-    },
-    {
-      "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
-      "source": "Decrypt",
-      "category": "market",
-      "url": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
-      "published_at": "Thu, 03 Dec 2026 16:58:47 +0000",
-      "score": 171.0
-    },
-    {
-      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-      "source": "BleepingComputer",
-      "category": "cyber",
-      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-      "published_at": "Thu, 03 Dec 2026 20:08:48 -0500",
-      "score": 135.0
-    }
-  ],
-  "updatedAt": "2026-12-04T09:32:31.021593+00:00"
+ "picks": [
+  {
+   "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+   "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "published_at": "Fri, 04 Dec 2026 02:37:14 -0500",
+   "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+   "score": 104
+  },
+  {
+   "title": "[critical] Broadcom VMware vCenter CVSS 9.8 Directory Service auth bypass (CVE-2026-123890) actively exploited (CISA KEV)",
+   "url": "https://pwn.watch/i/vmware-vcenter-directory-service-auth-bypass-cve-2026-123890",
+   "source": "pwn.watch · Patch now",
+   "published_at": "Thu, 03 Dec 2026 22:55:00 GMT",
+   "summary": "Broadcom patched a critical CVSS 9.8 authentication bypass (CVE-2026-123890) in VMware vCenter s VMware Directory Service that allows an unauthenticated attacker with network access to vCenter to bypass authentication and gain unauthorized access. CISA added CVE-2026-123890 to the Known Exploited Vu",
+   "score": 68
+  },
+  {
+   "title": "[critical] vBulletin2Shell (CVE-2026-137330): CVSS 9.8 unauthenticated RCE via BBCode PHP object injection with public exploit",
+   "url": "https://pwn.watch/i/vbulletin2shell-unauthenticated-rce-cve-2026-137330",
+   "source": "pwn.watch · Patch now",
+   "published_at": "Thu, 03 Dec 2026 22:55:00 GMT",
+   "summary": "A critical unauthenticated remote code execution vulnerability (CVE-2026-137330, CVSSv3 9.8, dubbed vBulletin2Shell) affects self-hosted vBulletin 6.2.2, 6.2.3 and 6.2.4 before Patch Level 1. By sending a crafted [ATTACH=CONFIG] BBCode tag to the contententry_editor render endpoint, an attacker with",
+   "score": 68
+  },
+  {
+   "title": "[critical] Drupal Core back-to-back CVSS 9.8 installer takeover & RCE bugs (CVE-2026-132165, CVE-2026-136716) actively exploited (CISA KEV)",
+   "url": "https://pwn.watch/i/drupal-core-installer-takeover-rce-cve-2026-132165-136716",
+   "source": "pwn.watch · Patch now",
+   "published_at": "Thu, 03 Dec 2026 22:55:00 GMT",
+   "summary": "CISA added two critical CVSS 9.8 Drupal Core installer vulnerabilities to the Known Exploited Vulnerabilities catalog in the same week: CVE-2026-132165 (SA-CORE-2026-017, added Nov 24) and CVE-2026-136716 (SA-CORE-2026-019, added Nov 27). Both allow an unauthenticated remote attacker to abuse instal",
+   "score": 68
+  },
+  {
+   "title": "UK to Ban Ransom Payments & Mandate Incident Reporting",
+   "url": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
+   "source": "Dark Reading",
+   "published_at": "Thu, 03 Dec 2026 21:23:04 GMT",
+   "summary": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
+   "score": 48
+  },
+  {
+   "title": "Woolworths discloses data breach affecting 14 million Australians",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+   "source": "BleepingComputer",
+   "published_at": "Fri, 04 Dec 2026 03:38:40 -0500",
+   "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of 14 million Australians. [...]",
+   "score": 38
+  },
+  {
+   "title": "What We Missed: 1Password Breached Via GitHub Account",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
+   "source": "Dark Reading",
+   "published_at": "Thu, 03 Dec 2026 20:50:06 GMT",
+   "summary": "In this video, Dark Reading editors discuss some of the news they didn t get a chance to cover, including a series of high-profile breaches against US government networks.",
+   "score": 38
+  },
+  {
+   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "source": "BleepingComputer",
+   "published_at": "Thu, 03 Dec 2026 20:08:48 -0500",
+   "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company s systems and steal customer information. [...]",
+   "score": 38
+  },
+  {
+   "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+   "url": "https://arxiv.org/abs/2612.04874",
+   "source": "arXiv cs.AI",
+   "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+   "summary": "arXiv:2612.04874v1 Announce Type: new Abstract: Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as reward hacking ",
+   "score": 34
+  },
+  {
+   "title": "Honeypots that hack the hacking agent back",
+   "url": "https://github.com/NebuSec/ArtexPot",
+   "source": "Hacker News Frontpage",
+   "published_at": "Thu, 03 Dec 2026 21:20:34 +0000",
+   "summary": "Comments URL: Points: 92",
+   "score": 34
+  },
+  {
+   "title": "CHARLES HOSKINSON SAYS SATOSHI’S 1.1M BITCOIN WILL BE STOLEN",
+   "url": "https://www.tradingview.com/news/coinpedia:adf83d49b094b:0-charles-hoskinson-says-satoshi-s-1-1m-bitcoin-will-be-stolen/",
+   "source": "MarketNewsFeed [CRYPTO]",
+   "published_at": "2026-12-04T09:30:32Z",
+   "summary": "",
+   "score": 30
+  },
+  {
+   "title": "[critical] Vates Xen Orchestra CVSS 9.8 admin auth bypass via empty JSON token (CVE-2026-133469) added to CISA KEV",
+   "url": "https://pwn.watch/i/xen-orchestra-auth-bypass-empty-json-token-cve-2026-133469",
+   "source": "pwn.watch · Patch now",
+   "published_at": "Thu, 03 Dec 2026 22:55:00 GMT",
+   "summary": "CISA added CVE-2026-133469 (VATES-SA-2026-062 / GHSA-2r3w-c2vx-fv5g, CVSS 9.8 Critical) in Vates Xen Orchestra (xo-server) to the Known Exploited Vulnerabilities catalog on Nov 25, 2026 with Forensic Triage Required. An unauthenticated attacker can send a specially crafted authentication token conta",
+   "score": 28
+  }
+ ],
+ "updatedAt": "2026-12-04T09:45:23.211880+00:00"
 }
