@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T13:01:02Z",
+  "updated_at": "2026-12-04T13:16:03Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 924.11,
-        "change_24h": 30.93,
+        "price": 924.7,
+        "change_24h": 28.52,
         "asset": "crypto"
       },
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.072467,
-        "change_24h": 11.52,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ARB",
-        "name": "Arbitrum",
-        "price": 0.121341,
-        "change_24h": 10.8,
+        "price": 0.070828,
+        "change_24h": 9.5,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 63.51,
-        "change_24h": 10.8,
+        "price": 63.9,
+        "change_24h": 8.22,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.59,
+        "change_24h": 7.79,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.026931,
-        "change_24h": 10.36,
+        "price": 0.026338,
+        "change_24h": 7.63,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.628142,
-        "change_24h": -11.27,
+        "price": 0.627606,
+        "change_24h": -11.17,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
         "price": 0.00175,
-        "change_24h": -7.66,
+        "change_24h": -7.95,
         "asset": "crypto"
       },
       {
         "symbol": "XRP",
         "name": "XRP",
-        "price": 0.823872,
-        "change_24h": -3.71,
+        "price": 0.82247,
+        "change_24h": -4.96,
         "asset": "crypto"
       },
       {
         "symbol": "POL",
         "name": "POL (ex-MATIC)",
-        "price": 0.068168,
-        "change_24h": -3.27,
+        "price": 0.067989,
+        "change_24h": -4.68,
         "asset": "crypto"
       },
       {
         "symbol": "PAXG",
         "name": "PAX Gold",
-        "price": 3630.97,
-        "change_24h": -2.87,
+        "price": 3613.58,
+        "change_24h": -3.86,
         "asset": "crypto"
       }
     ]
