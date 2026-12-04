@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T03:01:02Z",
+  "updated_at": "2026-12-04T03:16:02Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 931.39,
-        "change_24h": 19.37,
+        "price": 920.89,
+        "change_24h": 17.81,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 3.4,
-        "change_24h": 7.2,
+        "price": 3.37,
+        "change_24h": 5.69,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.049604,
-        "change_24h": 4.14,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.61,
-        "change_24h": 3.39,
+        "price": 0.049708,
+        "change_24h": 4.51,
         "asset": "crypto"
       },
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.067788,
-        "change_24h": 2.46,
+        "price": 0.069144,
+        "change_24h": 4.02,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.62,
+        "change_24h": 3.85,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001836,
-        "change_24h": -12.54,
+        "price": 0.001837,
+        "change_24h": -12.51,
         "asset": "crypto"
       },
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 51949.0,
-        "change_24h": -12.34,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "WBT",
-        "name": "WhiteBIT Coin",
-        "price": 53.35,
-        "change_24h": -10.97,
+        "price": 52230.0,
+        "change_24h": -12.03,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.64803,
-        "change_24h": -10.55,
+        "price": 0.641142,
+        "change_24h": -11.65,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 350.89,
-        "change_24h": -10.32,
+        "price": 352.31,
+        "change_24h": -10.74,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "WBT",
+        "name": "WhiteBIT Coin",
+        "price": 53.63,
+        "change_24h": -10.64,
         "asset": "crypto"
       }
     ]
