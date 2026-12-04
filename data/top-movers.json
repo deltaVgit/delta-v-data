@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T22:46:02Z",
+  "updated_at": "2026-12-04T23:01:02Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.82,
-        "change_24h": 23.02,
+        "price": 2.99,
+        "change_24h": 33.11,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 2.81,
-        "change_24h": 9.21,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XDC",
-        "name": "XDC Network",
-        "price": 0.025229,
-        "change_24h": 3.94,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.096531,
-        "change_24h": 3.01,
+        "price": 2.76,
+        "change_24h": 8.67,
         "asset": "crypto"
       },
       {
         "symbol": "FIGR_HELOC",
         "name": "Figure Heloc",
         "price": 1.042,
-        "change_24h": 2.29,
+        "change_24h": 2.26,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XDC",
+        "name": "XDC Network",
+        "price": 0.024571,
+        "change_24h": 1.32,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XAUT",
+        "name": "Tether Gold",
+        "price": 3747.58,
+        "change_24h": 0.87,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 303.59,
-        "change_24h": -16.41,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "QNT",
-        "name": "Quant",
-        "price": 119.17,
-        "change_24h": -14.7,
+        "price": 291.15,
+        "change_24h": -19.31,
         "asset": "crypto"
       },
       {
         "symbol": "SOL",
         "name": "Solana",
-        "price": 60.3,
-        "change_24h": -14.16,
+        "price": 56.28,
+        "change_24h": -19.28,
         "asset": "crypto"
       },
       {
-        "symbol": "INJ",
-        "name": "Injective",
-        "price": 5.56,
-        "change_24h": -13.64,
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "price": 0.046959,
+        "change_24h": -17.79,
         "asset": "crypto"
       },
       {
-        "symbol": "WLD",
-        "name": "Worldcoin",
-        "price": 0.207572,
-        "change_24h": -13.46,
+        "symbol": "BCH",
+        "name": "Bitcoin Cash",
+        "price": 173.62,
+        "change_24h": -17.51,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BNB",
+        "name": "BNB",
+        "price": 432.15,
+        "change_24h": -17.45,
         "asset": "crypto"
       }
     ]
