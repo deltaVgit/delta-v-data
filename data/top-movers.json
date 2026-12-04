@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T03:46:02Z",
+  "updated_at": "2026-12-04T04:01:02Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 916.67,
-        "change_24h": 17.94,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 3.37,
-        "change_24h": 4.94,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.62,
-        "change_24h": 4.48,
+        "price": 913.98,
+        "change_24h": 17.39,
         "asset": "crypto"
       },
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.069324,
-        "change_24h": 4.38,
+        "price": 0.069302,
+        "change_24h": 4.3,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.61,
+        "change_24h": 3.7,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.56,
-        "change_24h": 3.4,
+        "price": 1.57,
+        "change_24h": 3.67,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 3.35,
+        "change_24h": 3.65,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "ASTER",
-        "name": "Aster",
-        "price": 0.400295,
-        "change_24h": -14.58,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 2.55,
+        "change_24h": -13.72,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "price": 52087.0,
+        "change_24h": -12.1,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
         "price": 0.001837,
-        "change_24h": -12.49,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "price": 52405.0,
-        "change_24h": -11.57,
+        "change_24h": -12.06,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.64246,
-        "change_24h": -11.34,
+        "price": 0.642362,
+        "change_24h": -11.04,
         "asset": "crypto"
       },
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 2.58,
-        "change_24h": -10.58,
+        "symbol": "WBT",
+        "name": "WhiteBIT Coin",
+        "price": 53.46,
+        "change_24h": -10.81,
         "asset": "crypto"
       }
     ]
