@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T22:31:02Z",
+  "updated_at": "2026-12-04T22:46:02Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.89,
-        "change_24h": 23.99,
+        "price": 2.82,
+        "change_24h": 23.02,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 2.82,
-        "change_24h": 8.55,
+        "price": 2.81,
+        "change_24h": 9.21,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.025362,
-        "change_24h": 4.77,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "FIGR_HELOC",
-        "name": "Figure Heloc",
-        "price": 1.036,
-        "change_24h": 2.3,
+        "price": 0.025229,
+        "change_24h": 3.94,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.096398,
-        "change_24h": 2.2,
+        "price": 0.096531,
+        "change_24h": 3.01,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "FIGR_HELOC",
+        "name": "Figure Heloc",
+        "price": 1.042,
+        "change_24h": 2.29,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 308.11,
-        "change_24h": -14.97,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "DOT",
-        "name": "Polkadot",
-        "price": 0.5625,
-        "change_24h": -14.55,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "SOL",
-        "name": "Solana",
-        "price": 60.41,
-        "change_24h": -14.38,
+        "price": 303.59,
+        "change_24h": -16.41,
         "asset": "crypto"
       },
       {
         "symbol": "QNT",
         "name": "Quant",
-        "price": 121.38,
-        "change_24h": -13.44,
+        "price": 119.17,
+        "change_24h": -14.7,
         "asset": "crypto"
       },
       {
-        "symbol": "UNI",
-        "name": "Uniswap",
-        "price": 4.01,
-        "change_24h": -12.77,
+        "symbol": "SOL",
+        "name": "Solana",
+        "price": 60.3,
+        "change_24h": -14.16,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "INJ",
+        "name": "Injective",
+        "price": 5.56,
+        "change_24h": -13.64,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "price": 0.207572,
+        "change_24h": -13.46,
         "asset": "crypto"
       }
     ]
