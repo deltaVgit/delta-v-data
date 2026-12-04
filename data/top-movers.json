@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T01:01:01Z",
+  "updated_at": "2026-12-04T01:16:01Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,45 +82,45 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 946.45,
-        "change_24h": 22.46,
+        "price": 962.39,
+        "change_24h": 25.11,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.072438,
+        "change_24h": 13.66,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 3.47,
-        "change_24h": 10.15,
+        "price": 3.49,
+        "change_24h": 11.11,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.050674,
-        "change_24h": 5.82,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "JUP",
-        "name": "Jupiter",
-        "price": 0.239266,
-        "change_24h": 4.26,
+        "price": 0.050697,
+        "change_24h": 5.73,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.62,
-        "change_24h": 4.11,
+        "price": 1.63,
+        "change_24h": 4.99,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 2.55,
-        "change_24h": -13.38,
+        "symbol": "ASTER",
+        "name": "Aster",
+        "price": 0.401906,
+        "change_24h": -14.73,
         "asset": "crypto"
       },
       {
@@ -131,24 +131,24 @@
         "asset": "crypto"
       },
       {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 2.55,
+        "change_24h": -11.72,
+        "asset": "crypto"
+      },
+      {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 52765.0,
-        "change_24h": -10.85,
+        "price": 53255.0,
+        "change_24h": -9.98,
         "asset": "crypto"
       },
       {
         "symbol": "WBT",
         "name": "WhiteBIT Coin",
-        "price": 54.16,
-        "change_24h": -9.67,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 2.45,
-        "change_24h": -8.98,
+        "price": 54.61,
+        "change_24h": -8.86,
         "asset": "crypto"
       }
     ]
