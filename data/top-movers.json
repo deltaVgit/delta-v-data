@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T21:46:03Z",
+  "updated_at": "2026-12-04T22:01:02Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 3.02,
-        "change_24h": 37.82,
+        "price": 2.86,
+        "change_24h": 29.93,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 2.86,
-        "change_24h": 11.52,
+        "price": 2.81,
+        "change_24h": 9.82,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.025305,
-        "change_24h": 3.22,
+        "price": 0.025173,
+        "change_24h": 3.17,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 963.11,
-        "change_24h": 3.09,
+        "price": 951.29,
+        "change_24h": 1.74,
         "asset": "crypto"
       },
       {
         "symbol": "XAUT",
         "name": "Tether Gold",
-        "price": 3763.89,
-        "change_24h": 1.42,
+        "price": 3768.41,
+        "change_24h": 1.45,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "SKY",
-        "name": "Sky",
-        "price": 0.041608,
-        "change_24h": -14.63,
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 308.49,
+        "change_24h": -14.34,
         "asset": "crypto"
       },
       {
         "symbol": "DOT",
         "name": "Polkadot",
-        "price": 0.570652,
-        "change_24h": -14.3,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.32,
-        "change_24h": -14.26,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 312.88,
+        "price": 0.5647,
         "change_24h": -13.92,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.57765,
-        "change_24h": -13.31,
+        "price": 0.576307,
+        "change_24h": -13.6,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "SOL",
+        "name": "Solana",
+        "price": 60.67,
+        "change_24h": -12.57,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "price": 1.36,
+        "change_24h": -12.34,
         "asset": "crypto"
       }
     ]
