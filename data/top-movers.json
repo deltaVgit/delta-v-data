@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-04T16:01:03Z",
+  "updated_at": "2026-12-04T16:16:02Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "ATRC",
         "name": "AtriCure, Inc.",
-        "price": 62.72,
-        "change_24h": 17.69,
+        "price": 63.44,
+        "change_24h": 19.04,
         "asset": "equity"
       },
       {
         "symbol": "DOCU",
         "name": "DocuSign, Inc.",
-        "price": 90.02,
-        "change_24h": 17.34,
+        "price": 90.33,
+        "change_24h": 17.74,
         "asset": "equity"
       },
       {
         "symbol": "S",
         "name": "SentinelOne, Inc.",
-        "price": 30.36,
-        "change_24h": 14.2,
+        "price": 30.51,
+        "change_24h": 14.79,
         "asset": "equity"
       },
       {
         "symbol": "TTAN",
         "name": "ServiceTitan, Inc.",
-        "price": 80.0,
-        "change_24h": 12.17,
+        "price": 80.95,
+        "change_24h": 13.5,
         "asset": "equity"
       },
       {
-        "symbol": "MAAS",
-        "name": "Maase Inc.",
-        "price": 16.04,
-        "change_24h": 11.05,
+        "symbol": "VSXY",
+        "name": "Victorias Secret & Co.",
+        "price": 76.23,
+        "change_24h": 10.06,
         "asset": "equity"
       }
     ],
@@ -43,8 +43,8 @@
       {
         "symbol": "FRHC",
         "name": "Freedom Holding Corp.",
-        "price": 122.3,
-        "change_24h": -30.36,
+        "price": 125.0,
+        "change_24h": -28.82,
         "asset": "equity"
       },
       {
@@ -57,22 +57,22 @@
       {
         "symbol": "WULF",
         "name": "TeraWulf Inc.",
-        "price": 10.95,
-        "change_24h": -15.12,
+        "price": 11.11,
+        "change_24h": -13.92,
         "asset": "equity"
       },
       {
-        "symbol": "IREN",
-        "name": "IREN LIMITED",
-        "price": 14.14,
-        "change_24h": -13.22,
+        "symbol": "CRWV",
+        "name": "CoreWeave, Inc.",
+        "price": 48.2,
+        "change_24h": -11.75,
         "asset": "equity"
       },
       {
-        "symbol": "AAOI",
-        "name": "Applied Optoelectronics, Inc.",
-        "price": 38.23,
-        "change_24h": -12.58,
+        "symbol": "NBIS",
+        "name": "Nebius Group N.V.",
+        "price": 101.57,
+        "change_24h": -11.56,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.58,
-        "change_24h": 7.67,
+        "price": 2.63,
+        "change_24h": 11.07,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 2.8,
-        "change_24h": 6.3,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BDX",
-        "name": "Beldex",
-        "price": 0.071208,
-        "change_24h": 5.52,
+        "price": 2.82,
+        "change_24h": 5.43,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.026131,
-        "change_24h": 4.68,
+        "price": 0.025905,
+        "change_24h": 2.76,
         "asset": "crypto"
       },
       {
         "symbol": "LEO",
         "name": "LEO Token",
         "price": 9.17,
-        "change_24h": 1.53,
+        "change_24h": 1.61,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 904.82,
+        "change_24h": 1.13,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001688,
-        "change_24h": -11.69,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "DOT",
-        "name": "Polkadot",
-        "price": 0.586763,
-        "change_24h": -10.92,
+        "price": 0.001683,
+        "change_24h": -13.54,
         "asset": "crypto"
       },
       {
         "symbol": "UNI",
         "name": "Uniswap",
-        "price": 4.16,
-        "change_24h": -10.38,
+        "price": 4.17,
+        "change_24h": -10.07,
         "asset": "crypto"
       },
       {
-        "symbol": "XRP",
-        "name": "XRP",
-        "price": 0.802213,
-        "change_24h": -9.7,
+        "symbol": "DOT",
+        "name": "Polkadot",
+        "price": 0.591328,
+        "change_24h": -9.67,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ICP",
+        "name": "Internet Computer",
+        "price": 1.74,
+        "change_24h": -9.34,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 318.11,
-        "change_24h": -9.16,
+        "price": 317.34,
+        "change_24h": -9.32,
         "asset": "crypto"
       }
     ]
