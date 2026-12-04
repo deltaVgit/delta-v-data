@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T06:46:02Z",
+  "updated_at": "2026-12-04T07:01:03Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 922.5,
-        "change_24h": 26.07,
+        "price": 904.74,
+        "change_24h": 24.13,
         "asset": "crypto"
       },
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.072805,
-        "change_24h": 8.7,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.59,
-        "change_24h": 8.34,
+        "price": 0.071338,
+        "change_24h": 7.72,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.62,
-        "change_24h": 8.1,
+        "price": 1.6,
+        "change_24h": 7.19,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "price": 1.57,
+        "change_24h": 6.98,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 3.35,
-        "change_24h": 7.95,
+        "price": 3.31,
+        "change_24h": 6.36,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001757,
-        "change_24h": -13.24,
-        "asset": "crypto"
-      },
-      {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.639589,
-        "change_24h": -12.46,
+        "price": 0.638599,
+        "change_24h": -12.4,
         "asset": "crypto"
       },
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 2.52,
-        "change_24h": -9.69,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "price": 52474.0,
-        "change_24h": -8.21,
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001759,
+        "change_24h": -12.02,
         "asset": "crypto"
       },
       {
         "symbol": "ASTER",
         "name": "Aster",
-        "price": 0.401996,
-        "change_24h": -8.2,
+        "price": 0.397215,
+        "change_24h": -10.03,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "price": 51388.0,
+        "change_24h": -9.75,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "WBT",
+        "name": "WhiteBIT Coin",
+        "price": 52.63,
+        "change_24h": -9.4,
         "asset": "crypto"
       }
     ]
