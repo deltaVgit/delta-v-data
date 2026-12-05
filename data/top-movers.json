@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T22:01:03Z",
+  "updated_at": "2026-12-05T22:16:04Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.474068,
-        "change_24h": 8.52,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 3.14,
+        "change_24h": 11.25,
         "asset": "crypto"
       },
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 3.05,
-        "change_24h": 8.39,
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.474518,
+        "change_24h": 7.8,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.044069,
-        "change_24h": 6.43,
+        "price": 0.044327,
+        "change_24h": 7.52,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "HBAR",
+        "name": "Hedera",
+        "price": 0.049949,
+        "change_24h": 7.4,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 23.77,
-        "change_24h": 5.99,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.41,
-        "change_24h": 5.31,
+        "price": 23.69,
+        "change_24h": 6.18,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 250.06,
-        "change_24h": -18.96,
+        "price": 246.43,
+        "change_24h": -20.1,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 156.14,
-        "change_24h": -18.21,
+        "price": 157.56,
+        "change_24h": -17.25,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "INJ",
+        "name": "Injective",
+        "price": 4.92,
+        "change_24h": -14.97,
         "asset": "crypto"
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price": 0.044838,
-        "change_24h": -14.8,
+        "price": 0.044906,
+        "change_24h": -14.58,
         "asset": "crypto"
       },
       {
         "symbol": "ARB",
         "name": "Arbitrum",
-        "price": 0.102306,
-        "change_24h": -14.44,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 2.47,
-        "change_24h": -13.61,
+        "price": 0.101924,
+        "change_24h": -14.43,
         "asset": "crypto"
       }
     ]
