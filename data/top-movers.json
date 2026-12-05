@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T15:46:03Z",
+  "updated_at": "2026-12-05T16:01:03Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 3.01,
-        "change_24h": 19.25,
+        "price": 3.0,
+        "change_24h": 15.93,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.478379,
-        "change_24h": 10.42,
+        "price": 0.475967,
+        "change_24h": 10.84,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 22.87,
-        "change_24h": 2.71,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 2.78,
-        "change_24h": 1.56,
+        "price": 22.28,
+        "change_24h": 1.12,
         "asset": "crypto"
       },
       {
         "symbol": "PAXG",
         "name": "PAX Gold",
-        "price": 3750.55,
-        "change_24h": 1.13,
+        "price": 3749.8,
+        "change_24h": 1.04,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XAUT",
+        "name": "Tether Gold",
+        "price": 3748.25,
+        "change_24h": 0.91,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 244.27,
-        "change_24h": -23.5,
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "price": 0.042225,
+        "change_24h": -22.84,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 151.14,
-        "change_24h": -23.09,
+        "price": 151.5,
+        "change_24h": -22.74,
         "asset": "crypto"
       },
       {
-        "symbol": "DOGE",
-        "name": "Dogecoin",
-        "price": 0.042354,
-        "change_24h": -23.0,
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 246.29,
+        "change_24h": -22.57,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 2.62,
-        "change_24h": -19.48,
+        "price": 2.57,
+        "change_24h": -20.32,
         "asset": "crypto"
       },
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 31.84,
-        "change_24h": -17.96,
+        "price": 31.34,
+        "change_24h": -19.02,
         "asset": "crypto"
       }
     ]
