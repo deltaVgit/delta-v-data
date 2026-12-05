@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T22:46:03Z",
+  "updated_at": "2026-12-05T23:01:03Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "HBAR",
-        "name": "Hedera",
-        "price": 0.051355,
-        "change_24h": 12.72,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 3.08,
-        "change_24h": 9.95,
-        "asset": "crypto"
-      },
-      {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.472293,
-        "change_24h": 9.8,
+        "price": 0.470416,
+        "change_24h": 12.95,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "GRAM",
+        "name": "Gram (prev. Toncoin)",
+        "price": 0.768178,
+        "change_24h": 12.84,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XLM",
+        "name": "Stellar",
+        "price": 0.114519,
+        "change_24h": 12.32,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.043857,
-        "change_24h": 7.14,
+        "price": 0.043666,
+        "change_24h": 11.39,
         "asset": "crypto"
       },
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 23.55,
-        "change_24h": 7.14,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 3.04,
+        "change_24h": 10.63,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 244.41,
-        "change_24h": -19.39,
+        "price": 242.9,
+        "change_24h": -15.94,
         "asset": "crypto"
       },
       {
-        "symbol": "BCH",
-        "name": "Bitcoin Cash",
-        "price": 158.0,
-        "change_24h": -15.03,
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 2.5,
+        "change_24h": -15.9,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.29,
-        "change_24h": -14.67,
+        "price": 1.28,
+        "change_24h": -12.16,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BCH",
+        "name": "Bitcoin Cash",
+        "price": 155.8,
+        "change_24h": -10.39,
         "asset": "crypto"
       },
       {
         "symbol": "KCS",
         "name": "KuCoin",
-        "price": 4.28,
-        "change_24h": -14.25,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ARB",
-        "name": "Arbitrum",
-        "price": 0.101545,
-        "change_24h": -12.91,
+        "price": 4.26,
+        "change_24h": -9.98,
         "asset": "crypto"
       }
     ]
