@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T08:16:04Z",
+  "updated_at": "2026-12-05T08:31:02Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.82,
-        "change_24h": 17.33,
+        "price": 2.97,
+        "change_24h": 24.93,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
         "price": 2.83,
-        "change_24h": 9.18,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.105847,
-        "change_24h": 7.61,
+        "change_24h": 9.39,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.46929,
-        "change_24h": 7.2,
+        "price": 0.469625,
+        "change_24h": 8.82,
         "asset": "crypto"
       },
       {
-        "symbol": "PAXG",
-        "name": "PAX Gold",
-        "price": 3752.8,
-        "change_24h": 3.63,
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.103472,
+        "change_24h": 4.84,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 22.49,
+        "change_24h": 4.19,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 269.58,
-        "change_24h": -21.86,
+        "price": 269.17,
+        "change_24h": -21.17,
         "asset": "crypto"
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price": 0.046202,
-        "change_24h": -16.33,
+        "price": 0.046078,
+        "change_24h": -15.71,
         "asset": "crypto"
       },
       {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 2.12,
-        "change_24h": -14.6,
+        "symbol": "DOT",
+        "name": "Polkadot",
+        "price": 0.507614,
+        "change_24h": -14.74,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 169.3,
-        "change_24h": -14.5,
+        "price": 168.46,
+        "change_24h": -14.15,
         "asset": "crypto"
       },
       {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.305775,
-        "change_24h": -13.87,
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "price": 0.192647,
+        "change_24h": -14.14,
         "asset": "crypto"
       }
     ]
