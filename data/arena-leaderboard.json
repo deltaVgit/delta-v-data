@@ -1,185 +1,77 @@
 {
-  "updated": "2026-07-23",
+  "updated": "2026-12-05",
+  "source": "openrouter",
+  "metric": "usage_tokens_7d",
   "models": [
     {
       "rank": 1,
-      "name": "claude-fable-5",
-      "vendor": "Anthropic",
-      "license": "proprietary",
-      "elo": 1507.0,
-      "ci": 6.0,
-      "votes": 14646
+      "name": "DeepSeek V4.1 Flash 1017",
+      "vendor": "deepseek",
+      "score": "107T",
+      "metric": "usage_tokens_7d"
     },
     {
       "rank": 2,
-      "name": "claude-opus-4-6-thinking",
-      "vendor": "Anthropic",
-      "license": "proprietary",
-      "elo": 1505.0,
-      "ci": 4.0,
-      "votes": 63191
+      "name": "Hy4 flash",
+      "vendor": "tencent",
+      "score": "13.7T",
+      "metric": "usage_tokens_7d"
     },
     {
       "rank": 3,
-      "name": "claude-opus-4-7-thinking",
-      "vendor": "Anthropic",
-      "license": "proprietary",
-      "elo": 1502.0,
-      "ci": 4.0,
-      "votes": 50683
+      "name": "DeepSeek V4.1 Flash",
+      "vendor": "deepseek",
+      "score": "13.4T",
+      "metric": "usage_tokens_7d"
     },
     {
       "rank": 4,
-      "name": "claude-opus-4-6",
-      "vendor": "Anthropic",
-      "license": "proprietary",
-      "elo": 1498.0,
-      "ci": 4.0,
-      "votes": 67037
+      "name": "GLM 5.3 Flash",
+      "vendor": "z-ai",
+      "score": "12.2T",
+      "metric": "usage_tokens_7d"
     },
     {
       "rank": 5,
-      "name": "muse-spark-1.1",
-      "vendor": "Meta",
-      "license": "proprietary",
-      "elo": 1495.0,
-      "ci": 7.0,
-      "votes": 7927
+      "name": "Claude Opus 5.5",
+      "vendor": "anthropic",
+      "score": "8.18T",
+      "metric": "usage_tokens_7d"
     },
     {
       "rank": 6,
-      "name": "claude-opus-4-7",
-      "vendor": "Anthropic",
-      "license": "proprietary",
-      "elo": 1494.0,
-      "ci": 4.0,
-      "votes": 51788
+      "name": "GPT-6 Luna",
+      "vendor": "openai",
+      "score": "7.29T",
+      "metric": "usage_tokens_7d"
     },
     {
       "rank": 7,
-      "name": "muse-spark",
-      "vendor": "Meta",
-      "license": "proprietary",
-      "elo": 1488.0,
-      "ci": 6.0,
-      "votes": 13565
+      "name": "MiniMax M3.1 Flash",
+      "vendor": "minimax",
+      "score": "4.8T",
+      "metric": "usage_tokens_7d"
     },
     {
       "rank": 8,
-      "name": "gemini-3.1-pro-preview",
-      "vendor": "Google",
-      "license": "proprietary",
-      "elo": 1486.0,
-      "ci": 4.0,
-      "votes": 84631
+      "name": "Kimi K3.1 Pro",
+      "vendor": "moonshotai",
+      "score": "4.76T",
+      "metric": "usage_tokens_7d"
     },
     {
       "rank": 9,
-      "name": "gemini-3-pro",
-      "vendor": "Google",
-      "license": "proprietary",
-      "elo": 1486.0,
-      "ci": 4.0,
-      "votes": 41268
+      "name": "Gemini 4 Neon",
+      "vendor": "google",
+      "score": "4.61T",
+      "metric": "usage_tokens_7d"
     },
     {
       "rank": 10,
-      "name": "kimi-k3",
-      "vendor": "Moonshot",
-      "license": "proprietary",
-      "elo": 1486.0,
-      "ci": 10.0,
-      "votes": 3619
-    },
-    {
-      "rank": 11,
-      "name": "gpt-5.6-sol-xhigh",
-      "vendor": "OpenAI",
-      "license": "proprietary",
-      "elo": 1485.0,
-      "ci": 8.0,
-      "votes": 6221
-    },
-    {
-      "rank": 12,
-      "name": "gemini-3.6-flash",
-      "vendor": "Google",
-      "license": "proprietary",
-      "elo": 1485.0,
-      "ci": 9.0,
-      "votes": 4747
-    },
-    {
-      "rank": 13,
-      "name": "claude-opus-4-8-thinking",
-      "vendor": "Anthropic",
-      "license": "proprietary",
-      "elo": 1484.0,
-      "ci": 5.0,
-      "votes": 30901
-    },
-    {
-      "rank": 14,
-      "name": "gpt-5.5-high",
-      "vendor": "OpenAI",
-      "license": "proprietary",
-      "elo": 1482.0,
-      "ci": 4.0,
-      "votes": 45760
-    },
-    {
-      "rank": 15,
-      "name": "gpt-5.4-high",
-      "vendor": "OpenAI",
-      "license": "proprietary",
-      "elo": 1478.0,
-      "ci": 4.0,
-      "votes": 58997
-    },
-    {
-      "rank": 16,
-      "name": "gpt-5.5",
-      "vendor": "OpenAI",
-      "license": "proprietary",
-      "elo": 1476.0,
-      "ci": 4.0,
-      "votes": 47180
-    },
-    {
-      "rank": 17,
-      "name": "gemini-3.5-flash-high",
-      "vendor": "Google",
-      "license": "proprietary",
-      "elo": 1476.0,
-      "ci": 7.0,
-      "votes": 10092
-    },
-    {
-      "rank": 18,
-      "name": "gpt-5.2-chat-latest-20260210",
-      "vendor": "OpenAI",
-      "license": "proprietary",
-      "elo": 1476.0,
-      "ci": 4.0,
-      "votes": 34420
-    },
-    {
-      "rank": 19,
-      "name": "qwen3.7-max-preview",
-      "vendor": "Alibaba",
-      "license": "proprietary",
-      "elo": 1475.0,
-      "ci": 10.0,
-      "votes": 3714
-    },
-    {
-      "rank": 20,
-      "name": "grok-4.20-beta1",
-      "vendor": "SpaceXAI",
-      "license": "proprietary",
-      "elo": 1474.0,
-      "ci": 5.0,
-      "votes": 26822
+      "name": "Nemotron 3 Ultra (free)",
+      "vendor": "nvidia",
+      "score": "4.56T",
+      "metric": "usage_tokens_7d"
     }
   ]
 }
