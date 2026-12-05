@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T05:46:03Z",
+  "updated_at": "2026-12-05T06:01:03Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 3.04,
-        "change_24h": 32.19,
+        "price": 3.03,
+        "change_24h": 31.58,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
         "price": 2.8,
-        "change_24h": 14.6,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.470495,
-        "change_24h": 7.76,
+        "change_24h": 14.23,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.104788,
-        "change_24h": 7.45,
+        "price": 0.104641,
+        "change_24h": 8.64,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.465643,
+        "change_24h": 6.72,
         "asset": "crypto"
       },
       {
         "symbol": "PAXG",
         "name": "PAX Gold",
-        "price": 3753.29,
-        "change_24h": 3.29,
+        "price": 3751.38,
+        "change_24h": 3.36,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 281.85,
-        "change_24h": -19.53,
+        "price": 278.87,
+        "change_24h": -20.42,
         "asset": "crypto"
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price": 0.046419,
-        "change_24h": -16.21,
+        "price": 0.046175,
+        "change_24h": -16.22,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 171.66,
-        "change_24h": -14.61,
+        "price": 169.67,
+        "change_24h": -15.43,
         "asset": "crypto"
       },
       {
         "symbol": "SOL",
         "name": "Solana",
-        "price": 57.38,
-        "change_24h": -14.32,
+        "price": 57.0,
+        "change_24h": -14.55,
         "asset": "crypto"
       },
       {
-        "symbol": "KCS",
-        "name": "KuCoin",
-        "price": 4.52,
-        "change_24h": -14.25,
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "price": 0.22223,
+        "change_24h": -14.47,
         "asset": "crypto"
       }
     ]
