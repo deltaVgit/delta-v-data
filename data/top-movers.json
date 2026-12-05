@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T18:01:03Z",
+  "updated_at": "2026-12-05T18:16:04Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.483732,
-        "change_24h": 13.75,
+        "price": 0.481319,
+        "change_24h": 14.12,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 24.36,
-        "change_24h": 10.93,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 2.87,
-        "change_24h": 6.44,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BDX",
-        "name": "Beldex",
-        "price": 0.0717,
-        "change_24h": 2.61,
+        "price": 24.51,
+        "change_24h": 11.0,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 2.82,
-        "change_24h": 0.92,
+        "price": 2.9,
+        "change_24h": 2.79,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.071026,
+        "change_24h": 2.07,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PAXG",
+        "name": "PAX Gold",
+        "price": 3750.51,
+        "change_24h": 0.42,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 259.58,
-        "change_24h": -19.5,
-        "asset": "crypto"
-      },
-      {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 158.08,
-        "change_24h": -18.55,
+        "price": 157.4,
+        "change_24h": -18.6,
         "asset": "crypto"
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price": 0.044707,
-        "change_24h": -17.76,
+        "price": 0.044417,
+        "change_24h": -18.23,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 262.07,
+        "change_24h": -17.27,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "KCS",
+        "name": "KuCoin",
+        "price": 4.36,
+        "change_24h": -14.97,
         "asset": "crypto"
       },
       {
         "symbol": "JUP",
         "name": "Jupiter",
-        "price": 0.187989,
-        "change_24h": -14.82,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LTC",
-        "name": "Litecoin",
-        "price": 32.85,
-        "change_24h": -14.3,
+        "price": 0.18773,
+        "change_24h": -14.89,
         "asset": "crypto"
       }
     ]
