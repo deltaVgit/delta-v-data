@@ -1,12 +1,23 @@
 {
- "updated_at": "2026-12-05T05:04:11Z",
+ "updated_at": "2026-12-05T05:31:51Z",
  "sources": [
   "coinpaprika",
+  "panews",
   "cointelegraph",
-  "coindesk"
+  "coindesk",
+  "finbold"
  ],
  "note": "DefiLlama unlocks API now paid (402); unlock stream via news coverage until a free schedule feed returns.",
  "events": [
+  {
+   "date": "2026-12-05",
+   "ts": 1796464260,
+   "kind": "other",
+   "symbol": "",
+   "title": "Trump will speak at the Reagan National Defense Forum about the war in Iraq.",
+   "link": "https://www.gitex.com/",
+   "source": "panews"
+  },
   {
    "date": "2026-12-04",
    "ts": 1796424366,
