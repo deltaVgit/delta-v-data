@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T02:46:02Z",
+  "updated_at": "2026-12-05T03:01:03Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.83,
-        "change_24h": 23.43,
+        "price": 2.87,
+        "change_24h": 24.38,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "HASH",
+        "name": "Provenance Blockchain",
+        "price": 0.006008,
+        "change_24h": 13.75,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 2.69,
-        "change_24h": 4.09,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BDX",
-        "name": "Beldex",
-        "price": 0.068697,
-        "change_24h": 3.84,
+        "price": 2.78,
+        "change_24h": 5.62,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.099438,
-        "change_24h": 2.4,
+        "price": 0.10156,
+        "change_24h": 4.28,
         "asset": "crypto"
       },
       {
-        "symbol": "PAXG",
-        "name": "PAX Gold",
-        "price": 3755.4,
-        "change_24h": 1.79,
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.069008,
+        "change_24h": 2.27,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 274.89,
-        "change_24h": -21.71,
+        "price": 276.0,
+        "change_24h": -21.44,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 2.68,
-        "change_24h": -20.92,
+        "price": 2.73,
+        "change_24h": -19.94,
         "asset": "crypto"
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price": 0.044687,
-        "change_24h": -20.46,
+        "price": 0.045484,
+        "change_24h": -19.18,
         "asset": "crypto"
       },
       {
         "symbol": "SOL",
         "name": "Solana",
-        "price": 55.35,
-        "change_24h": -18.44,
+        "price": 56.15,
+        "change_24h": -17.74,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 166.64,
-        "change_24h": -18.35,
+        "price": 168.72,
+        "change_24h": -17.47,
         "asset": "crypto"
       }
     ]
