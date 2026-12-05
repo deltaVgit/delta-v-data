@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T19:01:04Z",
+  "updated_at": "2026-12-05T19:16:03Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,22 +82,22 @@
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.478026,
-        "change_24h": 9.88,
+        "price": 0.477515,
+        "change_24h": 7.64,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 23.73,
-        "change_24h": 7.29,
+        "price": 23.85,
+        "change_24h": 4.35,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 2.96,
-        "change_24h": 3.13,
+        "price": 2.95,
+        "change_24h": 3.15,
         "asset": "crypto"
       },
       {
@@ -110,8 +110,8 @@
       {
         "symbol": "USDD",
         "name": "USDD",
-        "price": 0.998659,
-        "change_24h": 0.27,
+        "price": 0.998705,
+        "change_24h": 0.29,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 154.86,
-        "change_24h": -19.78,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 253.57,
-        "change_24h": -19.51,
+        "price": 153.73,
+        "change_24h": -21.22,
         "asset": "crypto"
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price": 0.04355,
-        "change_24h": -19.32,
+        "price": 0.043598,
+        "change_24h": -20.08,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 256.81,
+        "change_24h": -18.98,
         "asset": "crypto"
       },
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 31.86,
-        "change_24h": -16.13,
+        "price": 31.83,
+        "change_24h": -17.08,
         "asset": "crypto"
       },
       {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.002145,
-        "change_24h": -14.18,
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "price": 1325.98,
+        "change_24h": -15.02,
         "asset": "crypto"
       }
     ]
