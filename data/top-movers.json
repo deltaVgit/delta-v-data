@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T05:01:02Z",
+  "updated_at": "2026-12-05T05:16:03Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 3.11,
+        "change_24h": 35.71,
+        "asset": "crypto"
+      },
+      {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 2.86,
-        "change_24h": 13.61,
+        "price": 2.81,
+        "change_24h": 12.71,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.104128,
-        "change_24h": 9.76,
+        "price": 0.105231,
+        "change_24h": 10.91,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.469178,
-        "change_24h": 7.06,
+        "price": 0.467858,
+        "change_24h": 7.22,
         "asset": "crypto"
       },
       {
         "symbol": "PAXG",
         "name": "PAX Gold",
-        "price": 3753.61,
-        "change_24h": 2.63,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XAUT",
-        "name": "Tether Gold",
-        "price": 3751.02,
-        "change_24h": 2.61,
+        "price": 3755.15,
+        "change_24h": 2.76,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 279.6,
-        "change_24h": -20.79,
+        "price": 284.52,
+        "change_24h": -18.96,
         "asset": "crypto"
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price": 0.04576,
-        "change_24h": -17.65,
+        "price": 0.046166,
+        "change_24h": -16.79,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 170.53,
-        "change_24h": -15.77,
+        "price": 171.38,
+        "change_24h": -15.1,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "GRAM",
+        "name": "Gram (prev. Toncoin)",
+        "price": 0.711667,
+        "change_24h": -14.84,
         "asset": "crypto"
       },
       {
         "symbol": "SOL",
         "name": "Solana",
-        "price": 56.99,
-        "change_24h": -15.49,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.81,
-        "change_24h": -15.14,
+        "price": 57.18,
+        "change_24h": -14.79,
         "asset": "crypto"
       }
     ]
