@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T23:01:03Z",
+  "updated_at": "2026-12-05T23:16:04Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.470416,
-        "change_24h": 12.95,
+        "symbol": "XLM",
+        "name": "Stellar",
+        "price": 0.115787,
+        "change_24h": 15.9,
         "asset": "crypto"
       },
       {
         "symbol": "GRAM",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.768178,
-        "change_24h": 12.84,
+        "price": 0.767711,
+        "change_24h": 14.1,
         "asset": "crypto"
       },
       {
-        "symbol": "XLM",
-        "name": "Stellar",
-        "price": 0.114519,
-        "change_24h": 12.32,
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.468845,
+        "change_24h": 13.97,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.043666,
-        "change_24h": 11.39,
+        "price": 0.043875,
+        "change_24h": 13.43,
         "asset": "crypto"
       },
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 3.04,
-        "change_24h": 10.63,
+        "symbol": "ASTER",
+        "name": "Aster",
+        "price": 0.384506,
+        "change_24h": 12.32,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 242.9,
-        "change_24h": -15.94,
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 2.52,
+        "change_24h": -15.93,
         "asset": "crypto"
       },
       {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 2.5,
-        "change_24h": -15.9,
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.461116,
+        "change_24h": -14.86,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 243.8,
+        "change_24h": -12.07,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.28,
-        "change_24h": -12.16,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BCH",
-        "name": "Bitcoin Cash",
-        "price": 155.8,
-        "change_24h": -10.39,
+        "change_24h": -10.61,
         "asset": "crypto"
       },
       {
         "symbol": "KCS",
         "name": "KuCoin",
-        "price": 4.26,
-        "change_24h": -9.98,
+        "price": 4.25,
+        "change_24h": -10.22,
         "asset": "crypto"
       }
     ]
