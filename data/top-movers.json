@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T23:31:03Z",
+  "updated_at": "2026-12-05T23:46:03Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
+        "symbol": "ASTER",
+        "name": "Aster",
+        "price": 0.383608,
+        "change_24h": 10.79,
+        "asset": "crypto"
+      },
+      {
         "symbol": "GRAM",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.770381,
-        "change_24h": 12.51,
+        "price": 0.766372,
+        "change_24h": 10.51,
         "asset": "crypto"
       },
       {
         "symbol": "XLM",
         "name": "Stellar",
-        "price": 0.114865,
-        "change_24h": 11.82,
+        "price": 0.115235,
+        "change_24h": 10.2,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 3.04,
+        "change_24h": 10.03,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.467478,
-        "change_24h": 11.68,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ASTER",
-        "name": "Aster",
-        "price": 0.381893,
-        "change_24h": 11.07,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "SKY",
-        "name": "Sky",
-        "price": 0.043513,
-        "change_24h": 10.71,
+        "price": 0.468903,
+        "change_24h": 8.77,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 242.55,
-        "change_24h": -14.0,
-        "asset": "crypto"
-      },
-      {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.27,
-        "change_24h": -13.05,
+        "change_24h": -14.84,
         "asset": "crypto"
       },
       {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 824.91,
-        "change_24h": -10.42,
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.459569,
+        "change_24h": -14.05,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 245.48,
+        "change_24h": -13.77,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.66,
-        "change_24h": -9.58,
+        "price": 2.63,
+        "change_24h": -10.83,
         "asset": "crypto"
       },
       {
-        "symbol": "BCH",
-        "name": "Bitcoin Cash",
-        "price": 155.8,
-        "change_24h": -9.15,
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 823.98,
+        "change_24h": -10.15,
         "asset": "crypto"
       }
     ]
