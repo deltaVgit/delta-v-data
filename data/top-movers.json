@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T13:01:03Z",
+  "updated_at": "2026-12-05T13:16:05Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 3.23,
-        "change_24h": 30.18,
+        "price": 3.18,
+        "change_24h": 28.09,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.467528,
-        "change_24h": 5.23,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PAXG",
-        "name": "PAX Gold",
-        "price": 3746.96,
-        "change_24h": 3.19,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XAUT",
-        "name": "Tether Gold",
-        "price": 3744.41,
-        "change_24h": 3.1,
+        "price": 0.469061,
+        "change_24h": 5.86,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 2.81,
-        "change_24h": 2.59,
+        "price": 2.76,
+        "change_24h": 3.81,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PAXG",
+        "name": "PAX Gold",
+        "price": 3747.62,
+        "change_24h": 3.69,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XAUT",
+        "name": "Tether Gold",
+        "price": 3745.01,
+        "change_24h": 3.6,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 249.35,
-        "change_24h": -27.88,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "DOGE",
-        "name": "Dogecoin",
-        "price": 0.042327,
-        "change_24h": -24.19,
+        "price": 245.09,
+        "change_24h": -27.85,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 152.55,
-        "change_24h": -24.08,
+        "price": 151.92,
+        "change_24h": -24.26,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "price": 0.042481,
+        "change_24h": -23.8,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "price": 2.56,
-        "change_24h": -22.43,
+        "change_24h": -22.67,
         "asset": "crypto"
       },
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 41391.0,
-        "change_24h": -20.34,
+        "price": 41429.0,
+        "change_24h": -20.16,
         "asset": "crypto"
       }
     ]
