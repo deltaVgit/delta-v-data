@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T18:46:03Z",
+  "updated_at": "2026-12-05T19:01:04Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.471876,
-        "change_24h": 8.35,
+        "price": 0.478026,
+        "change_24h": 9.88,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 23.78,
-        "change_24h": 6.36,
+        "price": 23.73,
+        "change_24h": 7.29,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 2.98,
-        "change_24h": 1.82,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PAXG",
-        "name": "PAX Gold",
-        "price": 3748.01,
-        "change_24h": 0.42,
+        "price": 2.96,
+        "change_24h": 3.13,
         "asset": "crypto"
       },
       {
         "symbol": "FIGR_HELOC",
         "name": "Figure Heloc",
         "price": 1.039,
-        "change_24h": 0.31,
+        "change_24h": 0.3,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "USDD",
+        "name": "USDD",
+        "price": 0.998659,
+        "change_24h": 0.27,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 154.95,
-        "change_24h": -20.37,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "DOGE",
-        "name": "Dogecoin",
-        "price": 0.043572,
-        "change_24h": -20.07,
+        "price": 154.86,
+        "change_24h": -19.78,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 256.94,
-        "change_24h": -19.61,
+        "price": 253.57,
+        "change_24h": -19.51,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "price": 0.04355,
+        "change_24h": -19.32,
         "asset": "crypto"
       },
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 31.92,
-        "change_24h": -16.73,
+        "price": 31.86,
+        "change_24h": -16.13,
         "asset": "crypto"
       },
       {
-        "symbol": "ETH",
-        "name": "Ethereum",
-        "price": 1325.36,
-        "change_24h": -14.45,
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "price": 0.002145,
+        "change_24h": -14.18,
         "asset": "crypto"
       }
     ]
