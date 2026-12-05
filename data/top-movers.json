@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T04:50:12Z",
-  "source": "Yahoo Finance screener + Binance 24hr ticker (fallback)",
+  "updated_at": "2026-12-05T05:01:02Z",
+  "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "ACT",
-        "name": "ACT",
-        "price": 0.00887,
-        "change_24h": 36.25,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "STRK",
-        "name": "STRK",
-        "price": 0.03861,
-        "change_24h": 18.91,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PARTI",
-        "name": "PARTI",
-        "price": 0.0299,
-        "change_24h": 9.52,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "SOXSB",
-        "name": "SOXSB",
-        "price": 46.93,
-        "change_24h": 8.36,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 2.86,
+        "change_24h": 13.61,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
-        "name": "ALGO",
-        "price": 0.1034,
-        "change_24h": 8.27,
+        "name": "Algorand",
+        "price": 0.104128,
+        "change_24h": 9.76,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.469178,
+        "change_24h": 7.06,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PAXG",
+        "name": "PAX Gold",
+        "price": 3753.61,
+        "change_24h": 2.63,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XAUT",
+        "name": "Tether Gold",
+        "price": 3751.02,
+        "change_24h": 2.61,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "XPL",
-        "name": "XPL",
-        "price": 0.02953,
-        "change_24h": -34.78,
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 279.6,
+        "change_24h": -20.79,
         "asset": "crypto"
       },
       {
-        "symbol": "COMP",
-        "name": "COMP",
-        "price": 12.57,
-        "change_24h": -28.38,
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "price": 0.04576,
+        "change_24h": -17.65,
         "asset": "crypto"
       },
       {
-        "symbol": "WLFI",
-        "name": "WLFI",
-        "price": 0.0078,
-        "change_24h": -27.78,
+        "symbol": "BCH",
+        "name": "Bitcoin Cash",
+        "price": 170.53,
+        "change_24h": -15.77,
         "asset": "crypto"
       },
       {
-        "symbol": "TIA",
-        "name": "TIA",
-        "price": 0.2359,
-        "change_24h": -20.49,
+        "symbol": "SOL",
+        "name": "Solana",
+        "price": 56.99,
+        "change_24h": -15.49,
         "asset": "crypto"
       },
       {
-        "symbol": "INJ",
-        "name": "INJ",
-        "price": 4.953,
-        "change_24h": -20.45,
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 2.81,
+        "change_24h": -15.14,
         "asset": "crypto"
       }
     ]
