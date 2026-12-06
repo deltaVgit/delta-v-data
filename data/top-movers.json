@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T07:16:04Z",
+  "updated_at": "2026-12-06T07:31:04Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "ASTER",
-        "name": "Aster",
-        "price": 0.387832,
-        "change_24h": 12.97,
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.121482,
+        "change_24h": 12.68,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 3e-06,
-        "change_24h": 12.82,
+        "change_24h": 12.41,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ASTER",
+        "name": "Aster",
+        "price": 0.388091,
+        "change_24h": 12.04,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 3.09,
-        "change_24h": 9.92,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEXO",
-        "name": "NEXO",
-        "price": 0.521283,
-        "change_24h": 8.56,
+        "price": 3.1,
+        "change_24h": 10.36,
         "asset": "crypto"
       },
       {
         "symbol": "GRAM",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.777457,
-        "change_24h": 8.09,
+        "price": 0.774724,
+        "change_24h": 7.2,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.260945,
+        "change_24h": -12.55,
+        "asset": "crypto"
+      },
+      {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.24,
-        "change_24h": -10.03,
+        "price": 1.23,
+        "change_24h": -10.71,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.67,
-        "change_24h": -9.31,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.268045,
-        "change_24h": -9.17,
+        "price": 2.72,
+        "change_24h": -9.04,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.043519,
-        "change_24h": -6.82,
+        "price": 0.043284,
+        "change_24h": -7.98,
         "asset": "crypto"
       },
       {
         "symbol": "RENDER",
         "name": "Render",
-        "price": 1.007,
-        "change_24h": -5.83,
+        "price": 1.01,
+        "change_24h": -5.15,
         "asset": "crypto"
       }
     ]
