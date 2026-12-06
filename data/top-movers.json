@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T08:31:04Z",
+  "updated_at": "2026-12-06T08:46:03Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -83,35 +83,35 @@
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 3e-06,
-        "change_24h": 10.47,
+        "change_24h": 10.52,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.517985,
-        "change_24h": 8.85,
+        "price": 0.524465,
+        "change_24h": 10.24,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 3.08,
-        "change_24h": 8.63,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ASTER",
-        "name": "Aster",
-        "price": 0.385787,
-        "change_24h": 8.05,
+        "price": 3.09,
+        "change_24h": 8.59,
         "asset": "crypto"
       },
       {
         "symbol": "HBAR",
         "name": "Hedera",
-        "price": 0.048731,
-        "change_24h": 8.0,
+        "price": 0.048948,
+        "change_24h": 8.03,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ASTER",
+        "name": "Aster",
+        "price": 0.38423,
+        "change_24h": 6.65,
         "asset": "crypto"
       }
     ],
@@ -120,35 +120,35 @@
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.24,
-        "change_24h": -9.08,
+        "change_24h": -9.06,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.044077,
-        "change_24h": -6.67,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "RENDER",
-        "name": "Render",
-        "price": 1.016,
-        "change_24h": -4.4,
+        "price": 0.044024,
+        "change_24h": -6.14,
         "asset": "crypto"
       },
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 32.66,
-        "change_24h": -4.35,
+        "price": 32.76,
+        "change_24h": -4.62,
         "asset": "crypto"
       },
       {
-        "symbol": "GT",
-        "name": "Gate",
-        "price": 6.05,
-        "change_24h": -3.76,
+        "symbol": "RENDER",
+        "name": "Render",
+        "price": 1.019,
+        "change_24h": -4.42,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "LINK",
+        "name": "Chainlink",
+        "price": 7.35,
+        "change_24h": -3.67,
         "asset": "crypto"
       }
     ]
