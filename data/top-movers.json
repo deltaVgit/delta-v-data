@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T12:16:04Z",
+  "updated_at": "2026-12-06T12:31:04Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "HBAR",
-        "name": "Hedera",
-        "price": 0.049955,
-        "change_24h": 14.41,
-        "asset": "crypto"
-      },
-      {
         "symbol": "ICP",
         "name": "Internet Computer",
         "price": 1.63,
-        "change_24h": 12.53,
+        "change_24h": 14.1,
         "asset": "crypto"
       },
       {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.071778,
-        "change_24h": 11.5,
+        "symbol": "GRAM",
+        "name": "Gram (prev. Toncoin)",
+        "price": 0.804741,
+        "change_24h": 13.69,
         "asset": "crypto"
       },
       {
-        "symbol": "XLM",
-        "name": "Stellar",
-        "price": 0.117651,
-        "change_24h": 11.38,
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 290.88,
+        "change_24h": 13.23,
         "asset": "crypto"
       },
       {
         "symbol": "INJ",
         "name": "Injective",
-        "price": 5.27,
-        "change_24h": 11.36,
+        "price": 5.26,
+        "change_24h": 13.18,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "AAVE",
+        "name": "Aave",
+        "price": 84.35,
+        "change_24h": 13.11,
         "asset": "crypto"
       }
     ],
@@ -120,35 +120,35 @@
         "symbol": "BTW",
         "name": "Bitway",
         "price": 2.77,
-        "change_24h": -12.72,
+        "change_24h": -12.66,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.25,
-        "change_24h": -4.26,
+        "change_24h": -2.7,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.468316,
-        "change_24h": -1.86,
+        "price": 0.468663,
+        "change_24h": -0.53,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "price": 1.35,
+        "change_24h": -0.42,
         "asset": "crypto"
       },
       {
         "symbol": "EURC",
         "name": "EURC",
         "price": 1.077,
-        "change_24h": -0.24,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "A7A5",
-        "name": "A7A5",
-        "price": 0.011463,
-        "change_24h": -0.21,
+        "change_24h": -0.32,
         "asset": "crypto"
       }
     ]
