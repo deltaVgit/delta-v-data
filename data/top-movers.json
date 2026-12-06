@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T14:01:04Z",
+  "updated_at": "2026-12-06T14:16:03Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 293.02,
-        "change_24h": 20.37,
+        "price": 295.15,
+        "change_24h": 19.51,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "INJ",
+        "name": "Injective",
+        "price": 5.41,
+        "change_24h": 14.6,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.123142,
+        "change_24h": 13.95,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.072654,
-        "change_24h": 14.51,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "HBAR",
-        "name": "Hedera",
-        "price": 0.050401,
-        "change_24h": 13.65,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ICP",
-        "name": "Internet Computer",
-        "price": 1.64,
-        "change_24h": 13.38,
+        "price": 0.072363,
+        "change_24h": 13.77,
         "asset": "crypto"
       },
       {
         "symbol": "XLM",
         "name": "Stellar",
-        "price": 0.11837,
-        "change_24h": 12.75,
+        "price": 0.118556,
+        "change_24h": 11.79,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.25,
-        "change_24h": -4.49,
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.461008,
+        "change_24h": -6.8,
         "asset": "crypto"
       },
       {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.464596,
-        "change_24h": -4.39,
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.25,
+        "change_24h": -5.69,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
         "price": 2.96,
-        "change_24h": -3.64,
+        "change_24h": -2.96,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "GHO",
+        "name": "GHO",
+        "price": 0.998673,
+        "change_24h": -0.08,
         "asset": "crypto"
       },
       {
         "symbol": "EURC",
         "name": "EURC",
         "price": 1.079,
-        "change_24h": -0.23,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "GHO",
-        "name": "GHO",
-        "price": 0.998683,
-        "change_24h": -0.09,
+        "change_24h": -0.05,
         "asset": "crypto"
       }
     ]
