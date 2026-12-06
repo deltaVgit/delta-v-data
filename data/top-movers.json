@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T19:31:04Z",
+  "updated_at": "2026-12-06T19:46:04Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.87,
-        "change_24h": 19.05,
+        "price": 2.83,
+        "change_24h": 19.86,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 300.04,
-        "change_24h": 17.2,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 3.33,
-        "change_24h": 14.81,
+        "price": 297.1,
+        "change_24h": 15.81,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 177.76,
-        "change_24h": 14.55,
+        "price": 178.72,
+        "change_24h": 15.17,
         "asset": "crypto"
       },
       {
-        "symbol": "ARB",
-        "name": "Arbitrum",
-        "price": 0.111501,
-        "change_24h": 14.55,
+        "symbol": "INJ",
+        "name": "Injective",
+        "price": 5.4,
+        "change_24h": 14.8,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.509775,
+        "change_24h": 13.99,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.427285,
-        "change_24h": -10.07,
+        "price": 0.428471,
+        "change_24h": -9.14,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.22,
-        "change_24h": -5.1,
+        "change_24h": -5.07,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.38,
-        "change_24h": -1.99,
+        "change_24h": -3.26,
         "asset": "crypto"
       },
       {
-        "symbol": "OUSD",
-        "name": "Open USD",
-        "price": 1.0,
-        "change_24h": -0.12,
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 23.24,
+        "change_24h": -0.21,
         "asset": "crypto"
       },
       {
         "symbol": "EUTBL",
         "name": "Spiko EU T-Bills Money Market Fund",
         "price": 1.15,
-        "change_24h": -0.06,
+        "change_24h": -0.08,
         "asset": "crypto"
       }
     ]
