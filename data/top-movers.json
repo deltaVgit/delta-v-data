@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T14:31:03Z",
+  "updated_at": "2026-12-06T14:46:04Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 296.39,
-        "change_24h": 18.42,
+        "price": 297.39,
+        "change_24h": 21.63,
         "asset": "crypto"
       },
       {
         "symbol": "INJ",
         "name": "Injective",
         "price": 5.41,
-        "change_24h": 14.17,
+        "change_24h": 14.79,
         "asset": "crypto"
       },
       {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.07207,
-        "change_24h": 12.35,
+        "symbol": "BCH",
+        "name": "Bitcoin Cash",
+        "price": 175.67,
+        "change_24h": 13.48,
         "asset": "crypto"
       },
       {
         "symbol": "XLM",
         "name": "Stellar",
-        "price": 0.119597,
-        "change_24h": 11.66,
+        "price": 0.120254,
+        "change_24h": 13.03,
         "asset": "crypto"
       },
       {
-        "symbol": "HBAR",
-        "name": "Hedera",
-        "price": 0.05045,
-        "change_24h": 11.45,
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.072197,
+        "change_24h": 12.94,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.25,
-        "change_24h": -7.18,
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.460234,
+        "change_24h": -3.87,
         "asset": "crypto"
       },
       {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.461341,
-        "change_24h": -5.93,
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.28,
+        "change_24h": -3.7,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.94,
-        "change_24h": -4.31,
+        "price": 2.95,
+        "change_24h": -1.74,
         "asset": "crypto"
       },
       {
         "symbol": "EURC",
         "name": "EURC",
         "price": 1.078,
-        "change_24h": -0.14,
+        "change_24h": -0.13,
         "asset": "crypto"
       },
       {
-        "symbol": "USDY",
-        "name": "Ondo US Dollar Yield",
-        "price": 1.15,
-        "change_24h": -0.06,
+        "symbol": "GHO",
+        "name": "GHO",
+        "price": 0.998693,
+        "change_24h": -0.07,
         "asset": "crypto"
       }
     ]
