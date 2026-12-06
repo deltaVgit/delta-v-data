@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T23:16:04Z",
+  "updated_at": "2026-12-06T23:31:04Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 291.78,
-        "change_24h": 19.3,
+        "price": 293.63,
+        "change_24h": 20.83,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 180.43,
-        "change_24h": 15.4,
+        "price": 180.34,
+        "change_24h": 15.83,
         "asset": "crypto"
       },
       {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.025796,
-        "change_24h": 15.0,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 3.49,
+        "change_24h": 14.61,
         "asset": "crypto"
       },
       {
         "symbol": "NEXO",
         "name": "NEXO",
-        "price": 0.52769,
-        "change_24h": 13.76,
+        "price": 0.527768,
+        "change_24h": 14.28,
         "asset": "crypto"
       },
       {
-        "symbol": "AAVE",
-        "name": "Aave",
-        "price": 85.5,
-        "change_24h": 12.57,
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.516536,
+        "change_24h": 12.98,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.447836,
+        "price": 0.447045,
         "change_24h": -4.45,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "HBAR",
+        "name": "Hedera",
+        "price": 0.049977,
+        "change_24h": -4.33,
         "asset": "crypto"
       },
       {
         "symbol": "FIGR_HELOC",
         "name": "Figure Heloc",
         "price": 1.022,
-        "change_24h": -4.02,
+        "change_24h": -4.01,
         "asset": "crypto"
       },
       {
-        "symbol": "HBAR",
-        "name": "Hedera",
-        "price": 0.049952,
-        "change_24h": -3.91,
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.125937,
+        "change_24h": -1.95,
         "asset": "crypto"
       },
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.068115,
-        "change_24h": -1.98,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 824.34,
-        "change_24h": -1.43,
+        "price": 0.067965,
+        "change_24h": -1.82,
         "asset": "crypto"
       }
     ]
