@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T09:46:04Z",
+  "updated_at": "2026-12-06T10:01:04Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "PEPE",
-        "name": "Pepe",
-        "price": 3e-06,
-        "change_24h": 14.42,
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.53176,
+        "change_24h": 14.1,
         "asset": "crypto"
       },
       {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.529726,
-        "change_24h": 12.05,
+        "symbol": "PEPE",
+        "name": "Pepe",
+        "price": 3e-06,
+        "change_24h": 13.99,
         "asset": "crypto"
       },
       {
         "symbol": "HBAR",
         "name": "Hedera",
-        "price": 0.049378,
-        "change_24h": 11.16,
+        "price": 0.049264,
+        "change_24h": 10.22,
         "asset": "crypto"
       },
       {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.023228,
-        "change_24h": 8.49,
+        "symbol": "GRAM",
+        "name": "Gram (prev. Toncoin)",
+        "price": 0.780789,
+        "change_24h": 8.59,
         "asset": "crypto"
       },
       {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 285.85,
-        "change_24h": 8.29,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 3.09,
+        "change_24h": 8.48,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.24,
-        "change_24h": -7.57,
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.264805,
+        "change_24h": -11.28,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.93,
-        "change_24h": -5.32,
+        "price": 2.85,
+        "change_24h": -7.74,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.25,
+        "change_24h": -7.23,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.33,
-        "change_24h": -3.88,
+        "change_24h": -4.0,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.043724,
-        "change_24h": -3.7,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LTC",
-        "name": "Litecoin",
-        "price": 32.95,
-        "change_24h": -3.11,
+        "price": 0.044241,
+        "change_24h": -2.67,
         "asset": "crypto"
       }
     ]
