@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T23:46:03Z",
+  "updated_at": "2026-12-06T00:01:03Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
+        "symbol": "XLM",
+        "name": "Stellar",
+        "price": 0.117609,
+        "change_24h": 13.99,
+        "asset": "crypto"
+      },
+      {
         "symbol": "ASTER",
         "name": "Aster",
-        "price": 0.383608,
-        "change_24h": 10.79,
+        "price": 0.384743,
+        "change_24h": 13.14,
         "asset": "crypto"
       },
       {
         "symbol": "GRAM",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.766372,
-        "change_24h": 10.51,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XLM",
-        "name": "Stellar",
-        "price": 0.115235,
-        "change_24h": 10.2,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 3.04,
-        "change_24h": 10.03,
+        "price": 0.773082,
+        "change_24h": 12.32,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.468903,
-        "change_24h": 8.77,
+        "price": 0.471383,
+        "change_24h": 10.54,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 23.67,
+        "change_24h": 10.26,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.27,
-        "change_24h": -14.84,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.459569,
-        "change_24h": -14.05,
+        "price": 1.28,
+        "change_24h": -12.96,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 245.48,
-        "change_24h": -13.77,
+        "price": 247.03,
+        "change_24h": -12.6,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.63,
-        "change_24h": -10.83,
+        "price": 2.56,
+        "change_24h": -12.48,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.488385,
+        "change_24h": -9.56,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 823.98,
-        "change_24h": -10.15,
+        "price": 827.18,
+        "change_24h": -9.0,
         "asset": "crypto"
       }
     ]
