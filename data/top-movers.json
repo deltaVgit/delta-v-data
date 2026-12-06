@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T20:16:04Z",
+  "updated_at": "2026-12-06T20:31:04Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 181.02,
-        "change_24h": 16.45,
+        "price": 180.36,
+        "change_24h": 16.38,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "JUP",
+        "name": "Jupiter",
+        "price": 0.21396,
+        "change_24h": 14.8,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 297.27,
-        "change_24h": 16.32,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "AAVE",
-        "name": "Aave",
-        "price": 84.89,
-        "change_24h": 12.66,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "INJ",
-        "name": "Injective",
-        "price": 5.38,
-        "change_24h": 12.14,
+        "price": 295.38,
+        "change_24h": 14.8,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.74,
-        "change_24h": 12.1,
+        "price": 2.72,
+        "change_24h": 14.11,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "AAVE",
+        "name": "Aave",
+        "price": 84.92,
+        "change_24h": 12.65,
         "asset": "crypto"
       }
     ],
@@ -119,35 +119,35 @@
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.431231,
-        "change_24h": -8.96,
+        "price": 0.430557,
+        "change_24h": -9.27,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.21,
-        "change_24h": -5.94,
+        "price": 1.22,
+        "change_24h": -5.24,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.37,
-        "change_24h": -3.34,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 23.38,
-        "change_24h": -1.79,
+        "price": 1.4,
+        "change_24h": -1.16,
         "asset": "crypto"
       },
       {
         "symbol": "EUTBL",
         "name": "Spiko EU T-Bills Money Market Fund",
         "price": 1.15,
+        "change_24h": -0.08,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "EURSAFO",
+        "name": "Spiko Amundi Overnight Swap Fund (EUR)",
+        "price": 1.1,
         "change_24h": -0.08,
         "asset": "crypto"
       }
