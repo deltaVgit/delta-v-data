@@ -1,101 +1,29 @@
 {
- "picks": [
-  {
-   "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
-   "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
-   "source": "Hacker News Frontpage",
-   "published_at": "Sun, 06 Dec 2026 06:12:48 +0000",
-   "summary": "Comments URL: Points: 3",
-   "score": 68
-  },
-  {
-   "title": "[critical] Cisco Secure Email Gateway: exploited pre-auth SQL injection to root RCE via crafted email (CVE-2026-76461)",
-   "url": "https://pwn.watch/i/cisco-secure-email-gateway-cve-2026-76461",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Sat, 05 Dec 2026 20:49:09 GMT",
-   "summary": "A SQL injection in the email parsing of Cisco AsyncOS for Secure Email Gateway (physical and virtual, any configuration) lets an unauthenticated remote attacker run commands as root by sending a crafted email through the gateway. Cisco rates it CVSS 9.8, found it during a TAC case, and saw it exploi",
-   "score": 68
-  },
-  {
-   "title": "[high] SAP NetWeaver Enterprise Portal JNDI injection CVE-2025-42884 is exploited and added to CISA KEV",
-   "url": "https://pwn.watch/i/sap-netweaver-enterprise-portal-jndi-injection-cve-2025-42884",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Sat, 05 Dec 2026 19:33:30 GMT",
-   "summary": "SAP NetWeaver Enterprise Portal (EP-BASIS and EP-RUNTIME 7.50) has an unauthenticated JNDI injection flaw, CVE-2025-42884. SAP fixed it with Security Note 3660969 on 2025-11-11. On 2026-11-20 CISA added CVE-2025-42884 to its Known Exploited Vulnerabilities catalog, so unpatched portals are being att",
-   "score": 68
-  },
-  {
-   "title": "[critical] GPUStack loopback-trust auth bypass gives unauthenticated admin, exploited and in CISA KEV (CVE-2026-102895): update to 2.2.2+",
-   "url": "https://pwn.watch/i/gpustack-loopback-auth-bypass-cve-2026-102895",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Sat, 05 Dec 2026 00:00:00 GMT",
-   "summary": "GPUStack, the open-source GPU cluster manager for AI model serving, treated any request whose source looked like 127.0.0.1 as the built-in administrator before 2.2.0 (force_auth_localhost defaults to false). A forged X-GPUStack-Real-IP: 127.0.0.1 header, or simply sitting behind a same-host reverse ",
-   "score": 68
-  },
-  {
-   "title": "Monash IVF data breach exposes fertility, patient data",
-   "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-   "source": "BleepingComputer",
-   "published_at": "Sun, 06 Dec 2026 10:13:25 -0500",
-   "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
-   "score": 38
-  },
-  {
-   "title": "[high] ETS breach exposed testing data on about 7 million California students",
-   "url": "https://pwn.watch/i/ets-california-students-data-breach-oct-2026",
-   "source": "pwn.watch · Breaches",
-   "published_at": "Sat, 05 Dec 2026 19:33:30 GMT",
-   "summary": "Educational Testing Service (ETS), the California Department of Education s statewide testing contractor for CAASPP and ELPAC, had an SFTP site accessed with a compromised credential between May 22 and Sep 18 2026; the access was found on Sep 25. The intruder copied names, birth dates, addresses, de",
-   "score": 38
-  },
-  {
-   "title": "Mixpanel discloses new security breach impacting customers",
-   "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-   "source": "BleepingComputer",
-   "published_at": "Sat, 05 Dec 2026 15:33:30 -0500",
-   "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
-   "score": 38
-  },
-  {
-   "title": "GL.iNet admits using reverse shells on routers during breach response",
-   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-   "source": "BleepingComputer",
-   "published_at": "Sat, 05 Dec 2026 10:05:15 -0500",
-   "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
-   "score": 38
-  },
-  {
-   "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
-   "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
-   "source": "Decrypt",
-   "published_at": "Fri, 04 Dec 2026 22:06:02 +0000",
-   "summary": "The Bitcoin index specified in Trump Media’s loan agreement fell below an independently estimated liquidation range.",
-   "score": 38
-  },
-  {
-   "title": "BITCOIN QUANTUM THREAT: COULD HACKERS CRACK BTC BEFORE DEVS ARE READY?",
-   "url": "https://www.tradingview.com/news/coinpedia:836d1a7b6094b:0-bitcoin-quantum-threat-could-hackers-crack-btc-before-devs-are-ready/",
-   "source": "MarketNewsFeed [CRYPTO]",
-   "published_at": "2026-12-06T17:07:23Z",
-   "summary": "",
-   "score": 34
-  },
-  {
-   "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
-   "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
-   "source": "Decrypt",
-   "published_at": "Sat, 05 Dec 2026 16:01:02 +0000",
-   "summary": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause.",
-   "score": 34
-  },
-  {
-   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-   "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-   "source": "Y Combinator News",
-   "published_at": "Sat, 05 Dec 2026 14:23:49 +0000",
-   "summary": "Comments",
-   "score": 30
-  }
- ],
- "updatedAt": "2026-12-06T17:27:53.356839+00:00"
+  "picks": [
+    {
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "source": "BleepingComputer",
+      "category": "macro",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "published_at": "Sat, 05 Dec 2026 15:33:30 -0500",
+      "score": 240.0
+    },
+    {
+      "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
+      "source": "The Block",
+      "category": "macro",
+      "url": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+      "published_at": "Fri, 04 Dec 2026 22:50:41 +0000",
+      "score": 210.0
+    },
+    {
+      "title": "Tornado Cash Users Told to Calmly Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "source": "Decrypt",
+      "category": "macro",
+      "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+      "published_at": "Sun, 06 Dec 2026 15:18:20 +0000",
+      "score": 186.0
+    }
+  ],
+  "updatedAt": "2026-12-06T17:32:42.989466+00:00"
 }
