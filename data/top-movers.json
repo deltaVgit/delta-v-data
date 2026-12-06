@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T13:01:04Z",
+  "updated_at": "2026-12-06T13:16:03Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 297.12,
-        "change_24h": 19.86,
+        "price": 293.17,
+        "change_24h": 19.15,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.073568,
-        "change_24h": 18.59,
+        "price": 0.073781,
+        "change_24h": 18.88,
         "asset": "crypto"
       },
       {
         "symbol": "XLM",
         "name": "Stellar",
-        "price": 0.119285,
-        "change_24h": 16.86,
+        "price": 0.12006,
+        "change_24h": 17.77,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 2.97,
-        "change_24h": 15.47,
+        "price": 2.96,
+        "change_24h": 16.13,
         "asset": "crypto"
       },
       {
-        "symbol": "DOGE",
-        "name": "Dogecoin",
-        "price": 0.048811,
-        "change_24h": 15.18,
+        "symbol": "BCH",
+        "name": "Bitcoin Cash",
+        "price": 175.45,
+        "change_24h": 15.76,
         "asset": "crypto"
       }
     ],
@@ -119,35 +119,35 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.7,
-        "change_24h": -16.49,
+        "price": 2.89,
+        "change_24h": -9.5,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.27,
+        "change_24h": -0.29,
         "asset": "crypto"
       },
       {
         "symbol": "EURC",
         "name": "EURC",
-        "price": 1.077,
-        "change_24h": -0.37,
+        "price": 1.079,
+        "change_24h": -0.21,
         "asset": "crypto"
       },
       {
-        "symbol": "USDY",
-        "name": "Ondo US Dollar Yield",
-        "price": 1.15,
-        "change_24h": -0.05,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "OUSD",
-        "name": "Open USD",
-        "price": 0.998503,
-        "change_24h": -0.04,
+        "symbol": "GHO",
+        "name": "GHO",
+        "price": 0.998691,
+        "change_24h": -0.09,
         "asset": "crypto"
       },
       {
         "symbol": "USD0",
         "name": "Usual USD",
-        "price": 0.998583,
+        "price": 0.998567,
         "change_24h": -0.02,
         "asset": "crypto"
       }
