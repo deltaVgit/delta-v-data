@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T17:16:04Z",
+  "updated_at": "2026-12-06T17:31:04Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 294.34,
-        "change_24h": 17.09,
+        "symbol": "JUP",
+        "name": "Jupiter",
+        "price": 0.214759,
+        "change_24h": 14.76,
         "asset": "crypto"
       },
       {
-        "symbol": "HBAR",
-        "name": "Hedera",
-        "price": 0.051854,
-        "change_24h": 14.41,
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 295.23,
+        "change_24h": 13.87,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "INJ",
+        "name": "Injective",
+        "price": 5.44,
+        "change_24h": 11.67,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 176.34,
-        "change_24h": 13.65,
+        "price": 176.38,
+        "change_24h": 10.54,
         "asset": "crypto"
       },
       {
-        "symbol": "DOGE",
-        "name": "Dogecoin",
-        "price": 0.049053,
-        "change_24h": 13.36,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "TAO",
-        "name": "Bittensor",
-        "price": 157.38,
-        "change_24h": 12.77,
+        "symbol": "HBAR",
+        "name": "Hedera",
+        "price": 0.051579,
+        "change_24h": 10.37,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.439579,
-        "change_24h": -7.43,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 2.7,
-        "change_24h": -4.98,
+        "price": 0.438728,
+        "change_24h": -9.08,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.24,
-        "change_24h": -3.75,
+        "price": 1.23,
+        "change_24h": -7.25,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 23.03,
-        "change_24h": -1.11,
+        "price": 22.85,
+        "change_24h": -5.58,
         "asset": "crypto"
       },
       {
-        "symbol": "USDY",
-        "name": "Ondo US Dollar Yield",
-        "price": 1.15,
-        "change_24h": -0.15,
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 2.85,
+        "change_24h": -2.82,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.045048,
+        "change_24h": -0.45,
         "asset": "crypto"
       }
     ]
