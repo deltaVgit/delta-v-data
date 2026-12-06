@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:16:03Z",
+  "updated_at": "2026-12-06T02:31:03Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.474427,
-        "change_24h": 14.31,
+        "symbol": "HBAR",
+        "name": "Hedera",
+        "price": 0.050159,
+        "change_24h": 14.99,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ASTER",
+        "name": "Aster",
+        "price": 0.390848,
+        "change_24h": 13.76,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.508752,
+        "change_24h": 13.39,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 23.66,
-        "change_24h": 12.85,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "GRAM",
-        "name": "Gram (prev. Toncoin)",
-        "price": 0.77735,
-        "change_24h": 11.89,
+        "price": 23.69,
+        "change_24h": 13.39,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 3.11,
-        "change_24h": 11.71,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PEPE",
-        "name": "Pepe",
-        "price": 3e-06,
-        "change_24h": 11.42,
+        "price": 3.1,
+        "change_24h": 13.02,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 2.58,
-        "change_24h": -12.12,
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.26,
+        "change_24h": -9.89,
         "asset": "crypto"
       },
       {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.27,
-        "change_24h": -11.41,
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 2.57,
+        "change_24h": -9.58,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 252.95,
-        "change_24h": -9.44,
+        "price": 251.94,
+        "change_24h": -8.73,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 161.02,
-        "change_24h": -5.28,
+        "price": 160.37,
+        "change_24h": -4.79,
         "asset": "crypto"
       },
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 32.52,
-        "change_24h": -4.3,
+        "price": 32.47,
+        "change_24h": -4.26,
         "asset": "crypto"
       }
     ]
