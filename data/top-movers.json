@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T21:01:04Z",
+  "updated_at": "2026-12-06T21:16:04Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 297.36,
-        "change_24h": 18.48,
+        "price": 297.52,
+        "change_24h": 19.31,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 182.65,
-        "change_24h": 17.93,
+        "price": 181.48,
+        "change_24h": 16.98,
         "asset": "crypto"
       },
       {
         "symbol": "JUP",
         "name": "Jupiter",
-        "price": 0.213559,
-        "change_24h": 14.58,
+        "price": 0.212263,
+        "change_24h": 13.84,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 3.42,
+        "change_24h": 13.27,
         "asset": "crypto"
       },
       {
         "symbol": "AAVE",
         "name": "Aave",
-        "price": 85.57,
-        "change_24h": 13.46,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "DOGE",
-        "name": "Dogecoin",
-        "price": 0.049437,
-        "change_24h": 12.33,
+        "price": 85.33,
+        "change_24h": 12.42,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.43226,
-        "change_24h": -8.42,
+        "price": 0.433591,
+        "change_24h": -8.88,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.23,
-        "change_24h": -3.96,
+        "price": 1.22,
+        "change_24h": -5.42,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.129912,
-        "change_24h": -1.38,
+        "price": 0.130444,
+        "change_24h": -1.13,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.41,
-        "change_24h": -0.4,
+        "change_24h": -0.46,
         "asset": "crypto"
       },
       {
-        "symbol": "OUSD",
-        "name": "Open USD",
-        "price": 0.999591,
-        "change_24h": -0.12,
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.068019,
+        "change_24h": -0.46,
         "asset": "crypto"
       }
     ]
