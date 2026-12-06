@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:46:03Z",
+  "updated_at": "2026-12-06T03:01:04Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "PEPE",
-        "name": "Pepe",
-        "price": 3e-06,
-        "change_24h": 14.39,
+        "symbol": "ASTER",
+        "name": "Aster",
+        "price": 0.389776,
+        "change_24h": 14.96,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 23.75,
+        "change_24h": 13.95,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 3.08,
+        "change_24h": 12.37,
         "asset": "crypto"
       },
       {
         "symbol": "GRAM",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.773133,
-        "change_24h": 13.98,
+        "price": 0.772217,
+        "change_24h": 11.86,
         "asset": "crypto"
       },
       {
-        "symbol": "XLM",
-        "name": "Stellar",
-        "price": 0.113865,
-        "change_24h": 11.93,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.070175,
-        "change_24h": 11.15,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "SKY",
-        "name": "Sky",
-        "price": 0.043672,
-        "change_24h": 8.54,
+        "symbol": "PEPE",
+        "name": "Pepe",
+        "price": 3e-06,
+        "change_24h": 11.7,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.54,
-        "change_24h": -10.21,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 253.57,
-        "change_24h": -8.01,
+        "price": 2.57,
+        "change_24h": -10.19,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.26,
-        "change_24h": -7.91,
+        "change_24h": -9.46,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 252.4,
+        "change_24h": -8.65,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 161.01,
-        "change_24h": -3.25,
+        "price": 161.09,
+        "change_24h": -4.47,
         "asset": "crypto"
       },
       {
-        "symbol": "LTC",
-        "name": "Litecoin",
-        "price": 32.64,
-        "change_24h": -2.71,
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.043165,
+        "change_24h": -3.43,
         "asset": "crypto"
       }
     ]
