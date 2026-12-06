@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T01:46:03Z",
+  "updated_at": "2026-12-06T02:01:03Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 23.61,
+        "change_24h": 14.81,
+        "asset": "crypto"
+      },
+      {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 3.11,
-        "change_24h": 14.77,
+        "price": 3.1,
+        "change_24h": 14.65,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PEPE",
+        "name": "Pepe",
+        "price": 3e-06,
+        "change_24h": 14.57,
         "asset": "crypto"
       },
       {
         "symbol": "GRAM",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.777401,
-        "change_24h": 14.26,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ASTER",
-        "name": "Aster",
-        "price": 0.392481,
-        "change_24h": 13.82,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XLM",
-        "name": "Stellar",
-        "price": 0.115108,
-        "change_24h": 12.92,
+        "price": 0.776023,
+        "change_24h": 14.56,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.070374,
-        "change_24h": 12.86,
+        "price": 0.070478,
+        "change_24h": 14.43,
         "asset": "crypto"
       }
     ],
@@ -120,35 +120,35 @@
         "symbol": "BTW",
         "name": "Bitway",
         "price": 2.63,
-        "change_24h": -10.9,
+        "change_24h": -10.96,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.27,
-        "change_24h": -9.39,
+        "price": 1.26,
+        "change_24h": -8.66,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 256.14,
-        "change_24h": -6.77,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "GT",
-        "name": "Gate",
-        "price": 5.97,
-        "change_24h": -4.5,
+        "price": 253.21,
+        "change_24h": -7.46,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 159.68,
-        "change_24h": -4.03,
+        "price": 158.84,
+        "change_24h": -4.13,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "TRX",
+        "name": "TRON",
+        "price": 0.255548,
+        "change_24h": -3.39,
         "asset": "crypto"
       }
     ]
