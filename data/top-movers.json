@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T01:16:03Z",
+  "updated_at": "2026-12-06T01:31:03Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 23.92,
+        "change_24h": 14.48,
+        "asset": "crypto"
+      },
+      {
         "symbol": "ASTER",
         "name": "Aster",
-        "price": 0.388279,
-        "change_24h": 13.65,
+        "price": 0.391427,
+        "change_24h": 14.33,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 3.09,
-        "change_24h": 13.22,
+        "price": 3.11,
+        "change_24h": 14.26,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PEPE",
+        "name": "Pepe",
+        "price": 3e-06,
+        "change_24h": 12.85,
         "asset": "crypto"
       },
       {
         "symbol": "GRAM",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.775051,
-        "change_24h": 13.18,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.469562,
-        "change_24h": 12.66,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 23.72,
-        "change_24h": 12.0,
+        "price": 0.774946,
+        "change_24h": 12.8,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 2.6,
-        "change_24h": -12.39,
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.27,
+        "change_24h": -10.91,
         "asset": "crypto"
       },
       {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.26,
-        "change_24h": -11.35,
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 2.65,
+        "change_24h": -10.5,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 250.69,
-        "change_24h": -10.45,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "KCS",
-        "name": "KuCoin",
-        "price": 4.29,
-        "change_24h": -6.62,
+        "price": 253.85,
+        "change_24h": -7.54,
         "asset": "crypto"
       },
       {
         "symbol": "GT",
         "name": "Gate",
-        "price": 5.91,
-        "change_24h": -5.68,
+        "price": 5.94,
+        "change_24h": -5.1,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "KCS",
+        "name": "KuCoin",
+        "price": 4.34,
+        "change_24h": -4.89,
         "asset": "crypto"
       }
     ]
