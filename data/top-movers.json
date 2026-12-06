@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T11:01:03Z",
+  "updated_at": "2026-12-06T11:16:04Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.526627,
-        "change_24h": 14.7,
-        "asset": "crypto"
-      },
-      {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 3e-06,
-        "change_24h": 14.08,
+        "change_24h": 14.47,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.525477,
+        "change_24h": 14.29,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 291.22,
+        "change_24h": 12.98,
         "asset": "crypto"
       },
       {
         "symbol": "INJ",
         "name": "Injective",
         "price": 5.37,
-        "change_24h": 12.1,
+        "change_24h": 11.98,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.023328,
-        "change_24h": 11.23,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "HBAR",
-        "name": "Hedera",
-        "price": 0.048949,
-        "change_24h": 10.42,
+        "price": 0.02333,
+        "change_24h": 10.99,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.71,
-        "change_24h": -15.44,
+        "price": 2.7,
+        "change_24h": -13.59,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.25,
-        "change_24h": -6.85,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.267626,
-        "change_24h": -5.38,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.34,
-        "change_24h": -2.25,
+        "change_24h": -7.42,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.469776,
-        "change_24h": -1.67,
+        "price": 0.469367,
+        "change_24h": -3.89,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.267163,
+        "change_24h": -2.69,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.044474,
+        "change_24h": -2.2,
         "asset": "crypto"
       }
     ]
