@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T06:31:04Z",
-  "source": "Yahoo Finance screener + Binance 24hr ticker (fallback)",
+  "updated_at": "2026-12-06T06:46:04Z",
+  "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "STRK",
-        "name": "STRK",
-        "price": 0.0618,
-        "change_24h": 57.77,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "CKB",
-        "name": "CKB",
-        "price": 0.001562,
-        "change_24h": 46.26,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ZK",
-        "name": "ZK",
-        "price": 0.0061,
-        "change_24h": 18.68,
-        "asset": "crypto"
-      },
-      {
         "symbol": "ALGO",
-        "name": "ALGO",
-        "price": 0.1201,
-        "change_24h": 14.16,
+        "name": "Algorand",
+        "price": 0.119217,
+        "change_24h": 13.97,
         "asset": "crypto"
       },
       {
         "symbol": "ASTER",
-        "name": "ASTER",
-        "price": 0.3858,
-        "change_24h": 11.34,
+        "name": "Aster",
+        "price": 0.386329,
+        "change_24h": 13.36,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PEPE",
+        "name": "Pepe",
+        "price": 3e-06,
+        "change_24h": 11.89,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 3.09,
+        "change_24h": 11.47,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "HBAR",
+        "name": "Hedera",
+        "price": 0.049002,
+        "change_24h": 9.35,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "XPL",
-        "name": "XPL",
-        "price": 0.02393,
-        "change_24h": -18.02,
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.256349,
+        "change_24h": -12.57,
         "asset": "crypto"
       },
       {
-        "symbol": "COMP",
-        "name": "COMP",
-        "price": 11.09,
-        "change_24h": -11.42,
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.24,
+        "change_24h": -8.99,
         "asset": "crypto"
       },
       {
-        "symbol": "WLFI",
-        "name": "WLFI",
-        "price": 0.0073,
-        "change_24h": -8.75,
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.042621,
+        "change_24h": -8.46,
         "asset": "crypto"
       },
       {
         "symbol": "RENDER",
-        "name": "RENDER",
-        "price": 1.003,
-        "change_24h": -6.17,
+        "name": "Render",
+        "price": 0.99975,
+        "change_24h": -6.27,
         "asset": "crypto"
       },
       {
-        "symbol": "FET",
-        "name": "FET",
-        "price": 0.0932,
-        "change_24h": -5.48,
+        "symbol": "QNT",
+        "name": "Quant",
+        "price": 110.39,
+        "change_24h": -5.31,
         "asset": "crypto"
       }
     ]
