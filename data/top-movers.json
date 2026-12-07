@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T14:01:05Z",
+  "updated_at": "2026-12-07T14:16:05Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.026557,
-        "change_24h": 8.65,
+        "price": 0.026487,
+        "change_24h": 8.25,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 313.66,
-        "change_24h": 6.92,
+        "price": 314.86,
+        "change_24h": 6.79,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 184.53,
-        "change_24h": 6.21,
+        "price": 185.31,
+        "change_24h": 6.17,
         "asset": "crypto"
       },
       {
-        "symbol": "PEPE",
-        "name": "Pepe",
-        "price": 4e-06,
-        "change_24h": 4.62,
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.486474,
+        "change_24h": 5.45,
         "asset": "crypto"
       },
       {
-        "symbol": "ATOM",
-        "name": "Cosmos Hub",
-        "price": 1.061,
-        "change_24h": 4.58,
+        "symbol": "LTC",
+        "name": "Litecoin",
+        "price": 34.67,
+        "change_24h": 4.23,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.002012,
-        "change_24h": -13.31,
-        "asset": "crypto"
-      },
-      {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 1.9,
-        "change_24h": -12.9,
+        "change_24h": -12.92,
         "asset": "crypto"
       },
       {
         "symbol": "ARB",
         "name": "Arbitrum",
-        "price": 0.105204,
-        "change_24h": -8.77,
+        "price": 0.105441,
+        "change_24h": -9.29,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.11374,
-        "change_24h": -7.68,
+        "price": 0.113361,
+        "change_24h": -8.06,
         "asset": "crypto"
       },
       {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "price": 58.66,
-        "change_24h": -5.34,
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 2.76,
+        "change_24h": -6.2,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 780.28,
+        "change_24h": -6.0,
         "asset": "crypto"
       }
     ]
