@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T06:16:04Z",
-  "source": "Yahoo Finance screener + CoinGecko markets",
+  "updated_at": "2026-12-07T06:31:05Z",
+  "source": "Yahoo Finance screener + Binance 24hr ticker (fallback)",
   "equities": {
     "gainers": [
       {
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 305.83,
-        "change_24h": 18.31,
+        "symbol": "ESP",
+        "name": "ESP",
+        "price": 0.11184,
+        "change_24h": 35.2,
         "asset": "crypto"
       },
       {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.02602,
-        "change_24h": 14.46,
+        "symbol": "ERA",
+        "name": "ERA",
+        "price": 0.0524,
+        "change_24h": 31.66,
         "asset": "crypto"
       },
       {
-        "symbol": "BCH",
-        "name": "Bitcoin Cash",
-        "price": 185.24,
-        "change_24h": 13.35,
+        "symbol": "MUBARAK",
+        "name": "MUBARAK",
+        "price": 0.0272,
+        "change_24h": 30.27,
         "asset": "crypto"
       },
       {
-        "symbol": "AAVE",
-        "name": "Aave",
-        "price": 86.18,
-        "change_24h": 11.45,
+        "symbol": "XEC",
+        "name": "XEC",
+        "price": 5e-06,
+        "change_24h": 23.19,
         "asset": "crypto"
       },
       {
-        "symbol": "INJ",
-        "name": "Injective",
-        "price": 5.3,
-        "change_24h": 10.46,
+        "symbol": "PEPE",
+        "name": "PEPE",
+        "price": 4e-06,
+        "change_24h": 18.71,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "FIGR_HELOC",
-        "name": "Figure Heloc",
-        "price": 1.022,
-        "change_24h": -4.02,
+        "symbol": "FF",
+        "name": "FF",
+        "price": 0.05885,
+        "change_24h": -27.04,
         "asset": "crypto"
       },
       {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.495288,
-        "change_24h": -3.51,
+        "symbol": "SOXLB",
+        "name": "SOXLB",
+        "price": 35.41,
+        "change_24h": -5.9,
         "asset": "crypto"
       },
       {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 2.03,
-        "change_24h": -3.09,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 790.64,
-        "change_24h": -2.35,
+        "symbol": "ANTB",
+        "name": "ANTB",
+        "price": 123.07,
+        "change_24h": -3.48,
         "asset": "crypto"
       },
       {
         "symbol": "STRK",
-        "name": "Starknet",
-        "price": 0.059935,
-        "change_24h": -0.55,
+        "name": "STRK",
+        "price": 0.05996,
+        "change_24h": -3.04,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MUB",
+        "name": "MUB",
+        "price": 705.25,
+        "change_24h": -2.84,
         "asset": "crypto"
       }
     ]
