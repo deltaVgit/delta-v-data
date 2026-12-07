@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T04:46:04Z",
+  "updated_at": "2026-12-07T05:01:04Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 300.66,
-        "change_24h": 16.77,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PEPE",
-        "name": "Pepe",
-        "price": 4e-06,
-        "change_24h": 14.91,
+        "price": 302.42,
+        "change_24h": 16.97,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.025887,
-        "change_24h": 13.36,
+        "price": 0.026044,
+        "change_24h": 14.56,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 181.52,
-        "change_24h": 11.54,
+        "price": 182.47,
+        "change_24h": 11.92,
         "asset": "crypto"
       },
       {
         "symbol": "AAVE",
         "name": "Aave",
-        "price": 86.63,
-        "change_24h": 11.48,
+        "price": 86.78,
+        "change_24h": 11.41,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "JUP",
+        "name": "Jupiter",
+        "price": 0.214171,
+        "change_24h": 11.05,
         "asset": "crypto"
       }
     ],
@@ -119,15 +119,8 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.32,
-        "change_24h": -7.86,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 2.02,
-        "change_24h": -4.48,
+        "price": 2.37,
+        "change_24h": -5.93,
         "asset": "crypto"
       },
       {
@@ -138,17 +131,24 @@
         "asset": "crypto"
       },
       {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.2,
-        "change_24h": -2.85,
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 2.05,
+        "change_24h": -3.29,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.055721,
+        "change_24h": -2.12,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 793.54,
-        "change_24h": -2.85,
+        "price": 800.64,
+        "change_24h": -1.92,
         "asset": "crypto"
       }
     ]
