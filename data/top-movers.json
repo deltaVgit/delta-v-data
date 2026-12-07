@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T23:46:04Z",
+  "updated_at": "2026-12-07T00:01:04Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,59 +82,66 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 293.09,
-        "change_24h": 19.55,
+        "price": 297.14,
+        "change_24h": 20.32,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 179.86,
-        "change_24h": 15.15,
+        "price": 180.53,
+        "change_24h": 14.42,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
         "price": 3.46,
-        "change_24h": 13.8,
+        "change_24h": 14.35,
         "asset": "crypto"
       },
       {
         "symbol": "NEXO",
         "name": "NEXO",
-        "price": 0.527067,
-        "change_24h": 12.51,
+        "price": 0.530082,
+        "change_24h": 12.34,
         "asset": "crypto"
       },
       {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.514239,
-        "change_24h": 11.86,
+        "symbol": "AAVE",
+        "name": "Aave",
+        "price": 85.28,
+        "change_24h": 11.69,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.123453,
-        "change_24h": -5.43,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.444574,
-        "change_24h": -5.21,
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.058001,
+        "change_24h": -8.94,
         "asset": "crypto"
       },
       {
         "symbol": "HBAR",
         "name": "Hedera",
-        "price": 0.049786,
-        "change_24h": -4.92,
+        "price": 0.049953,
+        "change_24h": -6.47,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.123602,
+        "change_24h": -5.62,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.450066,
+        "change_24h": -4.46,
         "asset": "crypto"
       },
       {
@@ -142,13 +149,6 @@
         "name": "Figure Heloc",
         "price": 1.022,
         "change_24h": -4.01,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "price": 0.058494,
-        "change_24h": -2.54,
         "asset": "crypto"
       }
     ]
