@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T21:46:05Z",
+  "updated_at": "2026-12-07T22:01:05Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.482628,
-        "change_24h": 9.44,
+        "price": 0.483331,
+        "change_24h": 9.75,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 317.01,
-        "change_24h": 7.39,
+        "price": 316.57,
+        "change_24h": 7.61,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.29,
-        "change_24h": 4.69,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 24.44,
-        "change_24h": 4.17,
+        "change_24h": 4.91,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": 3.95,
+        "change_24h": 4.7,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XLM",
+        "name": "Stellar",
+        "price": 0.124842,
+        "change_24h": 4.44,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.113409,
+        "change_24h": -13.11,
+        "asset": "crypto"
+      },
+      {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001819,
-        "change_24h": -11.86,
+        "price": 0.001859,
+        "change_24h": -10.27,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 1.9,
-        "change_24h": -9.98,
+        "change_24h": -9.77,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 738.02,
-        "change_24h": -9.74,
+        "price": 742.87,
+        "change_24h": -9.0,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 57.98,
-        "change_24h": -7.72,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.263623,
-        "change_24h": -5.31,
+        "price": 58.24,
+        "change_24h": -7.67,
         "asset": "crypto"
       }
     ]
