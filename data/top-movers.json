@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T02:46:04Z",
+  "updated_at": "2026-12-07T03:01:04Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 302.33,
-        "change_24h": 19.13,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 3.57,
-        "change_24h": 14.76,
+        "price": 304.56,
+        "change_24h": 20.71,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 182.47,
-        "change_24h": 13.35,
+        "price": 182.9,
+        "change_24h": 13.56,
         "asset": "crypto"
       },
       {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.025715,
-        "change_24h": 12.38,
+        "symbol": "AAVE",
+        "name": "Aave",
+        "price": 87.47,
+        "change_24h": 12.06,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "JUP",
+        "name": "Jupiter",
+        "price": 0.21371,
+        "change_24h": 10.73,
         "asset": "crypto"
       },
       {
         "symbol": "NEXO",
         "name": "NEXO",
-        "price": 0.543646,
-        "change_24h": 11.64,
+        "price": 0.544331,
+        "change_24h": 10.66,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "price": 0.053866,
-        "change_24h": -14.68,
-        "asset": "crypto"
-      },
-      {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.38,
-        "change_24h": -5.91,
+        "price": 2.44,
+        "change_24h": -6.29,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.2,
-        "change_24h": -4.93,
+        "price": 1.21,
+        "change_24h": -4.16,
         "asset": "crypto"
       },
       {
         "symbol": "FIGR_HELOC",
         "name": "Figure Heloc",
         "price": 1.022,
-        "change_24h": -4.0,
+        "change_24h": -4.01,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.07031,
+        "change_24h": -3.43,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 2.05,
-        "change_24h": -3.7,
+        "change_24h": -3.17,
         "asset": "crypto"
       }
     ]
