@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T09:31:04Z",
+  "updated_at": "2026-12-07T09:46:04Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.026125,
-        "change_24h": 13.54,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEXO",
-        "name": "NEXO",
-        "price": 0.542955,
-        "change_24h": 11.76,
+        "price": 0.026227,
+        "change_24h": 13.11,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 316.17,
-        "change_24h": 11.08,
+        "price": 319.64,
+        "change_24h": 11.93,
         "asset": "crypto"
       },
       {
-        "symbol": "JUP",
-        "name": "Jupiter",
-        "price": 0.213067,
-        "change_24h": 10.41,
+        "symbol": "NEXO",
+        "name": "NEXO",
+        "price": 0.546519,
+        "change_24h": 11.86,
         "asset": "crypto"
       },
       {
         "symbol": "ATOM",
         "name": "Cosmos Hub",
-        "price": 1.083,
-        "change_24h": 10.26,
+        "price": 1.084,
+        "change_24h": 9.7,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "JUP",
+        "name": "Jupiter",
+        "price": 0.212957,
+        "change_24h": 9.46,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.117232,
-        "change_24h": -6.76,
+        "price": 0.117555,
+        "change_24h": -6.97,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.04,
-        "change_24h": -5.82,
+        "price": 2.02,
+        "change_24h": -6.54,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.496896,
-        "change_24h": -5.24,
+        "price": 0.496928,
+        "change_24h": -6.26,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.19,
-        "change_24h": -4.93,
+        "price": 1.18,
+        "change_24h": -4.99,
         "asset": "crypto"
       },
       {
-        "symbol": "ZRO",
-        "name": "LayerZero",
-        "price": 0.706327,
-        "change_24h": -0.66,
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.069009,
+        "change_24h": -4.4,
         "asset": "crypto"
       }
     ]
