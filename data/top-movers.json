@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T05:16:04Z",
+  "updated_at": "2026-12-07T05:31:04Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 303.18,
-        "change_24h": 17.3,
+        "price": 303.41,
+        "change_24h": 17.08,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 183.96,
-        "change_24h": 12.57,
+        "price": 184.56,
+        "change_24h": 13.14,
         "asset": "crypto"
       },
       {
         "symbol": "AAVE",
         "name": "Aave",
-        "price": 87.05,
-        "change_24h": 12.07,
+        "price": 86.94,
+        "change_24h": 11.61,
         "asset": "crypto"
       },
       {
         "symbol": "JUP",
         "name": "Jupiter",
-        "price": 0.2149,
-        "change_24h": 10.71,
+        "price": 0.215769,
+        "change_24h": 11.32,
         "asset": "crypto"
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.002418,
-        "change_24h": 10.55,
+        "price": 0.002423,
+        "change_24h": 10.94,
         "asset": "crypto"
       }
     ],
@@ -119,15 +119,8 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.38,
-        "change_24h": -6.94,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 2.04,
-        "change_24h": -4.31,
+        "price": 2.36,
+        "change_24h": -10.93,
         "asset": "crypto"
       },
       {
@@ -138,17 +131,24 @@
         "asset": "crypto"
       },
       {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 804.87,
-        "change_24h": -1.74,
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 2.05,
+        "change_24h": -3.66,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.503884,
-        "change_24h": -1.69,
+        "price": 0.502537,
+        "change_24h": -2.91,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.070726,
+        "change_24h": -2.64,
         "asset": "crypto"
       }
     ]
