@@ -1,29 +1,101 @@
 {
-  "picks": [
-    {
-      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-      "source": "BleepingComputer",
-      "category": "macro",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
-      "published_at": "Mon, 07 Dec 2026 04:34:17 -0500",
-      "score": 240.0
-    },
-    {
-      "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
-      "source": "The Block",
-      "category": "macro",
-      "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
-      "published_at": "Sun, 06 Dec 2026 22:39:01 +0000",
-      "score": 231.0
-    },
-    {
-      "title": "Tornado Cash Users Told to Calmly Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-      "source": "Decrypt",
-      "category": "macro",
-      "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
-      "published_at": "Sun, 06 Dec 2026 15:18:20 +0000",
-      "score": 186.0
-    }
-  ],
-  "updatedAt": "2026-12-07T16:17:37.069936+00:00"
+ "picks": [
+  {
+   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+   "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+   "source": "BleepingComputer",
+   "published_at": "Sun, 06 Dec 2026 16:27:55 -0500",
+   "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to hack back and compromise the attacker s environment. [...]",
+   "score": 74
+  },
+  {
+   "title": "Liberty Mutual investigates data breach after hackers email customers",
+   "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+   "source": "BleepingComputer",
+   "published_at": "Sun, 06 Dec 2026 16:01:30 -0500",
+   "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+   "score": 72
+  },
+  {
+   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+   "source": "BleepingComputer",
+   "published_at": "Mon, 07 Dec 2026 04:34:17 -0500",
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+   "score": 70
+  },
+  {
+   "title": "[critical] Exchange Server OWA zero-day CVE-2026-145693 exploited with no patch: re-apply the EEMS/EOMT mitigation",
+   "url": "https://pwn.watch/i/microsoft-exchange-server-owa-xss-zero-day-cve-2026-145693",
+   "source": "pwn.watch · Patch now",
+   "published_at": "Mon, 07 Dec 2026 09:00:00 GMT",
+   "summary": "CVE-2026-145693 is a cross-site scripting flaw (CWE-79) in on-premises Microsoft Exchange Server. Microsoft classes it as spoofing, rates it Critical with CVSS 3.1 9.3, and marks it Exploitation Detected. An unauthenticated attacker sends a crafted email; when the recipient opens it in Outlook on th",
+   "score": 68
+  },
+  {
+   "title": "[critical] IBM Aspera Faspex 5 authorization bypass to full admin, exploited (CVE-2026-123218, CISA KEV)",
+   "url": "https://pwn.watch/i/ibm-aspera-faspex-authorization-bypass-cve-2026-123218",
+   "source": "pwn.watch · Patch now",
+   "published_at": "Mon, 07 Dec 2026 06:00:00 GMT",
+   "summary": "IBM Aspera Faspex 5.0.0 through 5.0.19 lets a user craft a specific message that bypasses authorization and grants full administrative privileges (CWE-863). IBM rates it CVSS 9.8 (AV:N/AC:L/PR:N/UI:N) and fixed it in Faspex 5.0.19 PL1 (bulletin published Nov 7 2026; no workarounds). CISA added CVE-2",
+   "score": 68
+  },
+  {
+   "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+   "source": "Dark Reading",
+   "published_at": "Mon, 07 Dec 2026 15:55:18 GMT",
+   "summary": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users Outlook Web Access sessions.",
+   "score": 40
+  },
+  {
+   "title": "PancakeSwap Pool Nearly Dry After Reported MSTFinance Exploit",
+   "url": "https://thedefiant.io/news/hacks/pancakeswap-pool-nearly-dry-after-reported-mstfinance-exploit",
+   "source": "The Defiant",
+   "published_at": "Mon, 07 Dec 2026 14:47:09 GMT",
+   "summary": "Onchain records show a net outflow of 1.37 million stablecoins in the transaction Blockaid flagged. After further outflows in two later transactions, the pool held about 4,176.",
+   "score": 40
+  },
+  {
+   "title": "RCE Exploit in TeamViewer",
+   "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+   "source": "Y Combinator News",
+   "published_at": "Mon, 07 Dec 2026 11:35:17 +0000",
+   "summary": "Comments",
+   "score": 40
+  },
+  {
+   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "published_at": "Mon, 07 Dec 2026 03:30:41 -0500",
+   "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+   "score": 40
+  },
+  {
+   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "published_at": "Mon, 07 Dec 2026 03:30:41 -0500",
+   "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+   "score": 40
+  },
+  {
+   "title": "Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts Inference",
+   "url": "https://arxiv.org/abs/2612.06435",
+   "source": "arXiv cs.AI",
+   "published_at": "Mon, 07 Dec 2026 00:00:00 -0500",
+   "summary": "arXiv:2612.06435v1 Announce Type: new Abstract: Mixture-of-Experts (MoE) models activate only a few experts per token, but their learned routers send far more tokens to some experts than to others. Under expert parallelism, GPUs that host popular experts become stragglers, and tokens routed to remot",
+   "score": 40
+  },
+  {
+   "title": "[high] Mixpanel breached via open-source flaw in media upload endpoint; API secrets and OAuth apps revoked",
+   "url": "https://pwn.watch/i/mixpanel-media-upload-open-source-flaw-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Mon, 07 Dec 2026 15:00:00 GMT",
+   "summary": "Mixpanel says an attacker began exploiting its media upload endpoint on Nov 26, 2026 through a vulnerability in third-party, open-source software used by its web application, and gained access affecting a subset of customers. Mixpanel spotted the activity on Nov 30, patched the flaw on Dec 1, signed",
+   "score": 38
+  }
+ ],
+ "updatedAt": "2026-12-07T16:20:59.719010+00:00"
 }
