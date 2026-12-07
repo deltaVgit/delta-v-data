@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-07T21:01:05Z",
+  "updated_at": "2026-12-07T21:16:05Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "MOD",
         "name": "Modexus Solutions, Inc.",
-        "price": 188.94,
-        "change_24h": 32.51,
+        "price": 189.06,
+        "change_24h": 32.59,
         "asset": "equity"
       },
       {
         "symbol": "BLSH",
         "name": "Bullish",
-        "price": 19.99,
-        "change_24h": 14.23,
+        "price": 19.98,
+        "change_24h": 14.17,
         "asset": "equity"
       },
       {
@@ -64,8 +64,8 @@
       {
         "symbol": "DDS",
         "name": "Dillard's, Inc.",
-        "price": 503.24,
-        "change_24h": -12.69,
+        "price": 504.49,
+        "change_24h": -12.47,
         "asset": "equity"
       },
       {
@@ -82,36 +82,36 @@
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.482342,
-        "change_24h": 11.55,
+        "price": 0.48187,
+        "change_24h": 11.12,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 318.11,
-        "change_24h": 6.92,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.48,
-        "change_24h": 4.61,
+        "price": 317.68,
+        "change_24h": 6.82,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 24.84,
-        "change_24h": 4.57,
+        "price": 24.62,
+        "change_24h": 4.54,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": 4.18,
+        "change_24h": 4.37,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.27,
+        "change_24h": 4.01,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.111509,
-        "change_24h": -14.27,
+        "price": 0.112341,
+        "change_24h": -13.82,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001785,
+        "change_24h": -13.09,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 735.99,
-        "change_24h": -12.2,
+        "price": 738.06,
+        "change_24h": -11.25,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 1.91,
-        "change_24h": -10.85,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001866,
-        "change_24h": -9.06,
+        "change_24h": -10.66,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 57.82,
-        "change_24h": -7.8,
+        "price": 57.73,
+        "change_24h": -7.78,
         "asset": "crypto"
       }
     ]
