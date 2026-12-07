@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-07T20:01:05Z",
+  "updated_at": "2026-12-07T20:16:05Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "MOD",
         "name": "Modexus Solutions, Inc.",
-        "price": 191.75,
-        "change_24h": 34.48,
+        "price": 191.96,
+        "change_24h": 34.62,
         "asset": "equity"
       },
       {
         "symbol": "BLSH",
         "name": "Bullish",
-        "price": 19.8,
-        "change_24h": 13.17,
+        "price": 19.76,
+        "change_24h": 12.91,
         "asset": "equity"
       },
       {
         "symbol": "BHFAP",
         "name": "Brighthouse Financial, Inc. - D",
-        "price": 13.04,
-        "change_24h": 10.0,
-        "asset": "equity"
-      },
-      {
-        "symbol": "AD",
-        "name": "Array Digital Infrastructure, I",
-        "price": 34.99,
-        "change_24h": 9.51,
+        "price": 13.05,
+        "change_24h": 10.12,
         "asset": "equity"
       },
       {
         "symbol": "MMSI",
         "name": "Merit Medical Systems, Inc.",
-        "price": 90.59,
-        "change_24h": 9.43,
+        "price": 91.01,
+        "change_24h": 9.94,
+        "asset": "equity"
+      },
+      {
+        "symbol": "AD",
+        "name": "Array Digital Infrastructure, I",
+        "price": 35.05,
+        "change_24h": 9.69,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "BHF",
         "name": "Brighthouse Financial, Inc.",
-        "price": 35.46,
-        "change_24h": -19.0,
-        "asset": "equity"
-      },
-      {
-        "symbol": "PBLS",
-        "name": "Parabilis Medicines, Inc.",
-        "price": 36.77,
-        "change_24h": -12.2,
+        "price": 35.85,
+        "change_24h": -18.12,
         "asset": "equity"
       },
       {
         "symbol": "XE",
         "name": "X-Energy, Inc.",
-        "price": 7.485,
-        "change_24h": -12.25,
+        "price": 7.465,
+        "change_24h": -12.49,
+        "asset": "equity"
+      },
+      {
+        "symbol": "PBLS",
+        "name": "Parabilis Medicines, Inc.",
+        "price": 36.66,
+        "change_24h": -12.45,
+        "asset": "equity"
+      },
+      {
+        "symbol": "MWH",
+        "name": "SOLV Energy, Inc.",
+        "price": 27.93,
+        "change_24h": -11.47,
         "asset": "equity"
       },
       {
         "symbol": "SNDK",
         "name": "Sandisk Corporation",
-        "price": 90.21,
-        "change_24h": -11.96,
-        "asset": "equity"
-      },
-      {
-        "symbol": "DDS",
-        "name": "Dillard's, Inc.",
-        "price": 513.21,
-        "change_24h": -10.96,
+        "price": 91.07,
+        "change_24h": -11.12,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.481223,
-        "change_24h": 11.74,
+        "price": 0.482511,
+        "change_24h": 11.9,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 317.25,
-        "change_24h": 6.55,
+        "price": 316.92,
+        "change_24h": 6.74,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.46,
-        "change_24h": 5.73,
+        "change_24h": 6.33,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 24.7,
-        "change_24h": 5.58,
+        "price": 24.79,
+        "change_24h": 5.79,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.28,
-        "change_24h": 4.65,
+        "change_24h": 5.76,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 735.22,
-        "change_24h": -12.69,
+        "price": 733.8,
+        "change_24h": -12.81,
         "asset": "crypto"
       },
       {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001882,
-        "change_24h": -11.03,
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.112523,
+        "change_24h": -12.47,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 1.94,
-        "change_24h": -9.96,
+        "price": 1.92,
+        "change_24h": -10.56,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 58.08,
-        "change_24h": -7.19,
+        "price": 57.75,
+        "change_24h": -7.31,
         "asset": "crypto"
       },
       {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.264217,
-        "change_24h": -5.61,
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001884,
+        "change_24h": -7.27,
         "asset": "crypto"
       }
     ]
