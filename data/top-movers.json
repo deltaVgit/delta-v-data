@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T01:01:04Z",
+  "updated_at": "2026-12-07T01:16:04Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 297.22,
-        "change_24h": 19.08,
+        "price": 297.64,
+        "change_24h": 18.53,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "price": 0.025558,
+        "change_24h": 13.18,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 179.96,
-        "change_24h": 13.62,
+        "price": 178.95,
+        "change_24h": 12.91,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 3.44,
-        "change_24h": 11.99,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEXO",
-        "name": "NEXO",
-        "price": 0.536627,
-        "change_24h": 10.7,
+        "price": 3.45,
+        "change_24h": 11.49,
         "asset": "crypto"
       },
       {
         "symbol": "AAVE",
         "name": "Aave",
-        "price": 85.26,
-        "change_24h": 10.58,
+        "price": 85.05,
+        "change_24h": 10.75,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "price": 0.054396,
-        "change_24h": -14.94,
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.44417,
+        "change_24h": -5.33,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.121462,
-        "change_24h": -6.27,
+        "price": 0.121013,
+        "change_24h": -4.9,
         "asset": "crypto"
       },
       {
         "symbol": "HBAR",
         "name": "Hedera",
-        "price": 0.049924,
-        "change_24h": -5.78,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.446075,
-        "change_24h": -4.52,
+        "price": 0.049844,
+        "change_24h": -4.67,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.21,
-        "change_24h": -4.07,
+        "price": 1.2,
+        "change_24h": -4.62,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 2.02,
+        "change_24h": -4.36,
         "asset": "crypto"
       }
     ]
