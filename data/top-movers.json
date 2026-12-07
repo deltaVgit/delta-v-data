@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T10:46:05Z",
+  "updated_at": "2026-12-07T11:01:04Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "PEPE",
-        "name": "Pepe",
-        "price": 4e-06,
-        "change_24h": 14.97,
-        "asset": "crypto"
-      },
-      {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.0263,
-        "change_24h": 12.67,
+        "price": 0.026297,
+        "change_24h": 12.72,
         "asset": "crypto"
       },
       {
         "symbol": "NEXO",
         "name": "NEXO",
-        "price": 0.545669,
-        "change_24h": 10.39,
+        "price": 0.5443,
+        "change_24h": 10.02,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 315.26,
-        "change_24h": 9.87,
+        "price": 316.09,
+        "change_24h": 9.15,
         "asset": "crypto"
       },
       {
         "symbol": "ETC",
         "name": "Ethereum Classic",
-        "price": 4.81,
-        "change_24h": 8.47,
+        "price": 4.79,
+        "change_24h": 8.04,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BCH",
+        "name": "Bitcoin Cash",
+        "price": 186.1,
+        "change_24h": 7.81,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.056501,
-        "change_24h": -10.19,
+        "price": 0.05626,
+        "change_24h": -9.93,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 2.0,
-        "change_24h": -7.92,
+        "change_24h": -8.8,
         "asset": "crypto"
       },
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.067991,
-        "change_24h": -5.61,
+        "price": 0.068311,
+        "change_24h": -5.98,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.19,
-        "change_24h": -4.74,
+        "change_24h": -5.17,
         "asset": "crypto"
       },
       {
-        "symbol": "ZRO",
-        "name": "LayerZero",
-        "price": 0.703824,
-        "change_24h": -2.46,
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 2.81,
+        "change_24h": -4.12,
         "asset": "crypto"
       }
     ]
