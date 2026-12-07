@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T08:31:06Z",
+  "updated_at": "2026-12-07T08:46:05Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 309.96,
-        "change_24h": 14.99,
-        "asset": "crypto"
-      },
-      {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.025858,
-        "change_24h": 14.11,
+        "price": 0.026083,
+        "change_24h": 14.93,
         "asset": "crypto"
       },
       {
         "symbol": "ATOM",
         "name": "Cosmos Hub",
-        "price": 1.087,
-        "change_24h": 11.0,
+        "price": 1.098,
+        "change_24h": 11.88,
         "asset": "crypto"
       },
       {
         "symbol": "NEXO",
         "name": "NEXO",
-        "price": 0.542251,
-        "change_24h": 10.91,
+        "price": 0.542091,
+        "change_24h": 11.02,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "JUP",
+        "name": "Jupiter",
+        "price": 0.213219,
+        "change_24h": 10.56,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 183.82,
-        "change_24h": 10.47,
+        "price": 185.16,
+        "change_24h": 10.48,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.496166,
+        "change_24h": -5.37,
+        "asset": "crypto"
+      },
+      {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.060558,
-        "change_24h": -7.29,
+        "price": 0.06051,
+        "change_24h": -4.75,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.04,
-        "change_24h": -4.52,
+        "price": 2.06,
+        "change_24h": -4.54,
         "asset": "crypto"
       },
       {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.496299,
-        "change_24h": -4.18,
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.118062,
+        "change_24h": -4.01,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.21,
-        "change_24h": -2.31,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "OUSD",
-        "name": "Open USD",
-        "price": 1.001,
-        "change_24h": -0.33,
+        "change_24h": -2.26,
         "asset": "crypto"
       }
     ]
