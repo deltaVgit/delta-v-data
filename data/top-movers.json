@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T22:46:05Z",
+  "updated_at": "2026-12-07T23:01:05Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -83,35 +83,35 @@
         "symbol": "PIEVERSE",
         "name": "Pieverse",
         "price": 4.01,
-        "change_24h": 13.59,
+        "change_24h": 14.63,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 317.14,
-        "change_24h": 8.83,
+        "price": 317.69,
+        "change_24h": 9.28,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.482104,
-        "change_24h": 8.07,
+        "price": 0.481955,
+        "change_24h": 8.08,
         "asset": "crypto"
       },
       {
         "symbol": "XLM",
         "name": "Stellar",
-        "price": 0.125764,
-        "change_24h": 5.84,
+        "price": 0.125589,
+        "change_24h": 5.76,
         "asset": "crypto"
       },
       {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.47,
-        "change_24h": 5.79,
+        "symbol": "BCH",
+        "name": "Bitcoin Cash",
+        "price": 186.55,
+        "change_24h": 4.73,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.112102,
-        "change_24h": -13.28,
+        "price": 0.111409,
+        "change_24h": -12.85,
         "asset": "crypto"
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.05354,
-        "change_24h": -12.04,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 750.62,
-        "change_24h": -8.52,
+        "price": 0.053001,
+        "change_24h": -11.23,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 1.91,
-        "change_24h": -8.0,
+        "price": 1.9,
+        "change_24h": -7.93,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 750.27,
+        "change_24h": -7.9,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 58.21,
-        "change_24h": -6.45,
+        "price": 58.11,
+        "change_24h": -6.33,
         "asset": "crypto"
       }
     ]
