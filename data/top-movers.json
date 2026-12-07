@@ -1,78 +1,78 @@
 {
-  "updated_at": "2026-12-07T15:46:05Z",
+  "updated_at": "2026-12-07T16:01:05Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
-        "symbol": "SM",
-        "name": "SM Energy Company",
-        "price": 32.87,
-        "change_24h": 11.03,
+        "symbol": "MOD",
+        "name": "Modexus Solutions, Inc.",
+        "price": 191.5,
+        "change_24h": 34.3,
         "asset": "equity"
       },
       {
         "symbol": "BHFAP",
         "name": "Brighthouse Financial, Inc. - D",
-        "price": 13.04,
-        "change_24h": 9.97,
+        "price": 13.17,
+        "change_24h": 11.14,
         "asset": "equity"
       },
       {
-        "symbol": "BLSH",
-        "name": "Bullish",
-        "price": 19.05,
-        "change_24h": 8.83,
+        "symbol": "AGLT",
+        "name": "Agility Robotics, Inc.",
+        "price": 9.2575,
+        "change_24h": 8.4,
+        "asset": "equity"
+      },
+      {
+        "symbol": "SM",
+        "name": "SM Energy Company",
+        "price": 32.68,
+        "change_24h": 10.41,
         "asset": "equity"
       },
       {
         "symbol": "SHOP",
         "name": "Shopify Inc.",
-        "price": 155.03,
-        "change_24h": 9.43,
-        "asset": "equity"
-      },
-      {
-        "symbol": "AD",
-        "name": "Array Digital Infrastructure, I",
-        "price": 34.71,
-        "change_24h": 8.64,
+        "price": 154.78,
+        "change_24h": 9.25,
         "asset": "equity"
       }
     ],
     "losers": [
       {
-        "symbol": "BHF",
-        "name": "Brighthouse Financial, Inc.",
-        "price": 35.34,
-        "change_24h": -19.28,
+        "symbol": "SNDK",
+        "name": "Sandisk Corporation",
+        "price": 91.14,
+        "change_24h": -11.05,
         "asset": "equity"
       },
       {
         "symbol": "MWH",
         "name": "SOLV Energy, Inc.",
-        "price": 28.29,
-        "change_24h": -10.34,
+        "price": 28.26,
+        "change_24h": -10.43,
         "asset": "equity"
       },
       {
         "symbol": "TSLA",
         "name": "Tesla, Inc.",
-        "price": 369.17,
-        "change_24h": -10.1,
+        "price": 366.71,
+        "change_24h": -10.7,
         "asset": "equity"
       },
       {
         "symbol": "VERA",
         "name": "Vera Therapeutics, Inc.",
-        "price": 31.68,
-        "change_24h": -9.57,
+        "price": 31.57,
+        "change_24h": -9.89,
         "asset": "equity"
       },
       {
-        "symbol": "SNDK",
-        "name": "Sandisk Corporation",
-        "price": 91.93,
-        "change_24h": -10.27,
+        "symbol": "USAR",
+        "name": "USA Rare Earth, Inc.",
+        "price": 6.8099,
+        "change_24h": -9.32,
         "asset": "equity"
       }
     ]
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 3.8,
+        "change_24h": 13.83,
+        "asset": "crypto"
+      },
+      {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.027869,
-        "change_24h": 12.91,
+        "price": 0.027832,
+        "change_24h": 12.97,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.486317,
-        "change_24h": 7.96,
+        "price": 0.483131,
+        "change_24h": 7.58,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 319.53,
-        "change_24h": 7.3,
+        "price": 319.18,
+        "change_24h": 6.87,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": 6.92,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BCH",
-        "name": "Bitcoin Cash",
-        "price": 189.16,
-        "change_24h": 6.57,
+        "change_24h": 6.01,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.055676,
-        "change_24h": -13.77,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.11391,
-        "change_24h": -11.52,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 1.94,
-        "change_24h": -9.25,
+        "price": 0.058973,
+        "change_24h": -14.19,
         "asset": "crypto"
       },
       {
         "symbol": "ARB",
         "name": "Arbitrum",
-        "price": 0.105818,
-        "change_24h": -7.07,
+        "price": 0.105623,
+        "change_24h": -7.36,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 1.95,
+        "change_24h": -7.0,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 2.81,
-        "change_24h": -5.64,
+        "price": 2.8,
+        "change_24h": -5.73,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 780.61,
+        "change_24h": -5.45,
         "asset": "crypto"
       }
     ]
