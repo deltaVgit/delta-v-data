@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T08:16:05Z",
+  "updated_at": "2026-12-07T08:31:06Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 310.88,
-        "change_24h": 15.07,
+        "price": 309.96,
+        "change_24h": 14.99,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.025714,
-        "change_24h": 13.21,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BCH",
-        "name": "Bitcoin Cash",
-        "price": 183.65,
-        "change_24h": 10.87,
+        "price": 0.025858,
+        "change_24h": 14.11,
         "asset": "crypto"
       },
       {
         "symbol": "ATOM",
         "name": "Cosmos Hub",
         "price": 1.087,
-        "change_24h": 10.68,
+        "change_24h": 11.0,
         "asset": "crypto"
       },
       {
         "symbol": "NEXO",
         "name": "NEXO",
-        "price": 0.542095,
-        "change_24h": 10.39,
+        "price": 0.542251,
+        "change_24h": 10.91,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BCH",
+        "name": "Bitcoin Cash",
+        "price": 183.82,
+        "change_24h": 10.47,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.062193,
-        "change_24h": -4.19,
+        "price": 0.060558,
+        "change_24h": -7.29,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.05,
-        "change_24h": -4.11,
+        "price": 2.04,
+        "change_24h": -4.52,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.494591,
-        "change_24h": -3.33,
+        "price": 0.496299,
+        "change_24h": -4.18,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.21,
-        "change_24h": -2.01,
+        "change_24h": -2.31,
         "asset": "crypto"
       },
       {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 810.1,
-        "change_24h": -0.36,
+        "symbol": "OUSD",
+        "name": "Open USD",
+        "price": 1.001,
+        "change_24h": -0.33,
         "asset": "crypto"
       }
     ]
