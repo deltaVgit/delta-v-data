@@ -1,101 +1,29 @@
 {
- "picks": [
-  {
-   "title": "[high] Australia Post breach exposes data of about 5 million customers and 335,000 staff",
-   "url": "https://pwn.watch/i/australia-post-data-breach-5m-customers-dec-2026",
-   "source": "pwn.watch · Breaches",
-   "published_at": "Tue, 08 Dec 2026 12:00:00 GMT",
-   "summary": "Australia Post says it identified a cyber security incident on Friday, Dec 4, 2026 involving unauthorised access to customer and team member data. On Dec 8 it started notifying people. About five million customers had their name, address and email address exposed. For about 335,000 current and forme",
-   "score": 38
-  },
-  {
-   "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
-   "url": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
-   "source": "Decrypt",
-   "published_at": "Tue, 08 Dec 2026 10:52:16 +0000",
-   "summary": "The Bitcoin wallet manufacturer said nearly 8,700 email addresses were exposed, but its app, hardware and users keys were not affected.",
-   "score": 38
-  },
-  {
-   "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-   "source": "BleepingComputer",
-   "published_at": "Tue, 08 Dec 2026 17:26:09 -0500",
-   "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
-   "score": 34
-  },
-  {
-   "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-   "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-   "source": "BleepingComputer",
-   "published_at": "Tue, 08 Dec 2026 11:41:24 -0500",
-   "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company s systems and stole corporate data. [...]",
-   "score": 34
-  },
-  {
-   "title": "Practical steps you can take to prepare for the Hackpocalypse",
-   "url": "https://www.lesswrong.com/posts/ofrunYgpxFG4nKC8N/practical-steps-you-can-take-to-prepare-for-the",
-   "source": "LessWrong",
-   "published_at": "Tue, 08 Dec 2026 09:10:18 GMT",
-   "summary": "As anyone reading this is likely aware, LLMs have been getting rapidly better at hacking things, and people with bad intentions are exploiting this fact. In this article I briefly outline some of the kinds of disruption this could cause, and provide a variety of practical measures I suggest taking i",
-   "score": 34
-  },
-  {
-   "title": "Scaling a coordinated response to critical vulnerabilities",
-   "url": "https://openai.com/index/vulnerability-response-with-ai",
-   "source": "OpenAI Blog",
-   "published_at": "Tue, 08 Dec 2026 18:00:00 GMT",
-   "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-   "score": 30
-  },
-  {
-   "title": "iis2bleed (CVE-2026-145705): HTTP/2 over-read in http.sys leaks IIS machineKey",
-   "url": "https://iis2bleed.com/",
-   "source": "Hacker News Frontpage",
-   "published_at": "Tue, 08 Dec 2026 20:40:13 +0000",
-   "summary": "Comments URL: Points: 3",
-   "score": 28
-  },
-  {
-   "title": "[critical] Siemens SICAM FCM Configurator: unauthenticated path traversal to code execution, no fix yet (CVE-2026-121879)",
-   "url": "https://pwn.watch/i/siemens-sicam-fcm-configurator-path-traversal-rce-cve-2026-121879",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Tue, 08 Dec 2026 14:00:00 GMT",
-   "summary": "Siemens SSA-924499 (Dec 8, 2026) discloses CVE-2026-121879, a relative path traversal (CWE-23) in SICAM FCM Configurator, the web-based tool used to maintain and operate SICAM FCM, FCM plus and FCM CBM grid devices. An attacker can overwrite local files, which can lead to arbitrary code execution. S",
-   "score": 28
-  },
-  {
-   "title": "[critical] HEOS (AIOS-6) speakers and receivers: unauthenticated firmware upload gives persistent root, CVE-2026-143944 / CVE-2026-137830 (CVSS 9.8)",
-   "url": "https://pwn.watch/i/heos-aios-6-unauthenticated-firmware-update-rce-cve-2026-143944",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Tue, 08 Dec 2026 13:00:00 GMT",
-   "summary": "CERT@VDE advisory VDE-2026-194 (Dec 8, 2026) covers two critical flaws in Harman s HEOS firmware for AIOS-6 based devices, the wireless audio platform used in HEOS speakers and AV products. CVE-2026-137830: the firmware update interface requires no authentication, so anyone with network access to th",
-   "score": 28
-  },
-  {
-   "title": "[critical] OpenShift OLMv0 role aggregation lets namespace editors escalate toward cluster-admin (CVE-2026-133354, CVSS 9.9)",
-   "url": "https://pwn.watch/i/openshift-olmv0-role-aggregation-privesc-cve-2026-133354",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Tue, 08 Dec 2026 12:00:00 GMT",
-   "summary": "CVE-2026-133354 is a privilege escalation flaw (CWE-266) in Operator Lifecycle Manager v0 (OLMv0) as shipped in Red Hat OpenShift Container Platform 4 and 5. When an operator s ClusterServiceVersion lists a CRD under customresourcedefinitions.owned, OLM generates a ClusterRole with admin, edit and v",
-   "score": 28
-  },
-  {
-   "title": "Unlock DAO Takeover Drained USDC From Eight Wallets",
-   "url": "https://thedefiant.io/news/hacks/unlock-dao-takeover-drained-usdc-from-eight-wallets",
-   "source": "The Defiant",
-   "published_at": "Tue, 08 Dec 2026 20:08:09 GMT",
-   "summary": "Sandworm Labs found that 83 wallets still had open USDC approvals to Unlock membership contracts on Base as of Dec. 7 and urged users to revoke them.",
-   "score": 26
-  },
-  {
-   "title": "Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing",
-   "url": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
-   "source": "Decrypt",
-   "published_at": "Tue, 08 Dec 2026 19:46:03 +0000",
-   "summary": "Google’s latest image model introduces editable layers, precise color and typography controls, and more as the AI image generation race shifts toward professional design and editing.",
-   "score": 26
-  }
- ],
- "updatedAt": "2026-12-08T23:42:23.695799+00:00"
+  "picks": [
+    {
+      "title": "Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
+      "source": "The Block",
+      "category": "macro",
+      "url": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
+      "published_at": "Tue, 08 Dec 2026 13:10:21 +0000",
+      "score": 246.0
+    },
+    {
+      "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+      "source": "Decrypt",
+      "category": "market",
+      "url": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
+      "published_at": "Tue, 08 Dec 2026 13:18:00 +0000",
+      "score": 216.0
+    },
+    {
+      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+      "source": "BleepingComputer",
+      "category": "macro",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+      "published_at": "Tue, 08 Dec 2026 14:03:53 -0500",
+      "score": 150.0
+    }
+  ],
+  "updatedAt": "2026-12-08T23:47:18.785655+00:00"
 }
