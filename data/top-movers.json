@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T06:30:14Z",
+  "updated_at": "2026-12-08T06:45:09Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.09,
+        "change_24h": 13.37,
+        "asset": "crypto"
+      },
+      {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 330.64,
-        "change_24h": 8.06,
+        "price": 330.08,
+        "change_24h": 8.04,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.34,
-        "change_24h": 7.82,
+        "price": 1.33,
+        "change_24h": 7.5,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.02779,
-        "change_24h": 7.16,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.490851,
-        "change_24h": 6.87,
+        "price": 0.0275,
+        "change_24h": 5.88,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 2.99,
-        "change_24h": 4.81,
+        "price": 2.96,
+        "change_24h": 3.33,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.110898,
-        "change_24h": -10.28,
+        "price": 0.109563,
+        "change_24h": -10.29,
         "asset": "crypto"
       },
       {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.26261,
-        "change_24h": -7.6,
+        "symbol": "ZRO",
+        "name": "LayerZero",
+        "price": 0.652682,
+        "change_24h": -7.77,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 1.89,
-        "change_24h": -7.03,
+        "change_24h": -7.43,
         "asset": "crypto"
       },
       {
-        "symbol": "ZRO",
-        "name": "LayerZero",
-        "price": 0.65455,
-        "change_24h": -6.44,
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.26296,
+        "change_24h": -7.39,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.069183,
-        "change_24h": -6.05,
+        "price": 0.069204,
+        "change_24h": -6.49,
         "asset": "crypto"
       }
     ]
