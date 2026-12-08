@@ -1,29 +1,101 @@
 {
-  "picks": [
-    {
-      "title": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
-      "source": "Decrypt",
-      "category": "macro",
-      "url": "https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high",
-      "published_at": "Mon, 07 Dec 2026 16:46:02 +0000",
-      "score": 315.0
-    },
-    {
-      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-      "source": "BleepingComputer",
-      "category": "macro",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-      "published_at": "Mon, 07 Dec 2026 04:34:17 -0500",
-      "score": 240.0
-    },
-    {
-      "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
-      "source": "The Block",
-      "category": "macro",
-      "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
-      "published_at": "Mon, 07 Dec 2026 06:11:51 +0000",
-      "score": 195.0
-    }
-  ],
-  "updatedAt": "2026-12-08T01:48:20.569271+00:00"
+ "picks": [
+  {
+   "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+   "source": "BleepingComputer",
+   "published_at": "Mon, 07 Dec 2026 17:15:18 -0500",
+   "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+   "score": 112
+  },
+  {
+   "title": "Synology NAS unit gets hacked via an exploit whose fix was only one day old — owner forced to yank out network cables a few minutes after intrusion",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/synology-nas-unit-gets-hacked-via-an-exploit-whose-fix-was-only-one-day-old-owner-forced-to-yank-out-network-cables-a-few-minutes-after-intrusion",
+   "source": "Tom's Hardware",
+   "published_at": "Mon, 07 Dec 2026 22:30:00 +0000",
+   "summary": "Synology published a fix for the exploit just a day before one user s NAS was hacked and had a backdoor installed.",
+   "score": 74
+  },
+  {
+   "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
+   "url": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
+   "source": "Decrypt",
+   "published_at": "Mon, 07 Dec 2026 19:33:43 +0000",
+   "summary": "Hackers threatened to leak the food giant s internal data unless it pays $80 million in Bitcoin or Monero, in an attack attributed to the same group blamed for last month s Holcim hack.",
+   "score": 72
+  },
+  {
+   "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "published_at": "Mon, 07 Dec 2026 04:34:17 -0500",
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+   "score": 70
+  },
+  {
+   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+   "source": "BleepingComputer",
+   "published_at": "Mon, 07 Dec 2026 04:34:17 -0500",
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+   "score": 70
+  },
+  {
+   "title": "[critical] Apereo CAS pre-auth RCE (crafted theme header, no CVE) exploited in AI-assisted SSO intrusions; patch to 7.3.8.3",
+   "url": "https://pwn.watch/i/apereo-cas-theme-header-spel-rce-exploited-dec-2026",
+   "source": "pwn.watch · Patch now",
+   "published_at": "Mon, 07 Dec 2026 18:00:00 GMT",
+   "summary": "An unauthenticated Spring Expression Language injection in Apereo CAS 7.3.x lets an attacker run arbitrary commands as the CAS service account by sending a crafted theme header to the public login endpoint; no credentials, user interaction or optional modules needed, and every 7.3.x deployment is af",
+   "score": 68
+  },
+  {
+   "title": "[critical] Exchange Server OWA zero-day CVE-2026-145693 exploited with no patch: re-apply the EEMS/EOMT mitigation",
+   "url": "https://pwn.watch/i/microsoft-exchange-server-owa-xss-zero-day-cve-2026-145693",
+   "source": "pwn.watch · Patch now",
+   "published_at": "Mon, 07 Dec 2026 09:00:00 GMT",
+   "summary": "CVE-2026-145693 is a cross-site scripting flaw (CWE-79) in on-premises Microsoft Exchange Server. Microsoft classes it as spoofing, rates it Critical with CVSS 3.1 9.3, and marks it Exploitation Detected. An unauthenticated attacker sends a crafted email; when the recipient opens it in Outlook on th",
+   "score": 68
+  },
+  {
+   "title": "[critical] IBM Aspera Faspex 5 authorization bypass to full admin, exploited (CVE-2026-123218, CISA KEV)",
+   "url": "https://pwn.watch/i/ibm-aspera-faspex-authorization-bypass-cve-2026-123218",
+   "source": "pwn.watch · Patch now",
+   "published_at": "Mon, 07 Dec 2026 06:00:00 GMT",
+   "summary": "IBM Aspera Faspex 5.0.0 through 5.0.19 lets a user craft a specific message that bypasses authorization and grants full administrative privileges (CWE-863). IBM rates it CVSS 9.8 (AV:N/AC:L/PR:N/UI:N) and fixed it in Faspex 5.0.19 PL1 (bulletin published Nov 7 2026; no workarounds). CISA added CVE-2",
+   "score": 68
+  },
+  {
+   "title": "[high] NHN Cloud Gwangju national AI data center breached via NVIDIA GPU driver flaw; hypervisors infected with malware",
+   "url": "https://pwn.watch/i/nhn-cloud-gwangju-ai-data-center-gpu-driver-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Mon, 07 Dec 2026 09:00:00 GMT",
+   "summary": "NHN Cloud said on Dec 6 2026 that an outsider gained unauthorized access to its cloud service and installed malware between Nov 29 and Dec 5. The first intrusion attempt, at about 5:25 a.m. KST on Nov 29, exploited a vulnerability in some NVIDIA GPU drivers to break into a container in the Gwangju r",
+   "score": 64
+  },
+  {
+   "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+   "source": "Dark Reading",
+   "published_at": "Mon, 07 Dec 2026 15:55:18 GMT",
+   "summary": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users Outlook Web Access sessions.",
+   "score": 40
+  },
+  {
+   "title": "RCE Exploit in TeamViewer",
+   "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+   "source": "Y Combinator News",
+   "published_at": "Mon, 07 Dec 2026 11:35:17 +0000",
+   "summary": "Comments",
+   "score": 40
+  },
+  {
+   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "published_at": "Mon, 07 Dec 2026 03:30:41 -0500",
+   "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+   "score": 40
+  }
+ ],
+ "updatedAt": "2026-12-08T01:52:24.179937+00:00"
 }
