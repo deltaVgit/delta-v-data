@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T11:15:09Z",
+  "updated_at": "2026-12-08T11:30:15Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.35,
-        "change_24h": 13.36,
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.620657,
+        "change_24h": 13.96,
         "asset": "crypto"
       },
       {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.616481,
-        "change_24h": 12.83,
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.36,
+        "change_24h": 13.38,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 344.86,
-        "change_24h": 9.33,
+        "price": 342.53,
+        "change_24h": 8.86,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.028642,
-        "change_24h": 8.36,
+        "price": 0.028935,
+        "change_24h": 8.65,
         "asset": "crypto"
       },
       {
         "symbol": "AAVE",
         "name": "Aave",
-        "price": 90.95,
-        "change_24h": 6.39,
+        "price": 92.39,
+        "change_24h": 7.68,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.00184,
-        "change_24h": -9.53,
+        "price": 0.001832,
+        "change_24h": -11.32,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.108824,
-        "change_24h": -7.54,
+        "price": 0.108768,
+        "change_24h": -8.78,
         "asset": "crypto"
       },
       {
         "symbol": "NEXO",
         "name": "NEXO",
-        "price": 0.505323,
-        "change_24h": -7.14,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 1.88,
-        "change_24h": -6.17,
+        "price": 0.506029,
+        "change_24h": -7.43,
         "asset": "crypto"
       },
       {
         "symbol": "ZRO",
         "name": "LayerZero",
-        "price": 0.669474,
-        "change_24h": -5.66,
+        "price": 0.667859,
+        "change_24h": -6.6,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.28,
+        "change_24h": -6.55,
         "asset": "crypto"
       }
     ]
