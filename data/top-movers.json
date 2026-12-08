@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T21:45:12Z",
+  "updated_at": "2026-12-08T22:00:40Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 344.83,
-        "change_24h": 9.23,
+        "price": 345.25,
+        "change_24h": 9.12,
         "asset": "crypto"
       },
       {
         "symbol": "AAVE",
         "name": "Aave",
-        "price": 89.93,
-        "change_24h": 5.79,
+        "price": 89.53,
+        "change_24h": 4.98,
         "asset": "crypto"
       },
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 79.39,
-        "change_24h": 4.49,
+        "price": 79.01,
+        "change_24h": 3.9,
         "asset": "crypto"
       },
       {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.98,
-        "change_24h": 4.21,
+        "symbol": "XDC",
+        "name": "XDC Network",
+        "price": 0.025453,
+        "change_24h": 3.87,
         "asset": "crypto"
       },
       {
         "symbol": "FIGR_HELOC",
         "name": "Figure Heloc",
         "price": 1.058,
-        "change_24h": 3.77,
+        "change_24h": 3.78,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 1.84,
+        "change_24h": -14.34,
+        "asset": "crypto"
+      },
+      {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.098459,
-        "change_24h": -12.87,
+        "price": 0.099074,
+        "change_24h": -12.76,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001697,
+        "change_24h": -8.8,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.35,
-        "change_24h": -7.32,
+        "price": 1.36,
+        "change_24h": -6.91,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
         "price": 22.8,
-        "change_24h": -6.58,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ZRO",
-        "name": "LayerZero",
-        "price": 0.642405,
-        "change_24h": -5.66,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001719,
-        "change_24h": -5.51,
+        "change_24h": -6.84,
         "asset": "crypto"
       }
     ]
