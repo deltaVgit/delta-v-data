@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T06:05:03Z",
+ "updated_at": "2026-12-08T07:05:06Z",
  "sources": [
   "coinpaprika",
   "panews",
@@ -10,11 +10,29 @@
  "note": "DefiLlama unlocks API now paid (402); unlock stream via news coverage until a free schedule feed returns.",
  "events": [
   {
+   "date": "2026-12-10",
+   "ts": 1796880600,
+   "kind": "other",
+   "symbol": "",
+   "title": "TSMC releases revenue report for November 2026",
+   "link": "",
+   "source": "panews"
+  },
+  {
    "date": "2026-12-08",
    "ts": 1796763600,
    "kind": "earnings",
    "symbol": "",
    "title": "Synopsys announced its fourth quarter and full-year results for fiscal year 2026.",
+   "link": "",
+   "source": "panews"
+  },
+  {
+   "date": "2026-12-08",
+   "ts": 1796733180,
+   "kind": "other",
+   "symbol": "",
+   "title": "The Kenya Tax Authority plans to require encrypted platforms to share customer identity and transaction data; the deadline for comments is today.",
    "link": "",
    "source": "panews"
   },
