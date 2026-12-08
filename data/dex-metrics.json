@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T22:06:40Z",
+  "updated_at": "2026-12-08T23:06:39Z",
   "source": "https://api.llama.fi/overview/dexs",
   "weekly": [
     {
@@ -1258,21 +1258,21 @@
     },
     {
       "week": "2026-W50",
-      "curated": 15878013808.090002,
-      "filtered": 15878013808.090002,
-      "raw": 15878013808.090002
+      "curated": 15866153339.61,
+      "filtered": 15866153339.61,
+      "raw": 15866153339.61
     }
   ],
   "chains": [
     {
       "chain": "Orca DEX",
-      "volume_24h": 186134065.0,
-      "delta_pct": -7.92
+      "volume_24h": 185078083.0,
+      "delta_pct": -8.45
     },
     {
       "chain": "Raydium AMM",
-      "volume_24h": 143287545.0,
-      "delta_pct": -4.01
+      "volume_24h": 139874327.0,
+      "delta_pct": -6.3
     },
     {
       "chain": "Curve DEX",
@@ -1286,33 +1286,33 @@
     },
     {
       "chain": "DODO AMM",
-      "volume_24h": 2398405.0,
-      "delta_pct": -60.34
+      "volume_24h": 2365927.0,
+      "delta_pct": -60.87
     },
     {
       "chain": "Quickswap Dex",
-      "volume_24h": 1945951.0,
-      "delta_pct": -3.03
+      "volume_24h": 1954807.0,
+      "delta_pct": -2.59
     },
     {
       "chain": "SushiSwap",
-      "volume_24h": 507528.0,
-      "delta_pct": -41.59
+      "volume_24h": 497544.0,
+      "delta_pct": -42.74
     },
     {
       "chain": "Balancer V1",
-      "volume_24h": 131977.0,
-      "delta_pct": 74.53
+      "volume_24h": 132756.0,
+      "delta_pct": 75.56
     },
     {
       "chain": "Nerve",
-      "volume_24h": 91839.0,
-      "delta_pct": 34.62
+      "volume_24h": 108047.0,
+      "delta_pct": 58.37
     },
     {
       "chain": "Bancor V2.1",
-      "volume_24h": 87491.0,
-      "delta_pct": -39.49
+      "volume_24h": 85776.0,
+      "delta_pct": -40.68
     },
     {
       "chain": "Ellipsis Finance",
@@ -1321,8 +1321,8 @@
     },
     {
       "chain": "Defi Swap",
-      "volume_24h": 34807.0,
-      "delta_pct": -41.67
+      "volume_24h": 34350.0,
+      "delta_pct": -42.43
     }
   ]
 }
