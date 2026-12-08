@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T13:00:17Z",
+  "updated_at": "2026-12-08T13:15:10Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.35,
-        "change_24h": 12.73,
+        "price": 1.34,
+        "change_24h": 11.96,
         "asset": "crypto"
       },
       {
         "symbol": "AAVE",
         "name": "Aave",
-        "price": 93.48,
-        "change_24h": 11.51,
+        "price": 93.6,
+        "change_24h": 11.42,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 2.99,
-        "change_24h": 8.44,
+        "price": 2.98,
+        "change_24h": 7.68,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 338.28,
-        "change_24h": 7.34,
+        "price": 335.48,
+        "change_24h": 6.95,
         "asset": "crypto"
       },
       {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.002469,
-        "change_24h": 6.26,
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "price": 0.028722,
+        "change_24h": 6.68,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 3.9,
-        "change_24h": -14.23,
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001799,
+        "change_24h": -14.33,
         "asset": "crypto"
       },
       {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.32,
-        "change_24h": -8.03,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.04,
+        "change_24h": -11.81,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.105494,
-        "change_24h": -6.55,
+        "price": 0.104956,
+        "change_24h": -7.97,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "price": 1.33,
+        "change_24h": -7.4,
         "asset": "crypto"
       },
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.259871,
-        "change_24h": -5.77,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ZRO",
-        "name": "LayerZero",
-        "price": 0.652965,
-        "change_24h": -5.24,
+        "price": 0.260466,
+        "change_24h": -5.98,
         "asset": "crypto"
       }
     ]
