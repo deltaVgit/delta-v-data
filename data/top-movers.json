@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-08T21:00:25Z",
+  "updated_at": "2026-12-08T21:15:10Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "FRHC",
         "name": "Freedom Holding Corp.",
-        "price": 174.74,
-        "change_24h": 22.18,
-        "asset": "equity"
-      },
-      {
-        "symbol": "WLY",
-        "name": "John Wiley & Sons, Inc.",
-        "price": 53.3,
-        "change_24h": 13.28,
+        "price": 172.6,
+        "change_24h": 20.68,
         "asset": "equity"
       },
       {
         "symbol": "UNFI",
         "name": "United Natural Foods, Inc.",
-        "price": 55.46,
-        "change_24h": 14.0,
+        "price": 55.39,
+        "change_24h": 13.85,
         "asset": "equity"
       },
       {
         "symbol": "MANU",
         "name": "Manchester",
-        "price": 24.18,
-        "change_24h": 13.51,
+        "price": 24.26,
+        "change_24h": 13.9,
+        "asset": "equity"
+      },
+      {
+        "symbol": "WLY",
+        "name": "John Wiley & Sons, Inc.",
+        "price": 53.32,
+        "change_24h": 13.33,
         "asset": "equity"
       },
       {
         "symbol": "CHTR",
         "name": "Charter Communications, Inc.",
-        "price": 178.36,
-        "change_24h": 11.46,
+        "price": 178.39,
+        "change_24h": 11.48,
         "asset": "equity"
       }
     ],
@@ -44,28 +44,28 @@
         "symbol": "COGT",
         "name": "Cogent Biosciences, Inc.",
         "price": 26.2,
-        "change_24h": -31.91,
+        "change_24h": -31.89,
         "asset": "equity"
       },
       {
         "symbol": "MBX",
         "name": "MBX Biosciences, Inc.",
-        "price": 49.02,
-        "change_24h": -15.58,
+        "price": 48.99,
+        "change_24h": -15.64,
         "asset": "equity"
       },
       {
         "symbol": "CYTK",
         "name": "Cytokinetics, Incorporated",
-        "price": 52.23,
-        "change_24h": -13.28,
+        "price": 52.24,
+        "change_24h": -13.27,
         "asset": "equity"
       },
       {
         "symbol": "SMMT",
         "name": "Summit Therapeutics Inc.",
-        "price": 25.52,
-        "change_24h": -10.41,
+        "price": 25.54,
+        "change_24h": -10.35,
         "asset": "equity"
       },
       {
@@ -82,29 +82,29 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 340.56,
-        "change_24h": 7.05,
+        "price": 340.25,
+        "change_24h": 7.06,
         "asset": "crypto"
       },
       {
         "symbol": "AAVE",
         "name": "Aave",
-        "price": 89.88,
-        "change_24h": 5.26,
+        "price": 89.86,
+        "change_24h": 5.58,
         "asset": "crypto"
       },
       {
-        "symbol": "XDC",
-        "name": "XDC Network",
-        "price": 0.02555,
-        "change_24h": 4.12,
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 2.99,
+        "change_24h": 4.78,
         "asset": "crypto"
       },
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 79.36,
-        "change_24h": 4.07,
+        "price": 79.28,
+        "change_24h": 4.12,
         "asset": "crypto"
       },
       {
@@ -119,36 +119,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 1.87,
-        "change_24h": -13.28,
+        "price": 1.85,
+        "change_24h": -12.98,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.098341,
-        "change_24h": -12.04,
+        "price": 0.098273,
+        "change_24h": -12.53,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 22.74,
-        "change_24h": -8.66,
+        "price": 22.78,
+        "change_24h": -7.44,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.35,
-        "change_24h": -8.55,
+        "price": 1.36,
+        "change_24h": -7.13,
         "asset": "crypto"
       },
       {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001767,
-        "change_24h": -4.94,
+        "symbol": "ZRO",
+        "name": "LayerZero",
+        "price": 0.649496,
+        "change_24h": -4.63,
         "asset": "crypto"
       }
     ]
