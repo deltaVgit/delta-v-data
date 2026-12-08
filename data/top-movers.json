@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T11:00:21Z",
+  "updated_at": "2026-12-08T11:15:09Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.616586,
-        "change_24h": 14.3,
-        "asset": "crypto"
-      },
-      {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.35,
-        "change_24h": 13.34,
+        "change_24h": 13.36,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.616481,
+        "change_24h": 12.83,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 345.37,
-        "change_24h": 9.28,
+        "price": 344.86,
+        "change_24h": 9.33,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.02864,
-        "change_24h": 8.91,
+        "price": 0.028642,
+        "change_24h": 8.36,
         "asset": "crypto"
       },
       {
         "symbol": "AAVE",
         "name": "Aave",
-        "price": 90.79,
-        "change_24h": 6.32,
+        "price": 90.95,
+        "change_24h": 6.39,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001858,
-        "change_24h": -8.55,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEXO",
-        "name": "NEXO",
-        "price": 0.501935,
-        "change_24h": -7.76,
+        "price": 0.00184,
+        "change_24h": -9.53,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.108722,
-        "change_24h": -7.6,
+        "price": 0.108824,
+        "change_24h": -7.54,
         "asset": "crypto"
       },
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 23.03,
-        "change_24h": -6.69,
+        "symbol": "NEXO",
+        "name": "NEXO",
+        "price": 0.505323,
+        "change_24h": -7.14,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 1.87,
-        "change_24h": -6.63,
+        "price": 1.88,
+        "change_24h": -6.17,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ZRO",
+        "name": "LayerZero",
+        "price": 0.669474,
+        "change_24h": -5.66,
         "asset": "crypto"
       }
     ]
