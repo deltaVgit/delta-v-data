@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T00:01:05Z",
+  "updated_at": "2026-12-08T00:16:05Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.482701,
-        "change_24h": 7.5,
-        "asset": "crypto"
-      },
-      {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 315.92,
-        "change_24h": 6.28,
+        "price": 317.8,
+        "change_24h": 7.73,
         "asset": "crypto"
       },
       {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.45,
-        "change_24h": 4.89,
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.482662,
+        "change_24h": 7.45,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.28,
-        "change_24h": 4.54,
+        "price": 1.29,
+        "change_24h": 5.72,
         "asset": "crypto"
       },
       {
-        "symbol": "KCS",
-        "name": "KuCoin",
-        "price": 4.7,
-        "change_24h": 3.28,
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "price": 1.44,
+        "change_24h": 4.02,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XLM",
+        "name": "Stellar",
+        "price": 0.12449,
+        "change_24h": 3.6,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.111115,
-        "change_24h": -10.23,
+        "price": 0.111597,
+        "change_24h": -8.61,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 741.03,
-        "change_24h": -9.4,
+        "price": 750.63,
+        "change_24h": -8.57,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 1.89,
-        "change_24h": -8.58,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "price": 0.053447,
-        "change_24h": -8.39,
+        "change_24h": -8.33,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 57.81,
-        "change_24h": -7.47,
+        "price": 57.99,
+        "change_24h": -6.84,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "JUP",
+        "name": "Jupiter",
+        "price": 0.199513,
+        "change_24h": -5.72,
         "asset": "crypto"
       }
     ]
