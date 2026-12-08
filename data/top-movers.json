@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T12:30:12Z",
+  "updated_at": "2026-12-08T12:45:09Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -83,72 +83,72 @@
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.35,
-        "change_24h": 11.98,
+        "change_24h": 12.46,
         "asset": "crypto"
       },
       {
         "symbol": "AAVE",
         "name": "Aave",
-        "price": 93.12,
-        "change_24h": 10.66,
+        "price": 93.07,
+        "change_24h": 10.53,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 341.85,
-        "change_24h": 7.93,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.028966,
-        "change_24h": 6.45,
+        "price": 343.73,
+        "change_24h": 8.51,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 2.98,
-        "change_24h": 6.25,
+        "price": 2.97,
+        "change_24h": 6.7,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "price": 0.002462,
+        "change_24h": 5.23,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.02,
-        "change_24h": -12.77,
-        "asset": "crypto"
-      },
-      {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001802,
-        "change_24h": -12.28,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.107078,
-        "change_24h": -6.92,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEXO",
-        "name": "NEXO",
-        "price": 0.50683,
-        "change_24h": -6.25,
+        "price": 0.001809,
+        "change_24h": -11.75,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.36,
-        "change_24h": -6.13,
+        "price": 1.33,
+        "change_24h": -7.29,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 757.55,
+        "change_24h": -6.52,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.105915,
+        "change_24h": -6.49,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.260575,
+        "change_24h": -6.0,
         "asset": "crypto"
       }
     ]
