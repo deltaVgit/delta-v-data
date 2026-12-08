@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T07:00:20Z",
+  "updated_at": "2026-12-08T07:15:09Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.34,
-        "change_24h": 9.64,
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 335.13,
+        "change_24h": 9.29,
         "asset": "crypto"
       },
       {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 331.5,
-        "change_24h": 8.56,
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.33,
+        "change_24h": 8.43,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.027376,
-        "change_24h": 5.88,
+        "price": 0.02748,
+        "change_24h": 6.02,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XLM",
+        "name": "Stellar",
+        "price": 0.123198,
+        "change_24h": 3.19,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "price": 2.96,
-        "change_24h": 3.76,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XLM",
-        "name": "Stellar",
-        "price": 0.123045,
-        "change_24h": 3.62,
+        "change_24h": 3.11,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.058758,
+        "change_24h": -12.87,
+        "asset": "crypto"
+      },
+      {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.109544,
-        "change_24h": -10.77,
+        "price": 0.109699,
+        "change_24h": -12.56,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ZRO",
+        "name": "LayerZero",
+        "price": 0.655035,
+        "change_24h": -8.14,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.263647,
+        "change_24h": -7.23,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 1.89,
-        "change_24h": -7.35,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.263951,
-        "change_24h": -6.98,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.069076,
-        "change_24h": -6.57,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ZRO",
-        "name": "LayerZero",
-        "price": 0.657047,
-        "change_24h": -6.54,
+        "change_24h": -6.97,
         "asset": "crypto"
       }
     ]
