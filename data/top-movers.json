@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T03:16:05Z",
+  "updated_at": "2026-12-08T03:31:05Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.060998,
-        "change_24h": 14.5,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.13,
-        "change_24h": 14.49,
+        "price": 0.057431,
+        "change_24h": 9.15,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.29,
-        "change_24h": 7.36,
+        "change_24h": 8.27,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 324.0,
-        "change_24h": 6.16,
+        "price": 325.04,
+        "change_24h": 6.5,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "price": 2.91,
-        "change_24h": 3.37,
+        "change_24h": 4.13,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XLM",
+        "name": "Stellar",
+        "price": 0.12224,
+        "change_24h": 2.93,
         "asset": "crypto"
       }
     ],
@@ -120,35 +120,35 @@
         "symbol": "RAIN",
         "name": "Rain",
         "price": 0.001839,
-        "change_24h": -12.77,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 1.84,
-        "change_24h": -9.39,
+        "change_24h": -13.22,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.111851,
-        "change_24h": -8.94,
+        "price": 0.110875,
+        "change_24h": -10.16,
         "asset": "crypto"
       },
       {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.259941,
-        "change_24h": -7.56,
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 1.85,
+        "change_24h": -8.68,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.068154,
-        "change_24h": -7.33,
+        "price": 0.068163,
+        "change_24h": -7.07,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.260144,
+        "change_24h": -6.71,
         "asset": "crypto"
       }
     ]
