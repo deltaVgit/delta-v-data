@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T04:07:09Z",
+  "updated_at": "2026-12-08T05:07:11Z",
   "source": "https://api.llama.fi/overview/dexs",
   "weekly": [
     {
@@ -1258,9 +1258,9 @@
     },
     {
       "week": "2026-W50",
-      "curated": 15679476703.990002,
-      "filtered": 15679476703.990002,
-      "raw": 15679476703.990002
+      "curated": 15537841691.800003,
+      "filtered": 15537841691.800003,
+      "raw": 15537841691.800003
     }
   ],
   "chains": [
@@ -1271,13 +1271,13 @@
     },
     {
       "chain": "Raydium AMM",
-      "volume_24h": 166032185.0,
-      "delta_pct": 11.22
+      "volume_24h": 160867060.0,
+      "delta_pct": 7.76
     },
     {
       "chain": "Curve DEX",
-      "volume_24h": 163353711.0,
-      "delta_pct": 24.07
+      "volume_24h": 158050872.0,
+      "delta_pct": 20.04
     },
     {
       "chain": "PancakeSwap AMM",
@@ -1286,28 +1286,23 @@
     },
     {
       "chain": "DODO AMM",
-      "volume_24h": 3932466.0,
-      "delta_pct": -34.97
+      "volume_24h": 3808623.0,
+      "delta_pct": -37.02
     },
     {
       "chain": "Quickswap Dex",
-      "volume_24h": 1889722.0,
-      "delta_pct": -5.83
+      "volume_24h": 1884177.0,
+      "delta_pct": -6.11
     },
     {
       "chain": "SushiSwap",
-      "volume_24h": 516929.0,
-      "delta_pct": -40.51
+      "volume_24h": 496454.0,
+      "delta_pct": -42.86
     },
     {
       "chain": "Bancor V2.1",
-      "volume_24h": 109294.0,
-      "delta_pct": -24.41
-    },
-    {
-      "chain": "Defi Swap",
-      "volume_24h": 58819.0,
-      "delta_pct": -1.43
+      "volume_24h": 106240.0,
+      "delta_pct": -26.52
     },
     {
       "chain": "Nerve",
@@ -1315,14 +1310,19 @@
       "delta_pct": -17.45
     },
     {
+      "chain": "Defi Swap",
+      "volume_24h": 54133.0,
+      "delta_pct": -9.28
+    },
+    {
       "chain": "Balancer V1",
-      "volume_24h": 42926.0,
-      "delta_pct": -43.23
+      "volume_24h": 41822.0,
+      "delta_pct": -44.69
     },
     {
       "chain": "Pangolin V2",
-      "volume_24h": 39614.0,
-      "delta_pct": -48.63
+      "volume_24h": 38200.0,
+      "delta_pct": -50.47
     }
   ]
 }
