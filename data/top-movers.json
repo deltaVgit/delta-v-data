@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T09:30:12Z",
+  "updated_at": "2026-12-08T09:45:08Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.35,
-        "change_24h": 13.56,
+        "price": 1.34,
+        "change_24h": 13.27,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.11,
-        "change_24h": 10.41,
+        "price": 4.15,
+        "change_24h": 10.02,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 347.16,
-        "change_24h": 9.71,
+        "price": 347.46,
+        "change_24h": 8.7,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.028355,
-        "change_24h": 8.66,
+        "price": 0.028344,
+        "change_24h": 8.07,
         "asset": "crypto"
       },
       {
-        "symbol": "BCH",
-        "name": "Bitcoin Cash",
-        "price": 193.1,
-        "change_24h": 4.18,
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 3.02,
+        "change_24h": 5.69,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001814,
-        "change_24h": -11.29,
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 764.25,
+        "change_24h": -7.81,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.107693,
-        "change_24h": -8.24,
+        "price": 0.108727,
+        "change_24h": -7.51,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 1.89,
-        "change_24h": -7.27,
+        "price": 1.88,
+        "change_24h": -6.91,
         "asset": "crypto"
       },
       {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 764.2,
-        "change_24h": -6.77,
+        "symbol": "NEXO",
+        "name": "NEXO",
+        "price": 0.510563,
+        "change_24h": -6.58,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.043676,
-        "change_24h": -6.74,
+        "price": 0.043801,
+        "change_24h": -6.0,
         "asset": "crypto"
       }
     ]
