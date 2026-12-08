@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T02:16:05Z",
+  "updated_at": "2026-12-08T02:31:05Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 325.18,
-        "change_24h": 8.54,
-        "asset": "crypto"
-      },
-      {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.29,
-        "change_24h": 7.17,
+        "change_24h": 7.12,
         "asset": "crypto"
       },
       {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.480388,
-        "change_24h": 5.43,
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 324.43,
+        "change_24h": 6.67,
         "asset": "crypto"
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.056697,
-        "change_24h": 4.29,
+        "price": 0.057164,
+        "change_24h": 5.39,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.479067,
+        "change_24h": 3.87,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 2.94,
-        "change_24h": 2.87,
+        "price": 2.93,
+        "change_24h": 3.01,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.00181,
+        "change_24h": -13.67,
+        "asset": "crypto"
+      },
+      {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.11015,
-        "change_24h": -11.36,
+        "price": 0.110953,
+        "change_24h": -11.53,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 1.87,
-        "change_24h": -9.08,
+        "price": 1.86,
+        "change_24h": -9.1,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.18,
-        "change_24h": -8.96,
+        "price": 2.17,
+        "change_24h": -8.14,
         "asset": "crypto"
       },
       {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.260855,
-        "change_24h": -7.16,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "price": 58.44,
-        "change_24h": -6.64,
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.0681,
+        "change_24h": -6.77,
         "asset": "crypto"
       }
     ]
