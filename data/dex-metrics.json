@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T08:06:07Z",
+  "updated_at": "2026-12-08T09:06:09Z",
   "source": "https://api.llama.fi/overview/dexs",
   "weekly": [
     {
@@ -1258,9 +1258,9 @@
     },
     {
       "week": "2026-W50",
-      "curated": 15248882927.78,
-      "filtered": 15248882927.78,
-      "raw": 15248882927.78
+      "curated": 15192398636.440002,
+      "filtered": 15192398636.440002,
+      "raw": 15192398636.440002
     }
   ],
   "chains": [
@@ -1271,13 +1271,13 @@
     },
     {
       "chain": "Curve DEX",
-      "volume_24h": 154328336.0,
-      "delta_pct": 17.22
+      "volume_24h": 152596667.0,
+      "delta_pct": 15.9
     },
     {
       "chain": "Raydium AMM",
-      "volume_24h": 140071868.0,
-      "delta_pct": -6.17
+      "volume_24h": 135900956.0,
+      "delta_pct": -8.96
     },
     {
       "chain": "PancakeSwap AMM",
@@ -1286,18 +1286,18 @@
     },
     {
       "chain": "DODO AMM",
-      "volume_24h": 3654677.0,
-      "delta_pct": -39.56
+      "volume_24h": 3590826.0,
+      "delta_pct": -40.62
     },
     {
       "chain": "Quickswap Dex",
-      "volume_24h": 1953931.0,
-      "delta_pct": -2.63
+      "volume_24h": 1965800.0,
+      "delta_pct": -2.04
     },
     {
       "chain": "SushiSwap",
-      "volume_24h": 472508.0,
-      "delta_pct": -45.62
+      "volume_24h": 463303.0,
+      "delta_pct": -46.68
     },
     {
       "chain": "Bancor V2.1",
@@ -1305,24 +1305,24 @@
       "delta_pct": -36.34
     },
     {
+      "chain": "Balancer V1",
+      "volume_24h": 58782.0,
+      "delta_pct": -22.27
+    },
+    {
       "chain": "Nerve",
-      "volume_24h": 54049.0,
-      "delta_pct": -20.78
+      "volume_24h": 52496.0,
+      "delta_pct": -23.05
     },
     {
       "chain": "Defi Swap",
-      "volume_24h": 52463.0,
-      "delta_pct": -12.08
-    },
-    {
-      "chain": "Balancer V1",
-      "volume_24h": 39609.0,
-      "delta_pct": -47.62
+      "volume_24h": 46121.0,
+      "delta_pct": -22.71
     },
     {
       "chain": "Pangolin V2",
-      "volume_24h": 37844.0,
-      "delta_pct": -50.93
+      "volume_24h": 36605.0,
+      "delta_pct": -52.54
     }
   ]
 }
