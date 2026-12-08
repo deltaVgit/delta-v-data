@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T02:01:05Z",
+  "updated_at": "2026-12-08T02:16:05Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 325.91,
-        "change_24h": 9.32,
+        "price": 325.18,
+        "change_24h": 8.54,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.29,
-        "change_24h": 6.79,
+        "change_24h": 7.17,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.479571,
-        "change_24h": 5.56,
+        "price": 0.480388,
+        "change_24h": 5.43,
         "asset": "crypto"
       },
       {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.41,
-        "change_24h": 3.39,
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.056697,
+        "change_24h": 4.29,
         "asset": "crypto"
       },
       {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.026306,
-        "change_24h": 3.22,
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 2.94,
+        "change_24h": 2.87,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.109852,
-        "change_24h": -9.75,
+        "price": 0.11015,
+        "change_24h": -11.36,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 1.86,
-        "change_24h": -9.0,
+        "price": 1.87,
+        "change_24h": -9.08,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.22,
-        "change_24h": -7.95,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 749.42,
-        "change_24h": -7.01,
+        "price": 2.18,
+        "change_24h": -8.96,
         "asset": "crypto"
       },
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.259234,
-        "change_24h": -6.97,
+        "price": 0.260855,
+        "change_24h": -7.16,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "price": 58.44,
+        "change_24h": -6.64,
         "asset": "crypto"
       }
     ]
