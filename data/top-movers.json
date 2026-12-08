@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-08T15:15:11Z",
+  "updated_at": "2026-12-08T15:30:19Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "FRHC",
         "name": "Freedom Holding Corp.",
-        "price": 168.8,
-        "change_24h": 18.03,
+        "price": 165.42,
+        "change_24h": 15.66,
         "asset": "equity"
       },
       {
         "symbol": "MANU",
         "name": "Manchester",
-        "price": 24.09,
-        "change_24h": 13.1,
+        "price": 23.81,
+        "change_24h": 11.78,
         "asset": "equity"
       },
       {
-        "symbol": "UNFI",
-        "name": "United Natural Foods, Inc.",
-        "price": 53.45,
-        "change_24h": 9.87,
+        "symbol": "SAIL",
+        "name": "SailPoint, Inc.",
+        "price": 25.96,
+        "change_24h": 10.11,
+        "asset": "equity"
+      },
+      {
+        "symbol": "OKTA",
+        "name": "Okta, Inc.",
+        "price": 230.86,
+        "change_24h": 10.6,
         "asset": "equity"
       },
       {
         "symbol": "CHTR",
         "name": "Charter Communications, Inc.",
-        "price": 174.93,
-        "change_24h": 9.32,
-        "asset": "equity"
-      },
-      {
-        "symbol": "DDOG",
-        "name": "Datadog, Inc.",
-        "price": 189.62,
-        "change_24h": 8.58,
+        "price": 176.53,
+        "change_24h": 10.31,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "COGT",
         "name": "Cogent Biosciences, Inc.",
-        "price": 25.55,
-        "change_24h": -33.58,
+        "price": 26.59,
+        "change_24h": -30.88,
         "asset": "equity"
       },
       {
         "symbol": "CYTK",
         "name": "Cytokinetics, Incorporated",
-        "price": 55.22,
-        "change_24h": -8.32,
+        "price": 54.52,
+        "change_24h": -9.48,
         "asset": "equity"
       },
       {
-        "symbol": "ASO",
-        "name": "Academy Sports and Outdoors, In",
-        "price": 56.96,
-        "change_24h": -8.17,
+        "symbol": "LYCA",
+        "name": "Lycia Therapeutics, Inc.",
+        "price": 38.91,
+        "change_24h": -8.63,
+        "asset": "equity"
+      },
+      {
+        "symbol": "SMMT",
+        "name": "Summit Therapeutics Inc.",
+        "price": 26.2,
+        "change_24h": -8.06,
         "asset": "equity"
       },
       {
         "symbol": "THO",
         "name": "Thor Industries, Inc.",
-        "price": 68.03,
-        "change_24h": -7.21,
-        "asset": "equity"
-      },
-      {
-        "symbol": "SEZL",
-        "name": "Sezzle Inc.",
-        "price": 147.99,
-        "change_24h": -7.09,
+        "price": 68.31,
+        "change_24h": -6.86,
         "asset": "equity"
       }
     ]
@@ -82,73 +82,73 @@
       {
         "symbol": "AAVE",
         "name": "Aave",
-        "price": 92.0,
-        "change_24h": 8.38,
+        "price": 91.36,
+        "change_24h": 8.4,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.16,
+        "change_24h": 7.07,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 334.07,
-        "change_24h": 6.19,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.92,
-        "change_24h": 5.83,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 2.11,
-        "change_24h": 5.31,
+        "price": 335.37,
+        "change_24h": 6.47,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.29,
-        "change_24h": 5.23,
+        "change_24h": 5.53,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 2.91,
+        "change_24h": 5.18,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.2519,
-        "change_24h": -9.47,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001796,
-        "change_24h": -9.17,
-        "asset": "crypto"
-      },
-      {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.102118,
-        "change_24h": -9.0,
+        "price": 0.101641,
+        "change_24h": -9.87,
         "asset": "crypto"
       },
       {
         "symbol": "ZRO",
         "name": "LayerZero",
-        "price": 0.638159,
-        "change_24h": -8.79,
+        "price": 0.633611,
+        "change_24h": -9.5,
         "asset": "crypto"
       },
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 22.13,
-        "change_24h": -7.01,
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.251438,
+        "change_24h": -9.5,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.00178,
+        "change_24h": -7.45,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "price": 1.31,
+        "change_24h": -6.77,
         "asset": "crypto"
       }
     ]
