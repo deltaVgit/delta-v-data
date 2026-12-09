@@ -1,101 +1,29 @@
 {
- "picks": [
-  {
-   "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-   "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-   "source": "BleepingComputer",
-   "published_at": "Wed, 09 Dec 2026 15:57:15 -0500",
-   "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
-   "score": 72
-  },
-  {
-   "title": "[critical] F5 BIG-IP APM zero-day CVE-2026-145717: unauthenticated RCE in TMM via VDI profile, exploited",
-   "url": "https://pwn.watch/i/f5-big-ip-apm-vdi-rce-cve-2026-145717",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Wed, 09 Dec 2026 18:00:00 GMT",
-   "summary": "CVE-2026-145717 is an eval-injection flaw (CWE-95) in F5 BIG-IP Access Policy Manager (APM). When APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, an unauthenticated remote attacker can send crafted requests that make the Traffic Management Microkernel (TMM) run a",
-   "score": 68
-  },
-  {
-   "title": "[high] F5 AI Guardrails and AI Red Team SSRF CVE-2026-144435 exploited, fixed in 10.160.5.1",
-   "url": "https://pwn.watch/i/f5-ai-guardrails-red-team-ssrf-cve-2026-144435",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Wed, 09 Dec 2026 18:00:00 GMT",
-   "summary": "CVE-2026-144435 is a server-side request forgery flaw (CWE-918) in the web interface of F5 AI Guardrails and F5 AI Red Team. When the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting is True, an attacker with high-level admin access can make the system send HTTP requests to services on t",
-   "score": 68
-  },
-  {
-   "title": "[critical] Cisco Secure Email Gateway zero-day CVE-2026-131530: crafted email gets root via Anti-Spam engine, exploited",
-   "url": "https://pwn.watch/i/cisco-secure-email-gateway-antispam-code-injection-cve-2026-131530",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Wed, 09 Dec 2026 18:00:00 GMT",
-   "summary": "CVE-2026-131530 is a code-injection flaw (CWE-95) in the Anti-Spam engine of Cisco AsyncOS for Cisco Secure Email Gateway, physical and virtual, regardless of configuration. An unauthenticated remote attacker sends an email with code hidden in certain SMTP headers through the gateway and can run com",
-   "score": 68
-  },
-  {
-   "title": "NAB: A DDOS ATTACK CAUSED THE DISRUPTION TO INTERNET BANKING, NOT A CYBER HACK TO STEAL DATA OR INFORMATION, AND NO CUSTOMER ACCOUNTS OR DATA WERE COMPROMISED.",
-   "url": "https://x.com/FirstSquawk/status/2130799752052920760",
-   "source": "MarketNewsFeed [OTHER]",
-   "published_at": "2026-12-09T23:00:44Z",
-   "summary": "",
-   "score": 50
-  },
-  {
-   "title": "[high] Hargreaves Lansdown breach exposes client NI numbers, dates of birth and holdings balances",
-   "url": "https://pwn.watch/i/hargreaves-lansdown-client-data-breach-dec-2026",
-   "source": "pwn.watch · Breaches",
-   "published_at": "Wed, 09 Dec 2026 18:00:00 GMT",
-   "summary": "Hargreaves Lansdown, the UK s largest direct-to-consumer investment platform with about 2.2 million clients and £205 billion under administration, said on Dec 9, 2026 that an unauthorised third party obtained some client data. Stolen data includes names, dates of birth, National Insurance numbers, c",
-   "score": 38
-  },
-  {
-   "title": "Binance Hack Pushed Crypto Up the Agenda, Says Global Watchdog FATF",
-   "url": "https://decrypt.co/384859/binance-hack-pushed-crypto-up-the-agenda-says-global-watchdog-fatf",
-   "source": "Decrypt",
-   "published_at": "Wed, 09 Dec 2026 12:06:00 +0000",
-   "summary": "FATF President Giles Thomson said the watchdog has launched a short, sharp review of countries yet to implement its crypto standard.",
-   "score": 34
-  },
-  {
-   "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-   "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-   "source": "BleepingComputer",
-   "published_at": "Wed, 09 Dec 2026 10:52:58 -0500",
-   "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
-   "score": 34
-  },
-  {
-   "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-   "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-   "source": "BleepingComputer",
-   "published_at": "Wed, 09 Dec 2026 06:00:00 -0500",
-   "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
-   "score": 32
-  },
-  {
-   "title": "[low] WhatsApp for Android ad-reply IP leak (CVE-2026-23871) added to CISA KEV; update to 2.26.17.4",
-   "url": "https://pwn.watch/i/whatsapp-android-ad-reply-ip-leak-cve-2026-23871-cisa-kev",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Wed, 09 Dec 2026 22:30:00 GMT",
-   "summary": "CISA added CVE-2026-23871 in WhatsApp for Android and WhatsApp Business for Android to its Known Exploited Vulnerabilities catalog on Dec 9 2026. Incomplete validation of external URLs in Click to WhatsApp ad-reply messages meant that when a crafted ad-reply message was rendered in a chat, the app f",
-   "score": 28
-  },
-  {
-   "title": "[high] Linux kernel BPF reuseport use-after-free (CVE-2026-52910) added to CISA KEV; public container-escape PoC used in AI-assisted intrusions",
-   "url": "https://pwn.watch/i/linux-kernel-bpf-reuseport-uaf-cve-2026-52910-cisa-kev",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Wed, 09 Dec 2026 22:30:00 GMT",
-   "summary": "CISA added CVE-2026-52910, a Linux kernel race in the SO_REUSEPORT classic-BPF program path, to its Known Exploited Vulnerabilities catalog on Dec 9 2026 with a short Dec 12 federal deadline and forensic triage required. When a reuseport cBPF program is replaced or detached via setsockopt() while an",
-   "score": 28
-  },
-  {
-   "title": "[critical] Apache HTTP Server 2.4.72 fixes critical mod_http2 RCE (CVE-2026-137827) and 13 other CVEs",
-   "url": "https://pwn.watch/i/apache-http-server-2-4-72-mod-http2-rce-cve-2026-137827",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Wed, 09 Dec 2026 22:30:00 GMT",
-   "summary": "Apache HTTP Server 2.4.72, released Dec 9 2026, fixes 14 vulnerabilities: 1 critical, 4 important, 4 moderate and 5 low. The critical one, CVE-2026-137827, is missing synchronization in mod_http2 that lets a remote attacker corrupt heap memory and crash a child process, possibly leading to remote co",
-   "score": 28
-  }
- ],
- "updatedAt": "2026-12-09T23:04:13.502548+00:00"
+  "picks": [
+    {
+      "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+      "source": "Decrypt",
+      "category": "macro",
+      "url": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
+      "published_at": "Wed, 09 Dec 2026 19:10:07 +0000",
+      "score": 285.0
+    },
+    {
+      "title": "Ethereum Foundation and Bitmine back DC policy group as quantum fears put Ethereum in ‘war mode’",
+      "source": "The Block",
+      "category": "macro",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585",
+      "published_at": "Wed, 09 Dec 2026 14:00:00 +0000",
+      "score": 222.0
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "source": "OpenAI Blog",
+      "category": "market",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "published_at": "Wed, 09 Dec 2026 16:00:00 GMT",
+      "score": 126.0
+    }
+  ],
+  "updatedAt": "2026-12-09T23:17:25.871053+00:00"
 }
