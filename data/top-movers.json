@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T05:30:39Z",
+  "updated_at": "2026-12-09T05:45:39Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "OKB",
-        "name": "OKB",
-        "price": 80.09,
-        "change_24h": 4.99,
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 346.22,
+        "change_24h": 4.96,
         "asset": "crypto"
       },
       {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 345.85,
-        "change_24h": 4.75,
+        "symbol": "OKB",
+        "name": "OKB",
+        "price": 80.12,
+        "change_24h": 4.49,
         "asset": "crypto"
       },
       {
         "symbol": "FIGR_HELOC",
         "name": "Figure Heloc",
         "price": 1.059,
-        "change_24h": 3.88,
+        "change_24h": 3.87,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": 2.67,
+        "change_24h": 2.6,
         "asset": "crypto"
       },
       {
         "symbol": "AAVE",
         "name": "Aave",
-        "price": 87.79,
-        "change_24h": 2.02,
+        "price": 87.67,
+        "change_24h": 1.66,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 2.0,
+        "change_24h": -10.86,
+        "asset": "crypto"
+      },
+      {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.21,
-        "change_24h": -9.68,
+        "price": 1.22,
+        "change_24h": -9.85,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.00171,
-        "change_24h": -8.32,
+        "price": 0.001706,
+        "change_24h": -8.47,
         "asset": "crypto"
       },
       {
         "symbol": "GRAM",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.746909,
-        "change_24h": -5.51,
+        "price": 0.750533,
+        "change_24h": -5.09,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 22.37,
-        "change_24h": -5.51,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.02595,
-        "change_24h": -5.44,
+        "price": 22.35,
+        "change_24h": -5.0,
         "asset": "crypto"
       }
     ]
