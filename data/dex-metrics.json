@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T20:06:42Z",
+  "updated_at": "2026-12-09T21:06:47Z",
   "source": "https://api.llama.fi/overview/dexs",
   "weekly": [
     {
@@ -1258,9 +1258,9 @@
     },
     {
       "week": "2026-W50",
-      "curated": 20436029805.07,
-      "filtered": 20436029805.07,
-      "raw": 20436029805.07
+      "curated": 20445327065.649998,
+      "filtered": 20445327065.649998,
+      "raw": 20445327065.649998
     }
   ],
   "chains": [
@@ -1271,13 +1271,13 @@
     },
     {
       "chain": "Raydium AMM",
-      "volume_24h": 137731796.0,
-      "delta_pct": -21.22
+      "volume_24h": 136098760.0,
+      "delta_pct": -22.16
     },
     {
       "chain": "Curve DEX",
-      "volume_24h": 91225594.0,
-      "delta_pct": -46.48
+      "volume_24h": 91438270.0,
+      "delta_pct": -46.35
     },
     {
       "chain": "PancakeSwap AMM",
@@ -1286,33 +1286,33 @@
     },
     {
       "chain": "DODO AMM",
-      "volume_24h": 3324906.0,
-      "delta_pct": -16.09
+      "volume_24h": 3463484.0,
+      "delta_pct": -12.59
     },
     {
       "chain": "Quickswap Dex",
-      "volume_24h": 2050313.0,
-      "delta_pct": 10.07
+      "volume_24h": 2037062.0,
+      "delta_pct": 9.36
     },
     {
       "chain": "SushiSwap",
-      "volume_24h": 496866.0,
-      "delta_pct": -7.9
+      "volume_24h": 488109.0,
+      "delta_pct": -9.52
     },
     {
       "chain": "Bancor V2.1",
-      "volume_24h": 121507.0,
-      "delta_pct": 11.22
+      "volume_24h": 119391.0,
+      "delta_pct": 9.28
     },
     {
       "chain": "Balancer V1",
-      "volume_24h": 81082.0,
-      "delta_pct": 84.2
+      "volume_24h": 79635.0,
+      "delta_pct": 80.91
     },
     {
       "chain": "Pangolin V2",
-      "volume_24h": 58836.0,
-      "delta_pct": 44.63
+      "volume_24h": 60990.0,
+      "delta_pct": 49.93
     },
     {
       "chain": "Nerve",
@@ -1321,8 +1321,8 @@
     },
     {
       "chain": "Defi Swap",
-      "volume_24h": 43637.0,
-      "delta_pct": -29.27
+      "volume_24h": 47513.0,
+      "delta_pct": -22.99
     }
   ]
 }
