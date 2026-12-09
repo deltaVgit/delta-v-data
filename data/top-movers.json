@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T23:45:39Z",
+  "updated_at": "2026-12-09T00:00:48Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,22 +82,22 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 347.23,
-        "change_24h": 9.9,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "AAVE",
-        "name": "Aave",
-        "price": 88.84,
-        "change_24h": 4.15,
+        "price": 345.77,
+        "change_24h": 9.45,
         "asset": "crypto"
       },
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 79.1,
-        "change_24h": 4.04,
+        "price": 78.77,
+        "change_24h": 4.25,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "AAVE",
+        "name": "Aave",
+        "price": 88.61,
+        "change_24h": 4.14,
         "asset": "crypto"
       },
       {
@@ -108,10 +108,10 @@
         "asset": "crypto"
       },
       {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "price": 59.99,
-        "change_24h": 3.5,
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 769.17,
+        "change_24h": 3.49,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 1.85,
-        "change_24h": -13.08,
+        "price": 1.84,
+        "change_24h": -14.6,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.097033,
-        "change_24h": -12.59,
+        "price": 0.097204,
+        "change_24h": -12.45,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001666,
-        "change_24h": -9.46,
+        "price": 0.001679,
+        "change_24h": -8.54,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.35,
-        "change_24h": -6.53,
+        "change_24h": -6.77,
         "asset": "crypto"
       },
       {
         "symbol": "GRAM",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.75619,
-        "change_24h": -4.85,
+        "price": 0.754347,
+        "change_24h": -4.82,
         "asset": "crypto"
       }
     ]
