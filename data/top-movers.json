@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T09:15:39Z",
+  "updated_at": "2026-12-09T09:30:39Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.102953,
-        "change_24h": 14.22,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.16,
-        "change_24h": 3.41,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEXO",
-        "name": "NEXO",
-        "price": 0.531397,
-        "change_24h": 3.35,
+        "price": 0.102714,
+        "change_24h": 13.45,
         "asset": "crypto"
       },
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 80.88,
-        "change_24h": 3.32,
+        "price": 80.85,
+        "change_24h": 3.36,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NEXO",
+        "name": "NEXO",
+        "price": 0.527855,
+        "change_24h": 3.12,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 60.6,
-        "change_24h": 2.63,
+        "price": 60.49,
+        "change_24h": 1.98,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "price": 0.230009,
+        "change_24h": 1.11,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.093511,
-        "change_24h": -12.57,
+        "price": 0.094318,
+        "change_24h": -12.56,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 1.82,
+        "change_24h": -12.21,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.22,
-        "change_24h": -9.79,
+        "change_24h": -9.57,
         "asset": "crypto"
       },
       {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 1.88,
-        "change_24h": -9.72,
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "price": 0.025798,
+        "change_24h": -9.08,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
         "price": 0.001694,
-        "change_24h": -7.7,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XDC",
-        "name": "XDC Network",
-        "price": 0.02428,
-        "change_24h": -7.22,
+        "change_24h": -6.64,
         "asset": "crypto"
       }
     ]
