@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T03:45:39Z",
+  "updated_at": "2026-12-09T04:00:41Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 80.29,
-        "change_24h": 5.89,
+        "price": 80.62,
+        "change_24h": 6.32,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 344.27,
-        "change_24h": 4.75,
+        "price": 341.42,
+        "change_24h": 4.3,
         "asset": "crypto"
       },
       {
         "symbol": "FIGR_HELOC",
         "name": "Figure Heloc",
         "price": 1.059,
-        "change_24h": 3.88,
+        "change_24h": 3.87,
         "asset": "crypto"
       },
       {
         "symbol": "AAVE",
         "name": "Aave",
-        "price": 87.72,
-        "change_24h": 2.05,
+        "price": 87.94,
+        "change_24h": 2.26,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": 1.41,
+        "change_24h": 2.18,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.094128,
+        "change_24h": -14.7,
+        "asset": "crypto"
+      },
+      {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001662,
-        "change_24h": -9.33,
+        "price": 0.001658,
+        "change_24h": -9.64,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.05,
-        "change_24h": -8.72,
+        "price": 2.07,
+        "change_24h": -7.44,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.21,
-        "change_24h": -6.07,
+        "change_24h": -6.64,
         "asset": "crypto"
       },
       {
         "symbol": "ICP",
         "name": "Internet Computer",
         "price": 1.55,
-        "change_24h": -5.2,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "GRAM",
-        "name": "Gram (prev. Toncoin)",
-        "price": 0.745897,
-        "change_24h": -4.97,
+        "change_24h": -4.65,
         "asset": "crypto"
       }
     ]
