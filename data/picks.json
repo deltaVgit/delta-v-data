@@ -1,101 +1,29 @@
 {
- "picks": [
-  {
-   "title": "Pendle Adds Exit Caps to Limit Damage From Exploits",
-   "url": "https://thedefiant.io/news/security/pendle-adds-exit-caps-to-limit-damage-from-exploits",
-   "source": "The Defiant",
-   "published_at": "Wed, 09 Dec 2026 12:25:51 GMT",
-   "summary": "The safeguard is rolling out in stages. Where it’s active, a redemption that exceeds the available capacity fails without changing the user’s position.",
-   "score": 40
-  },
-  {
-   "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
-   "source": "Dark Reading",
-   "published_at": "Wed, 09 Dec 2026 02:00:00 GMT",
-   "summary": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
-   "score": 38
-  },
-  {
-   "title": "Binance Hack Pushed Crypto Up the Agenda, Says Global Watchdog FATF",
-   "url": "https://decrypt.co/384859/binance-hack-pushed-crypto-up-the-agenda-says-global-watchdog-fatf",
-   "source": "Decrypt",
-   "published_at": "Wed, 09 Dec 2026 12:06:00 +0000",
-   "summary": "FATF President Giles Thomson said the watchdog has launched a short, sharp review of countries yet to implement its crypto standard.",
-   "score": 34
-  },
-  {
-   "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-   "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-   "source": "BleepingComputer",
-   "published_at": "Wed, 09 Dec 2026 10:52:58 -0500",
-   "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
-   "score": 34
-  },
-  {
-   "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-   "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-   "source": "BleepingComputer",
-   "published_at": "Wed, 09 Dec 2026 06:00:00 -0500",
-   "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
-   "score": 32
-  },
-  {
-   "title": "[critical] Microsoft December 2026 Patch Tuesday: NemesIIS pre-auth RCE in ASP.NET on IIS (CVE-2026-142748) plus wormable OLE, Exchange and SharePoint RCEs",
-   "url": "https://pwn.watch/i/microsoft-december-2026-patch-tuesday-nemesiis-net-framework-cve-2026-142748",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Wed, 09 Dec 2026 09:00:00 GMT",
-   "summary": "Microsoft s December 8, 2026 Patch Tuesday fixes a record batch of vulnerabilities (BleepingComputer counts 1,541). The top item is CVE-2026-142748, nicknamed NemesIIS: a code injection flaw in the ASP.NET dynamic compilation pipeline of .NET Framework (CVSS 3.1 9.8, Exploitation More Likely). Craft",
-   "score": 28
-  },
-  {
-   "title": "[critical] Adobe ColdFusion CVSS 10 XXE to RCE (CVE-2026-130526) and AEM code injection (CVE-2026-141501): December 2026 updates",
-   "url": "https://pwn.watch/i/adobe-coldfusion-aem-december-2026-cve-2026-130526",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Wed, 09 Dec 2026 09:00:00 GMT",
-   "summary": "Adobe s December 8, 2026 bulletins fix critical bugs in ColdFusion and Adobe Experience Manager. ColdFusion bulletin APSB26-192 includes CVE-2026-130526, an XML external entity (XXE, CWE-611) flaw rated CVSS 3.1 10.0 that lets an unauthenticated remote attacker execute code with no user interaction ",
-   "score": 28
-  },
-  {
-   "title": "Brain Implant Startup Kaon Launches With $265 Million",
-   "url": "https://thedefiant.io/frontier/technology/brain-implant-startup-kaon-launches-with-265-million",
-   "source": "The Defiant",
-   "published_at": "Wed, 09 Dec 2026 15:55:47 GMT",
-   "summary": "Backed by a16z and UC Investments, the startup wants to turn UCSF’s speech-decoding research into an implant people can use in daily life.",
-   "score": 10
-  },
-  {
-   "title": "Theta. The first foundation model of neural networks",
-   "url": "https://weightspacelabs.ai/theta/",
-   "source": "Hacker News Frontpage",
-   "published_at": "Wed, 09 Dec 2026 14:59:58 +0000",
-   "summary": "Comments URL: Points: 24",
-   "score": 8
-  },
-  {
-   "title": "NL2FullStack: Evaluating Data Modeling and Full-Stack Application Generation from Natural Language",
-   "url": "https://arxiv.org/abs/2612.11756",
-   "source": "arXiv cs.AI",
-   "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
-   "summary": "arXiv:2612.11756v1 Announce Type: cross Abstract: Coding agents can now build database-backed applications from written specifications. Existing benchmarks, however, grade either user-visible workflows or schema resemblance to a reference, leaving business logic and data integrity untested. We prese",
-   "score": 8
-  },
-  {
-   "title": "A Comparative Analysis of Few-Shot Learning Models for Text-Based Diagnosis of Crop Pests and Diseases in Ghana",
-   "url": "https://arxiv.org/abs/2612.11748",
-   "source": "arXiv cs.AI",
-   "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
-   "summary": "arXiv:2612.11748v1 Announce Type: cross Abstract: The scarcity of agricultural extension officers and labelled data in Ghana necessitates innovative solutions for crop disease management. This paper presents the design, implementation, and evaluation of a text-based AI advisory system for diagnosing",
-   "score": 8
-  },
-  {
-   "title": "IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents",
-   "url": "https://arxiv.org/abs/2612.11747",
-   "source": "arXiv cs.AI",
-   "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
-   "summary": "arXiv:2612.11747v1 Announce Type: cross Abstract: Selectively replacing individual language-model invocations with smaller models can reduce inference cost in LLM agents. Yet an agent call is not an independent request: its output can alter subsequent actions, state transitions, observations, and co",
-   "score": 8
-  }
- ],
- "updatedAt": "2026-12-09T16:09:37.454041+00:00"
+  "picks": [
+    {
+      "title": "Ethereum Foundation and Bitmine back DC policy group as quantum fears put Ethereum in ‘war mode’",
+      "source": "The Block",
+      "category": "macro",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585",
+      "published_at": "Wed, 09 Dec 2026 14:00:00 +0000",
+      "score": 222.0
+    },
+    {
+      "title": "Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
+      "source": "Decrypt",
+      "category": "market",
+      "url": "https://decrypt.co/384863/morning-minute-labor-department-opens-the-401k-door-to-crypto",
+      "published_at": "Wed, 09 Dec 2026 13:02:58 +0000",
+      "score": 180.0
+    },
+    {
+      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+      "source": "BleepingComputer",
+      "category": "cyber",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+      "published_at": "Wed, 09 Dec 2026 04:00:37 -0500",
+      "score": 180.0
+    }
+  ],
+  "updatedAt": "2026-12-09T16:17:26.998333+00:00"
 }
