@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T23:15:40Z",
+  "updated_at": "2026-12-09T23:30:40Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 2.04,
-        "change_24h": 10.57,
-        "asset": "crypto"
-      },
-      {
         "symbol": "ZRO",
         "name": "LayerZero",
-        "price": 0.690688,
-        "change_24h": 7.56,
+        "price": 0.693679,
+        "change_24h": 8.92,
         "asset": "crypto"
       },
       {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "price": 64.1,
-        "change_24h": 6.84,
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 2.0,
+        "change_24h": 8.11,
         "asset": "crypto"
       },
       {
         "symbol": "NEXO",
         "name": "NEXO",
-        "price": 0.556249,
-        "change_24h": 6.54,
+        "price": 0.558559,
+        "change_24h": 7.17,
         "asset": "crypto"
       },
       {
-        "symbol": "OKB",
-        "name": "OKB",
-        "price": 83.56,
-        "change_24h": 5.7,
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "price": 64.01,
+        "change_24h": 7.04,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 24.47,
+        "change_24h": 6.68,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.557332,
-        "change_24h": -12.77,
+        "price": 0.556944,
+        "change_24h": -12.23,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.09966,
-        "change_24h": -9.57,
+        "price": 0.099888,
+        "change_24h": -9.18,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.023848,
-        "change_24h": -6.58,
+        "price": 0.023889,
+        "change_24h": -5.46,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 2.78,
-        "change_24h": -6.05,
+        "price": 2.79,
+        "change_24h": -5.44,
         "asset": "crypto"
       },
       {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.025883,
-        "change_24h": -3.97,
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.066783,
+        "change_24h": -4.16,
         "asset": "crypto"
       }
     ]
