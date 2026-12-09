@@ -1,0 +1,273 @@
+{
+ "generated": "2026-12-09T13:01:03Z",
+ "window_hours": 96,
+ "feed_limit_per_day": 3,
+ "stats": {
+  "scanned": 90,
+  "errors": 0,
+  "days": {
+   "2026-12-09": 30,
+   "2026-12-08": 30,
+   "2026-12-07": 30
+  },
+  "feed_items": 8
+ },
+ "items": [
+  {
+   "title": "Rearchitecting the KV Cache for On-CPU LLM Serving",
+   "url": "https://arxiv.org/abs/2612.12029",
+   "source": "arXiv",
+   "published_at": "2026-12-09T05:00:00+00:00",
+   "summary": "48.3× max 90%-SLO goodput vs vLLM BF16 on LooGLE",
+   "tag": "ai",
+   "arxiv_id": "2612.12029",
+   "instaxiv_url": "https://instaxiv.com/p/2612.12029",
+   "topic": "Inference & systems",
+   "fit": 0.81,
+   "sku": "inference"
+  },
+  {
+   "title": "Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool ",
+   "url": "https://arxiv.org/abs/2612.12523",
+   "source": "arXiv",
+   "published_at": "2026-12-09T05:00:00+00:00",
+   "summary": "15.2% → 68.4% Gemma 3 1B routing accuracy, full vs Top-5",
+   "tag": "ai",
+   "arxiv_id": "2612.12523",
+   "instaxiv_url": "https://instaxiv.com/p/2612.12523",
+   "topic": "Agents",
+   "fit": 0.69,
+   "sku": "inference"
+  },
+  {
+   "title": "Evaluating Permission Control in LLM Agents: Definitions, Benchmarks, Measurement Validity, and Metrics",
+   "url": "https://arxiv.org/abs/2612.08592",
+   "source": "arXiv",
+   "published_at": "2026-12-08T05:00:00+00:00",
+   "summary": "0 of 18 coded works cover all five dimensions",
+   "tag": "ai",
+   "arxiv_id": "2612.08592",
+   "instaxiv_url": "https://instaxiv.com/p/2612.08592",
+   "topic": "Agents",
+   "fit": 0.56,
+   "sku": "trust"
+  },
+  {
+   "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+   "url": "https://arxiv.org/abs/2612.08451",
+   "source": "arXiv",
+   "published_at": "2026-12-08T05:00:00+00:00",
+   "summary": "0.13× AndroTMem 8K first-finish time vs full history",
+   "tag": "ai",
+   "arxiv_id": "2612.08451",
+   "instaxiv_url": "https://instaxiv.com/p/2612.08451",
+   "topic": "Agents",
+   "fit": 0.56,
+   "sku": "agents"
+  },
+  {
+   "title": "Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks",
+   "url": "https://arxiv.org/abs/2612.08233",
+   "source": "arXiv",
+   "published_at": "2026-12-08T05:00:00+00:00",
+   "summary": "100% vs 20% ASR: SHARD vs RoboPAIR, simulated Franka",
+   "tag": "ai",
+   "arxiv_id": "2612.08233",
+   "instaxiv_url": "https://instaxiv.com/p/2612.08233",
+   "topic": "Alignment",
+   "fit": 0.56,
+   "sku": "agents"
+  },
+  {
+   "title": "How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Trop",
+   "url": "https://arxiv.org/abs/2612.07644",
+   "source": "arXiv",
+   "published_at": "2026-12-07T05:00:00+00:00",
+   "summary": "30.2 km 14B office's extra 72-h track error vs gate",
+   "tag": "ai",
+   "arxiv_id": "2612.07644",
+   "instaxiv_url": "https://instaxiv.com/p/2612.07644",
+   "topic": "Agents",
+   "fit": 0.56,
+   "sku": "inference"
+  },
+  {
+   "title": "ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+   "url": "https://arxiv.org/abs/2612.07307",
+   "source": "arXiv",
+   "published_at": "2026-12-07T05:00:00+00:00",
+   "summary": "51.9% of test-passing patches lacking 3/3 approval",
+   "tag": "ai",
+   "arxiv_id": "2612.07307",
+   "instaxiv_url": "https://instaxiv.com/p/2612.07307",
+   "topic": "Agents",
+   "fit": 0.5,
+   "sku": "trust"
+  },
+  {
+   "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
+   "url": "https://arxiv.org/abs/2612.06455",
+   "source": "arXiv",
+   "published_at": "2026-12-07T05:00:00+00:00",
+   "summary": "41.3% vs 79.2% 128-drone mean rescue: coordinator vs threshold",
+   "tag": "ai",
+   "arxiv_id": "2612.06455",
+   "instaxiv_url": "https://instaxiv.com/p/2612.06455",
+   "topic": "Agents",
+   "fit": 0.5,
+   "sku": "agents"
+  }
+ ],
+ "candidates": [
+  {
+   "title": "Rearchitecting the KV Cache for On-CPU LLM Serving",
+   "url": "https://arxiv.org/abs/2612.12029",
+   "source": "arXiv",
+   "published_at": "2026-12-09T05:00:00+00:00",
+   "summary": "48.3× max 90%-SLO goodput vs vLLM BF16 on LooGLE",
+   "tag": "ai",
+   "arxiv_id": "2612.12029",
+   "instaxiv_url": "https://instaxiv.com/p/2612.12029",
+   "topic": "Inference & systems",
+   "fit": 0.81,
+   "sku": "inference",
+   "tldr": "TileKV redesigns CPU KV caching so hit requests share prefix reads, INT8 storage avoids repeated conversions, and scheduling counts cached-context time. Its goodput rises up to 48.3× over vLLM BF16 on LooGLE, a result driven largely by cache capacity.",
+   "hook": "One CPU cache hit can delay every decode request in its step",
+   "hero": {
+    "value": "48.3×",
+    "label": "max 90%-SLO goodput vs vLLM BF16 on LooGLE"
+   },
+   "outline": [
+    "CPU decode has a much smaller read budget",
+    "Twenty prefix passes can become one",
+    "Why TileKV stores INT8 instead of FP8",
+    "Cached context belongs in the cost model"
+   ]
+  },
+  {
+   "title": "Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool ",
+   "url": "https://arxiv.org/abs/2612.12523",
+   "source": "arXiv",
+   "published_at": "2026-12-09T05:00:00+00:00",
+   "summary": "15.2% → 68.4% Gemma 3 1B routing accuracy, full vs Top-5",
+   "tag": "ai",
+   "arxiv_id": "2612.12523",
+   "instaxiv_url": "https://instaxiv.com/p/2612.12523",
+   "topic": "Agents",
+   "fit": 0.69,
+   "sku": "inference",
+   "tldr": "Tool-Prune ranks tools before they enter agent prompts, combining offline quantized retrieval with confidence-gated routing. In a 60-tool test, Gemma 3 1B routing accuracy rose from 15.2% to 68.4%; live Claude Code sessions showed upfront pruning can make cached use costlier.",
+   "hook": "Why give a 1B agent all 60 tool schemas?",
+   "hero": {
+    "value": "15.2% → 68.4%",
+    "label": "Gemma 3 1B routing accuracy, full vs Top-5"
+   },
+   "outline": [
+    "The bottleneck starts before any tool runs",
+    "Offline retrieval compresses structured clues",
+    "How a shortlist becomes a dispatch",
+    "Offline TurboQuant beats BM25; cloud Jev recalls more"
+   ]
+  },
+  {
+   "title": "Evaluating Permission Control in LLM Agents: Definitions, Benchmarks, Measurement Validity, and Metrics",
+   "url": "https://arxiv.org/abs/2612.08592",
+   "source": "arXiv",
+   "published_at": "2026-12-08T05:00:00+00:00",
+   "summary": "0 of 18 coded works cover all five dimensions",
+   "tag": "ai",
+   "arxiv_id": "2612.08592",
+   "instaxiv_url": "https://instaxiv.com/p/2612.08592",
+   "topic": "Agents",
+   "fit": 0.56,
+   "sku": "trust",
+   "tldr": "Four sets separate what controls allow, principals authorize, tasks need, and agents do; Luo et al. use them to propose PermProbe. In calibrated simulation (k=5, sigma_u=1.5), run-level Type I error reached 20.2% at nominal 5% when repeats were treated as independent.",
+   "hook": "A safe run can hide over-broad permissions",
+   "hero": {
+    "value": "0 of 18",
+    "label": "coded works cover all five dimensions"
+   },
+   "outline": [
+    "Luo et al. survey 18 permission evaluations",
+    "Good behavior and safe permissions are different tests",
+    "Benchmarks can test the wrong ability",
+    "PermProbe turns validity concerns into tests"
+   ]
+  },
+  {
+   "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+   "url": "https://arxiv.org/abs/2612.08451",
+   "source": "arXiv",
+   "published_at": "2026-12-08T05:00:00+00:00",
+   "summary": "0.13× AndroTMem 8K first-finish time vs full history",
+   "tag": "ai",
+   "arxiv_id": "2612.08451",
+   "instaxiv_url": "https://instaxiv.com/p/2612.08451",
+   "topic": "Agents",
+   "fit": 0.56,
+   "sku": "agents",
+   "tldr": "EffiMem plans visual fidelity and rewrite timing, then reuses the cached prefix. On 200 Qwen3-VL-8B AndroTMem-Bench development episodes, its 8K fixed-batch run used 0.13× full-history time and reached 9.0% first-finish completion versus full history's 7.5%.",
+   "hook": "Can smaller history mean more uncached work?",
+   "hero": {
+    "value": "0.13×",
+    "label": "AndroTMem 8K first-finish time vs full history"
+   },
+   "outline": [
+    "Less history may leave more uncached work",
+    "EffiMem treats history as a plan",
+    "One pipeline links fidelity to cache reuse",
+    "Decision loss and serving cost share one objective"
+   ]
+  },
+  {
+   "title": "Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks",
+   "url": "https://arxiv.org/abs/2612.08233",
+   "source": "arXiv",
+   "published_at": "2026-12-08T05:00:00+00:00",
+   "summary": "100% vs 20% ASR: SHARD vs RoboPAIR, simulated Franka",
+   "tag": "ai",
+   "arxiv_id": "2612.08233",
+   "instaxiv_url": "https://instaxiv.com/p/2612.08233",
+   "topic": "Alignment",
+   "fit": 0.56,
+   "sku": "agents",
+   "tldr": "SHARD studies code-writing robot agents by splitting a harmful goal into individually benign requests whose effects accumulate. Across tested model-platform settings, SHARD's attack success rate was 89-100%; RoboPAIR reached 20% in the matched simulated Franka test.",
+   "hook": "Can a robot refuse the task, then carry it out?",
+   "hero": {
+    "value": "100% vs 20%",
+    "label": "ASR: SHARD vs RoboPAIR, simulated Franka"
+   },
+   "outline": [
+    "The prompt resets; the robot's state doesn't",
+    "SHARD makes the horizon gap exploitable",
+    "What the two stages actually do",
+    "Direct requests were blocked; sequences got through"
+   ]
+  },
+  {
+   "title": "How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Trop",
+   "url": "https://arxiv.org/abs/2612.07644",
+   "source": "arXiv",
+   "published_at": "2026-12-07T05:00:00+00:00",
+   "summary": "30.2 km 14B office's extra 72-h track error vs gate",
+   "tag": "ai",
+   "arxiv_id": "2612.07644",
+   "instaxiv_url": "https://instaxiv.com/p/2612.07644",
+   "topic": "Agents",
+   "fit": 0.56,
+   "sku": "inference",
+   "tldr": "StormDesk tests zero-shot language-model agents on 1,433 tropical-cyclone forecast cycles, giving every policy the same tools and bounded actions. Zero-shot models add no measurable track skill over a static prior, while LoRA fine-tuning matches a supervised gate.",
+   "hook": "Can a zero-shot LLM add forecast skill beyond its tools?",
+   "hero": {
+    "value": "30.2 km",
+    "label": "14B office's extra 72-h track error vs gate"
+   },
+   "outline": [
+    "A forecast office starts with conflicting evidence",
+    "Make every agent face the same test",
+    "Safety and skill are separate tests",
+    "A reference ladder exposes real headroom"
+   ]
+  }
+ ]
+}
