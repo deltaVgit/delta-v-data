@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T05:00:39Z",
+  "updated_at": "2026-12-09T05:15:39Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,15 +82,15 @@
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 80.88,
-        "change_24h": 6.15,
+        "price": 80.32,
+        "change_24h": 5.19,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 347.39,
-        "change_24h": 4.76,
+        "price": 346.45,
+        "change_24h": 4.41,
         "asset": "crypto"
       },
       {
@@ -104,51 +104,51 @@
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": 2.93,
+        "change_24h": 2.6,
         "asset": "crypto"
       },
       {
-        "symbol": "BDX",
-        "name": "Beldex",
-        "price": 0.070225,
-        "change_24h": 2.93,
+        "symbol": "AAVE",
+        "name": "Aave",
+        "price": 87.8,
+        "change_24h": 1.89,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001707,
-        "change_24h": -9.58,
-        "asset": "crypto"
-      },
-      {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.21,
-        "change_24h": -8.99,
+        "change_24h": -9.34,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.00171,
+        "change_24h": -8.29,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 22.39,
-        "change_24h": -5.62,
+        "price": 22.37,
+        "change_24h": -5.86,
         "asset": "crypto"
       },
       {
         "symbol": "GRAM",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.747793,
-        "change_24h": -5.29,
+        "price": 0.74794,
+        "change_24h": -5.19,
         "asset": "crypto"
       },
       {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 1.79,
-        "change_24h": -5.28,
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "price": 0.025865,
+        "change_24h": -5.11,
         "asset": "crypto"
       }
     ]
