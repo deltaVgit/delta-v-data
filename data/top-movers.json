@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T04:00:41Z",
+  "updated_at": "2026-12-09T04:15:39Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,15 +82,15 @@
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 80.62,
-        "change_24h": 6.32,
+        "price": 81.05,
+        "change_24h": 6.91,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 341.42,
-        "change_24h": 4.3,
+        "price": 343.36,
+        "change_24h": 4.38,
         "asset": "crypto"
       },
       {
@@ -101,17 +101,17 @@
         "asset": "crypto"
       },
       {
-        "symbol": "AAVE",
-        "name": "Aave",
-        "price": 87.94,
-        "change_24h": 2.26,
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.633484,
+        "change_24h": 3.65,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": 2.18,
+        "change_24h": 2.68,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.094128,
-        "change_24h": -14.7,
+        "price": 0.094333,
+        "change_24h": -14.22,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001658,
-        "change_24h": -9.64,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 2.07,
-        "change_24h": -7.44,
+        "price": 0.001677,
+        "change_24h": -8.55,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.21,
-        "change_24h": -6.64,
+        "change_24h": -7.9,
         "asset": "crypto"
       },
       {
-        "symbol": "ICP",
-        "name": "Internet Computer",
-        "price": 1.55,
-        "change_24h": -4.65,
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 22.4,
+        "change_24h": -6.46,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 2.1,
+        "change_24h": -5.89,
         "asset": "crypto"
       }
     ]
