@@ -1,78 +1,78 @@
 {
-  "updated_at": "2026-12-09T15:30:40Z",
+  "updated_at": "2026-12-09T15:45:40Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "AVAV",
         "name": "AeroVironment, Inc.",
-        "price": 135.79,
-        "change_24h": 29.77,
+        "price": 134.6,
+        "change_24h": 28.62,
         "asset": "equity"
       },
       {
         "symbol": "CHWY",
         "name": "Chewy, Inc.",
-        "price": 26.06,
-        "change_24h": 26.69,
+        "price": 26.3,
+        "change_24h": 27.86,
         "asset": "equity"
       },
       {
         "symbol": "MOD",
         "name": "Modexus Solutions, Inc.",
-        "price": 252.01,
+        "price": 252.02,
         "change_24h": 23.19,
         "asset": "equity"
       },
       {
         "symbol": "NAVN",
         "name": "Navan, Inc.",
-        "price": 34.52,
-        "change_24h": 20.06,
+        "price": 34.38,
+        "change_24h": 19.56,
         "asset": "equity"
       },
       {
         "symbol": "MARA",
         "name": "MARA Holdings, Inc.",
-        "price": 5.4523,
-        "change_24h": 15.15,
+        "price": 5.525,
+        "change_24h": 16.68,
         "asset": "equity"
       }
     ],
     "losers": [
       {
-        "symbol": "SAIL",
-        "name": "SailPoint, Inc.",
-        "price": 23.9,
-        "change_24h": -8.74,
-        "asset": "equity"
-      },
-      {
         "symbol": "ORA",
         "name": "Ormat Technologies, Inc.",
-        "price": 83.03,
-        "change_24h": -8.37,
+        "price": 82.28,
+        "change_24h": -9.19,
         "asset": "equity"
       },
       {
-        "symbol": "FIGR",
-        "name": "Figure Technology Solutions, In",
-        "price": 24.95,
-        "change_24h": -7.01,
-        "asset": "equity"
-      },
-      {
-        "symbol": "NTSK",
-        "name": "Netskope, Inc.",
-        "price": 34.72,
-        "change_24h": -6.69,
+        "symbol": "SAIL",
+        "name": "SailPoint, Inc.",
+        "price": 24.1,
+        "change_24h": -7.98,
         "asset": "equity"
       },
       {
         "symbol": "ATEN",
         "name": "A10 Networks, Inc.",
-        "price": 37.62,
-        "change_24h": -6.46,
+        "price": 37.68,
+        "change_24h": -6.32,
+        "asset": "equity"
+      },
+      {
+        "symbol": "NTSK",
+        "name": "Netskope, Inc.",
+        "price": 35.09,
+        "change_24h": -5.7,
+        "asset": "equity"
+      },
+      {
+        "symbol": "RBRK",
+        "name": "Rubrik, Inc.",
+        "price": 112.44,
+        "change_24h": -6.14,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "ZRO",
         "name": "LayerZero",
-        "price": 0.714891,
-        "change_24h": 12.59,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "price": 64.06,
-        "change_24h": 10.32,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.072866,
-        "change_24h": 9.23,
+        "price": 0.70234,
+        "change_24h": 11.01,
         "asset": "crypto"
       },
       {
         "symbol": "NEXO",
         "name": "NEXO",
-        "price": 0.548413,
-        "change_24h": 9.17,
+        "price": 0.549982,
+        "change_24h": 10.16,
         "asset": "crypto"
       },
       {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.43,
-        "change_24h": 8.87,
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "price": 63.9,
+        "change_24h": 10.11,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "price": 50682.0,
+        "change_24h": 8.79,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "WBT",
+        "name": "WhiteBIT Coin",
+        "price": 52.51,
+        "change_24h": 8.65,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.554342,
-        "change_24h": -13.44,
+        "price": 0.546205,
+        "change_24h": -14.32,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 1.85,
-        "change_24h": -12.32,
+        "price": 1.9,
+        "change_24h": -10.83,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.026272,
-        "change_24h": -6.91,
+        "price": 0.026162,
+        "change_24h": -6.6,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001669,
-        "change_24h": -6.24,
+        "price": 0.00167,
+        "change_24h": -6.49,
         "asset": "crypto"
       },
       {
-        "symbol": "XDC",
-        "name": "XDC Network",
-        "price": 0.024244,
-        "change_24h": -4.63,
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.097185,
+        "change_24h": -4.55,
         "asset": "crypto"
       }
     ]
