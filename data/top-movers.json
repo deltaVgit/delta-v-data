@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T00:00:48Z",
+  "updated_at": "2026-12-09T00:15:39Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,22 +82,15 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 345.77,
-        "change_24h": 9.45,
+        "price": 346.8,
+        "change_24h": 9.14,
         "asset": "crypto"
       },
       {
-        "symbol": "OKB",
-        "name": "OKB",
-        "price": 78.77,
-        "change_24h": 4.25,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "AAVE",
-        "name": "Aave",
-        "price": 88.61,
-        "change_24h": 4.14,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.2,
+        "change_24h": 4.52,
         "asset": "crypto"
       },
       {
@@ -108,47 +101,54 @@
         "asset": "crypto"
       },
       {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 769.17,
-        "change_24h": 3.49,
+        "symbol": "AAVE",
+        "name": "Aave",
+        "price": 88.47,
+        "change_24h": 3.74,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "OKB",
+        "name": "OKB",
+        "price": 78.89,
+        "change_24h": 3.68,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 1.84,
-        "change_24h": -14.6,
-        "asset": "crypto"
-      },
-      {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.097204,
-        "change_24h": -12.45,
+        "price": 0.097341,
+        "change_24h": -12.46,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
         "price": 0.001679,
-        "change_24h": -8.54,
+        "change_24h": -8.66,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.35,
-        "change_24h": -6.77,
+        "change_24h": -6.69,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ZRO",
+        "name": "LayerZero",
+        "price": 0.635439,
+        "change_24h": -4.85,
         "asset": "crypto"
       },
       {
         "symbol": "GRAM",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.754347,
-        "change_24h": -4.82,
+        "price": 0.754515,
+        "change_24h": -4.83,
         "asset": "crypto"
       }
     ]
