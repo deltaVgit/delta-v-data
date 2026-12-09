@@ -1,78 +1,78 @@
 {
-  "updated_at": "2026-12-09T18:30:40Z",
+  "updated_at": "2026-12-09T18:45:40Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "AVAV",
         "name": "AeroVironment, Inc.",
-        "price": 136.77,
-        "change_24h": 30.7,
+        "price": 137.21,
+        "change_24h": 31.13,
         "asset": "equity"
       },
       {
         "symbol": "CHWY",
         "name": "Chewy, Inc.",
-        "price": 26.46,
-        "change_24h": 28.65,
+        "price": 26.78,
+        "change_24h": 30.19,
         "asset": "equity"
       },
       {
         "symbol": "MOD",
         "name": "Modexus Solutions, Inc.",
-        "price": 251.98,
-        "change_24h": 23.18,
+        "price": 252.01,
+        "change_24h": 23.19,
         "asset": "equity"
       },
       {
         "symbol": "NAVN",
         "name": "Navan, Inc.",
-        "price": 34.13,
-        "change_24h": 18.73,
+        "price": 33.85,
+        "change_24h": 17.73,
         "asset": "equity"
       },
       {
         "symbol": "DNTH",
         "name": "Dianthus Therapeutics, Inc.",
-        "price": 94.47,
-        "change_24h": 16.49,
+        "price": 95.34,
+        "change_24h": 17.57,
         "asset": "equity"
       }
     ],
     "losers": [
       {
-        "symbol": "CAMT",
-        "name": "Camtek Ltd.",
-        "price": 85.33,
-        "change_24h": -11.1,
-        "asset": "equity"
-      },
-      {
         "symbol": "ORA",
         "name": "Ormat Technologies, Inc.",
-        "price": 81.25,
-        "change_24h": -10.33,
+        "price": 81.18,
+        "change_24h": -10.41,
         "asset": "equity"
       },
       {
-        "symbol": "NTSK",
-        "name": "Netskope, Inc.",
-        "price": 34.44,
-        "change_24h": -7.44,
+        "symbol": "CAMT",
+        "name": "Camtek Ltd.",
+        "price": 86.02,
+        "change_24h": -10.38,
         "asset": "equity"
       },
       {
         "symbol": "WLY",
         "name": "John Wiley & Sons, Inc.",
-        "price": 49.37,
-        "change_24h": -7.41,
+        "price": 49.21,
+        "change_24h": -7.71,
+        "asset": "equity"
+      },
+      {
+        "symbol": "NTSK",
+        "name": "Netskope, Inc.",
+        "price": 34.49,
+        "change_24h": -7.31,
         "asset": "equity"
       },
       {
         "symbol": "ATEN",
         "name": "A10 Networks, Inc.",
-        "price": 37.24,
-        "change_24h": -7.41,
+        "price": 37.33,
+        "change_24h": -7.19,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "NEXO",
         "name": "NEXO",
-        "price": 0.56241,
-        "change_24h": 12.3,
+        "price": 0.565883,
+        "change_24h": 12.6,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.04,
-        "change_24h": 7.67,
+        "price": 2.09,
+        "change_24h": 11.6,
         "asset": "crypto"
       },
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 50738.0,
-        "change_24h": 6.94,
+        "price": 50753.0,
+        "change_24h": 6.74,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 63.54,
-        "change_24h": 6.89,
+        "price": 63.25,
+        "change_24h": 5.6,
         "asset": "crypto"
       },
       {
         "symbol": "WBT",
         "name": "WhiteBIT Coin",
-        "price": 52.05,
-        "change_24h": 5.88,
+        "price": 51.99,
+        "change_24h": 5.53,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.553795,
-        "change_24h": -13.3,
+        "price": 0.554107,
+        "change_24h": -13.15,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.094964,
-        "change_24h": -6.36,
+        "price": 0.093655,
+        "change_24h": -7.17,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ENA",
+        "name": "Ethena",
+        "price": 0.099713,
+        "change_24h": -6.02,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.024206,
-        "change_24h": -5.75,
+        "price": 0.024176,
+        "change_24h": -5.92,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 2.84,
-        "change_24h": -5.51,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.02613,
-        "change_24h": -4.83,
+        "price": 2.83,
+        "change_24h": -5.72,
         "asset": "crypto"
       }
     ]
