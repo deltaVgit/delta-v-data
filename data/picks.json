@@ -1,29 +1,101 @@
 {
-  "picks": [
-    {
-      "title": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers",
-      "source": "The Block",
-      "category": "macro",
-      "url": "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540",
-      "published_at": "Wed, 09 Dec 2026 03:29:33 +0000",
-      "score": 180.0
-    },
-    {
-      "title": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
-      "source": "Decrypt",
-      "category": "macro",
-      "url": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect",
-      "published_at": "Tue, 08 Dec 2026 19:16:03 +0000",
-      "score": 165.0
-    },
-    {
-      "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
-      "source": "Dark Reading",
-      "category": "macro",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
-      "published_at": "Wed, 09 Dec 2026 02:00:00 GMT",
-      "score": 150.0
-    }
-  ],
-  "updatedAt": "2026-12-09T07:47:12.410100+00:00"
+ "picks": [
+  {
+   "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+   "source": "Dark Reading",
+   "published_at": "Wed, 09 Dec 2026 02:00:00 GMT",
+   "summary": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
+   "score": 38
+  },
+  {
+   "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+   "source": "BleepingComputer",
+   "published_at": "Tue, 08 Dec 2026 17:26:09 -0500",
+   "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+   "score": 34
+  },
+  {
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "url": "https://openai.com/index/vulnerability-response-with-ai",
+   "source": "OpenAI Blog",
+   "published_at": "Tue, 08 Dec 2026 18:00:00 GMT",
+   "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+   "score": 30
+  },
+  {
+   "title": "[critical] Microsoft December 2026 Patch Tuesday: NemesIIS pre-auth RCE in ASP.NET on IIS (CVE-2026-142748) plus wormable OLE, Exchange and SharePoint RCEs",
+   "url": "https://pwn.watch/i/microsoft-december-2026-patch-tuesday-nemesiis-net-framework-cve-2026-142748",
+   "source": "pwn.watch · Patch now",
+   "published_at": "Wed, 09 Dec 2026 09:00:00 GMT",
+   "summary": "Microsoft s December 8, 2026 Patch Tuesday fixes a record batch of vulnerabilities (BleepingComputer counts 1,541). The top item is CVE-2026-142748, nicknamed NemesIIS: a code injection flaw in the ASP.NET dynamic compilation pipeline of .NET Framework (CVSS 3.1 9.8, Exploitation More Likely). Craft",
+   "score": 28
+  },
+  {
+   "title": "[critical] Adobe ColdFusion CVSS 10 XXE to RCE (CVE-2026-130526) and AEM code injection (CVE-2026-141501): December 2026 updates",
+   "url": "https://pwn.watch/i/adobe-coldfusion-aem-december-2026-cve-2026-130526",
+   "source": "pwn.watch · Patch now",
+   "published_at": "Wed, 09 Dec 2026 09:00:00 GMT",
+   "summary": "Adobe s December 8, 2026 bulletins fix critical bugs in ColdFusion and Adobe Experience Manager. ColdFusion bulletin APSB26-192 includes CVE-2026-130526, an XML external entity (XXE, CWE-611) flaw rated CVSS 3.1 10.0 that lets an unauthenticated remote attacker execute code with no user interaction ",
+   "score": 28
+  },
+  {
+   "title": "iis2bleed (CVE-2026-145705): HTTP/2 over-read in http.sys leaks IIS machineKey",
+   "url": "https://iis2bleed.com/",
+   "source": "Hacker News Frontpage",
+   "published_at": "Tue, 08 Dec 2026 20:40:13 +0000",
+   "summary": "Comments URL: Points: 3",
+   "score": 28
+  },
+  {
+   "title": "Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing",
+   "url": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
+   "source": "Decrypt",
+   "published_at": "Tue, 08 Dec 2026 19:46:03 +0000",
+   "summary": "Google’s latest image model introduces editable layers, precise color and typography controls, and more as the AI image generation race shifts toward professional design and editing.",
+   "score": 26
+  },
+  {
+   "title": "Anthropic bans use of Claude to develop new ways to break cryptography",
+   "url": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
+   "source": "The Block",
+   "published_at": "Tue, 08 Dec 2026 19:14:01 +0000",
+   "summary": "Anthropic has banned the use of its Claude models to develop new or improved methods to break widely used cryptography.",
+   "score": 16
+  },
+  {
+   "title": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
+   "url": "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576",
+   "source": "The Block",
+   "published_at": "Tue, 08 Dec 2026 18:09:18 +0000",
+   "summary": "Proto s initial markets focus on company metrics such as Nvidia s data center revenue and SpaceX s Starlink revenue.",
+   "score": 12
+  },
+  {
+   "title": "JAPAN COAST GUARD SAYS NORTH KOREA MAY HAVE LAUNCHED A BALLISTIC MISSILE",
+   "url": "https://x.com/FirstSquawk/status/2130566388419055873",
+   "source": "MarketNewsFeed [MACRO]",
+   "published_at": "2026-12-09T07:33:17Z",
+   "summary": "",
+   "score": 10
+  },
+  {
+   "title": "Space Grade Linux Foundation Launched By The Linux Foundation",
+   "url": "https://www.phoronix.com/news/Space-Grade-Linux-Foundation",
+   "source": "Phoronix",
+   "published_at": "Tue, 08 Dec 2026 20:20:32 -0500",
+   "summary": "The Linux Foundation used their Open Source Summit Japan in Tokyo to announced the creation of the Space Grade Linux Foundation. The focus with this new foundation is on governing and maintaining this Yocto-based Linux flavor intended for space systems...",
+   "score": 10
+  },
+  {
+   "title": "ORNL: Quantum Science Center Launches Hybrid Computing Ecosystem",
+   "url": "https://www.hpcwire.com/off-the-wire/ornl-quantum-science-center-launches-hybrid-computing-ecosystem/",
+   "source": "HPCwire",
+   "published_at": "Tue, 08 Dec 2026 18:16:55 +0000",
+   "summary": "Open-source resources connect quantum software, HPC workflows and scientific applications Dec. 8, 2026 — The Department of Energy’s (DOE) Quantum Science Center (QSC) has deployed the QSC QHPC Ecosystem, a public collection of software tools, algorithms and datasets designed to facilitate collaborat",
+   "score": 10
+  }
+ ],
+ "updatedAt": "2026-12-09T07:58:44.397775+00:00"
 }
