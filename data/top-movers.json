@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T00:45:39Z",
+  "updated_at": "2026-12-09T01:00:39Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,22 +82,29 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 347.78,
-        "change_24h": 8.71,
+        "price": 344.22,
+        "change_24h": 7.9,
         "asset": "crypto"
       },
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 79.27,
-        "change_24h": 4.94,
+        "price": 78.99,
+        "change_24h": 4.51,
         "asset": "crypto"
       },
       {
         "symbol": "AAVE",
         "name": "Aave",
-        "price": 89.02,
-        "change_24h": 4.87,
+        "price": 88.6,
+        "change_24h": 4.37,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PEPE",
+        "name": "Pepe",
+        "price": 4e-06,
+        "change_24h": 3.91,
         "asset": "crypto"
       },
       {
@@ -106,49 +113,42 @@
         "price": 1.059,
         "change_24h": 3.88,
         "asset": "crypto"
-      },
-      {
-        "symbol": "PEPE",
-        "name": "Pepe",
-        "price": 4e-06,
-        "change_24h": 3.65,
-        "asset": "crypto"
       }
     ],
     "losers": [
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.097792,
-        "change_24h": -10.38,
+        "price": 0.096978,
+        "change_24h": -10.97,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001679,
-        "change_24h": -8.47,
+        "price": 0.001688,
+        "change_24h": -7.93,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.35,
-        "change_24h": -6.6,
+        "price": 1.34,
+        "change_24h": -6.27,
         "asset": "crypto"
       },
       {
         "symbol": "GRAM",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.753646,
-        "change_24h": -4.33,
+        "price": 0.750357,
+        "change_24h": -4.38,
         "asset": "crypto"
       },
       {
         "symbol": "INJ",
         "name": "Injective",
-        "price": 5.11,
-        "change_24h": -4.25,
+        "price": 5.1,
+        "change_24h": -4.24,
         "asset": "crypto"
       }
     ]
