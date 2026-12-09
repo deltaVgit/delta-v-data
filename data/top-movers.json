@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T10:30:39Z",
+  "updated_at": "2026-12-09T10:45:39Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "OKB",
-        "name": "OKB",
-        "price": 81.78,
-        "change_24h": 5.52,
+        "symbol": "ENA",
+        "name": "Ethena",
+        "price": 0.103245,
+        "change_24h": 14.36,
         "asset": "crypto"
       },
       {
         "symbol": "NEXO",
         "name": "NEXO",
-        "price": 0.531328,
-        "change_24h": 5.01,
+        "price": 0.531178,
+        "change_24h": 6.27,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "OKB",
+        "name": "OKB",
+        "price": 82.0,
+        "change_24h": 6.19,
         "asset": "crypto"
       },
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.06963,
-        "change_24h": 2.51,
+        "price": 0.070106,
+        "change_24h": 2.82,
         "asset": "crypto"
       },
       {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "price": 60.9,
-        "change_24h": 2.43,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "price": 48695.0,
-        "change_24h": 2.42,
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 354.0,
+        "change_24h": 2.8,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.09519,
-        "change_24h": -12.65,
+        "price": 0.095686,
+        "change_24h": -12.38,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.025798,
-        "change_24h": -10.23,
+        "price": 0.025762,
+        "change_24h": -9.91,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.23,
-        "change_24h": -8.67,
+        "change_24h": -8.9,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
         "price": 0.001694,
-        "change_24h": -8.62,
+        "change_24h": -8.7,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.024069,
-        "change_24h": -6.37,
+        "price": 0.024123,
+        "change_24h": -6.91,
         "asset": "crypto"
       }
     ]
