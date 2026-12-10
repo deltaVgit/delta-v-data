@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T00:30:40Z",
+  "updated_at": "2026-12-10T00:45:40Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 2.03,
-        "change_24h": 14.53,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ZRO",
-        "name": "LayerZero",
-        "price": 0.693006,
-        "change_24h": 8.46,
+        "price": 2.01,
+        "change_24h": 13.84,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 24.9,
-        "change_24h": 8.39,
+        "price": 25.01,
+        "change_24h": 9.08,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ZRO",
+        "name": "LayerZero",
+        "price": 0.692206,
+        "change_24h": 8.01,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 2.0,
+        "change_24h": 7.65,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 63.82,
-        "change_24h": 7.02,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.43,
-        "change_24h": 6.81,
+        "price": 63.85,
+        "change_24h": 6.92,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.55122,
-        "change_24h": -12.91,
+        "price": 0.545334,
+        "change_24h": -13.86,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.099997,
-        "change_24h": -10.23,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XDC",
-        "name": "XDC Network",
-        "price": 0.023937,
-        "change_24h": -5.56,
+        "price": 0.10003,
+        "change_24h": -10.7,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "price": 2.78,
-        "change_24h": -5.41,
+        "change_24h": -5.39,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.09402,
-        "change_24h": -3.72,
+        "price": 0.093094,
+        "change_24h": -4.83,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XDC",
+        "name": "XDC Network",
+        "price": 0.023983,
+        "change_24h": -3.76,
         "asset": "crypto"
       }
     ]
