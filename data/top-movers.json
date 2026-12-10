@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:30:40Z",
+  "updated_at": "2026-12-10T11:45:40Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.02,
-        "change_24h": 13.52,
+        "price": 2.0,
+        "change_24h": 13.24,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 25.77,
-        "change_24h": 11.03,
+        "price": 25.74,
+        "change_24h": 11.77,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.47,
-        "change_24h": 7.41,
+        "change_24h": 7.14,
         "asset": "crypto"
       },
       {
         "symbol": "ZRO",
         "name": "LayerZero",
-        "price": 0.692879,
-        "change_24h": 5.27,
+        "price": 0.688541,
+        "change_24h": 6.03,
         "asset": "crypto"
       },
       {
-        "symbol": "AAVE",
-        "name": "Aave",
-        "price": 93.02,
-        "change_24h": 5.06,
+        "symbol": "DOT",
+        "name": "Polkadot",
+        "price": 0.543241,
+        "change_24h": 5.16,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.535918,
-        "change_24h": -10.81,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.09161,
-        "change_24h": -4.45,
+        "price": 0.533894,
+        "change_24h": -11.1,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.042899,
-        "change_24h": -3.79,
+        "price": 0.042833,
+        "change_24h": -3.59,
         "asset": "crypto"
       },
       {
-        "symbol": "ENA",
-        "name": "Ethena",
-        "price": 0.099493,
-        "change_24h": -3.19,
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.091966,
+        "change_24h": -3.31,
         "asset": "crypto"
       },
       {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001629,
-        "change_24h": -3.02,
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.043251,
+        "change_24h": -3.03,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.067689,
+        "change_24h": -2.52,
         "asset": "crypto"
       }
     ]
