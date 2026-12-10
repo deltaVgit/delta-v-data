@@ -1,78 +1,78 @@
 {
-  "updated_at": "2026-12-10T14:15:40Z",
+  "updated_at": "2026-12-10T14:30:41Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
+        "symbol": "MBX",
+        "name": "MBX Biosciences, Inc.",
+        "price": 80.45,
+        "change_24h": 0.09,
+        "asset": "equity"
+      },
+      {
         "symbol": "AVAV",
         "name": "AeroVironment, Inc.",
-        "price": 140.05,
-        "change_24h": 33.84,
+        "price": 141.76,
+        "change_24h": 1.21,
         "asset": "equity"
       },
       {
         "symbol": "CHWY",
         "name": "Chewy, Inc.",
-        "price": 26.38,
-        "change_24h": 28.25,
+        "price": 26.56,
+        "change_24h": 0.68,
         "asset": "equity"
       },
       {
         "symbol": "MOD",
         "name": "Modexus Solutions, Inc.",
-        "price": 251.0,
-        "change_24h": 22.7,
+        "price": 252.06,
+        "change_24h": 0.36,
         "asset": "equity"
       },
       {
         "symbol": "DNTH",
         "name": "Dianthus Therapeutics, Inc.",
-        "price": 98.09,
-        "change_24h": 20.96,
-        "asset": "equity"
-      },
-      {
-        "symbol": "NAVN",
-        "name": "Navan, Inc.",
-        "price": 33.84,
-        "change_24h": 17.7,
+        "price": 98.5,
+        "change_24h": 0.42,
         "asset": "equity"
       }
     ],
     "losers": [
       {
-        "symbol": "ORA",
-        "name": "Ormat Technologies, Inc.",
-        "price": 81.85,
-        "change_24h": -9.67,
-        "asset": "equity"
-      },
-      {
-        "symbol": "FROG",
-        "name": "JFrog Ltd.",
-        "price": 108.8,
-        "change_24h": -9.17,
-        "asset": "equity"
-      },
-      {
         "symbol": "CAMT",
         "name": "Camtek Ltd.",
-        "price": 87.5,
-        "change_24h": -8.84,
-        "asset": "equity"
-      },
-      {
-        "symbol": "RIVN",
-        "name": "Rivian Automotive, Inc.",
-        "price": 10.81,
-        "change_24h": -8.7,
+        "price": 84.38,
+        "change_24h": -3.57,
         "asset": "equity"
       },
       {
         "symbol": "WLY",
         "name": "John Wiley & Sons, Inc.",
-        "price": 48.73,
-        "change_24h": -8.61,
+        "price": 47.98,
+        "change_24h": -1.68,
+        "asset": "equity"
+      },
+      {
+        "symbol": "SAIL",
+        "name": "SailPoint, Inc.",
+        "price": 24.1,
+        "change_24h": 0.67,
+        "asset": "equity"
+      },
+      {
+        "symbol": "RBRK",
+        "name": "Rubrik, Inc.",
+        "price": 111.56,
+        "change_24h": 1.82,
+        "asset": "equity"
+      },
+      {
+        "symbol": "GTLB",
+        "name": "GitLab Inc.",
+        "price": 52.84,
+        "change_24h": -0.52,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 26.15,
-        "change_24h": 11.97,
+        "price": 26.27,
+        "change_24h": 12.76,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 2.02,
-        "change_24h": 7.03,
+        "change_24h": 8.22,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.31,
-        "change_24h": 3.88,
+        "change_24h": 4.46,
         "asset": "crypto"
       },
       {
         "symbol": "AAVE",
         "name": "Aave",
-        "price": 94.4,
-        "change_24h": 3.57,
+        "price": 94.64,
+        "change_24h": 4.11,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.46,
-        "change_24h": 3.21,
+        "price": 1.45,
+        "change_24h": 2.92,
         "asset": "crypto"
       }
     ],
@@ -120,35 +120,35 @@
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "price": 2.74,
-        "change_24h": -6.84,
+        "change_24h": -6.85,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 335.42,
-        "change_24h": -5.75,
+        "price": 338.13,
+        "change_24h": -5.0,
         "asset": "crypto"
       },
       {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.540493,
-        "change_24h": -5.63,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.250436,
-        "change_24h": -4.45,
+        "symbol": "ENA",
+        "name": "Ethena",
+        "price": 0.100941,
+        "change_24h": -4.94,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.04307,
-        "change_24h": -4.38,
+        "price": 0.043027,
+        "change_24h": -4.35,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.248368,
+        "change_24h": -4.26,
         "asset": "crypto"
       }
     ]
