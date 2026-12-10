@@ -1,28 +1,7 @@
 {
-  "updated": "2026-12-09T23:45:40.275051Z",
-  "period": "2026-12-09 \u2192 2027-01-23",
+  "updated": "2026-12-10T00:00:45.438320Z",
+  "period": "2026-12-10 \u2192 2027-01-24",
   "events": [
-    {
-      "date": "2026-12-09",
-      "label": "US CPI (MoM)",
-      "currency": "USD",
-      "impact": "high",
-      "country": "US"
-    },
-    {
-      "date": "2026-12-09",
-      "label": "EU Final CPI (YoY)",
-      "currency": "EUR",
-      "impact": "medium",
-      "country": "EU"
-    },
-    {
-      "date": "2026-12-09",
-      "label": "China CPI (YoY)",
-      "currency": "CNY",
-      "impact": "medium",
-      "country": "CN"
-    },
     {
       "date": "2026-12-10",
       "label": "US Initial Jobless Claims",
@@ -281,6 +260,27 @@
       "currency": "USD",
       "impact": "medium",
       "country": "US"
+    },
+    {
+      "date": "2027-01-07",
+      "label": "Swiss Unemployment Rate",
+      "currency": "CHF",
+      "impact": "medium",
+      "country": "CH"
+    },
+    {
+      "date": "2027-01-08",
+      "label": "EU CPI Flash (YoY)",
+      "currency": "EUR",
+      "impact": "high",
+      "country": "EU"
+    },
+    {
+      "date": "2027-01-08",
+      "label": "UK GDP (MoM)",
+      "currency": "GBP",
+      "impact": "medium",
+      "country": "UK"
     }
   ]
 }
