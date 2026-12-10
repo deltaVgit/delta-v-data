@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T23:00:44Z",
+  "updated_at": "2026-12-10T23:15:41Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.096967,
-        "change_24h": 2.77,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.38,
-        "change_24h": 2.66,
+        "price": 0.097269,
+        "change_24h": 3.21,
         "asset": "crypto"
       },
       {
         "symbol": "LEO",
         "name": "LEO Token",
         "price": 9.3,
-        "change_24h": 2.48,
+        "change_24h": 2.62,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.495604,
+        "change_24h": 2.35,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.39,
+        "change_24h": 2.18,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.45,
-        "change_24h": 2.15,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.49389,
-        "change_24h": 1.84,
+        "change_24h": 1.81,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.040824,
-        "change_24h": -9.23,
+        "price": 0.040846,
+        "change_24h": -8.77,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.041038,
-        "change_24h": -7.85,
+        "price": 0.04097,
+        "change_24h": -7.39,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.09303,
-        "change_24h": -7.16,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "price": 46979.0,
-        "change_24h": -6.72,
+        "price": 0.093325,
+        "change_24h": -6.41,
         "asset": "crypto"
       },
       {
         "symbol": "SOL",
         "name": "Solana",
-        "price": 58.18,
-        "change_24h": -6.49,
+        "price": 58.07,
+        "change_24h": -6.39,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "price": 47109.0,
+        "change_24h": -6.19,
         "asset": "crypto"
       }
     ]
