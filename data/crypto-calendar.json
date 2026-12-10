@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T09:05:39Z",
+ "updated_at": "2026-12-10T10:05:41Z",
  "sources": [
   "coinpaprika",
   "panews",
@@ -9,6 +9,15 @@
  ],
  "note": "DefiLlama unlocks API now paid (402); unlock stream via news coverage until a free schedule feed returns.",
  "events": [
+  {
+   "date": "2026-12-10",
+   "ts": 1796896493,
+   "kind": "news",
+   "symbol": "",
+   "title": "EU Council and Parliament reach agreement on digital euro rules",
+   "link": "<![CDATA[https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+   "source": "cointelegraph"
+  },
   {
    "date": "2026-12-10",
    "ts": 1796882400,
@@ -187,15 +196,6 @@
    "symbol": "",
    "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
    "link": "<![CDATA[https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-   "source": "cointelegraph"
-  },
-  {
-   "date": "2026-12-09",
-   "ts": 1796810489,
-   "kind": "news",
-   "symbol": "",
-   "title": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
-   "link": "<![CDATA[https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
    "source": "cointelegraph"
   }
  ]
