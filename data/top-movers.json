@@ -1,20 +1,27 @@
 {
-  "updated_at": "2026-12-10T18:45:41Z",
+  "updated_at": "2026-12-10T19:00:42Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "VKTX",
         "name": "Viking Therapeutics, Inc.",
-        "price": 39.34,
-        "change_24h": 12.56,
+        "price": 39.26,
+        "change_24h": 12.33,
         "asset": "equity"
       },
       {
         "symbol": "SKYD",
         "name": "Skydance Corporation",
-        "price": 6.965,
-        "change_24h": 7.98,
+        "price": 6.99,
+        "change_24h": 8.38,
+        "asset": "equity"
+      },
+      {
+        "symbol": "XPEV",
+        "name": "XPeng Inc.",
+        "price": 8.53,
+        "change_24h": 7.03,
         "asset": "equity"
       },
       {
@@ -25,17 +32,10 @@
         "asset": "equity"
       },
       {
-        "symbol": "XPEV",
-        "name": "XPeng Inc.",
-        "price": 8.545,
-        "change_24h": 7.21,
-        "asset": "equity"
-      },
-      {
-        "symbol": "BRC",
-        "name": "Brady Corporation",
-        "price": 77.67,
-        "change_24h": 6.19,
+        "symbol": "SMDS",
+        "name": "DS Smith plc",
+        "price": 10.3,
+        "change_24h": 5.69,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "BIRK",
         "name": "Birkenstock Holding plc",
-        "price": 25.32,
-        "change_24h": -22.09,
+        "price": 25.22,
+        "change_24h": -22.4,
         "asset": "equity"
       },
       {
         "symbol": "UEC",
         "name": "Uranium Energy Corp.",
-        "price": 5.065,
-        "change_24h": -15.58,
+        "price": 5.075,
+        "change_24h": -15.42,
         "asset": "equity"
       },
       {
         "symbol": "CIEN",
         "name": "Ciena Corporation",
-        "price": 231.59,
-        "change_24h": -12.36,
+        "price": 230.46,
+        "change_24h": -12.79,
         "asset": "equity"
       },
       {
-        "symbol": "GRAL",
-        "name": "GRAIL, Inc.",
-        "price": 98.05,
-        "change_24h": -11.3,
+        "symbol": "INIO",
+        "name": "INNIO N.V.",
+        "price": 12.95,
+        "change_24h": -11.48,
         "asset": "equity"
       },
       {
         "symbol": "TEM",
         "name": "Tempus AI, Inc.",
-        "price": 55.34,
-        "change_24h": -11.1,
+        "price": 55.39,
+        "change_24h": -11.02,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.0,
-        "change_24h": 6.43,
+        "price": 1.99,
+        "change_24h": 5.67,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.45,
-        "change_24h": 5.34,
+        "price": 1.46,
+        "change_24h": 5.55,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.097107,
-        "change_24h": 3.71,
+        "price": 0.097702,
+        "change_24h": 4.29,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.3,
-        "change_24h": 2.22,
+        "price": 1.31,
+        "change_24h": 3.8,
         "asset": "crypto"
       },
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 24.51,
-        "change_24h": 2.15,
+        "symbol": "AAVE",
+        "name": "Aave",
+        "price": 92.88,
+        "change_24h": 1.76,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 47435.0,
-        "change_24h": -6.52,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEXO",
-        "name": "NEXO",
-        "price": 0.532185,
-        "change_24h": -6.06,
+        "price": 47350.0,
+        "change_24h": -6.96,
         "asset": "crypto"
       },
       {
         "symbol": "WBT",
         "name": "WhiteBIT Coin",
-        "price": 49.02,
-        "change_24h": -5.68,
+        "price": 48.94,
+        "change_24h": -6.19,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.042024,
-        "change_24h": -5.35,
+        "price": 0.041888,
+        "change_24h": -6.18,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "SOL",
+        "name": "Solana",
+        "price": 58.96,
+        "change_24h": -5.56,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.024656,
-        "change_24h": -5.24,
+        "price": 0.024685,
+        "change_24h": -5.28,
         "asset": "crypto"
       }
     ]
