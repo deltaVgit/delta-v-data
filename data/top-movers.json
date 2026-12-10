@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-10T16:00:41Z",
+  "updated_at": "2026-12-10T16:15:41Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
+        "symbol": "XPEV",
+        "name": "XPeng Inc.",
+        "price": 8.515,
+        "change_24h": 6.84,
+        "asset": "equity"
+      },
+      {
         "symbol": "SKYD",
         "name": "Skydance Corporation",
-        "price": 6.955,
-        "change_24h": 7.83,
+        "price": 6.875,
+        "change_24h": 6.59,
         "asset": "equity"
       },
       {
         "symbol": "SMDS",
         "name": "DS Smith plc",
-        "price": 10.42,
-        "change_24h": 6.87,
+        "price": 10.38,
+        "change_24h": 6.41,
         "asset": "equity"
       },
       {
         "symbol": "BRC",
         "name": "Brady Corporation",
-        "price": 77.92,
-        "change_24h": 6.54,
-        "asset": "equity"
-      },
-      {
-        "symbol": "XPEV",
-        "name": "XPeng Inc.",
-        "price": 8.4901,
-        "change_24h": 6.53,
+        "price": 77.72,
+        "change_24h": 6.27,
         "asset": "equity"
       },
       {
         "symbol": "PL",
         "name": "Planet Labs PBC",
-        "price": 12.61,
-        "change_24h": 6.64,
+        "price": 12.46,
+        "change_24h": 5.41,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "BIRK",
         "name": "Birkenstock Holding plc",
-        "price": 25.48,
-        "change_24h": -21.6,
+        "price": 25.32,
+        "change_24h": -22.08,
         "asset": "equity"
       },
       {
         "symbol": "UEC",
         "name": "Uranium Energy Corp.",
-        "price": 5.145,
-        "change_24h": -14.24,
+        "price": 5.1399,
+        "change_24h": -14.33,
         "asset": "equity"
       },
       {
         "symbol": "CIEN",
         "name": "Ciena Corporation",
-        "price": 235.22,
-        "change_24h": -10.99,
-        "asset": "equity"
-      },
-      {
-        "symbol": "KNSA",
-        "name": "Kiniksa Pharmaceuticals Interna",
-        "price": 100.15,
-        "change_24h": -9.69,
+        "price": 237.02,
+        "change_24h": -10.3,
         "asset": "equity"
       },
       {
         "symbol": "SBSW",
         "name": "D/B/A Sibanye-Stillwater Limite",
-        "price": 8.135,
-        "change_24h": -9.72,
+        "price": 8.22,
+        "change_24h": -8.77,
+        "asset": "equity"
+      },
+      {
+        "symbol": "KNSA",
+        "name": "Kiniksa Pharmaceuticals Interna",
+        "price": 101.3,
+        "change_24h": -8.65,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 25.62,
-        "change_24h": 5.8,
+        "price": 25.57,
+        "change_24h": 9.23,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 2.0,
-        "change_24h": 5.43,
+        "change_24h": 5.76,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.3,
+        "change_24h": 3.67,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.46,
-        "change_24h": 2.29,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.29,
-        "change_24h": 2.02,
+        "change_24h": 2.6,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.495287,
-        "change_24h": 1.07,
+        "price": 0.494279,
+        "change_24h": 1.03,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.042319,
-        "change_24h": -8.22,
+        "price": 0.042636,
+        "change_24h": -7.57,
         "asset": "crypto"
       },
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.241803,
-        "change_24h": -8.13,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.69,
-        "change_24h": -7.39,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "WBT",
-        "name": "WhiteBIT Coin",
-        "price": 48.86,
-        "change_24h": -6.55,
+        "price": 0.241406,
+        "change_24h": -7.43,
         "asset": "crypto"
       },
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 47284.0,
-        "change_24h": -6.37,
+        "price": 47427.0,
+        "change_24h": -6.4,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 2.71,
+        "change_24h": -6.28,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 336.28,
+        "change_24h": -6.17,
         "asset": "crypto"
       }
     ]
