@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T21:15:41Z",
+  "updated_at": "2026-12-10T21:30:41Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -25,17 +25,17 @@
         "asset": "equity"
       },
       {
-        "symbol": "SMDS",
-        "name": "DS Smith plc",
-        "price": 10.23,
-        "change_24h": 4.92,
-        "asset": "equity"
-      },
-      {
         "symbol": "FRHC",
         "name": "Freedom Holding Corp.",
         "price": 189.17,
         "change_24h": 5.57,
+        "asset": "equity"
+      },
+      {
+        "symbol": "VSNT",
+        "name": "Versant Media Group, Inc.",
+        "price": 37.72,
+        "change_24h": 5.42,
         "asset": "equity"
       }
     ],
@@ -82,73 +82,73 @@
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.101948,
-        "change_24h": 8.03,
+        "price": 0.1031,
+        "change_24h": 9.54,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 1.96,
-        "change_24h": 4.35,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.29,
-        "change_24h": 3.26,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.496539,
-        "change_24h": 2.56,
+        "change_24h": 4.22,
         "asset": "crypto"
       },
       {
         "symbol": "LEO",
         "name": "LEO Token",
-        "price": 9.26,
-        "change_24h": 2.27,
+        "price": 9.3,
+        "change_24h": 2.55,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.496413,
+        "change_24h": 2.51,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.28,
+        "change_24h": 1.73,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.041926,
-        "change_24h": -6.66,
-        "asset": "crypto"
-      },
-      {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.041467,
-        "change_24h": -6.61,
+        "price": 0.041328,
+        "change_24h": -6.86,
         "asset": "crypto"
       },
       {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "price": 47379.0,
-        "change_24h": -5.56,
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.041952,
+        "change_24h": -6.18,
         "asset": "crypto"
       },
       {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.527874,
-        "change_24h": -5.42,
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "price": 0.024413,
+        "change_24h": -5.86,
         "asset": "crypto"
       },
       {
         "symbol": "NEXO",
         "name": "NEXO",
-        "price": 0.528294,
-        "change_24h": -5.33,
+        "price": 0.527493,
+        "change_24h": -5.83,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "price": 47287.0,
+        "change_24h": -5.67,
         "asset": "crypto"
       }
     ]
