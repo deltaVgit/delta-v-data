@@ -1,29 +1,101 @@
 {
-  "picks": [
-    {
-      "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
-      "source": "Decrypt",
-      "category": "macro",
-      "url": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
-      "published_at": "Wed, 09 Dec 2026 19:10:07 +0000",
-      "score": 285.0
-    },
-    {
-      "title": "Ethereum Foundation and Bitmine back DC policy group as quantum fears put Ethereum in ‘war mode’",
-      "source": "The Block",
-      "category": "macro",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585",
-      "published_at": "Wed, 09 Dec 2026 14:00:00 +0000",
-      "score": 222.0
-    },
-    {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "source": "OpenAI Blog",
-      "category": "market",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "published_at": "Wed, 09 Dec 2026 16:00:00 GMT",
-      "score": 126.0
-    }
-  ],
-  "updatedAt": "2026-12-10T06:17:28.854739+00:00"
+ "picks": [
+  {
+   "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+   "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+   "source": "BleepingComputer",
+   "published_at": "Wed, 09 Dec 2026 15:57:15 -0500",
+   "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+   "score": 72
+  },
+  {
+   "title": "[critical] FortiManager / FortiAnalyzer zero-day CVE-2026-147577: unauthenticated auth bypass to code execution, exploited",
+   "url": "https://pwn.watch/i/fortinet-fortimanager-fortianalyzer-auth-bypass-cve-2026-147577",
+   "source": "pwn.watch · Patch now",
+   "published_at": "Thu, 10 Dec 2026 02:00:00 GMT",
+   "summary": "CVE-2026-147577 (FG-IR-26-290) is an improper authentication flaw (CWE-287) in the administrative GUI of Fortinet FortiManager and FortiAnalyzer, including the Cloud editions. An unauthenticated remote attacker can send crafted HTTP or HTTPS requests to run unauthorized code or commands. Fortinet pu",
+   "score": 68
+  },
+  {
+   "title": "[critical] F5 BIG-IP APM zero-day CVE-2026-145717: unauthenticated RCE in TMM via VDI profile, exploited",
+   "url": "https://pwn.watch/i/f5-big-ip-apm-vdi-rce-cve-2026-145717",
+   "source": "pwn.watch · Patch now",
+   "published_at": "Wed, 09 Dec 2026 18:00:00 GMT",
+   "summary": "CVE-2026-145717 is an eval-injection flaw (CWE-95) in F5 BIG-IP Access Policy Manager (APM). When APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, an unauthenticated remote attacker can send crafted requests that make the Traffic Management Microkernel (TMM) run a",
+   "score": 68
+  },
+  {
+   "title": "[high] F5 AI Guardrails and AI Red Team SSRF CVE-2026-144435 exploited, fixed in 10.160.5.1",
+   "url": "https://pwn.watch/i/f5-ai-guardrails-red-team-ssrf-cve-2026-144435",
+   "source": "pwn.watch · Patch now",
+   "published_at": "Wed, 09 Dec 2026 18:00:00 GMT",
+   "summary": "CVE-2026-144435 is a server-side request forgery flaw (CWE-918) in the web interface of F5 AI Guardrails and F5 AI Red Team. When the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting is True, an attacker with high-level admin access can make the system send HTTP requests to services on t",
+   "score": 68
+  },
+  {
+   "title": "[critical] Cisco Secure Email Gateway zero-day CVE-2026-131530: crafted email gets root via Anti-Spam engine, exploited",
+   "url": "https://pwn.watch/i/cisco-secure-email-gateway-antispam-code-injection-cve-2026-131530",
+   "source": "pwn.watch · Patch now",
+   "published_at": "Wed, 09 Dec 2026 18:00:00 GMT",
+   "summary": "CVE-2026-131530 is a code-injection flaw (CWE-95) in the Anti-Spam engine of Cisco AsyncOS for Cisco Secure Email Gateway, physical and virtual, regardless of configuration. An unauthenticated remote attacker sends an email with code hidden in certain SMTP headers through the gateway and can run com",
+   "score": 68
+  },
+  {
+   "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+   "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+   "source": "Hacker News Frontpage",
+   "published_at": "Thu, 10 Dec 2026 01:10:32 +0000",
+   "summary": "Comments URL: Points: 119",
+   "score": 40
+  },
+  {
+   "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+   "source": "Hacker News Frontpage",
+   "published_at": "Thu, 10 Dec 2026 00:10:33 +0000",
+   "summary": "Comments URL: Points: 134",
+   "score": 40
+  },
+  {
+   "title": "Critical Microsoft NemesIIS Flaw Under Active Exploitation",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+   "source": "Dark Reading",
+   "published_at": "Wed, 09 Dec 2026 22:52:05 GMT",
+   "summary": "CVE-2026-142748, a remote code execution flaw affecting Microsoft s Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
+   "score": 40
+  },
+  {
+   "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+   "source": "BleepingComputer",
+   "published_at": "Wed, 09 Dec 2026 18:05:10 -0500",
+   "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
+   "score": 38
+  },
+  {
+   "title": "[high] Hargreaves Lansdown breach exposes client NI numbers, dates of birth and holdings balances",
+   "url": "https://pwn.watch/i/hargreaves-lansdown-client-data-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Wed, 09 Dec 2026 18:00:00 GMT",
+   "summary": "Hargreaves Lansdown, the UK s largest direct-to-consumer investment platform with about 2.2 million clients and £205 billion under administration, said on Dec 9, 2026 that an unauthorised third party obtained some client data. Stolen data includes names, dates of birth, National Insurance numbers, c",
+   "score": 38
+  },
+  {
+   "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+   "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+   "source": "BleepingComputer",
+   "published_at": "Wed, 09 Dec 2026 10:52:58 -0500",
+   "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+   "score": 34
+  },
+  {
+   "title": "[high] 4WD Supacentre: payment card details entered on its website stolen (Nov 30 – Dec 9 2026)",
+   "url": "https://pwn.watch/i/4wd-supacentre-website-payment-card-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Wed, 09 Dec 2026 23:30:00 GMT",
+   "summary": "Australian 4WD and camping retailer 4WD Supacentre (80+ stores) said on Dec 9 2026 that a third party made unauthorised changes to its website. Payment card information entered on the site between Nov 30 and Dec 9 2026 may have been accessed, which covers the Black Friday / Cyber Monday sales period",
+   "score": 30
+  }
+ ],
+ "updatedAt": "2026-12-10T06:19:08.094370+00:00"
 }
