@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T03:30:40Z",
+  "updated_at": "2026-12-10T03:45:40Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -83,34 +83,34 @@
         "symbol": "VVV",
         "name": "Venice Token",
         "price": 25.61,
-        "change_24h": 14.61,
+        "change_24h": 14.39,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.02,
-        "change_24h": 13.24,
+        "price": 2.01,
+        "change_24h": 12.41,
         "asset": "crypto"
       },
       {
         "symbol": "ZRO",
         "name": "LayerZero",
-        "price": 0.69443,
-        "change_24h": 10.55,
+        "price": 0.692544,
+        "change_24h": 9.65,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 2.23,
+        "change_24h": 8.13,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 808.74,
-        "change_24h": 9.2,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "price": 63.06,
+        "price": 804.88,
         "change_24h": 8.08,
         "asset": "crypto"
       }
@@ -119,36 +119,36 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.550689,
-        "change_24h": -12.32,
+        "price": 0.551736,
+        "change_24h": -11.99,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.099739,
-        "change_24h": -6.72,
+        "price": 0.099214,
+        "change_24h": -7.01,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.023834,
-        "change_24h": -2.39,
+        "price": 0.023822,
+        "change_24h": -2.61,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.025421,
-        "change_24h": -2.13,
+        "price": 0.025424,
+        "change_24h": -2.28,
         "asset": "crypto"
       },
       {
         "symbol": "FIGR_HELOC",
         "name": "Figure Heloc",
         "price": 1.04,
-        "change_24h": -1.83,
+        "change_24h": -1.82,
         "asset": "crypto"
       }
     ]
