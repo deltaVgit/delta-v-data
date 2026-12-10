@@ -1,78 +1,78 @@
 {
-  "updated_at": "2026-12-10T14:30:41Z",
+  "updated_at": "2026-12-10T14:45:41Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
-        "symbol": "MBX",
-        "name": "MBX Biosciences, Inc.",
-        "price": 80.45,
-        "change_24h": 0.09,
+        "symbol": "XPEV",
+        "name": "XPeng Inc.",
+        "price": 8.5697,
+        "change_24h": 7.73,
         "asset": "equity"
       },
       {
-        "symbol": "AVAV",
-        "name": "AeroVironment, Inc.",
-        "price": 141.76,
-        "change_24h": 1.21,
+        "symbol": "AVGO",
+        "name": "Broadcom Inc.",
+        "price": 340.54,
+        "change_24h": 7.64,
         "asset": "equity"
       },
       {
-        "symbol": "CHWY",
-        "name": "Chewy, Inc.",
-        "price": 26.56,
-        "change_24h": 0.68,
+        "symbol": "CLS",
+        "name": "Celestica, Inc.",
+        "price": 216.41,
+        "change_24h": 6.65,
         "asset": "equity"
       },
       {
-        "symbol": "MOD",
-        "name": "Modexus Solutions, Inc.",
-        "price": 252.06,
-        "change_24h": 0.36,
+        "symbol": "SMDS",
+        "name": "DS Smith plc",
+        "price": 10.25,
+        "change_24h": 5.18,
         "asset": "equity"
       },
       {
-        "symbol": "DNTH",
-        "name": "Dianthus Therapeutics, Inc.",
-        "price": 98.5,
-        "change_24h": 0.42,
+        "symbol": "GKOS",
+        "name": "Glaukos Corporation",
+        "price": 264.41,
+        "change_24h": 5.47,
         "asset": "equity"
       }
     ],
     "losers": [
       {
-        "symbol": "CAMT",
-        "name": "Camtek Ltd.",
-        "price": 84.38,
-        "change_24h": -3.57,
+        "symbol": "BIRK",
+        "name": "Birkenstock Holding plc",
+        "price": 26.8,
+        "change_24h": -17.48,
         "asset": "equity"
       },
       {
-        "symbol": "WLY",
-        "name": "John Wiley & Sons, Inc.",
-        "price": 47.98,
-        "change_24h": -1.68,
+        "symbol": "UEC",
+        "name": "Uranium Energy Corp.",
+        "price": 5.0912,
+        "change_24h": -15.29,
         "asset": "equity"
       },
       {
-        "symbol": "SAIL",
-        "name": "SailPoint, Inc.",
-        "price": 24.1,
-        "change_24h": 0.67,
+        "symbol": "SYM",
+        "name": "Symbotic Inc.",
+        "price": 33.1,
+        "change_24h": -7.01,
         "asset": "equity"
       },
       {
-        "symbol": "RBRK",
-        "name": "Rubrik, Inc.",
-        "price": 111.56,
-        "change_24h": 1.82,
+        "symbol": "SBSW",
+        "name": "D/B/A Sibanye-Stillwater Limite",
+        "price": 8.44,
+        "change_24h": -6.38,
         "asset": "equity"
       },
       {
-        "symbol": "GTLB",
-        "name": "GitLab Inc.",
-        "price": 52.84,
-        "change_24h": -0.52,
+        "symbol": "POWL",
+        "name": "Powell Industries, Inc.",
+        "price": 156.0,
+        "change_24h": -6.82,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 26.27,
-        "change_24h": 12.76,
+        "price": 26.24,
+        "change_24h": 11.83,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.02,
-        "change_24h": 8.22,
+        "price": 2.04,
+        "change_24h": 7.45,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.31,
-        "change_24h": 4.46,
+        "price": 1.32,
+        "change_24h": 3.23,
         "asset": "crypto"
       },
       {
         "symbol": "AAVE",
         "name": "Aave",
-        "price": 94.64,
-        "change_24h": 4.11,
+        "price": 94.67,
+        "change_24h": 3.02,
         "asset": "crypto"
       },
       {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.45,
-        "change_24h": 2.92,
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.500973,
+        "change_24h": 2.4,
         "asset": "crypto"
       }
     ],
@@ -120,35 +120,35 @@
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "price": 2.74,
-        "change_24h": -6.85,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 338.13,
-        "change_24h": -5.0,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ENA",
-        "name": "Ethena",
-        "price": 0.100941,
-        "change_24h": -4.94,
+        "change_24h": -7.83,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.043027,
-        "change_24h": -4.35,
+        "price": 0.043171,
+        "change_24h": -6.5,
         "asset": "crypto"
       },
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.248368,
-        "change_24h": -4.26,
+        "price": 0.247613,
+        "change_24h": -6.22,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 337.46,
+        "change_24h": -5.34,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ENA",
+        "name": "Ethena",
+        "price": 0.100445,
+        "change_24h": -5.33,
         "asset": "crypto"
       }
     ]
