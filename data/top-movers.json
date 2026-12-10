@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T22:15:41Z",
+  "updated_at": "2026-12-10T22:30:42Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,22 +82,29 @@
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.099639,
-        "change_24h": 5.07,
+        "price": 0.099765,
+        "change_24h": 5.21,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.4,
+        "change_24h": 2.93,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.496972,
-        "change_24h": 2.72,
+        "price": 0.496341,
+        "change_24h": 2.66,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.46,
-        "change_24h": 2.7,
+        "price": 1.45,
+        "change_24h": 2.51,
         "asset": "crypto"
       },
       {
@@ -106,49 +113,42 @@
         "price": 9.3,
         "change_24h": 2.4,
         "asset": "crypto"
-      },
-      {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 1.95,
-        "change_24h": 1.86,
-        "asset": "crypto"
       }
     ],
     "losers": [
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.041479,
-        "change_24h": -7.56,
+        "price": 0.041397,
+        "change_24h": -7.68,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.041224,
-        "change_24h": -7.08,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEXO",
-        "name": "NEXO",
-        "price": 0.52695,
-        "change_24h": -6.45,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.024539,
-        "change_24h": -6.4,
+        "price": 0.041393,
+        "change_24h": -6.63,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.526628,
-        "change_24h": -5.86,
+        "price": 0.526613,
+        "change_24h": -6.26,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "price": 0.024624,
+        "change_24h": -5.81,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NEXO",
+        "name": "NEXO",
+        "price": 0.529711,
+        "change_24h": -5.7,
         "asset": "crypto"
       }
     ]
