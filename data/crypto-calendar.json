@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T17:05:40Z",
+ "updated_at": "2026-12-11T18:05:39Z",
  "sources": [
   "coinpaprika",
   "panews",
@@ -9,6 +9,24 @@
  ],
  "note": "DefiLlama unlocks API now paid (402); unlock stream via news coverage until a free schedule feed returns.",
  "events": [
+  {
+   "date": "2026-12-11",
+   "ts": 1797011024,
+   "kind": "news",
+   "symbol": "",
+   "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+   "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+   "source": "cointelegraph"
+  },
+  {
+   "date": "2026-12-11",
+   "ts": 1797008744,
+   "kind": "news",
+   "symbol": "",
+   "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+   "link": "<![CDATA[https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+   "source": "cointelegraph"
+  },
   {
    "date": "2026-12-11",
    "ts": 1796996301,
@@ -170,33 +188,6 @@
    "title": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
    "link": "<![CDATA[https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
    "source": "cointelegraph"
-  },
-  {
-   "date": "2026-12-10",
-   "ts": 1796923839,
-   "kind": "news",
-   "symbol": "",
-   "title": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
-   "link": "<![CDATA[https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-   "source": "cointelegraph"
-  },
-  {
-   "date": "2026-12-10",
-   "ts": 1796921107,
-   "kind": "news",
-   "symbol": "",
-   "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
-   "link": "<![CDATA[https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-   "source": "cointelegraph"
-  },
-  {
-   "date": "2026-12-10",
-   "ts": 1796880600,
-   "kind": "other",
-   "symbol": "",
-   "title": "TSMC releases revenue report for November 2026",
-   "link": "",
-   "source": "panews"
   }
  ]
 }
