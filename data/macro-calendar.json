@@ -1,28 +1,7 @@
 {
-  "updated": "2026-12-10T23:45:41.265575Z",
-  "period": "2026-12-10 \u2192 2027-01-24",
+  "updated": "2026-12-11T00:00:44.437174Z",
+  "period": "2026-12-11 \u2192 2027-01-25",
   "events": [
-    {
-      "date": "2026-12-10",
-      "label": "US Initial Jobless Claims",
-      "currency": "USD",
-      "impact": "medium",
-      "country": "US"
-    },
-    {
-      "date": "2026-12-10",
-      "label": "ECB Rate Decision",
-      "currency": "EUR",
-      "impact": "high",
-      "country": "EU"
-    },
-    {
-      "date": "2026-12-10",
-      "label": "Japan GDP (QoQ)",
-      "currency": "JPY",
-      "impact": "medium",
-      "country": "JP"
-    },
     {
       "date": "2026-12-11",
       "label": "US PPI (MoM)",
@@ -281,6 +260,27 @@
       "currency": "GBP",
       "impact": "medium",
       "country": "UK"
+    },
+    {
+      "date": "2027-01-11",
+      "label": "China CPI (YoY)",
+      "currency": "CNY",
+      "impact": "medium",
+      "country": "CN"
+    },
+    {
+      "date": "2027-01-12",
+      "label": "EU ZEW Economic Sentiment",
+      "currency": "EUR",
+      "impact": "medium",
+      "country": "EU"
+    },
+    {
+      "date": "2027-01-13",
+      "label": "US CPI (MoM)",
+      "currency": "USD",
+      "impact": "high",
+      "country": "US"
     }
   ]
 }
