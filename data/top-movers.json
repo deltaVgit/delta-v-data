@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T04:15:41Z",
+  "updated_at": "2026-12-11T04:30:41Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.09947,
-        "change_24h": 7.05,
+        "price": 0.099965,
+        "change_24h": 7.31,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.45,
-        "change_24h": 4.47,
+        "price": 4.5,
+        "change_24h": 5.46,
         "asset": "crypto"
       },
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 36.7,
-        "change_24h": 3.49,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PEPE",
-        "name": "Pepe",
-        "price": 4e-06,
-        "change_24h": 3.15,
+        "price": 36.82,
+        "change_24h": 3.41,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.46,
-        "change_24h": 2.36,
+        "change_24h": 2.5,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PEPE",
+        "name": "Pepe",
+        "price": 4e-06,
+        "change_24h": 2.28,
         "asset": "crypto"
       }
     ],
@@ -120,35 +120,35 @@
         "symbol": "VVV",
         "name": "Venice Token",
         "price": 22.54,
-        "change_24h": -11.66,
+        "change_24h": -11.61,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.040151,
-        "change_24h": -7.25,
+        "price": 0.040281,
+        "change_24h": -7.19,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 747.96,
-        "change_24h": -7.17,
+        "price": 747.7,
+        "change_24h": -7.05,
         "asset": "crypto"
       },
       {
         "symbol": "JUP",
         "name": "Jupiter",
-        "price": 0.192784,
-        "change_24h": -6.81,
+        "price": 0.192971,
+        "change_24h": -6.75,
         "asset": "crypto"
       },
       {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.041319,
-        "change_24h": -5.86,
+        "symbol": "INJ",
+        "name": "Injective",
+        "price": 4.96,
+        "change_24h": -6.37,
         "asset": "crypto"
       }
     ]
