@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T23:15:14Z",
+  "updated_at": "2026-12-11T23:30:17Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.66,
-        "change_24h": 14.46,
-        "asset": "crypto"
-      },
-      {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.05246,
-        "change_24h": 9.19,
+        "price": 0.053129,
+        "change_24h": 10.27,
         "asset": "crypto"
       },
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 38.81,
-        "change_24h": 7.76,
+        "price": 38.58,
+        "change_24h": 7.32,
         "asset": "crypto"
       },
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 84.63,
-        "change_24h": 5.99,
+        "price": 84.74,
+        "change_24h": 6.09,
         "asset": "crypto"
       },
       {
-        "symbol": "GRAM",
-        "name": "Gram (prev. Toncoin)",
-        "price": 0.78071,
+        "symbol": "XLM",
+        "name": "Stellar",
+        "price": 0.123614,
+        "change_24h": 5.59,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.101509,
         "change_24h": 5.38,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001774,
-        "change_24h": -7.83,
-        "asset": "crypto"
-      },
-      {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 22.13,
-        "change_24h": -7.35,
+        "price": 22.04,
+        "change_24h": -6.68,
         "asset": "crypto"
       },
       {
         "symbol": "KCS",
         "name": "KuCoin",
         "price": 4.28,
-        "change_24h": -4.53,
+        "change_24h": -4.67,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 717.65,
-        "change_24h": -4.39,
+        "price": 718.48,
+        "change_24h": -3.8,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 1.88,
-        "change_24h": -3.5,
+        "change_24h": -3.36,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.039652,
+        "change_24h": -3.29,
         "asset": "crypto"
       }
     ]
