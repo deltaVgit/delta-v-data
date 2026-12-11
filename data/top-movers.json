@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T08:00:46Z",
+  "updated_at": "2026-12-11T08:15:41Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.100487,
-        "change_24h": 9.64,
+        "price": 0.100035,
+        "change_24h": 8.64,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001824,
-        "change_24h": 9.52,
+        "price": 0.001811,
+        "change_24h": 8.32,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.499669,
-        "change_24h": 2.36,
+        "price": 0.49965,
+        "change_24h": 2.45,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.47,
-        "change_24h": 2.12,
+        "price": 4.48,
+        "change_24h": 2.01,
         "asset": "crypto"
       },
       {
         "symbol": "LEO",
         "name": "LEO Token",
         "price": 9.29,
-        "change_24h": 2.05,
+        "change_24h": 1.99,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 21.7,
-        "change_24h": -14.71,
-        "asset": "crypto"
-      },
-      {
         "symbol": "ZRO",
         "name": "LayerZero",
-        "price": 0.622359,
-        "change_24h": -12.38,
+        "price": 0.621928,
+        "change_24h": -11.73,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 710.63,
-        "change_24h": -11.32,
+        "price": 716.17,
+        "change_24h": -9.83,
         "asset": "crypto"
       },
       {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.55,
-        "change_24h": -9.58,
+        "symbol": "SKY",
+        "name": "Sky",
+        "price": 0.039455,
+        "change_24h": -9.12,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.040466,
-        "change_24h": -9.49,
+        "price": 0.040567,
+        "change_24h": -9.02,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 2.57,
+        "change_24h": -9.0,
         "asset": "crypto"
       }
     ]
