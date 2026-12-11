@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T21:15:14Z",
+  "updated_at": "2026-12-11T21:30:18Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "LTC",
-        "name": "Litecoin",
-        "price": 38.79,
-        "change_24h": 7.17,
-        "asset": "crypto"
-      },
-      {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.55,
-        "change_24h": 6.58,
+        "price": 1.59,
+        "change_24h": 10.12,
         "asset": "crypto"
       },
       {
-        "symbol": "XLM",
-        "name": "Stellar",
-        "price": 0.123921,
-        "change_24h": 5.55,
+        "symbol": "LTC",
+        "name": "Litecoin",
+        "price": 38.58,
+        "change_24h": 6.99,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.0511,
-        "change_24h": 5.08,
+        "price": 0.0516,
+        "change_24h": 6.63,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
         "price": 4.6,
-        "change_24h": 5.03,
+        "change_24h": 5.62,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "OKB",
+        "name": "OKB",
+        "price": 84.47,
+        "change_24h": 4.56,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 21.88,
-        "change_24h": -9.85,
+        "price": 21.9,
+        "change_24h": -9.69,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001823,
-        "change_24h": -9.14,
+        "price": 0.001826,
+        "change_24h": -6.29,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 705.72,
-        "change_24h": -7.03,
+        "price": 710.7,
+        "change_24h": -6.23,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 1.85,
-        "change_24h": -5.56,
+        "price": 1.86,
+        "change_24h": -5.0,
         "asset": "crypto"
       },
       {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 324.96,
-        "change_24h": -5.32,
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.039917,
+        "change_24h": -4.88,
         "asset": "crypto"
       }
     ]
