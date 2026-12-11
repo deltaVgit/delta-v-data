@@ -1,101 +1,29 @@
 {
- "picks": [
-  {
-   "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-   "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-   "source": "BleepingComputer",
-   "published_at": "Fri, 11 Dec 2026 05:58:58 -0500",
-   "summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
-   "score": 72
-  },
-  {
-   "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-   "source": "BleepingComputer",
-   "published_at": "Fri, 11 Dec 2026 02:04:46 -0500",
-   "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
-   "score": 72
-  },
-  {
-   "title": "[critical] Microsoft SharePoint Server CVE-2026-56164: auth bypass exploited as a zero-day by China-nexus PLUME CASTLE",
-   "url": "https://pwn.watch/i/microsoft-sharepoint-server-cve-2026-56164",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Fri, 11 Dec 2026 15:30:00 GMT",
-   "summary": "CVE-2026-56164 is a missing-authentication-for-critical-function flaw in on-premises Microsoft SharePoint Server (Subscription Edition, 2019, 2016), fixed in the July 14, 2026 security updates and added to CISA KEV the same day. On Dec 10, 2026 Google Threat Intelligence Group and Mandiant reported ",
-   "score": 68
-  },
-  {
-   "title": "[critical] Craft CMS: unauthenticated RCE (CVE-2025-32432), exploited",
-   "url": "https://pwn.watch/i/craft-cms-cve-2025-32432",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Fri, 11 Dec 2026 08:56:46 GMT",
-   "summary": "Craft CMS 3.x, 4.x and 5.x are vulnerable to unauthenticated remote code execution via code injection (an additional fix for CVE-2023-41892). Fixed in 3.9.15, 4.14.15 and 5.6.17. Added to CISA KEV on 2026-03-20. Status: closed · Patch: patched · Fixed in: 3.9.15, 4.14.15, 5.6.17 Latest updates: 2026",
-   "score": 68
-  },
-  {
-   "title": "[high] Exposed ransomware server shows 238 FortiGate firewalls backdoored in 27 countries (Contracon)",
-   "url": "https://pwn.watch/i/contracon-ransomware-238-fortigate-firewalls-backdoored-dec-2026",
-   "source": "pwn.watch · Breaches",
-   "published_at": "Fri, 11 Dec 2026 01:05:00 GMT",
-   "summary": "SOCRadar found a ransomware affiliate s staging server exposed through an unauthenticated Python HTTP server, with files collected Oct 3–7, 2026. It held administrator sessions for 238 Fortinet FortiGate firewalls in 27 countries, 87% of them in Asia, and about 60 exported firewall configurations, e",
-   "score": 62
-  },
-  {
-   "title": "[high] Avant breach: attackers used a vendor s credentials to steal SSNs and bank details of nearly 11 million people",
-   "url": "https://pwn.watch/i/avant-data-breach-11-million-dec-2026",
-   "source": "pwn.watch · Breaches",
-   "published_at": "Fri, 11 Dec 2026 15:30:00 GMT",
-   "summary": "Chicago online lender Avant disclosed that an unauthorized third party accessed data it stores using a third-party vendor s credentials, with the earliest access on April 8, 2026. Avant spotted an alert on October 27, 2026 and on November 7 confirmed personal information was involved: depending on t",
-   "score": 54
-  },
-  {
-   "title": "[critical] Next.js out-of-band release fixes two unauthenticated RCEs (SVG image optimization CVE-2026-96889, use cache CVE-2026-126187)",
-   "url": "https://pwn.watch/i/nextjs-october-2026-rce-security-release",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Fri, 11 Dec 2026 01:05:00 GMT",
-   "summary": "On Oct 14 2026 Vercel shipped Next.js 16.4.1 and 15.5.28 with two critical unauthenticated remote code execution fixes held back from the September release: CVE-2026-96889 / GHSA-2464-fhr4-w9xw, a use-after-free in librsvg (via sharp) reachable through the Image Optimization API when SVGs are proces",
-   "score": 52
-  },
-  {
-   "title": "AI Agent Exploited Power BI Report Server Flaw, Zscaler Says",
-   "url": "https://thedefiant.io/frontier/ai/ai-agent-exploited-power-bi-report-server-flaw-zscaler-says",
-   "source": "The Defiant",
-   "published_at": "Fri, 11 Dec 2026 20:59:45 GMT",
-   "summary": "The attacker already had administrator credentials. Microsoft has not publicly confirmed which versions are affected or whether the latest release fixes the flaw.",
-   "score": 40
-  },
-  {
-   "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
-   "source": "Dark Reading",
-   "published_at": "Fri, 11 Dec 2026 18:26:41 GMT",
-   "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
-   "score": 40
-  },
-  {
-   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-   "source": "BleepingComputer",
-   "published_at": "Fri, 11 Dec 2026 04:34:17 -0500",
-   "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
-   "score": 40
-  },
-  {
-   "title": "[high] Ryanair: breach at payment provider APEXX exposes names, contact details and booking references of ~500,000 passengers",
-   "url": "https://pwn.watch/i/ryanair-apexx-payment-provider-breach-500k-dec-2026",
-   "source": "pwn.watch · Breaches",
-   "published_at": "Sat, 12 Dec 2026 09:00:00 GMT",
-   "summary": "On Dec 11, 2026 Ryanair confirmed that a data breach at its third-party payment service provider APEXX, a London-based payments firm, exposed the names, contact details and booking reference numbers of about 500,000 Ryanair passengers. Ryanair says no payment information was affected and the inciden",
-   "score": 38
-  },
-  {
-   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-   "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-   "source": "BleepingComputer",
-   "published_at": "Fri, 11 Dec 2026 15:16:48 -0500",
-   "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-   "score": 38
-  }
- ],
- "updatedAt": "2026-12-11T21:08:14.522305+00:00"
+  "picks": [
+    {
+      "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+      "source": "Decrypt",
+      "category": "macro",
+      "url": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
+      "published_at": "Fri, 11 Dec 2026 15:03:37 +0000",
+      "score": 201.0
+    },
+    {
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "source": "Krebs on Security",
+      "category": "macro",
+      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "published_at": "Fri, 11 Dec 2026 13:07:34 +0000",
+      "score": 156.0
+    },
+    {
+      "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
+      "source": "Dark Reading",
+      "category": "macro",
+      "url": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
+      "published_at": "Fri, 11 Dec 2026 18:24:17 GMT",
+      "score": 150.0
+    }
+  ],
+  "updatedAt": "2026-12-11T21:16:39.930355+00:00"
 }
