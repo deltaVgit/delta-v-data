@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T19:05:39Z",
+ "updated_at": "2026-12-11T20:05:39Z",
  "sources": [
   "coinpaprika",
   "panews",
@@ -9,6 +9,15 @@
  ],
  "note": "DefiLlama unlocks API now paid (402); unlock stream via news coverage until a free schedule feed returns.",
  "events": [
+  {
+   "date": "2026-12-11",
+   "ts": 1797019179,
+   "kind": "news",
+   "symbol": "",
+   "title": "Ledger finds seven more apps affected by private key vulnerability",
+   "link": "<![CDATA[https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+   "source": "cointelegraph"
+  },
   {
    "date": "2026-12-11",
    "ts": 1797011024,
@@ -178,15 +187,6 @@
    "symbol": "",
    "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
    "link": "<![CDATA[https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-   "source": "cointelegraph"
-  },
-  {
-   "date": "2026-12-10",
-   "ts": 1796925401,
-   "kind": "news",
-   "symbol": "",
-   "title": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
-   "link": "<![CDATA[https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
    "source": "cointelegraph"
   }
  ]
