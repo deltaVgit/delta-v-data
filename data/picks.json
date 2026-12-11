@@ -1,29 +1,101 @@
 {
-  "picks": [
-    {
-      "title": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
-      "source": "Decrypt",
-      "category": "macro",
-      "url": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation",
-      "published_at": "Thu, 10 Dec 2026 17:46:30 +0000",
-      "score": 285.0
-    },
-    {
-      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "source": "BleepingComputer",
-      "category": "macro",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-      "published_at": "Thu, 10 Dec 2026 15:18:19 -0500",
-      "score": 195.0
-    },
-    {
-      "title": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
-      "source": "The Block",
-      "category": "market",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
-      "published_at": "Thu, 10 Dec 2026 18:41:19 +0000",
-      "score": 162.0
-    }
-  ],
-  "updatedAt": "2026-12-11T12:02:23.833153+00:00"
+ "picks": [
+  {
+   "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+   "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+   "source": "Ars Technica",
+   "published_at": "Thu, 10 Dec 2026 21:02:53 +0000",
+   "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+   "score": 104
+  },
+  {
+   "title": "[critical] Microsoft IIS out-of-band fix for exploited zero-day CVE-2026-105519 (path equivalence, Forms auth bypass to RCE, CISA KEV)",
+   "url": "https://pwn.watch/i/microsoft-iis-oob-zero-day-cve-2026-105519",
+   "source": "pwn.watch · Patch now",
+   "published_at": "Thu, 10 Dec 2026 22:30:00 GMT",
+   "summary": "On Dec 10, 2026 Microsoft shipped an out-of-band Windows update for CVE-2026-105519, an improper resolution of path equivalence flaw (CWE-41) in Internet Information Services. Microsoft rates it Critical (CVSS 3.1 8.1) and marks it as both exploited and publicly disclosed. An unauthenticated attacke",
+   "score": 84
+  },
+  {
+   "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+   "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+   "source": "BleepingComputer",
+   "published_at": "Fri, 11 Dec 2026 05:58:58 -0500",
+   "summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
+   "score": 72
+  },
+  {
+   "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+   "source": "BleepingComputer",
+   "published_at": "Fri, 11 Dec 2026 02:04:46 -0500",
+   "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
+   "score": 72
+  },
+  {
+   "title": "Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero",
+   "url": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288",
+   "source": "The Block",
+   "published_at": "Thu, 10 Dec 2026 20:40:56 +0000",
+   "summary": "Nestlé said employee, consumer and partner data was accessed but business operations are unaffected.",
+   "score": 72
+  },
+  {
+   "title": "[critical] Craft CMS: unauthenticated RCE (CVE-2025-32432), exploited",
+   "url": "https://pwn.watch/i/craft-cms-cve-2025-32432",
+   "source": "pwn.watch · Patch now",
+   "published_at": "Fri, 11 Dec 2026 08:56:46 GMT",
+   "summary": "Craft CMS 3.x, 4.x and 5.x are vulnerable to unauthenticated remote code execution via code injection (an additional fix for CVE-2023-41892). Fixed in 3.9.15, 4.14.15 and 5.6.17. Added to CISA KEV on 2026-03-20. Status: closed · Patch: patched · Fixed in: 3.9.15, 4.14.15, 5.6.17 Latest updates: 2026",
+   "score": 68
+  },
+  {
+   "title": "[high] PAN-OS SAML signature validation flaw CVE-2026-0342: unauthenticated DoS and SSRF, exploited (CISA KEV)",
+   "url": "https://pwn.watch/i/palo-alto-networks-pan-os-saml-signature-cve-2026-0342",
+   "source": "pwn.watch · Patch now",
+   "published_at": "Thu, 10 Dec 2026 16:10:00 GMT",
+   "summary": "",
+   "score": 68
+  },
+  {
+   "title": "[high] Exposed ransomware server shows 238 FortiGate firewalls backdoored in 27 countries (Contracon)",
+   "url": "https://pwn.watch/i/contracon-ransomware-238-fortigate-firewalls-backdoored-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Fri, 11 Dec 2026 01:05:00 GMT",
+   "summary": "SOCRadar found a ransomware affiliate s staging server exposed through an unauthenticated Python HTTP server, with files collected Oct 3–7, 2026. It held administrator sessions for 238 Fortinet FortiGate firewalls in 27 countries, 87% of them in Asia, and about 60 exported firewall configurations, e",
+   "score": 62
+  },
+  {
+   "title": "[critical] Next.js out-of-band release fixes two unauthenticated RCEs (SVG image optimization CVE-2026-96889, use cache CVE-2026-126187)",
+   "url": "https://pwn.watch/i/nextjs-october-2026-rce-security-release",
+   "source": "pwn.watch · Patch now",
+   "published_at": "Fri, 11 Dec 2026 01:05:00 GMT",
+   "summary": "On Oct 14 2026 Vercel shipped Next.js 16.4.1 and 15.5.28 with two critical unauthenticated remote code execution fixes held back from the September release: CVE-2026-96889 / GHSA-2464-fhr4-w9xw, a use-after-free in librsvg (via sharp) reachable through the Image Optimization API when SVGs are proces",
+   "score": 52
+  },
+  {
+   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "published_at": "Thu, 10 Dec 2026 15:18:19 -0500",
+   "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+   "score": 48
+  },
+  {
+   "title": "Primal Patches Web Exploit That Exposed Nostr Keys",
+   "url": "https://thedefiant.io/news/security/primal-patches-web-exploit-that-exposed-nostr-keys",
+   "source": "The Defiant",
+   "published_at": "Fri, 11 Dec 2026 09:56:43 GMT",
+   "summary": "The social app urged users to revoke bitcoin wallet connections in the wallets themselves and check for payments they didn’t authorize.",
+   "score": 40
+  },
+  {
+   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+   "source": "BleepingComputer",
+   "published_at": "Fri, 11 Dec 2026 04:34:17 -0500",
+   "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+   "score": 40
+  }
+ ],
+ "updatedAt": "2026-12-11T12:08:28.501775+00:00"
 }
