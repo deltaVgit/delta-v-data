@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T02:30:41Z",
+  "updated_at": "2026-12-11T02:45:40Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -83,72 +83,72 @@
         "symbol": "RAIN",
         "name": "Rain",
         "price": 0.001912,
-        "change_24h": 13.62,
+        "change_24h": 13.54,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.099341,
-        "change_24h": 5.69,
+        "price": 0.0981,
+        "change_24h": 4.29,
         "asset": "crypto"
       },
       {
-        "symbol": "PEPE",
-        "name": "Pepe",
-        "price": 4e-06,
-        "change_24h": 2.9,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.39,
+        "change_24h": 2.88,
         "asset": "crypto"
       },
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 36.52,
-        "change_24h": 2.65,
+        "price": 36.45,
+        "change_24h": 2.31,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.497078,
-        "change_24h": 2.6,
+        "price": 0.495976,
+        "change_24h": 2.15,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.040817,
-        "change_24h": -6.98,
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 22.93,
+        "change_24h": -8.15,
         "asset": "crypto"
       },
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 23.14,
-        "change_24h": -6.83,
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.040845,
+        "change_24h": -6.82,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.040538,
+        "price": 0.040501,
         "change_24h": -6.61,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.093766,
-        "change_24h": -6.03,
+        "price": 0.093188,
+        "change_24h": -6.46,
         "asset": "crypto"
       },
       {
-        "symbol": "ZRO",
-        "name": "LayerZero",
-        "price": 0.651712,
-        "change_24h": -5.83,
+        "symbol": "JUP",
+        "name": "Jupiter",
+        "price": 0.192644,
+        "change_24h": -6.46,
         "asset": "crypto"
       }
     ]
