@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-11T18:30:41Z",
+  "updated_at": "2026-12-11T18:45:42Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "ULCC",
         "name": "Frontier Group Holdings, Inc.",
-        "price": 9.535,
-        "change_24h": 18.46,
+        "price": 9.5168,
+        "change_24h": 18.22,
         "asset": "equity"
       },
       {
         "symbol": "AGLT",
         "name": "Agility Robotics, Inc.",
-        "price": 10.31,
-        "change_24h": 12.92,
+        "price": 10.44,
+        "change_24h": 14.36,
+        "asset": "equity"
+      },
+      {
+        "symbol": "VSEC",
+        "name": "VSE Corporation",
+        "price": 188.63,
+        "change_24h": 12.41,
         "asset": "equity"
       },
       {
         "symbol": "MMYT",
         "name": "MakeMyTrip Limited",
-        "price": 59.5,
-        "change_24h": 11.86,
+        "price": 59.92,
+        "change_24h": 12.65,
         "asset": "equity"
       },
       {
         "symbol": "ALK",
         "name": "Alaska Air Group, Inc.",
-        "price": 39.16,
-        "change_24h": 11.7,
-        "asset": "equity"
-      },
-      {
-        "symbol": "ALGT",
-        "name": "Allegiant Travel Company",
-        "price": 96.17,
-        "change_24h": 11.55,
+        "price": 39.1,
+        "change_24h": 11.53,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "GME",
         "name": "GameStop Corporation",
-        "price": 21.36,
-        "change_24h": -15.34,
+        "price": 21.5,
+        "change_24h": -14.78,
         "asset": "equity"
       },
       {
         "symbol": "FIZZ",
         "name": "National Beverage Corp.",
-        "price": 35.88,
-        "change_24h": -9.42,
+        "price": 35.14,
+        "change_24h": -11.29,
         "asset": "equity"
       },
       {
         "symbol": "PTEN",
         "name": "Patterson-UTI Energy, Inc.",
-        "price": 9.405,
-        "change_24h": -8.87,
+        "price": 9.425,
+        "change_24h": -8.67,
         "asset": "equity"
       },
       {
         "symbol": "IREN",
         "name": "IREN LIMITED",
-        "price": 12.56,
-        "change_24h": -8.58,
+        "price": 12.55,
+        "change_24h": -8.66,
         "asset": "equity"
       },
       {
         "symbol": "SSL",
         "name": "Sasol Ltd.",
-        "price": 10.78,
-        "change_24h": -8.61,
+        "price": 10.79,
+        "change_24h": -8.48,
         "asset": "equity"
       }
     ]
@@ -82,73 +82,73 @@
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 40.22,
-        "change_24h": 13.3,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.102566,
-        "change_24h": 6.06,
+        "price": 40.23,
+        "change_24h": 12.61,
         "asset": "crypto"
       },
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.07012,
-        "change_24h": 4.82,
+        "price": 0.070833,
+        "change_24h": 8.01,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.050803,
-        "change_24h": 4.6,
+        "price": 0.050672,
+        "change_24h": 4.31,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.100834,
+        "change_24h": 4.06,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.63,
-        "change_24h": 4.27,
+        "price": 4.56,
+        "change_24h": 3.97,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001763,
-        "change_24h": -13.4,
-        "asset": "crypto"
-      },
-      {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 22.33,
-        "change_24h": -7.83,
+        "price": 22.08,
+        "change_24h": -9.69,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 1.85,
-        "change_24h": -7.69,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.040091,
-        "change_24h": -6.52,
+        "price": 1.83,
+        "change_24h": -8.61,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 705.89,
-        "change_24h": -6.41,
+        "price": 702.84,
+        "change_24h": -6.91,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.040062,
+        "change_24h": -6.31,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 324.51,
+        "change_24h": -4.89,
         "asset": "crypto"
       }
     ]
