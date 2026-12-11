@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T07:45:41Z",
+  "updated_at": "2026-12-11T08:00:46Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.10121,
-        "change_24h": 10.78,
+        "price": 0.100487,
+        "change_24h": 9.64,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001847,
-        "change_24h": 10.2,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.53,
-        "change_24h": 2.91,
+        "price": 0.001824,
+        "change_24h": 9.52,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.499808,
-        "change_24h": 2.74,
+        "price": 0.499669,
+        "change_24h": 2.36,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.47,
+        "change_24h": 2.12,
         "asset": "crypto"
       },
       {
         "symbol": "LEO",
         "name": "LEO Token",
         "price": 9.29,
-        "change_24h": 1.77,
+        "change_24h": 2.05,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 21.85,
-        "change_24h": -13.62,
+        "price": 21.7,
+        "change_24h": -14.71,
         "asset": "crypto"
       },
       {
         "symbol": "ZRO",
         "name": "LayerZero",
-        "price": 0.629164,
-        "change_24h": -11.4,
+        "price": 0.622359,
+        "change_24h": -12.38,
         "asset": "crypto"
       },
       {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.040664,
-        "change_24h": -9.12,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "INJ",
-        "name": "Injective",
-        "price": 4.81,
-        "change_24h": -9.02,
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 710.63,
+        "change_24h": -11.32,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 2.57,
-        "change_24h": -8.75,
+        "price": 2.55,
+        "change_24h": -9.58,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.040466,
+        "change_24h": -9.49,
         "asset": "crypto"
       }
     ]
