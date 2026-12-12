@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T11:15:13Z",
+  "updated_at": "2026-12-12T11:30:19Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -83,35 +83,35 @@
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.62,
-        "change_24h": 10.2,
+        "change_24h": 10.18,
         "asset": "crypto"
       },
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 38.71,
-        "change_24h": 4.96,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "OKB",
-        "name": "OKB",
-        "price": 85.54,
-        "change_24h": 4.86,
+        "price": 38.77,
+        "change_24h": 5.26,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.053199,
-        "change_24h": 4.38,
+        "price": 0.053325,
+        "change_24h": 4.72,
         "asset": "crypto"
       },
       {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 4.26,
-        "change_24h": 3.72,
+        "symbol": "OKB",
+        "name": "OKB",
+        "price": 85.71,
+        "change_24h": 4.44,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001848,
+        "change_24h": 3.69,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.477436,
-        "change_24h": -5.67,
+        "price": 0.476457,
+        "change_24h": -5.92,
         "asset": "crypto"
       },
       {
         "symbol": "KCS",
         "name": "KuCoin",
-        "price": 4.26,
-        "change_24h": -5.57,
+        "price": 4.25,
+        "change_24h": -5.77,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.038945,
-        "change_24h": -4.11,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.234654,
-        "change_24h": -3.57,
+        "price": 0.038997,
+        "change_24h": -4.46,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.023661,
-        "change_24h": -3.53,
+        "price": 0.023638,
+        "change_24h": -4.24,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.233809,
+        "change_24h": -3.81,
         "asset": "crypto"
       }
     ]
