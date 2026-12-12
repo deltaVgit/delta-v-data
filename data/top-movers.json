@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T16:30:15Z",
+  "updated_at": "2026-12-12T16:45:13Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -83,28 +83,28 @@
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.64,
-        "change_24h": 12.39,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 4.45,
-        "change_24h": 7.57,
+        "change_24h": 11.95,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 1.96,
-        "change_24h": 6.87,
+        "price": 1.97,
+        "change_24h": 7.87,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.053881,
-        "change_24h": 6.32,
+        "price": 0.054207,
+        "change_24h": 7.58,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.557167,
+        "change_24h": 4.9,
         "asset": "crypto"
       },
       {
@@ -119,36 +119,36 @@
       {
         "symbol": "KCS",
         "name": "KuCoin",
-        "price": 4.12,
-        "change_24h": -6.6,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.36,
-        "change_24h": -5.59,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.097182,
-        "change_24h": -5.09,
+        "price": 4.11,
+        "change_24h": -6.31,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.022997,
-        "change_24h": -4.87,
+        "price": 0.023033,
+        "change_24h": -4.29,
         "asset": "crypto"
       },
       {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001786,
-        "change_24h": -4.22,
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.097549,
+        "change_24h": -4.24,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.4,
+        "change_24h": -3.78,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.237456,
+        "change_24h": -3.52,
         "asset": "crypto"
       }
     ]
