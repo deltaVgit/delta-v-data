@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T09:05:11Z",
+ "updated_at": "2026-12-12T10:05:12Z",
  "sources": [
   "coinpaprika",
   "panews",
@@ -9,6 +9,15 @@
  ],
  "note": "DefiLlama unlocks API now paid (402); unlock stream via news coverage until a free schedule feed returns.",
  "events": [
+  {
+   "date": "2026-12-12",
+   "ts": 1797066780,
+   "kind": "news",
+   "symbol": "",
+   "title": "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report",
+   "link": "<![CDATA[https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
+   "source": "cointelegraph"
+  },
   {
    "date": "2026-12-12",
    "ts": 1797057840,
@@ -178,15 +187,6 @@
    "symbol": "",
    "title": "Hong Kong\u2019s quantum warning, 7 blockchains already PQAI: Asia Express",
    "link": "<![CDATA[https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
-   "source": "cointelegraph"
-  },
-  {
-   "date": "2026-12-10",
-   "ts": 1796938156,
-   "kind": "news",
-   "symbol": "",
-   "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-   "link": "<![CDATA[https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]>",
    "source": "cointelegraph"
   }
  ]
