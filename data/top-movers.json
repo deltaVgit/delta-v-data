@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T04:15:14Z",
+  "updated_at": "2026-12-12T04:30:17Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "ENA",
-        "name": "Ethena",
-        "price": 0.104457,
-        "change_24h": 11.25,
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 3.82,
+        "change_24h": 12.75,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.05372,
-        "change_24h": 10.77,
+        "price": 0.054208,
+        "change_24h": 11.51,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.61,
-        "change_24h": 10.39,
+        "change_24h": 10.05,
         "asset": "crypto"
       },
       {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 3.76,
-        "change_24h": 10.2,
+        "symbol": "ENA",
+        "name": "Ethena",
+        "price": 0.103222,
+        "change_24h": 9.9,
         "asset": "crypto"
       },
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 85.74,
-        "change_24h": 6.07,
+        "price": 86.3,
+        "change_24h": 6.72,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001827,
-        "change_24h": -7.98,
+        "price": 0.001816,
+        "change_24h": -7.34,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.039122,
-        "change_24h": -5.35,
+        "price": 0.039046,
+        "change_24h": -6.03,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 331.53,
+        "change_24h": -4.83,
         "asset": "crypto"
       },
       {
         "symbol": "KCS",
         "name": "KuCoin",
         "price": 4.3,
-        "change_24h": -4.36,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 332.36,
-        "change_24h": -4.27,
+        "change_24h": -4.48,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 1.92,
-        "change_24h": -2.96,
+        "change_24h": -3.42,
         "asset": "crypto"
       }
     ]
