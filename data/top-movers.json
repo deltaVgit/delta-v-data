@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T15:30:23Z",
+  "updated_at": "2026-12-12T15:45:15Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.64,
-        "change_24h": 12.49,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LTC",
-        "name": "Litecoin",
-        "price": 39.77,
-        "change_24h": 6.06,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PI",
-        "name": "Pi Network",
-        "price": 0.053565,
-        "change_24h": 6.03,
+        "price": 1.63,
+        "change_24h": 11.77,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 4.4,
-        "change_24h": 5.92,
+        "price": 4.38,
+        "change_24h": 6.27,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PI",
+        "name": "Pi Network",
+        "price": 0.053408,
+        "change_24h": 5.9,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 1.96,
-        "change_24h": 4.88,
+        "price": 1.95,
+        "change_24h": 5.67,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "FIGR_HELOC",
+        "name": "Figure Heloc",
+        "price": 1.048,
+        "change_24h": 4.58,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "KCS",
-        "name": "KuCoin",
-        "price": 4.09,
-        "change_24h": -7.51,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.29,
+        "change_24h": -7.72,
         "asset": "crypto"
       },
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.34,
-        "change_24h": -5.27,
+        "symbol": "KCS",
+        "name": "KuCoin",
+        "price": 4.09,
+        "change_24h": -7.41,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.096794,
-        "change_24h": -4.5,
+        "price": 0.097091,
+        "change_24h": -5.37,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.023226,
-        "change_24h": -3.55,
+        "price": 0.02309,
+        "change_24h": -4.78,
         "asset": "crypto"
       },
       {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.039224,
-        "change_24h": -2.89,
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.068336,
+        "change_24h": -3.48,
         "asset": "crypto"
       }
     ]
