@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T17:30:16Z",
+  "updated_at": "2026-12-12T17:45:14Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -83,72 +83,72 @@
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.64,
-        "change_24h": 12.75,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 1.96,
-        "change_24h": 7.12,
+        "change_24h": 12.37,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.054045,
-        "change_24h": 6.66,
+        "price": 0.054165,
+        "change_24h": 6.55,
         "asset": "crypto"
       },
       {
-        "symbol": "ENA",
-        "name": "Ethena",
-        "price": 0.099407,
-        "change_24h": 4.22,
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 1.95,
+        "change_24h": 5.89,
         "asset": "crypto"
       },
       {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 728.35,
-        "change_24h": 4.15,
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 4.5,
+        "change_24h": 5.78,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 338.28,
+        "change_24h": 4.73,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.3,
-        "change_24h": -6.7,
-        "asset": "crypto"
-      },
-      {
         "symbol": "KCS",
         "name": "KuCoin",
         "price": 4.1,
-        "change_24h": -6.24,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.022871,
-        "change_24h": -5.94,
+        "change_24h": -6.41,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.095998,
-        "change_24h": -5.17,
+        "price": 0.096149,
+        "change_24h": -6.33,
         "asset": "crypto"
       },
       {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.238529,
-        "change_24h": -3.9,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.31,
+        "change_24h": -5.93,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "price": 0.022887,
+        "change_24h": -5.61,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.067837,
+        "change_24h": -3.56,
         "asset": "crypto"
       }
     ]
