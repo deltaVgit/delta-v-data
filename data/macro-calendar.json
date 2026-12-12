@@ -1,28 +1,7 @@
 {
-  "updated": "2026-12-11T23:45:12.977806Z",
-  "period": "2026-12-11 \u2192 2027-01-25",
+  "updated": "2026-12-12T00:00:17.113153Z",
+  "period": "2026-12-12 \u2192 2027-01-26",
   "events": [
-    {
-      "date": "2026-12-11",
-      "label": "US PPI (MoM)",
-      "currency": "USD",
-      "impact": "medium",
-      "country": "US"
-    },
-    {
-      "date": "2026-12-11",
-      "label": "EU CPI Flash (YoY)",
-      "currency": "EUR",
-      "impact": "high",
-      "country": "EU"
-    },
-    {
-      "date": "2026-12-11",
-      "label": "UK GDP (MoM)",
-      "currency": "GBP",
-      "impact": "medium",
-      "country": "UK"
-    },
     {
       "date": "2026-12-15",
       "label": "US Retail Sales (MoM)",
@@ -281,6 +260,27 @@
       "currency": "USD",
       "impact": "high",
       "country": "US"
+    },
+    {
+      "date": "2027-01-13",
+      "label": "EU Final CPI (YoY)",
+      "currency": "EUR",
+      "impact": "medium",
+      "country": "EU"
+    },
+    {
+      "date": "2027-01-14",
+      "label": "US Initial Jobless Claims",
+      "currency": "USD",
+      "impact": "medium",
+      "country": "US"
+    },
+    {
+      "date": "2027-01-14",
+      "label": "ECB Rate Decision",
+      "currency": "EUR",
+      "impact": "high",
+      "country": "EU"
     }
   ]
 }
