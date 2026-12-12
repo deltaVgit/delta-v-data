@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T10:45:14Z",
+  "updated_at": "2026-12-12T11:00:21Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -83,35 +83,35 @@
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.63,
-        "change_24h": 10.78,
+        "change_24h": 10.87,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.054339,
-        "change_24h": 8.46,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 4.43,
-        "change_24h": 8.34,
+        "price": 0.054032,
+        "change_24h": 5.24,
         "asset": "crypto"
       },
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 38.78,
-        "change_24h": 5.65,
+        "price": 38.83,
+        "change_24h": 5.08,
         "asset": "crypto"
       },
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 85.05,
-        "change_24h": 4.14,
+        "price": 85.13,
+        "change_24h": 4.09,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "AVAX",
+        "name": "Avalanche",
+        "price": 5.83,
+        "change_24h": 3.74,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.477693,
-        "change_24h": -5.39,
+        "price": 0.477844,
+        "change_24h": -5.3,
         "asset": "crypto"
       },
       {
         "symbol": "KCS",
         "name": "KuCoin",
-        "price": 4.25,
-        "change_24h": -5.2,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.023578,
-        "change_24h": -3.61,
+        "price": 4.26,
+        "change_24h": -5.29,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.039316,
-        "change_24h": -3.41,
+        "price": 0.039004,
+        "change_24h": -4.5,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "price": 0.023588,
+        "change_24h": -3.98,
         "asset": "crypto"
       },
       {
         "symbol": "QNT",
         "name": "Quant",
-        "price": 112.61,
-        "change_24h": -3.08,
+        "price": 112.88,
+        "change_24h": -3.56,
         "asset": "crypto"
       }
     ]
