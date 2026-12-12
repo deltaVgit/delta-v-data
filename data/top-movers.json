@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T10:00:18Z",
+  "updated_at": "2026-12-12T10:15:15Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -83,35 +83,35 @@
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.64,
-        "change_24h": 11.41,
+        "change_24h": 11.83,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.054319,
-        "change_24h": 9.32,
+        "price": 0.054453,
+        "change_24h": 8.81,
         "asset": "crypto"
       },
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 38.54,
-        "change_24h": 5.89,
+        "price": 38.69,
+        "change_24h": 5.75,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ENA",
+        "name": "Ethena",
+        "price": 0.099128,
+        "change_24h": 4.5,
         "asset": "crypto"
       },
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 85.72,
-        "change_24h": 5.67,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 22.51,
-        "change_24h": 5.36,
+        "price": 85.44,
+        "change_24h": 4.48,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.478552,
-        "change_24h": -4.86,
+        "price": 0.478677,
+        "change_24h": -5.02,
         "asset": "crypto"
       },
       {
         "symbol": "KCS",
         "name": "KuCoin",
         "price": 4.27,
-        "change_24h": -4.51,
+        "change_24h": -4.93,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.038942,
-        "change_24h": -4.5,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 4.04,
-        "change_24h": -3.66,
+        "price": 0.038961,
+        "change_24h": -4.57,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.023697,
-        "change_24h": -3.07,
+        "price": 0.023656,
+        "change_24h": -3.76,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 1.9,
+        "change_24h": -3.09,
         "asset": "crypto"
       }
     ]
