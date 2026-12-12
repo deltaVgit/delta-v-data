@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T05:45:13Z",
+  "updated_at": "2026-12-12T06:00:18Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 3.85,
+        "change_24h": 13.21,
+        "asset": "crypto"
+      },
+      {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.054164,
-        "change_24h": 11.38,
+        "price": 0.054089,
+        "change_24h": 10.94,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.6,
-        "change_24h": 9.61,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 3.83,
-        "change_24h": 8.99,
+        "price": 1.61,
+        "change_24h": 9.52,
         "asset": "crypto"
       },
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 86.86,
-        "change_24h": 8.2,
+        "price": 87.04,
+        "change_24h": 8.29,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.100835,
-        "change_24h": 8.14,
+        "price": 0.100864,
+        "change_24h": 8.29,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "KCS",
         "name": "KuCoin",
-        "price": 4.3,
-        "change_24h": -3.93,
+        "price": 4.28,
+        "change_24h": -4.48,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.039948,
-        "change_24h": -3.9,
+        "price": 0.039765,
+        "change_24h": -4.07,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
         "price": 334.55,
-        "change_24h": -3.39,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 1.92,
-        "change_24h": -2.67,
+        "change_24h": -3.74,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.486059,
-        "change_24h": -2.61,
+        "price": 0.485414,
+        "change_24h": -2.79,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 1.91,
+        "change_24h": -2.78,
         "asset": "crypto"
       }
     ]
