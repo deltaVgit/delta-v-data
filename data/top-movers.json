@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T02:00:18Z",
+  "updated_at": "2026-12-12T02:15:13Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.64,
-        "change_24h": 12.34,
+        "price": 1.63,
+        "change_24h": 11.27,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.05399,
-        "change_24h": 11.48,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LTC",
-        "name": "Litecoin",
-        "price": 38.47,
-        "change_24h": 5.17,
+        "price": 0.053335,
+        "change_24h": 10.42,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.6,
-        "change_24h": 4.8,
+        "price": 4.63,
+        "change_24h": 6.17,
         "asset": "crypto"
       },
       {
-        "symbol": "FIGR_HELOC",
-        "name": "Figure Heloc",
-        "price": 1.048,
-        "change_24h": 4.57,
+        "symbol": "LTC",
+        "name": "Litecoin",
+        "price": 38.24,
+        "change_24h": 5.57,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.071361,
+        "change_24h": 5.47,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001808,
-        "change_24h": -5.0,
+        "symbol": "KCS",
+        "name": "KuCoin",
+        "price": 4.3,
+        "change_24h": -4.76,
         "asset": "crypto"
       },
       {
-        "symbol": "KCS",
-        "name": "KuCoin",
-        "price": 4.29,
-        "change_24h": -4.99,
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001823,
+        "change_24h": -4.33,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 1.9,
-        "change_24h": -4.12,
+        "price": 1.91,
+        "change_24h": -3.62,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.039327,
-        "change_24h": -3.63,
+        "price": 0.039326,
+        "change_24h": -3.2,
         "asset": "crypto"
       },
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 22.21,
-        "change_24h": -3.55,
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "price": 0.023723,
+        "change_24h": -2.85,
         "asset": "crypto"
       }
     ]
