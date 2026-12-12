@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T08:06:11Z",
+  "updated_at": "2026-12-12T09:06:12Z",
   "source": "https://api.llama.fi/overview/dexs",
   "weekly": [
     {
@@ -1258,9 +1258,9 @@
     },
     {
       "week": "2026-W50",
-      "curated": 39118818284.81,
-      "filtered": 39118818284.81,
-      "raw": 39118818284.81
+      "curated": 39065655791.17999,
+      "filtered": 39065655791.17999,
+      "raw": 39065655791.17999
     }
   ],
   "chains": [
@@ -1271,13 +1271,13 @@
     },
     {
       "chain": "Raydium AMM",
-      "volume_24h": 139849466.0,
-      "delta_pct": -11.11
+      "volume_24h": 141228906.0,
+      "delta_pct": -10.23
     },
     {
       "chain": "Curve DEX",
-      "volume_24h": 70341783.0,
-      "delta_pct": -35.92
+      "volume_24h": 70887801.0,
+      "delta_pct": -35.43
     },
     {
       "chain": "PancakeSwap AMM",
@@ -1286,23 +1286,23 @@
     },
     {
       "chain": "DODO AMM",
-      "volume_24h": 2506337.0,
-      "delta_pct": -35.07
+      "volume_24h": 2463638.0,
+      "delta_pct": -36.17
     },
     {
       "chain": "Quickswap Dex",
-      "volume_24h": 1309087.0,
-      "delta_pct": -30.02
+      "volume_24h": 1313323.0,
+      "delta_pct": -29.79
     },
     {
       "chain": "SushiSwap",
-      "volume_24h": 1014269.0,
-      "delta_pct": 87.44
+      "volume_24h": 1002928.0,
+      "delta_pct": 85.34
     },
     {
       "chain": "Bancor V2.1",
-      "volume_24h": 104947.0,
-      "delta_pct": 13.62
+      "volume_24h": 100223.0,
+      "delta_pct": 8.5
     },
     {
       "chain": "Balancer V1",
@@ -1311,18 +1311,18 @@
     },
     {
       "chain": "Pangolin V2",
-      "volume_24h": 32038.0,
-      "delta_pct": -28.99
+      "volume_24h": 31767.0,
+      "delta_pct": -29.59
     },
     {
       "chain": "Defi Swap",
-      "volume_24h": 26473.0,
-      "delta_pct": -9.4
+      "volume_24h": 24535.0,
+      "delta_pct": -16.03
     },
     {
-      "chain": "Ellipsis Finance",
-      "volume_24h": 7195.0,
-      "delta_pct": -69.27
+      "chain": "Honeyswap",
+      "volume_24h": 6506.0,
+      "delta_pct": 5.81
     }
   ]
 }
