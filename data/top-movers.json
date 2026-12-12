@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T07:15:15Z",
+  "updated_at": "2026-12-12T07:30:21Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.054462,
-        "change_24h": 11.79,
+        "price": 0.055271,
+        "change_24h": 13.49,
         "asset": "crypto"
       },
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 87.15,
-        "change_24h": 8.82,
+        "price": 87.22,
+        "change_24h": 8.88,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.59,
-        "change_24h": 8.47,
+        "price": 1.58,
+        "change_24h": 7.46,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.10047,
-        "change_24h": 7.2,
+        "price": 0.100209,
+        "change_24h": 7.07,
         "asset": "crypto"
       },
       {
-        "symbol": "AVAX",
-        "name": "Avalanche",
-        "price": 5.89,
-        "change_24h": 5.5,
+        "symbol": "SKY",
+        "name": "Sky",
+        "price": 0.041747,
+        "change_24h": 5.19,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.023604,
-        "change_24h": -4.57,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "KCS",
-        "name": "KuCoin",
-        "price": 4.28,
-        "change_24h": -4.22,
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 3.56,
+        "change_24h": -5.19,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.481439,
-        "change_24h": -3.8,
+        "price": 0.47742,
+        "change_24h": -4.6,
         "asset": "crypto"
       },
       {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 3.63,
-        "change_24h": -3.28,
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "price": 0.023562,
+        "change_24h": -4.13,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "KCS",
+        "name": "KuCoin",
+        "price": 4.3,
+        "change_24h": -4.0,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.039784,
-        "change_24h": -3.05,
+        "price": 0.039544,
+        "change_24h": -3.39,
         "asset": "crypto"
       }
     ]
