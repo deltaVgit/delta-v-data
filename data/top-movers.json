@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T09:45:12Z",
+  "updated_at": "2026-12-12T10:00:18Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "PI",
-        "name": "Pi Network",
-        "price": 0.05461,
-        "change_24h": 10.36,
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "price": 1.64,
+        "change_24h": 11.41,
         "asset": "crypto"
       },
       {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.62,
-        "change_24h": 10.16,
+        "symbol": "PI",
+        "name": "Pi Network",
+        "price": 0.054319,
+        "change_24h": 9.32,
         "asset": "crypto"
       },
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 38.53,
-        "change_24h": 6.16,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ENA",
-        "name": "Ethena",
-        "price": 0.099169,
-        "change_24h": 5.88,
+        "price": 38.54,
+        "change_24h": 5.89,
         "asset": "crypto"
       },
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 85.73,
-        "change_24h": 5.77,
+        "price": 85.72,
+        "change_24h": 5.67,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 22.51,
+        "change_24h": 5.36,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.478552,
+        "change_24h": -4.86,
+        "asset": "crypto"
+      },
+      {
         "symbol": "KCS",
         "name": "KuCoin",
         "price": 4.27,
-        "change_24h": -4.35,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.478819,
-        "change_24h": -4.34,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 4.01,
-        "change_24h": -4.34,
+        "change_24h": -4.51,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.039158,
-        "change_24h": -3.33,
+        "price": 0.038942,
+        "change_24h": -4.5,
         "asset": "crypto"
       },
       {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 333.54,
-        "change_24h": -3.0,
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 4.04,
+        "change_24h": -3.66,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "price": 0.023697,
+        "change_24h": -3.07,
         "asset": "crypto"
       }
     ]
