@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:00:23Z",
+  "updated_at": "2026-12-12T12:15:20Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.62,
-        "change_24h": 9.87,
+        "price": 1.63,
+        "change_24h": 10.57,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 4.39,
-        "change_24h": 7.43,
+        "price": 4.41,
+        "change_24h": 8.25,
         "asset": "crypto"
       },
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 38.94,
-        "change_24h": 6.63,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PI",
-        "name": "Pi Network",
-        "price": 0.0532,
-        "change_24h": 4.59,
+        "price": 38.89,
+        "change_24h": 6.78,
         "asset": "crypto"
       },
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 85.85,
-        "change_24h": 4.48,
+        "price": 85.8,
+        "change_24h": 4.56,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "GRAM",
+        "name": "Gram (prev. Toncoin)",
+        "price": 0.779986,
+        "change_24h": 3.61,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.47442,
-        "change_24h": -6.11,
-        "asset": "crypto"
-      },
-      {
         "symbol": "KCS",
         "name": "KuCoin",
-        "price": 4.25,
-        "change_24h": -5.73,
+        "price": 4.24,
+        "change_24h": -5.78,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.039138,
-        "change_24h": -4.92,
+        "price": 0.039304,
+        "change_24h": -5.34,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.47279,
+        "change_24h": -5.27,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.44,
+        "change_24h": -5.01,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.023595,
-        "change_24h": -4.46,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.234625,
-        "change_24h": -3.66,
+        "price": 0.02357,
+        "change_24h": -4.24,
         "asset": "crypto"
       }
     ]
