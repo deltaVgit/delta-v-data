@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T03:30:18Z",
+  "updated_at": "2026-12-12T03:45:13Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -62,17 +62,17 @@
         "asset": "equity"
       },
       {
-        "symbol": "CIFR",
-        "name": "Cipher Digital Inc.",
-        "price": 6.62,
-        "change_24h": -10.3,
-        "asset": "equity"
-      },
-      {
         "symbol": "SSL",
         "name": "Sasol Ltd.",
         "price": 10.59,
         "change_24h": -10.18,
+        "asset": "equity"
+      },
+      {
+        "symbol": "CIFR",
+        "name": "Cipher Digital Inc.",
+        "price": 6.62,
+        "change_24h": -10.3,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.053495,
-        "change_24h": 11.26,
+        "price": 0.053689,
+        "change_24h": 11.6,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.62,
-        "change_24h": 11.22,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.64,
-        "change_24h": 5.78,
+        "change_24h": 10.75,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.09844,
-        "change_24h": 5.39,
+        "price": 0.100477,
+        "change_24h": 7.67,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.66,
+        "change_24h": 5.76,
         "asset": "crypto"
       },
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 84.63,
-        "change_24h": 5.25,
+        "price": 84.69,
+        "change_24h": 5.5,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.03911,
-        "change_24h": -4.59,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "KCS",
-        "name": "KuCoin",
-        "price": 4.29,
-        "change_24h": -4.02,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 334.78,
-        "change_24h": -3.99,
+        "price": 0.039122,
+        "change_24h": -4.89,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001865,
-        "change_24h": -3.38,
+        "price": 0.001844,
+        "change_24h": -4.49,
         "asset": "crypto"
       },
       {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 1.9,
-        "change_24h": -3.24,
+        "symbol": "KCS",
+        "name": "KuCoin",
+        "price": 4.3,
+        "change_24h": -4.01,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 335.06,
+        "change_24h": -3.73,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.487137,
+        "change_24h": -2.65,
         "asset": "crypto"
       }
     ]
