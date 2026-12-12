@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T05:15:14Z",
+  "updated_at": "2026-12-12T05:30:16Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.054558,
-        "change_24h": 12.02,
+        "price": 0.054342,
+        "change_24h": 11.32,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.6,
-        "change_24h": 9.28,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ENA",
-        "name": "Ethena",
-        "price": 0.101131,
-        "change_24h": 8.58,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "OKB",
-        "name": "OKB",
-        "price": 86.82,
-        "change_24h": 7.71,
+        "price": 1.61,
+        "change_24h": 9.75,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 3.72,
-        "change_24h": 6.1,
+        "price": 3.86,
+        "change_24h": 9.35,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ENA",
+        "name": "Ethena",
+        "price": 0.101074,
+        "change_24h": 8.5,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "OKB",
+        "name": "OKB",
+        "price": 86.97,
+        "change_24h": 7.93,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 331.92,
-        "change_24h": -4.2,
-        "asset": "crypto"
-      },
-      {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.039874,
-        "change_24h": -4.19,
+        "price": 0.039664,
+        "change_24h": -4.31,
         "asset": "crypto"
       },
       {
         "symbol": "KCS",
         "name": "KuCoin",
         "price": 4.3,
-        "change_24h": -4.11,
+        "change_24h": -3.95,
         "asset": "crypto"
       },
       {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.487735,
-        "change_24h": -2.6,
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 333.12,
+        "change_24h": -3.79,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 1.92,
-        "change_24h": -2.49,
+        "change_24h": -2.77,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.487178,
+        "change_24h": -2.45,
         "asset": "crypto"
       }
     ]
