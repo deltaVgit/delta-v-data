@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T11:15:26Z",
+  "updated_at": "2026-12-13T11:30:26Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.1,
-        "change_24h": 9.81,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "SKY",
-        "name": "Sky",
-        "price": 0.04308,
-        "change_24h": 7.21,
+        "price": 2.11,
+        "change_24h": 10.56,
         "asset": "crypto"
       },
       {
         "symbol": "ETC",
         "name": "Ethereum Classic",
-        "price": 4.91,
-        "change_24h": 6.85,
+        "price": 5.01,
+        "change_24h": 9.19,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "SKY",
+        "name": "Sky",
+        "price": 0.043159,
+        "change_24h": 7.6,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.056636,
-        "change_24h": 6.39,
+        "price": 0.056648,
+        "change_24h": 6.36,
         "asset": "crypto"
       },
       {
         "symbol": "QNT",
         "name": "Quant",
-        "price": 118.92,
-        "change_24h": 5.35,
+        "price": 118.96,
+        "change_24h": 5.29,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.09374,
-        "change_24h": -5.06,
-        "asset": "crypto"
-      },
-      {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001755,
-        "change_24h": -4.93,
+        "price": 0.00173,
+        "change_24h": -6.37,
         "asset": "crypto"
       },
       {
-        "symbol": "NEXO",
-        "name": "NEXO",
-        "price": 0.522548,
-        "change_24h": -3.17,
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.093468,
+        "change_24h": -5.6,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 721.84,
-        "change_24h": -3.14,
+        "price": 720.69,
+        "change_24h": -3.34,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NEXO",
+        "name": "NEXO",
+        "price": 0.522908,
+        "change_24h": -2.58,
         "asset": "crypto"
       },
       {
         "symbol": "BGB",
         "name": "Bitget Token",
         "price": 1.26,
-        "change_24h": -2.21,
+        "change_24h": -2.08,
         "asset": "crypto"
       }
     ]
