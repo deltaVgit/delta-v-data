@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T23:15:26Z",
+  "updated_at": "2026-12-13T23:30:27Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.89,
-        "change_24h": 11.88,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.024211,
-        "change_24h": 7.78,
+        "price": 4.88,
+        "change_24h": 12.18,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 358.83,
-        "change_24h": 6.86,
+        "price": 363.9,
+        "change_24h": 7.92,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "price": 0.024086,
+        "change_24h": 7.63,
         "asset": "crypto"
       },
       {
         "symbol": "ETC",
         "name": "Ethereum Classic",
-        "price": 4.94,
-        "change_24h": 6.77,
+        "price": 4.93,
+        "change_24h": 6.54,
         "asset": "crypto"
       },
       {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 2.1,
-        "change_24h": 5.92,
+        "symbol": "SKY",
+        "name": "Sky",
+        "price": 0.043833,
+        "change_24h": 6.05,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "QNT",
-        "name": "Quant",
-        "price": 119.3,
-        "change_24h": -3.67,
-        "asset": "crypto"
-      },
-      {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.6,
-        "change_24h": -3.62,
+        "change_24h": -3.86,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "QNT",
+        "name": "Quant",
+        "price": 119.15,
+        "change_24h": -3.42,
         "asset": "crypto"
       },
       {
         "symbol": "CRO",
         "name": "Cronos",
-        "price": 0.032694,
-        "change_24h": -3.49,
+        "price": 0.032777,
+        "change_24h": -3.26,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
         "price": 0.001739,
-        "change_24h": -2.73,
+        "change_24h": -2.79,
         "asset": "crypto"
       },
       {
         "symbol": "BGB",
         "name": "Bitget Token",
         "price": 1.24,
-        "change_24h": -2.69,
+        "change_24h": -2.4,
         "asset": "crypto"
       }
     ]
