@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T01:15:14Z",
+  "updated_at": "2026-12-13T01:30:17Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.95,
-        "change_24h": 7.54,
-        "asset": "crypto"
-      },
-      {
         "symbol": "QNT",
         "name": "Quant",
-        "price": 121.73,
-        "change_24h": 7.46,
+        "price": 121.34,
+        "change_24h": 7.09,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 2.02,
-        "change_24h": 6.56,
+        "change_24h": 6.78,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.041953,
-        "change_24h": 4.77,
+        "price": 0.041799,
+        "change_24h": 4.36,
         "asset": "crypto"
       },
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 40.03,
-        "change_24h": 4.7,
+        "price": 40.24,
+        "change_24h": 4.34,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "OKB",
+        "name": "OKB",
+        "price": 87.24,
+        "change_24h": 3.92,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.092482,
-        "change_24h": -9.62,
+        "price": 0.091843,
+        "change_24h": -8.97,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 4.26,
-        "change_24h": -6.51,
+        "price": 4.29,
+        "change_24h": -6.23,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.022442,
-        "change_24h": -5.5,
+        "price": 0.022377,
+        "change_24h": -5.36,
         "asset": "crypto"
       },
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.06866,
-        "change_24h": -3.12,
+        "price": 0.068381,
+        "change_24h": -3.52,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 2.51,
-        "change_24h": -2.43,
+        "price": 2.49,
+        "change_24h": -3.21,
         "asset": "crypto"
       }
     ]
