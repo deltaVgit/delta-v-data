@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T23:00:32Z",
+  "updated_at": "2026-12-13T23:15:26Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "PI",
-        "name": "Pi Network",
-        "price": 0.060778,
-        "change_24h": 14.71,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.89,
+        "change_24h": 11.88,
         "asset": "crypto"
       },
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.86,
-        "change_24h": 11.64,
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "price": 0.024211,
+        "change_24h": 7.78,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 358.83,
+        "change_24h": 6.86,
         "asset": "crypto"
       },
       {
         "symbol": "ETC",
         "name": "Ethereum Classic",
         "price": 4.94,
-        "change_24h": 6.06,
+        "change_24h": 6.77,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.11,
+        "price": 2.1,
         "change_24h": 5.92,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.024102,
-        "change_24h": 5.71,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "QNT",
         "name": "Quant",
-        "price": 119.29,
-        "change_24h": -5.31,
+        "price": 119.3,
+        "change_24h": -3.67,
         "asset": "crypto"
       },
       {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.229045,
-        "change_24h": -3.63,
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "price": 1.6,
+        "change_24h": -3.62,
         "asset": "crypto"
       },
       {
         "symbol": "CRO",
         "name": "Cronos",
-        "price": 0.032762,
-        "change_24h": -3.53,
+        "price": 0.032694,
+        "change_24h": -3.49,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001739,
+        "change_24h": -2.73,
         "asset": "crypto"
       },
       {
         "symbol": "BGB",
         "name": "Bitget Token",
         "price": 1.24,
-        "change_24h": -3.23,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ZRO",
-        "name": "LayerZero",
-        "price": 0.638693,
-        "change_24h": -3.15,
+        "change_24h": -2.69,
         "asset": "crypto"
       }
     ]
