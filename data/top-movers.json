@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T19:00:29Z",
+  "updated_at": "2026-12-13T19:15:26Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.93,
-        "change_24h": 14.43,
+        "price": 4.91,
+        "change_24h": 14.71,
         "asset": "crypto"
       },
       {
         "symbol": "ETC",
         "name": "Ethereum Classic",
         "price": 5.14,
-        "change_24h": 11.51,
+        "change_24h": 11.02,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.09,
-        "change_24h": 7.87,
+        "price": 2.1,
+        "change_24h": 8.43,
         "asset": "crypto"
       },
       {
         "symbol": "KCS",
         "name": "KuCoin",
-        "price": 4.36,
-        "change_24h": 6.41,
+        "price": 4.35,
+        "change_24h": 6.2,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.02435,
-        "change_24h": 6.37,
+        "price": 0.024214,
+        "change_24h": 5.7,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "CRO",
-        "name": "Cronos",
-        "price": 0.032653,
-        "change_24h": -3.51,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.58,
-        "change_24h": -2.77,
-        "asset": "crypto"
-      },
-      {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001751,
-        "change_24h": -2.52,
+        "price": 0.001753,
+        "change_24h": -5.41,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "CRO",
+        "name": "Cronos",
+        "price": 0.032641,
+        "change_24h": -3.64,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 4.56,
+        "change_24h": -2.61,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.469879,
-        "change_24h": -2.36,
+        "price": 0.470415,
+        "change_24h": -2.35,
         "asset": "crypto"
       },
       {
         "symbol": "NEXO",
         "name": "NEXO",
-        "price": 0.522427,
-        "change_24h": -2.35,
+        "price": 0.523141,
+        "change_24h": -2.29,
         "asset": "crypto"
       }
     ]
