@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T14:06:29Z",
+  "updated_at": "2026-12-13T15:06:26Z",
   "source": "https://api.llama.fi/overview/dexs",
   "weekly": [
     {
@@ -1258,26 +1258,26 @@
     },
     {
       "week": "2026-W50",
-      "curated": 41832247011.26,
-      "filtered": 41832247011.26,
-      "raw": 41832247011.26
+      "curated": 41871574616.89,
+      "filtered": 41871574616.89,
+      "raw": 41871574616.89
     }
   ],
   "chains": [
-    {
-      "chain": "Raydium AMM",
-      "volume_24h": 90555682.0,
-      "delta_pct": -37.52
-    },
     {
       "chain": "Orca DEX",
       "volume_24h": 90256866.0,
       "delta_pct": -45.27
     },
     {
+      "chain": "Raydium AMM",
+      "volume_24h": 87912003.0,
+      "delta_pct": -39.34
+    },
+    {
       "chain": "Curve DEX",
-      "volume_24h": 31961525.0,
-      "delta_pct": -53.82
+      "volume_24h": 32117722.0,
+      "delta_pct": -53.59
     },
     {
       "chain": "PancakeSwap AMM",
@@ -1286,28 +1286,28 @@
     },
     {
       "chain": "DODO AMM",
-      "volume_24h": 2174256.0,
-      "delta_pct": -5.32
+      "volume_24h": 2164785.0,
+      "delta_pct": -5.74
     },
     {
       "chain": "SushiSwap",
-      "volume_24h": 1791251.0,
-      "delta_pct": 72.24
+      "volume_24h": 1790807.0,
+      "delta_pct": 72.19
     },
     {
       "chain": "Quickswap Dex",
-      "volume_24h": 1546780.0,
-      "delta_pct": 9.5
+      "volume_24h": 1597782.0,
+      "delta_pct": 13.11
     },
     {
       "chain": "Bancor V2.1",
-      "volume_24h": 56196.0,
-      "delta_pct": -51.68
+      "volume_24h": 55913.0,
+      "delta_pct": -51.92
     },
     {
       "chain": "Balancer V1",
-      "volume_24h": 50126.0,
-      "delta_pct": -1.79
+      "volume_24h": 50232.0,
+      "delta_pct": -1.58
     },
     {
       "chain": "Pangolin V2",
@@ -1316,8 +1316,8 @@
     },
     {
       "chain": "Defi Swap",
-      "volume_24h": 13034.0,
-      "delta_pct": -59.45
+      "volume_24h": 13828.0,
+      "delta_pct": -56.98
     },
     {
       "chain": "Nerve",
