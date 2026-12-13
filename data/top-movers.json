@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T17:00:29Z",
+  "updated_at": "2026-12-13T17:15:30Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.0618,
-        "change_24h": 14.35,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ETC",
-        "name": "Ethereum Classic",
-        "price": 5.19,
-        "change_24h": 11.71,
+        "price": 0.061563,
+        "change_24h": 13.98,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.8,
-        "change_24h": 8.59,
+        "price": 4.83,
+        "change_24h": 12.31,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ETC",
+        "name": "Ethereum Classic",
+        "price": 5.12,
+        "change_24h": 10.4,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.024695,
-        "change_24h": 7.7,
+        "price": 0.024473,
+        "change_24h": 6.74,
         "asset": "crypto"
       },
       {
-        "symbol": "KCS",
-        "name": "KuCoin",
-        "price": 4.33,
-        "change_24h": 5.74,
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 2.09,
+        "change_24h": 6.02,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "CRO",
         "name": "Cronos",
-        "price": 0.032557,
-        "change_24h": -4.34,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.093382,
+        "price": 0.032603,
         "change_24h": -3.98,
         "asset": "crypto"
       },
       {
         "symbol": "ZRO",
         "name": "LayerZero",
-        "price": 0.630887,
-        "change_24h": -3.41,
+        "price": 0.6305,
+        "change_24h": -3.76,
         "asset": "crypto"
       },
       {
         "symbol": "ATOM",
         "name": "Cosmos Hub",
-        "price": 0.977247,
-        "change_24h": -3.11,
+        "price": 0.977117,
+        "change_24h": -3.14,
         "asset": "crypto"
       },
       {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.230382,
-        "change_24h": -2.94,
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.038054,
+        "change_24h": -3.09,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.093963,
+        "change_24h": -2.64,
         "asset": "crypto"
       }
     ]
