@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T22:45:27Z",
+  "updated_at": "2026-12-13T23:00:32Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
+        "symbol": "PI",
+        "name": "Pi Network",
+        "price": 0.060778,
+        "change_24h": 14.71,
+        "asset": "crypto"
+      },
+      {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
         "price": 4.86,
-        "change_24h": 12.08,
+        "change_24h": 11.64,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ETC",
+        "name": "Ethereum Classic",
+        "price": 4.94,
+        "change_24h": 6.06,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 2.11,
-        "change_24h": 6.89,
+        "change_24h": 5.92,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.024053,
-        "change_24h": 6.12,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ETC",
-        "name": "Ethereum Classic",
-        "price": 4.92,
-        "change_24h": 5.85,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "UNI",
-        "name": "Uniswap",
-        "price": 3.98,
-        "change_24h": 4.44,
+        "price": 0.024102,
+        "change_24h": 5.71,
         "asset": "crypto"
       }
     ],
@@ -119,22 +119,22 @@
       {
         "symbol": "QNT",
         "name": "Quant",
-        "price": 119.88,
-        "change_24h": -3.75,
+        "price": 119.29,
+        "change_24h": -5.31,
         "asset": "crypto"
       },
       {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.59,
-        "change_24h": -3.7,
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.229045,
+        "change_24h": -3.63,
         "asset": "crypto"
       },
       {
         "symbol": "CRO",
         "name": "Cronos",
-        "price": 0.032756,
-        "change_24h": -3.61,
+        "price": 0.032762,
+        "change_24h": -3.53,
         "asset": "crypto"
       },
       {
@@ -145,9 +145,9 @@
         "asset": "crypto"
       },
       {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.230111,
+        "symbol": "ZRO",
+        "name": "LayerZero",
+        "price": 0.638693,
         "change_24h": -3.15,
         "asset": "crypto"
       }
