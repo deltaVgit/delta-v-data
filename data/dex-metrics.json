@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T05:06:17Z",
+  "updated_at": "2026-12-13T06:06:12Z",
   "source": "https://api.llama.fi/overview/dexs",
   "weekly": [
     {
@@ -1258,26 +1258,26 @@
     },
     {
       "week": "2026-W50",
-      "curated": 41128405983.0,
-      "filtered": 41128405983.0,
-      "raw": 41128405983.0
+      "curated": 41100053640.229996,
+      "filtered": 41100053640.229996,
+      "raw": 41100053640.229996
     }
   ],
   "chains": [
     {
       "chain": "Raydium AMM",
-      "volume_24h": 97256549.0,
-      "delta_pct": -32.89
+      "volume_24h": 90290598.0,
+      "delta_pct": -37.7
     },
     {
       "chain": "Orca DEX",
-      "volume_24h": 89030408.0,
-      "delta_pct": -46.02
+      "volume_24h": 84086460.0,
+      "delta_pct": -49.02
     },
     {
       "chain": "Curve DEX",
-      "volume_24h": 31293237.0,
-      "delta_pct": -54.79
+      "volume_24h": 31458725.0,
+      "delta_pct": -54.55
     },
     {
       "chain": "PancakeSwap AMM",
@@ -1286,33 +1286,33 @@
     },
     {
       "chain": "DODO AMM",
-      "volume_24h": 2406501.0,
-      "delta_pct": 4.79
+      "volume_24h": 2445868.0,
+      "delta_pct": 6.5
     },
     {
       "chain": "SushiSwap",
-      "volume_24h": 1548457.0,
-      "delta_pct": 48.89
+      "volume_24h": 1609692.0,
+      "delta_pct": 54.78
     },
     {
       "chain": "Quickswap Dex",
-      "volume_24h": 1238723.0,
-      "delta_pct": -12.31
+      "volume_24h": 1246052.0,
+      "delta_pct": -11.79
     },
     {
       "chain": "Bancor V2.1",
-      "volume_24h": 56657.0,
-      "delta_pct": -51.28
+      "volume_24h": 57538.0,
+      "delta_pct": -50.53
     },
     {
       "chain": "Balancer V1",
-      "volume_24h": 44098.0,
-      "delta_pct": -13.6
+      "volume_24h": 43370.0,
+      "delta_pct": -15.02
     },
     {
       "chain": "Pangolin V2",
-      "volume_24h": 33093.0,
-      "delta_pct": 26.64
+      "volume_24h": 32943.0,
+      "delta_pct": 26.07
     },
     {
       "chain": "Nerve",
@@ -1321,8 +1321,8 @@
     },
     {
       "chain": "Defi Swap",
-      "volume_24h": 9774.0,
-      "delta_pct": -69.59
+      "volume_24h": 10501.0,
+      "delta_pct": -67.33
     }
   ]
 }
