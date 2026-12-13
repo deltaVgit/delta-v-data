@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T09:45:26Z",
+  "updated_at": "2026-12-13T10:00:29Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.11,
-        "change_24h": 10.75,
+        "price": 2.1,
+        "change_24h": 10.12,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 4.38,
-        "change_24h": 8.69,
+        "price": 4.32,
+        "change_24h": 7.47,
         "asset": "crypto"
       },
       {
         "symbol": "JUP",
         "name": "Jupiter",
-        "price": 0.206407,
+        "price": 0.206462,
         "change_24h": 6.99,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ETC",
+        "name": "Ethereum Classic",
+        "price": 4.88,
+        "change_24h": 6.41,
         "asset": "crypto"
       },
       {
         "symbol": "QNT",
         "name": "Quant",
-        "price": 119.33,
-        "change_24h": 6.29,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.002452,
-        "change_24h": 6.12,
+        "price": 119.23,
+        "change_24h": 6.21,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.093288,
-        "change_24h": -5.65,
+        "price": 0.093828,
+        "change_24h": -5.23,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001763,
-        "change_24h": -3.47,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.52,
-        "change_24h": -3.03,
+        "price": 0.001754,
+        "change_24h": -3.69,
         "asset": "crypto"
       },
       {
         "symbol": "NEXO",
         "name": "NEXO",
-        "price": 0.523699,
-        "change_24h": -2.75,
+        "price": 0.524154,
+        "change_24h": -2.61,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.54,
+        "change_24h": -2.48,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 727.07,
-        "change_24h": -2.05,
+        "price": 728.32,
+        "change_24h": -2.23,
         "asset": "crypto"
       }
     ]
