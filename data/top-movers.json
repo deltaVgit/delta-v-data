@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T03:15:14Z",
+  "updated_at": "2026-12-13T03:30:16Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.07,
-        "change_24h": 8.56,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.253365,
-        "change_24h": 6.82,
+        "price": 2.09,
+        "change_24h": 9.61,
         "asset": "crypto"
       },
       {
         "symbol": "QNT",
         "name": "Quant",
-        "price": 120.32,
-        "change_24h": 6.29,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "CAKE",
-        "name": "PancakeSwap",
-        "price": 1.41,
-        "change_24h": 4.71,
+        "price": 119.88,
+        "change_24h": 5.79,
         "asset": "crypto"
       },
       {
         "symbol": "LTC",
         "name": "Litecoin",
         "price": 39.86,
-        "change_24h": 4.57,
+        "change_24h": 4.7,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.245412,
+        "change_24h": 4.65,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "CAKE",
+        "name": "PancakeSwap",
+        "price": 1.41,
+        "change_24h": 4.49,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 4.33,
-        "change_24h": -13.21,
+        "price": 4.34,
+        "change_24h": -14.76,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.091492,
-        "change_24h": -8.67,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.02259,
-        "change_24h": -4.78,
+        "price": 0.091714,
+        "change_24h": -8.43,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001753,
-        "change_24h": -4.67,
+        "price": 0.001757,
+        "change_24h": -6.04,
         "asset": "crypto"
       },
       {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.49,
-        "change_24h": -2.21,
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "price": 0.022585,
+        "change_24h": -4.9,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.57,
+        "change_24h": -2.99,
         "asset": "crypto"
       }
     ]
