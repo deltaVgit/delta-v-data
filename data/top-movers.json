@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T05:30:21Z",
+  "updated_at": "2026-12-13T05:45:16Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 4.34,
-        "change_24h": 11.6,
+        "price": 4.29,
+        "change_24h": 13.5,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.1,
-        "change_24h": 9.78,
+        "price": 2.09,
+        "change_24h": 9.45,
         "asset": "crypto"
       },
       {
         "symbol": "AAVE",
         "name": "Aave",
-        "price": 93.38,
-        "change_24h": 7.03,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ETC",
-        "name": "Ethereum Classic",
-        "price": 4.87,
-        "change_24h": 6.36,
+        "price": 94.35,
+        "change_24h": 8.83,
         "asset": "crypto"
       },
       {
         "symbol": "UNI",
         "name": "Uniswap",
         "price": 4.06,
-        "change_24h": 6.14,
+        "change_24h": 6.53,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "SKY",
+        "name": "Sky",
+        "price": 0.043107,
+        "change_24h": 6.24,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.092386,
-        "change_24h": -7.1,
+        "price": 0.092549,
+        "change_24h": -6.96,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.022734,
-        "change_24h": -4.82,
+        "price": 0.022789,
+        "change_24h": -4.48,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.03839,
+        "change_24h": -3.74,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
         "price": 0.00175,
-        "change_24h": -3.9,
+        "change_24h": -3.69,
         "asset": "crypto"
       },
       {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.038576,
-        "change_24h": -2.75,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.68,
-        "change_24h": -1.89,
+        "symbol": "XDC",
+        "name": "XDC Network",
+        "price": 0.024034,
+        "change_24h": -1.72,
         "asset": "crypto"
       }
     ]
