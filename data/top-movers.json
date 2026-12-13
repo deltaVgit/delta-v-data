@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T19:30:28Z",
+  "updated_at": "2026-12-13T19:45:26Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "ETC",
         "name": "Ethereum Classic",
-        "price": 5.09,
-        "change_24h": 10.17,
+        "price": 5.06,
+        "change_24h": 9.37,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.12,
-        "change_24h": 9.52,
+        "price": 2.11,
+        "change_24h": 9.23,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.02416,
-        "change_24h": 5.38,
+        "price": 0.024231,
+        "change_24h": 5.98,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.043512,
-        "change_24h": 5.03,
+        "price": 0.043691,
+        "change_24h": 5.34,
         "asset": "crypto"
       },
       {
-        "symbol": "KCS",
-        "name": "KuCoin",
-        "price": 4.32,
-        "change_24h": 4.88,
+        "symbol": "UNI",
+        "name": "Uniswap",
+        "price": 3.97,
+        "change_24h": 4.58,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "CRO",
         "name": "Cronos",
-        "price": 0.032648,
-        "change_24h": -3.67,
+        "price": 0.032791,
+        "change_24h": -3.13,
         "asset": "crypto"
       },
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.2316,
-        "change_24h": -2.54,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.038034,
-        "change_24h": -2.24,
+        "price": 0.231645,
+        "change_24h": -2.67,
         "asset": "crypto"
       },
       {
         "symbol": "ZRO",
         "name": "LayerZero",
-        "price": 0.637129,
-        "change_24h": -2.19,
+        "price": 0.637257,
+        "change_24h": -2.45,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.038042,
+        "change_24h": -2.33,
         "asset": "crypto"
       },
       {
         "symbol": "NEXO",
         "name": "NEXO",
-        "price": 0.523455,
-        "change_24h": -2.13,
+        "price": 0.524573,
+        "change_24h": -2.27,
         "asset": "crypto"
       }
     ]
