@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T21:15:27Z",
+  "updated_at": "2026-12-14T21:30:32Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -69,10 +69,10 @@
         "asset": "equity"
       },
       {
-        "symbol": "CRSP",
-        "name": "CRISPR Therapeutics AG",
-        "price": 39.43,
-        "change_24h": -8.26,
+        "symbol": "BMY",
+        "name": "Bristol-Myers Squibb Company",
+        "price": 54.87,
+        "change_24h": -8.4,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "CRO",
         "name": "Cronos",
-        "price": 0.036438,
-        "change_24h": 11.24,
+        "price": 0.036194,
+        "change_24h": 10.39,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.02464,
-        "change_24h": 2.69,
+        "price": 0.024653,
+        "change_24h": 3.11,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.576809,
-        "change_24h": 2.52,
+        "price": 0.577279,
+        "change_24h": 2.49,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.070704,
-        "change_24h": 0.85,
+        "price": 0.070885,
+        "change_24h": 1.43,
         "asset": "crypto"
       },
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.93,
-        "change_24h": 0.66,
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 354.83,
+        "change_24h": 1.35,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "KCS",
         "name": "KuCoin",
-        "price": 3.79,
-        "change_24h": -11.88,
+        "price": 3.77,
+        "change_24h": -12.25,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 660.8,
-        "change_24h": -9.44,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PI",
-        "name": "Pi Network",
-        "price": 0.056154,
-        "change_24h": -8.26,
+        "price": 659.24,
+        "change_24h": -9.52,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.03499,
-        "change_24h": -8.2,
+        "price": 0.035136,
+        "change_24h": -8.07,
         "asset": "crypto"
       },
       {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.33,
-        "change_24h": -7.58,
+        "symbol": "PI",
+        "name": "Pi Network",
+        "price": 0.056141,
+        "change_24h": -7.88,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.21555,
+        "change_24h": -7.05,
         "asset": "crypto"
       }
     ]
