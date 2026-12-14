@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T11:45:27Z",
+  "updated_at": "2026-12-14T12:00:40Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.94,
-        "change_24h": 7.3,
+        "price": 4.95,
+        "change_24h": 7.18,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.024988,
-        "change_24h": 4.54,
+        "price": 0.024972,
+        "change_24h": 4.58,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001811,
+        "change_24h": 4.56,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.36,
-        "change_24h": 4.06,
+        "change_24h": 4.15,
         "asset": "crypto"
       },
       {
         "symbol": "CRO",
         "name": "Cronos",
-        "price": 0.034835,
-        "change_24h": 3.71,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.071884,
-        "change_24h": 3.71,
+        "price": 0.03482,
+        "change_24h": 3.84,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.219214,
-        "change_24h": -7.46,
+        "symbol": "KCS",
+        "name": "KuCoin",
+        "price": 3.98,
+        "change_24h": -7.16,
         "asset": "crypto"
       },
       {
-        "symbol": "KCS",
-        "name": "KuCoin",
-        "price": 3.97,
-        "change_24h": -7.19,
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.218603,
+        "change_24h": -6.85,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.54,
-        "change_24h": -4.8,
+        "price": 1.53,
+        "change_24h": -5.24,
         "asset": "crypto"
       },
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 82.84,
-        "change_24h": -3.86,
+        "price": 82.83,
+        "change_24h": -3.97,
         "asset": "crypto"
       },
       {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.023534,
-        "change_24h": -3.58,
+        "symbol": "ETC",
+        "name": "Ethereum Classic",
+        "price": 4.78,
+        "change_24h": -3.38,
         "asset": "crypto"
       }
     ]
