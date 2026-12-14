@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-14T14:45:27Z",
+  "updated_at": "2026-12-14T15:00:35Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "ORKA",
         "name": "Oruka Therapeutics, Inc.",
-        "price": 117.36,
-        "change_24h": 24.81,
+        "price": 116.97,
+        "change_24h": 24.34,
         "asset": "equity"
       },
       {
         "symbol": "IQMX",
         "name": "IQM Quantum Computers Oyj",
-        "price": 11.09,
-        "change_24h": 18.48,
+        "price": 10.65,
+        "change_24h": 13.78,
         "asset": "equity"
       },
       {
         "symbol": "PRM",
         "name": "Perimeter Group Inc.",
-        "price": 31.91,
-        "change_24h": 13.01,
+        "price": 31.88,
+        "change_24h": 12.83,
+        "asset": "equity"
+      },
+      {
+        "symbol": "LYCA",
+        "name": "Lycia Therapeutics, Inc.",
+        "price": 48.27,
+        "change_24h": 11.77,
         "asset": "equity"
       },
       {
         "symbol": "XE",
         "name": "X-Energy, Inc.",
-        "price": 8.69,
-        "change_24h": 11.84,
-        "asset": "equity"
-      },
-      {
-        "symbol": "DDOG",
-        "name": "Datadog, Inc.",
-        "price": 180.04,
-        "change_24h": 8.88,
+        "price": 8.485,
+        "change_24h": 9.2,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "USAR",
         "name": "USA Rare Earth, Inc.",
-        "price": 5.595,
-        "change_24h": -12.3,
-        "asset": "equity"
-      },
-      {
-        "symbol": "SLS",
-        "name": "SELLAS Life Sciences Group, Inc",
-        "price": 15.05,
-        "change_24h": -9.12,
+        "price": 5.5199,
+        "change_24h": -13.48,
         "asset": "equity"
       },
       {
         "symbol": "BMY",
         "name": "Bristol-Myers Squibb Company",
-        "price": 54.8,
-        "change_24h": -8.54,
-        "asset": "equity"
-      },
-      {
-        "symbol": "LKFT",
-        "name": "Lakefront Biotherapeutics",
-        "price": 32.37,
-        "change_24h": -8.19,
+        "price": 54.72,
+        "change_24h": -8.66,
         "asset": "equity"
       },
       {
         "symbol": "USLM",
         "name": "United States Lime & Minerals, ",
-        "price": 103.92,
-        "change_24h": -6.99,
+        "price": 101.37,
+        "change_24h": -9.28,
+        "asset": "equity"
+      },
+      {
+        "symbol": "SLS",
+        "name": "SELLAS Life Sciences Group, Inc",
+        "price": 15.27,
+        "change_24h": -7.82,
+        "asset": "equity"
+      },
+      {
+        "symbol": "HIMS",
+        "name": "Hims & Hers Health, Inc.",
+        "price": 11.95,
+        "change_24h": -7.43,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "CRO",
         "name": "Cronos",
-        "price": 0.035631,
-        "change_24h": 9.81,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.594458,
-        "change_24h": 6.65,
+        "price": 0.03594,
+        "change_24h": 10.36,
         "asset": "crypto"
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 158.35,
-        "change_24h": 5.8,
+        "price": 158.2,
+        "change_24h": 5.87,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.58843,
+        "change_24h": 5.34,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.97,
-        "change_24h": 4.79,
+        "price": 5.02,
+        "change_24h": 4.55,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.024842,
-        "change_24h": 3.95,
+        "price": 0.024862,
+        "change_24h": 4.06,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "KCS",
         "name": "KuCoin",
-        "price": 3.9,
-        "change_24h": -9.75,
+        "price": 3.89,
+        "change_24h": -10.49,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.056655,
-        "change_24h": -7.71,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.215891,
-        "change_24h": -5.6,
+        "price": 0.056272,
+        "change_24h": -9.99,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.52,
-        "change_24h": -5.59,
+        "change_24h": -7.04,
         "asset": "crypto"
       },
       {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 695.98,
-        "change_24h": -4.65,
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.21603,
+        "change_24h": -5.52,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "OKB",
+        "name": "OKB",
+        "price": 82.49,
+        "change_24h": -4.52,
         "asset": "crypto"
       }
     ]
