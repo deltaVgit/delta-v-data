@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T23:30:31Z",
+  "updated_at": "2026-12-14T23:45:27Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "CRO",
         "name": "Cronos",
-        "price": 0.035938,
-        "change_24h": 9.67,
+        "price": 0.036188,
+        "change_24h": 10.13,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.024572,
-        "change_24h": 2.85,
+        "price": 0.024515,
+        "change_24h": 2.49,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.484801,
-        "change_24h": 2.39,
+        "price": 0.482582,
+        "change_24h": 2.1,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.573326,
-        "change_24h": 1.85,
+        "price": 0.569525,
+        "change_24h": 1.27,
         "asset": "crypto"
       },
       {
-        "symbol": "BDX",
-        "name": "Beldex",
-        "price": 0.069794,
-        "change_24h": 1.77,
+        "symbol": "TRX",
+        "name": "TRON",
+        "price": 0.278122,
+        "change_24h": 0.66,
         "asset": "crypto"
       }
     ],
@@ -120,35 +120,35 @@
         "symbol": "KCS",
         "name": "KuCoin",
         "price": 3.69,
-        "change_24h": -14.06,
+        "change_24h": -14.0,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 626.92,
-        "change_24h": -13.26,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.034686,
-        "change_24h": -8.73,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.28,
-        "change_24h": -8.71,
+        "price": 630.77,
+        "change_24h": -12.6,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 4.06,
-        "change_24h": -8.39,
+        "price": 4.0,
+        "change_24h": -9.93,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.03455,
+        "change_24h": -9.11,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 2.29,
+        "change_24h": -8.53,
         "asset": "crypto"
       }
     ]
