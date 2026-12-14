@@ -1,29 +1,101 @@
 {
-  "picks": [
-    {
-      "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT",
-      "source": "The Block",
-      "category": "macro",
-      "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
-      "published_at": "Sun, 13 Dec 2026 17:01:42 +0000",
-      "score": 210.0
-    },
-    {
-      "title": "What Are Hash-Based Signatures? Crypto s Back-to-Basics Quantum Fix",
-      "source": "Decrypt",
-      "category": "market",
-      "url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
-      "published_at": "Sun, 13 Dec 2026 15:01:03 +0000",
-      "score": 171.0
-    },
-    {
-      "title": "Backup is now a security control: Building the 2027 MSP stack",
-      "source": "BleepingComputer",
-      "category": "macro",
-      "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-      "published_at": "Mon, 14 Dec 2026 10:01:11 -0500",
-      "score": 105.0
-    }
-  ],
-  "updatedAt": "2026-12-14T16:17:01.922745+00:00"
+ "picks": [
+  {
+   "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+   "source": "BleepingComputer",
+   "published_at": "Mon, 14 Dec 2026 09:04:56 -0500",
+   "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+   "score": 58
+  },
+  {
+   "title": "Etherscan says attackers exploited two Microsoft flaws on some of its servers",
+   "url": "https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127",
+   "source": "The Block",
+   "published_at": "Mon, 14 Dec 2026 10:24:52 +0000",
+   "summary": "Etherscan is still investigating the incident to determine the exact scope and potential impact of the Microsoft vulnerabilities.",
+   "score": 40
+  },
+  {
+   "title": "Local Beats Global: Exploiting Low-Fidelity Structure in High-Dimensional Multi-Fidelity Bayesian Optimisation",
+   "url": "https://arxiv.org/abs/2612.17688",
+   "source": "arXiv cs.LG",
+   "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+   "summary": "arXiv:2612.17688v1 Announce Type: new Abstract: Multi-fidelity Bayesian optimisation (MFBO) reduces the cost of expensive black-box optimisation by exploiting inexpensive lower-fidelity evaluations. Existing methods primarily use these evaluations to improve global surrogate refinement models, yet u",
+   "score": 40
+  },
+  {
+   "title": "Trezor Says Skladon Breach Exposed 114,133 Customers’ Data",
+   "url": "https://thedefiant.io/news/security/trezor-says-skladon-breach-exposed-114-133-customers-data",
+   "source": "The Defiant",
+   "published_at": "Mon, 14 Dec 2026 14:27:34 GMT",
+   "summary": "Trezor says most of the exposed records were older orders that its shipping partner had not anonymized. Some customers have already received phishing texts.",
+   "score": 38
+  },
+  {
+   "title": "Deloitte discloses data breach affecting employee payroll info",
+   "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+   "source": "BleepingComputer",
+   "published_at": "Mon, 14 Dec 2026 05:40:07 -0500",
+   "summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
+   "score": 38
+  },
+  {
+   "title": "Perverse Learning: Training a Reward Hacker to Not Train a Reward Hacker",
+   "url": "https://www.lesswrong.com/posts/WdHrZ893QRFwDBc3q/perverse-learning-training-a-reward-hacker-to-not-train-a",
+   "source": "LessWrong",
+   "published_at": "Mon, 14 Dec 2026 14:37:31 GMT",
+   "summary": "TL;DR We introduce Perverse Learning (PL), a new intervention to mitigate reward hacking. Perverse Learning involves training a model to reward hack, generating examples of how the model could reward hack in an environment. These exploits are then used as negative examples during alignment RL on the",
+   "score": 34
+  },
+  {
+   "title": "Morning Minute: Washington Turns AI on the Hackers",
+   "url": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers",
+   "source": "Decrypt",
+   "published_at": "Mon, 14 Dec 2026 13:03:28 +0000",
+   "summary": "Meanwhile, Vitalik continues his “war mode” arc and Bitcoin closed its first green weekly candle in 10 weeks.",
+   "score": 34
+  },
+  {
+   "title": "JUST IN: 🇺🇸🇷🇺 FBI DISRUPTS ONE OF THE WORLD'S LARGEST RANSOMWARE GROUPS, RUSSIA-BASED AKIRA, BELIEVED TO BE BEHIND OVER 1,800 US CYBERATTACKS AND $400 MILLION IN RANSOM PAYMENTS.AUTHORITIES SEIZED OVE",
+   "url": "https://x.com/WatcherGuru/status/2132507994399080778",
+   "source": "MarketNewsFeed [CRYPTO]",
+   "published_at": "2026-12-14T16:08:36Z",
+   "summary": "",
+   "score": 32
+  },
+  {
+   "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+   "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+   "source": "Hacker News Frontpage",
+   "published_at": "Mon, 14 Dec 2026 00:31:21 +0000",
+   "summary": "Comments URL: Points: 8",
+   "score": 28
+  },
+  {
+   "title": "Old NiftyConnect Contract Used to Drain 29 Ethereum NFTs",
+   "url": "https://thedefiant.io/news/hacks/old-niftyconnect-contract-used-to-drain-29-ethereum-nfts",
+   "source": "The Defiant",
+   "published_at": "Mon, 14 Dec 2026 15:11:50 GMT",
+   "summary": "A Bored Ape and an Azuki were among the NFTs taken from six wallets. Holders should revoke any remaining NFT approvals for the old marketplace contract.",
+   "score": 26
+  },
+  {
+   "title": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
+   "url": "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware",
+   "source": "Decrypt",
+   "published_at": "Mon, 14 Dec 2026 12:20:45 +0000",
+   "summary": "Cybersecurity firm Huntress found three separate malware campaigns using GitHub repos that offered unofficial PC versions of GTA 6.",
+   "score": 26
+  },
+  {
+   "title": "Let s not abandon the hope of alignment moonshots",
+   "url": "https://www.lesswrong.com/posts/9vjnWhEmw46FJgdog/let-s-not-abandon-the-hope-of-alignment-moonshots",
+   "source": "LessWrong",
+   "published_at": "Mon, 14 Dec 2026 15:53:24 GMT",
+   "summary": "I argue against the (seeming) consensus that principled (aka ambitious or fundamental) technical AI safety research is hopeless enough in relative terms so that it should be de-facto abandoned or significantly deprioritized. I do not argue against the view that governance and ensuring the pause in p",
+   "score": 16
+  }
+ ],
+ "updatedAt": "2026-12-14T16:20:55.554181+00:00"
 }
