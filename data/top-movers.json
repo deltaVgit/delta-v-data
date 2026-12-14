@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T22:15:27Z",
+  "updated_at": "2026-12-14T22:30:29Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "CRO",
         "name": "Cronos",
-        "price": 0.036561,
-        "change_24h": 11.57,
+        "price": 0.036401,
+        "change_24h": 11.2,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.024709,
-        "change_24h": 3.37,
+        "price": 0.024748,
+        "change_24h": 3.68,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.580789,
-        "change_24h": 2.76,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.95,
-        "change_24h": 1.82,
+        "price": 0.581635,
+        "change_24h": 3.03,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.480323,
-        "change_24h": 1.8,
+        "price": 0.483574,
+        "change_24h": 2.41,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.070781,
+        "change_24h": 1.7,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "KCS",
         "name": "KuCoin",
-        "price": 3.74,
-        "change_24h": -12.38,
+        "price": 3.72,
+        "change_24h": -12.52,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 658.34,
-        "change_24h": -9.23,
+        "price": 654.01,
+        "change_24h": -9.22,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.035076,
-        "change_24h": -7.46,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.022351,
-        "change_24h": -7.17,
+        "price": 0.034987,
+        "change_24h": -7.76,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "price": 2.32,
-        "change_24h": -7.15,
+        "change_24h": -7.28,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "price": 0.022275,
+        "change_24h": -7.27,
         "asset": "crypto"
       }
     ]
