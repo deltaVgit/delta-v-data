@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T02:15:28Z",
+  "updated_at": "2026-12-14T02:30:29Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.06146,
-        "change_24h": 13.45,
+        "price": 0.061867,
+        "change_24h": 14.62,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.024025,
-        "change_24h": 7.33,
+        "price": 0.024192,
+        "change_24h": 7.65,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.83,
-        "change_24h": 6.2,
+        "price": 4.86,
+        "change_24h": 7.18,
         "asset": "crypto"
       },
       {
         "symbol": "ETC",
         "name": "Ethereum Classic",
-        "price": 4.9,
-        "change_24h": 5.21,
+        "price": 4.95,
+        "change_24h": 5.99,
         "asset": "crypto"
       },
       {
-        "symbol": "SKY",
-        "name": "Sky",
-        "price": 0.043226,
-        "change_24h": 3.75,
+        "symbol": "ENA",
+        "name": "Ethena",
+        "price": 0.103363,
+        "change_24h": 5.21,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.227379,
-        "change_24h": -11.58,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "OKB",
-        "name": "OKB",
-        "price": 83.83,
-        "change_24h": -4.46,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ZRO",
-        "name": "LayerZero",
-        "price": 0.642011,
-        "change_24h": -3.99,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BGB",
-        "name": "Bitget Token",
-        "price": 1.22,
-        "change_24h": -3.98,
+        "price": 0.229393,
+        "change_24h": -13.04,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.55,
-        "change_24h": -3.94,
+        "price": 1.56,
+        "change_24h": -4.02,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BGB",
+        "name": "Bitget Token",
+        "price": 1.23,
+        "change_24h": -3.88,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.470465,
+        "change_24h": -3.57,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "OKB",
+        "name": "OKB",
+        "price": 84.57,
+        "change_24h": -3.4,
         "asset": "crypto"
       }
     ]
