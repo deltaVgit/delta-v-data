@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-14T20:30:30Z",
+  "updated_at": "2026-12-14T20:45:27Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "BRVE",
         "name": "Braveheart Bio, Inc.",
-        "price": 33.95,
-        "change_24h": 23.32,
+        "price": 33.53,
+        "change_24h": 21.81,
         "asset": "equity"
       },
       {
         "symbol": "ORKA",
         "name": "Oruka Therapeutics, Inc.",
-        "price": 112.45,
-        "change_24h": 19.54,
+        "price": 111.98,
+        "change_24h": 19.04,
         "asset": "equity"
       },
       {
         "symbol": "IQMX",
         "name": "IQM Quantum Computers Oyj",
-        "price": 11.14,
-        "change_24h": 19.02,
-        "asset": "equity"
-      },
-      {
-        "symbol": "PRM",
-        "name": "Perimeter Group Inc.",
-        "price": 31.7,
-        "change_24h": 12.21,
+        "price": 11.16,
+        "change_24h": 19.28,
         "asset": "equity"
       },
       {
         "symbol": "MAAS",
         "name": "Maase Inc.",
-        "price": 17.04,
-        "change_24h": 12.33,
+        "price": 17.14,
+        "change_24h": 13.02,
+        "asset": "equity"
+      },
+      {
+        "symbol": "XE",
+        "name": "X-Energy, Inc.",
+        "price": 8.7423,
+        "change_24h": 12.51,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "SLS",
         "name": "SELLAS Life Sciences Group, Inc",
-        "price": 13.99,
-        "change_24h": -15.52,
+        "price": 14.29,
+        "change_24h": -13.71,
         "asset": "equity"
       },
       {
         "symbol": "USAR",
         "name": "USA Rare Earth, Inc.",
-        "price": 5.505,
-        "change_24h": -13.71,
+        "price": 5.5072,
+        "change_24h": -13.68,
         "asset": "equity"
       },
       {
         "symbol": "LKFT",
         "name": "Lakefront Biotherapeutics",
-        "price": 32.05,
-        "change_24h": -9.1,
+        "price": 31.95,
+        "change_24h": -9.38,
         "asset": "equity"
       },
       {
         "symbol": "BMY",
         "name": "Bristol-Myers Squibb Company",
-        "price": 54.67,
-        "change_24h": -8.73,
+        "price": 54.87,
+        "change_24h": -8.41,
         "asset": "equity"
       },
       {
         "symbol": "TTWO",
         "name": "Take-Two Interactive Software, ",
-        "price": 213.18,
-        "change_24h": -8.1,
+        "price": 212.68,
+        "change_24h": -8.31,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "CRO",
         "name": "Cronos",
-        "price": 0.036398,
-        "change_24h": 10.85,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.582565,
-        "change_24h": 3.84,
+        "price": 0.036562,
+        "change_24h": 11.54,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.024715,
-        "change_24h": 2.94,
+        "price": 0.024673,
+        "change_24h": 2.88,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.576251,
+        "change_24h": 2.69,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 354.07,
-        "change_24h": 1.7,
+        "price": 351.01,
+        "change_24h": 1.53,
         "asset": "crypto"
       },
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.93,
-        "change_24h": 1.24,
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.070826,
+        "change_24h": 1.01,
         "asset": "crypto"
       }
     ],
@@ -120,35 +120,35 @@
         "symbol": "KCS",
         "name": "KuCoin",
         "price": 3.81,
-        "change_24h": -11.54,
+        "change_24h": -11.52,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 655.59,
-        "change_24h": -10.26,
+        "price": 654.57,
+        "change_24h": -10.49,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.056752,
-        "change_24h": -9.15,
+        "price": 0.056549,
+        "change_24h": -9.18,
         "asset": "crypto"
       },
       {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.216088,
-        "change_24h": -7.73,
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.03504,
+        "change_24h": -8.05,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "price": 2.33,
-        "change_24h": -7.69,
+        "change_24h": -7.75,
         "asset": "crypto"
       }
     ]
