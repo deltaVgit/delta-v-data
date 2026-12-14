@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T01:30:27Z",
+  "updated_at": "2026-12-14T01:45:28Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
+        "symbol": "PI",
+        "name": "Pi Network",
+        "price": 0.061918,
+        "change_24h": 14.47,
+        "asset": "crypto"
+      },
+      {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.024141,
-        "change_24h": 7.96,
+        "price": 0.024102,
+        "change_24h": 7.86,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.82,
+        "change_24h": 5.83,
         "asset": "crypto"
       },
       {
         "symbol": "ETC",
         "name": "Ethereum Classic",
         "price": 4.92,
-        "change_24h": 5.63,
+        "change_24h": 5.83,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 23.49,
-        "change_24h": 5.06,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ENA",
-        "name": "Ethena",
-        "price": 0.102023,
-        "change_24h": 4.27,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "SKY",
-        "name": "Sky",
-        "price": 0.043543,
-        "change_24h": 4.18,
+        "price": 23.51,
+        "change_24h": 5.12,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.228562,
-        "change_24h": -5.55,
+        "price": 0.228528,
+        "change_24h": -6.51,
         "asset": "crypto"
       },
       {
-        "symbol": "BGB",
-        "name": "Bitget Token",
-        "price": 1.23,
-        "change_24h": -3.56,
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.469953,
+        "change_24h": -3.61,
         "asset": "crypto"
       },
       {
         "symbol": "CRO",
         "name": "Cronos",
-        "price": 0.032769,
-        "change_24h": -3.34,
+        "price": 0.032746,
+        "change_24h": -3.43,
         "asset": "crypto"
       },
       {
         "symbol": "OKB",
         "name": "OKB",
         "price": 84.34,
-        "change_24h": -3.32,
+        "change_24h": -3.33,
         "asset": "crypto"
       },
       {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.4701,
-        "change_24h": -3.13,
+        "symbol": "BGB",
+        "name": "Bitget Token",
+        "price": 1.23,
+        "change_24h": -3.04,
         "asset": "crypto"
       }
     ]
