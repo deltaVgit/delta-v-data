@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T04:30:28Z",
+  "updated_at": "2026-12-14T04:45:26Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.94,
-        "change_24h": 8.59,
-        "asset": "crypto"
-      },
-      {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.024432,
-        "change_24h": 8.25,
+        "price": 0.024375,
+        "change_24h": 8.05,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.104303,
-        "change_24h": 6.38,
+        "price": 0.103944,
+        "change_24h": 5.87,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.87,
+        "change_24h": 5.64,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.095209,
+        "change_24h": 4.15,
         "asset": "crypto"
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.002475,
-        "change_24h": 4.57,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "DOT",
-        "name": "Polkadot",
-        "price": 0.56794,
-        "change_24h": 3.94,
+        "price": 0.002472,
+        "change_24h": 4.04,
         "asset": "crypto"
       }
     ],
@@ -119,35 +119,35 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 4.17,
-        "change_24h": -4.5,
+        "price": 4.22,
+        "change_24h": -5.32,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.57,
-        "change_24h": -4.47,
+        "change_24h": -4.5,
         "asset": "crypto"
       },
       {
         "symbol": "BGB",
         "name": "Bitget Token",
         "price": 1.22,
-        "change_24h": -4.08,
+        "change_24h": -4.12,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "OKB",
+        "name": "OKB",
+        "price": 83.11,
+        "change_24h": -3.71,
         "asset": "crypto"
       },
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.230457,
-        "change_24h": -3.48,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001698,
+        "price": 0.229968,
         "change_24h": -3.4,
         "asset": "crypto"
       }
