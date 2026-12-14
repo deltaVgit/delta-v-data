@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-14T21:00:39Z",
+  "updated_at": "2026-12-14T21:15:27Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "BRVE",
         "name": "Braveheart Bio, Inc.",
-        "price": 34.35,
-        "change_24h": 24.77,
+        "price": 34.26,
+        "change_24h": 24.45,
         "asset": "equity"
       },
       {
@@ -35,7 +35,7 @@
         "symbol": "PRM",
         "name": "Perimeter Group Inc.",
         "price": 31.5,
-        "change_24h": 11.49,
+        "change_24h": 11.5,
         "asset": "equity"
       }
     ],
@@ -43,8 +43,8 @@
       {
         "symbol": "USAR",
         "name": "USA Rare Earth, Inc.",
-        "price": 5.4,
-        "change_24h": -15.36,
+        "price": 5.41,
+        "change_24h": -15.2,
         "asset": "equity"
       },
       {
@@ -55,24 +55,24 @@
         "asset": "equity"
       },
       {
-        "symbol": "LKFT",
-        "name": "Lakefront Biotherapeutics",
-        "price": 31.95,
-        "change_24h": -9.39,
+        "symbol": "TTWO",
+        "name": "Take-Two Interactive Software, ",
+        "price": 210.15,
+        "change_24h": -9.4,
         "asset": "equity"
       },
       {
-        "symbol": "TTWO",
-        "name": "Take-Two Interactive Software, ",
-        "price": 210.07,
-        "change_24h": -9.44,
+        "symbol": "LKFT",
+        "name": "Lakefront Biotherapeutics",
+        "price": 31.98,
+        "change_24h": -9.3,
         "asset": "equity"
       },
       {
         "symbol": "CRSP",
         "name": "CRISPR Therapeutics AG",
-        "price": 39.42,
-        "change_24h": -8.28,
+        "price": 39.43,
+        "change_24h": -8.26,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "CRO",
         "name": "Cronos",
-        "price": 0.036509,
-        "change_24h": 11.36,
+        "price": 0.036438,
+        "change_24h": 11.24,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.024639,
-        "change_24h": 2.7,
+        "price": 0.02464,
+        "change_24h": 2.69,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.574325,
-        "change_24h": 2.18,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 351.74,
-        "change_24h": 1.27,
+        "price": 0.576809,
+        "change_24h": 2.52,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.070711,
-        "change_24h": 0.84,
+        "price": 0.070704,
+        "change_24h": 0.85,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.93,
+        "change_24h": 0.66,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "KCS",
         "name": "KuCoin",
-        "price": 3.78,
-        "change_24h": -11.74,
+        "price": 3.79,
+        "change_24h": -11.88,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 657.09,
-        "change_24h": -10.13,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.035028,
-        "change_24h": -8.28,
+        "price": 660.8,
+        "change_24h": -9.44,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.056322,
-        "change_24h": -7.7,
+        "price": 0.056154,
+        "change_24h": -8.26,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.03499,
+        "change_24h": -8.2,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "price": 2.33,
-        "change_24h": -7.68,
+        "change_24h": -7.58,
         "asset": "crypto"
       }
     ]
