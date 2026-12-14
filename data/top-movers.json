@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-14T17:15:28Z",
+  "updated_at": "2026-12-14T17:30:27Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
-        "symbol": "BRVE",
-        "name": "Braveheart Bio, Inc.",
-        "price": 32.94,
-        "change_24h": 19.65,
+        "symbol": "ORKA",
+        "name": "Oruka Therapeutics, Inc.",
+        "price": 111.15,
+        "change_24h": 18.16,
         "asset": "equity"
       },
       {
-        "symbol": "ORKA",
-        "name": "Oruka Therapeutics, Inc.",
-        "price": 110.91,
-        "change_24h": 17.9,
+        "symbol": "BRVE",
+        "name": "Braveheart Bio, Inc.",
+        "price": 32.49,
+        "change_24h": 18.01,
         "asset": "equity"
       },
       {
         "symbol": "IQMX",
         "name": "IQM Quantum Computers Oyj",
-        "price": 10.93,
-        "change_24h": 16.77,
+        "price": 10.83,
+        "change_24h": 15.69,
         "asset": "equity"
       },
       {
         "symbol": "PRM",
         "name": "Perimeter Group Inc.",
-        "price": 32.48,
-        "change_24h": 14.96,
+        "price": 32.06,
+        "change_24h": 13.5,
         "asset": "equity"
       },
       {
-        "symbol": "SKYD",
-        "name": "Skydance Corporation",
-        "price": 7.86,
-        "change_24h": 11.33,
+        "symbol": "LYCA",
+        "name": "Lycia Therapeutics, Inc.",
+        "price": 47.95,
+        "change_24h": 11.02,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "USAR",
         "name": "USA Rare Earth, Inc.",
-        "price": 5.345,
-        "change_24h": -16.22,
+        "price": 5.38,
+        "change_24h": -15.67,
         "asset": "equity"
       },
       {
         "symbol": "SLS",
         "name": "SELLAS Life Sciences Group, Inc",
-        "price": 14.54,
-        "change_24h": -12.23,
-        "asset": "equity"
-      },
-      {
-        "symbol": "GCT",
-        "name": "GigaCloud Technology Inc",
-        "price": 65.41,
-        "change_24h": -8.14,
-        "asset": "equity"
-      },
-      {
-        "symbol": "HIMS",
-        "name": "Hims & Hers Health, Inc.",
-        "price": 11.86,
-        "change_24h": -8.12,
+        "price": 14.29,
+        "change_24h": -13.74,
         "asset": "equity"
       },
       {
         "symbol": "BMY",
         "name": "Bristol-Myers Squibb Company",
-        "price": 54.98,
-        "change_24h": -8.22,
+        "price": 54.56,
+        "change_24h": -8.91,
+        "asset": "equity"
+      },
+      {
+        "symbol": "WULF",
+        "name": "TeraWulf Inc.",
+        "price": 8.425,
+        "change_24h": -8.82,
+        "asset": "equity"
+      },
+      {
+        "symbol": "USLM",
+        "name": "United States Lime & Minerals, ",
+        "price": 101.98,
+        "change_24h": -8.73,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "CRO",
         "name": "Cronos",
-        "price": 0.036468,
-        "change_24h": 12.04,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "TAO",
-        "name": "Bittensor",
-        "price": 153.72,
-        "change_24h": 4.14,
+        "price": 0.036479,
+        "change_24h": 11.83,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.024561,
-        "change_24h": 2.79,
+        "price": 0.024558,
+        "change_24h": 2.83,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.577263,
+        "change_24h": 2.76,
         "asset": "crypto"
       },
       {
         "symbol": "ARB",
         "name": "Arbitrum",
-        "price": 0.101162,
-        "change_24h": 2.61,
+        "price": 0.100848,
+        "change_24h": 1.97,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.101418,
-        "change_24h": 2.21,
+        "price": 0.101067,
+        "change_24h": 1.6,
         "asset": "crypto"
       }
     ],
@@ -120,35 +120,35 @@
         "symbol": "KCS",
         "name": "KuCoin",
         "price": 3.83,
-        "change_24h": -11.14,
+        "change_24h": -11.65,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.056336,
-        "change_24h": -8.41,
+        "price": 0.055845,
+        "change_24h": -9.63,
         "asset": "crypto"
       },
       {
         "symbol": "ETC",
         "name": "Ethereum Classic",
-        "price": 4.73,
-        "change_24h": -7.22,
+        "price": 4.72,
+        "change_24h": -8.15,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.51,
-        "change_24h": -6.93,
+        "price": 1.52,
+        "change_24h": -6.33,
         "asset": "crypto"
       },
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.219822,
-        "change_24h": -4.96,
+        "price": 0.220056,
+        "change_24h": -5.14,
         "asset": "crypto"
       }
     ]
