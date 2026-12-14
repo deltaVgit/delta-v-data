@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T07:15:27Z",
+  "updated_at": "2026-12-14T07:30:28Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.06355,
-        "change_24h": 12.82,
+        "price": 0.063158,
+        "change_24h": 11.57,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.97,
-        "change_24h": 8.79,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XDC",
-        "name": "XDC Network",
-        "price": 0.024906,
-        "change_24h": 3.7,
+        "price": 4.93,
+        "change_24h": 7.33,
         "asset": "crypto"
       },
       {
         "symbol": "CRO",
         "name": "Cronos",
-        "price": 0.034752,
-        "change_24h": 2.99,
+        "price": 0.035242,
+        "change_24h": 4.53,
         "asset": "crypto"
       },
       {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.094803,
-        "change_24h": 2.75,
+        "symbol": "XDC",
+        "name": "XDC Network",
+        "price": 0.024914,
+        "change_24h": 3.42,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ARB",
+        "name": "Arbitrum",
+        "price": 0.102681,
+        "change_24h": 2.25,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 4.06,
-        "change_24h": -7.94,
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.226859,
+        "change_24h": -5.75,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.57,
-        "change_24h": -5.15,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.229139,
-        "change_24h": -4.82,
+        "change_24h": -5.13,
         "asset": "crypto"
       },
       {
         "symbol": "KCS",
         "name": "KuCoin",
-        "price": 4.11,
-        "change_24h": -3.93,
+        "price": 4.08,
+        "change_24h": -4.96,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 4.22,
+        "change_24h": -3.82,
         "asset": "crypto"
       },
       {
         "symbol": "BGB",
         "name": "Bitget Token",
-        "price": 1.23,
-        "change_24h": -3.59,
+        "price": 1.22,
+        "change_24h": -3.82,
         "asset": "crypto"
       }
     ]
