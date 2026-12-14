@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T13:45:27Z",
+  "updated_at": "2026-12-14T14:00:30Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.38,
-        "change_24h": 5.95,
-        "asset": "crypto"
-      },
-      {
         "symbol": "CRO",
         "name": "Cronos",
-        "price": 0.034987,
-        "change_24h": 5.81,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.97,
-        "change_24h": 5.07,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XDC",
-        "name": "XDC Network",
-        "price": 0.024997,
-        "change_24h": 4.73,
+        "price": 0.035197,
+        "change_24h": 7.17,
         "asset": "crypto"
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 155.51,
-        "change_24h": 3.9,
+        "price": 158.37,
+        "change_24h": 5.92,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.99,
+        "change_24h": 5.81,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.37,
+        "change_24h": 5.35,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XDC",
+        "name": "XDC Network",
+        "price": 0.02499,
+        "change_24h": 4.63,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "KCS",
         "name": "KuCoin",
-        "price": 3.9,
-        "change_24h": -9.79,
+        "price": 3.89,
+        "change_24h": -9.96,
         "asset": "crypto"
       },
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.215977,
-        "change_24h": -6.77,
+        "price": 0.215423,
+        "change_24h": -6.82,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.52,
-        "change_24h": -5.5,
+        "price": 1.53,
+        "change_24h": -4.95,
         "asset": "crypto"
       },
       {
-        "symbol": "FIGR_HELOC",
-        "name": "Figure Heloc",
-        "price": 1.009,
-        "change_24h": -5.29,
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 4.18,
+        "change_24h": -4.75,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.02359,
-        "change_24h": -4.76,
+        "price": 0.023573,
+        "change_24h": -4.58,
         "asset": "crypto"
       }
     ]
