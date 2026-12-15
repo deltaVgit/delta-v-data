@@ -1,101 +1,29 @@
 {
- "picks": [
-  {
-   "title": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
-   "url": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
-   "source": "Decrypt",
-   "published_at": "Mon, 14 Dec 2026 17:06:54 +0000",
-   "summary": "Researchers uncovered an AI-assisted hacking campaign targeting dozens of U.S. government agencies, days after Microsoft released a patch for the vulnerability.",
-   "score": 112
-  },
-  {
-   "title": "Dymension Says Hub Exploit Drained About $379,000",
-   "url": "https://thedefiant.io/news/hacks/dymension-says-hub-exploit-drained-about-379-000",
-   "source": "The Defiant",
-   "published_at": "Tue, 15 Dec 2026 00:48:26 GMT",
-   "summary": "The project says an emergency measure blocked the vulnerability and that DYM, staking and RollApp funds were unaffected.",
-   "score": 66
-  },
-  {
-   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-   "source": "BleepingComputer",
-   "published_at": "Mon, 14 Dec 2026 16:56:54 -0500",
-   "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
-   "score": 64
-  },
-  {
-   "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-   "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-   "source": "BleepingComputer",
-   "published_at": "Mon, 14 Dec 2026 09:04:56 -0500",
-   "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
-   "score": 58
-  },
-  {
-   "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
-   "url": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/",
-   "source": "Ars Technica",
-   "published_at": "Mon, 14 Dec 2026 17:55:56 +0000",
-   "summary": "Microsoft says it has fixed an issue that incorrectly suspended many players.",
-   "score": 40
-  },
-  {
-   "title": "Etherscan says attackers exploited two Microsoft flaws on some of its servers",
-   "url": "https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127",
-   "source": "The Block",
-   "published_at": "Mon, 14 Dec 2026 10:24:52 +0000",
-   "summary": "Etherscan is still investigating the incident to determine the exact scope and potential impact of the Microsoft vulnerabilities.",
-   "score": 40
-  },
-  {
-   "title": "Deloitte discloses data breach affecting employee payroll info",
-   "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
-   "source": "BleepingComputer",
-   "published_at": "Mon, 14 Dec 2026 05:40:07 -0500",
-   "summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
-   "score": 38
-  },
-  {
-   "title": "I got hacked and now treat local security with more care",
-   "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
-   "source": "Hacker News Frontpage",
-   "published_at": "Mon, 14 Dec 2026 19:14:50 +0000",
-   "summary": "Comments URL: Points: 186",
-   "score": 34
-  },
-  {
-   "title": "Morning Minute: Washington Turns AI on the Hackers",
-   "url": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers",
-   "source": "Decrypt",
-   "published_at": "Mon, 14 Dec 2026 13:03:28 +0000",
-   "summary": "Meanwhile, Vitalik continues his “war mode” arc and Bitcoin closed its first green weekly candle in 10 weeks.",
-   "score": 34
-  },
-  {
-   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-   "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-   "source": "BleepingComputer",
-   "published_at": "Mon, 14 Dec 2026 11:36:17 -0500",
-   "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]",
-   "score": 32
-  },
-  {
-   "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-   "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-   "source": "Ars Technica",
-   "published_at": "Mon, 14 Dec 2026 21:38:06 +0000",
-   "summary": "The NemesIIS fallout is still very much in play.",
-   "score": 30
-  },
-  {
-   "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-   "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
-   "source": "Hacker News Frontpage",
-   "published_at": "Mon, 14 Dec 2026 00:31:21 +0000",
-   "summary": "Comments URL: Points: 8",
-   "score": 28
-  }
- ],
- "updatedAt": "2026-12-15T02:47:50.326829+00:00"
+  "picks": [
+    {
+      "title": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
+      "source": "Decrypt",
+      "category": "cyber",
+      "url": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
+      "published_at": "Mon, 14 Dec 2026 17:06:54 +0000",
+      "score": 207.0
+    },
+    {
+      "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
+      "source": "Dark Reading",
+      "category": "macro",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
+      "published_at": "Mon, 14 Dec 2026 20:49:59 GMT",
+      "score": 195.0
+    },
+    {
+      "title": "‘Dots don’t panic’: Michael Saylor’s Strategy acquires another 500 bitcoin for $24 million as BTC ends nine-week losing streak",
+      "source": "The Block",
+      "category": "macro",
+      "url": "https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132",
+      "published_at": "Mon, 14 Dec 2026 13:08:05 +0000",
+      "score": 150.0
+    }
+  ],
+  "updatedAt": "2026-12-15T03:02:06.335351+00:00"
 }
