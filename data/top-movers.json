@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T13:15:28Z",
+  "updated_at": "2026-12-15T13:30:31Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.596333,
-        "change_24h": 5.65,
-        "asset": "crypto"
-      },
-      {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.099396,
-        "change_24h": 4.91,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 358.61,
-        "change_24h": 3.63,
+        "price": 0.098377,
+        "change_24h": 4.42,
         "asset": "crypto"
       },
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.223395,
-        "change_24h": 3.18,
+        "price": 0.222777,
+        "change_24h": 2.64,
         "asset": "crypto"
       },
       {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.481528,
-        "change_24h": 2.2,
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.07316,
+        "change_24h": 2.57,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 354.52,
+        "change_24h": 2.5,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "price": 1.54,
+        "change_24h": 1.8,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 634.26,
-        "change_24h": -9.83,
+        "price": 632.3,
+        "change_24h": -10.55,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.57,
+        "change_24h": -7.76,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
         "price": 3.88,
-        "change_24h": -8.02,
+        "change_24h": -7.46,
         "asset": "crypto"
       },
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.6,
-        "change_24h": -7.73,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ATOM",
-        "name": "Cosmos Hub",
-        "price": 0.931861,
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "price": 0.022078,
         "change_24h": -6.37,
         "asset": "crypto"
       },
       {
         "symbol": "RENDER",
         "name": "Render",
-        "price": 0.990982,
-        "change_24h": -6.32,
+        "price": 0.992065,
+        "change_24h": -6.12,
         "asset": "crypto"
       }
     ]
