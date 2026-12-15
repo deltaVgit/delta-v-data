@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-15T18:45:28Z",
+  "updated_at": "2026-12-15T19:00:36Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "RLAY",
         "name": "Relay Therapeutics, Inc.",
-        "price": 22.5,
-        "change_24h": 14.89,
+        "price": 22.39,
+        "change_24h": 14.38,
         "asset": "equity"
       },
       {
         "symbol": "ABVX",
         "name": "Abivax SA",
-        "price": 80.4,
-        "change_24h": 12.81,
+        "price": 80.7,
+        "change_24h": 13.23,
         "asset": "equity"
       },
       {
         "symbol": "MANE",
         "name": "Veradermics, Incorporated",
-        "price": 145.03,
-        "change_24h": 12.65,
-        "asset": "equity"
-      },
-      {
-        "symbol": "ORCL",
-        "name": "Oracle Corporation",
-        "price": 109.48,
-        "change_24h": 11.04,
+        "price": 146.0,
+        "change_24h": 13.4,
         "asset": "equity"
       },
       {
         "symbol": "FSLY",
         "name": "Fastly, Inc.",
-        "price": 19.2,
-        "change_24h": 10.89,
+        "price": 19.27,
+        "change_24h": 11.35,
+        "asset": "equity"
+      },
+      {
+        "symbol": "ORCL",
+        "name": "Oracle Corporation",
+        "price": 109.33,
+        "change_24h": 10.88,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "SLS",
         "name": "SELLAS Life Sciences Group, Inc",
-        "price": 11.65,
-        "change_24h": -17.66,
-        "asset": "equity"
-      },
-      {
-        "symbol": "VIRT",
-        "name": "Virtu Financial, Inc.",
-        "price": 50.1,
-        "change_24h": -9.75,
+        "price": 11.72,
+        "change_24h": -17.16,
         "asset": "equity"
       },
       {
         "symbol": "WRBY",
         "name": "Warby Parker Inc.",
-        "price": 20.27,
-        "change_24h": -9.24,
+        "price": 20.31,
+        "change_24h": -9.09,
+        "asset": "equity"
+      },
+      {
+        "symbol": "VIRT",
+        "name": "Virtu Financial, Inc.",
+        "price": 50.64,
+        "change_24h": -8.77,
         "asset": "equity"
       },
       {
         "symbol": "ACI",
         "name": "Albertsons Companies, Inc.",
-        "price": 10.88,
-        "change_24h": -8.68,
+        "price": 10.89,
+        "change_24h": -8.6,
         "asset": "equity"
       },
       {
-        "symbol": "KVYO",
-        "name": "Klaviyo, Inc. Series A",
-        "price": 18.14,
-        "change_24h": -7.16,
+        "symbol": "SHG",
+        "name": "Shinhan Financial Group Co Ltd",
+        "price": 59.61,
+        "change_24h": -6.98,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.098809,
-        "change_24h": 6.93,
+        "price": 0.098696,
+        "change_24h": 7.06,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.62,
-        "change_24h": 5.0,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.483961,
-        "change_24h": 3.54,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "price": 63.82,
-        "change_24h": 2.57,
+        "change_24h": 4.75,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.072215,
-        "change_24h": 2.52,
+        "price": 0.072962,
+        "change_24h": 3.77,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.482622,
+        "change_24h": 3.27,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "JST",
+        "name": "JUST",
+        "price": 0.157129,
+        "change_24h": 2.59,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 3.52,
-        "change_24h": -18.58,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.37,
-        "change_24h": -10.63,
+        "price": 3.54,
+        "change_24h": -17.76,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 616.6,
-        "change_24h": -10.52,
+        "price": 613.66,
+        "change_24h": -10.8,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.38,
+        "change_24h": -10.35,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.051838,
-        "change_24h": -9.04,
+        "price": 0.051613,
+        "change_24h": -9.82,
         "asset": "crypto"
       },
       {
         "symbol": "CRO",
         "name": "Cronos",
-        "price": 0.033871,
-        "change_24h": -8.71,
+        "price": 0.033878,
+        "change_24h": -8.94,
         "asset": "crypto"
       }
     ]
