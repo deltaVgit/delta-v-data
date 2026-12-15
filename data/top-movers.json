@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T11:15:29Z",
+  "updated_at": "2026-12-15T11:30:29Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.59745,
-        "change_24h": 8.63,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 354.11,
-        "change_24h": 2.62,
+        "price": 0.595532,
+        "change_24h": 7.18,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 3.97,
-        "change_24h": 2.61,
+        "price": 4.03,
+        "change_24h": 4.58,
         "asset": "crypto"
       },
       {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.223703,
-        "change_24h": 1.47,
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 353.31,
+        "change_24h": 2.02,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.073038,
-        "change_24h": 0.94,
+        "price": 0.073102,
+        "change_24h": 1.48,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.095918,
+        "change_24h": 1.31,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 625.74,
-        "change_24h": -12.56,
+        "price": 626.47,
+        "change_24h": -12.25,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.054335,
-        "change_24h": -10.75,
+        "price": 0.053652,
+        "change_24h": -10.28,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 2.31,
+        "change_24h": -7.94,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 1.95,
-        "change_24h": -8.5,
+        "change_24h": -7.75,
         "asset": "crypto"
       },
       {
         "symbol": "JUP",
         "name": "Jupiter",
-        "price": 0.183272,
-        "change_24h": -8.49,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.3,
-        "change_24h": -8.17,
+        "price": 0.184547,
+        "change_24h": -7.68,
         "asset": "crypto"
       }
     ]
