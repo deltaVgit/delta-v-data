@@ -1,78 +1,78 @@
 {
-  "updated_at": "2026-12-15T14:30:36Z",
+  "updated_at": "2026-12-15T14:45:29Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
-        "symbol": "IQMX",
-        "name": "IQM Quantum Computers Oyj",
-        "price": 11.46,
-        "change_24h": 1.87,
+        "symbol": "MANE",
+        "name": "Veradermics, Incorporated",
+        "price": 145.81,
+        "change_24h": 13.31,
         "asset": "equity"
       },
       {
-        "symbol": "ORKA",
-        "name": "Oruka Therapeutics, Inc.",
-        "price": 109.95,
-        "change_24h": 0.53,
+        "symbol": "RLAY",
+        "name": "Relay Therapeutics, Inc.",
+        "price": 22.17,
+        "change_24h": 13.23,
         "asset": "equity"
       },
       {
-        "symbol": "MAAS",
-        "name": "Maase Inc.",
-        "price": 17.13,
-        "change_24h": 12.92,
+        "symbol": "ORCL",
+        "name": "Oracle Corporation",
+        "price": 107.93,
+        "change_24h": 9.43,
         "asset": "equity"
       },
       {
-        "symbol": "PRM",
-        "name": "Perimeter Group Inc.",
-        "price": 31.08,
-        "change_24h": -1.28,
+        "symbol": "SYM",
+        "name": "Symbotic Inc.",
+        "price": 32.77,
+        "change_24h": 6.64,
         "asset": "equity"
       },
       {
-        "symbol": "XE",
-        "name": "X-Energy, Inc.",
-        "price": 8.71,
-        "change_24h": 1.63,
+        "symbol": "ABVX",
+        "name": "Abivax SA",
+        "price": 75.77,
+        "change_24h": 6.31,
         "asset": "equity"
       }
     ],
     "losers": [
       {
+        "symbol": "SHG",
+        "name": "Shinhan Financial Group Co Ltd",
+        "price": 59.96,
+        "change_24h": -6.56,
+        "asset": "equity"
+      },
+      {
+        "symbol": "KB",
+        "name": "KB Financial Group Inc",
+        "price": 100.68,
+        "change_24h": -6.52,
+        "asset": "equity"
+      },
+      {
+        "symbol": "RCUS",
+        "name": "Arcus Biosciences, Inc.",
+        "price": 16.27,
+        "change_24h": -4.1,
+        "asset": "equity"
+      },
+      {
+        "symbol": "ACI",
+        "name": "Albertsons Companies, Inc.",
+        "price": 11.22,
+        "change_24h": -5.79,
+        "asset": "equity"
+      },
+      {
         "symbol": "SLS",
         "name": "SELLAS Life Sciences Group, Inc",
-        "price": 13.82,
-        "change_24h": -2.36,
-        "asset": "equity"
-      },
-      {
-        "symbol": "TTWO",
-        "name": "Take-Two Interactive Software, ",
-        "price": 209.47,
-        "change_24h": -0.32,
-        "asset": "equity"
-      },
-      {
-        "symbol": "LKFT",
-        "name": "Lakefront Biotherapeutics",
-        "price": 31.7,
-        "change_24h": -0.88,
-        "asset": "equity"
-      },
-      {
-        "symbol": "BMY",
-        "name": "Bristol-Myers Squibb Company",
-        "price": 54.29,
-        "change_24h": -1.05,
-        "asset": "equity"
-      },
-      {
-        "symbol": "CRSP",
-        "name": "CRISPR Therapeutics AG",
-        "price": 40.0,
-        "change_24h": 1.45,
+        "price": 13.4,
+        "change_24h": -5.33,
         "asset": "equity"
       }
     ]
@@ -82,73 +82,73 @@
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.097156,
-        "change_24h": 3.95,
+        "price": 0.098064,
+        "change_24h": 4.84,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.074388,
-        "change_24h": 3.72,
+        "price": 0.074806,
+        "change_24h": 4.03,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.484884,
-        "change_24h": 3.25,
+        "price": 0.485543,
+        "change_24h": 3.35,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 353.65,
-        "change_24h": 2.97,
+        "price": 349.24,
+        "change_24h": 3.26,
         "asset": "crypto"
       },
       {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.54,
-        "change_24h": 1.23,
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.219667,
+        "change_24h": 1.96,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 627.14,
-        "change_24h": -10.04,
-        "asset": "crypto"
-      },
-      {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.49,
-        "change_24h": -9.13,
+        "price": 4.44,
+        "change_24h": -11.16,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
         "price": 3.83,
-        "change_24h": -8.65,
+        "change_24h": -10.72,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 623.97,
+        "change_24h": -10.09,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "price": 0.192426,
+        "change_24h": -7.59,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001664,
-        "change_24h": -8.37,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "GRAM",
-        "name": "Gram (prev. Toncoin)",
-        "price": 0.715206,
-        "change_24h": -7.29,
+        "price": 0.001668,
+        "change_24h": -7.2,
         "asset": "crypto"
       }
     ]
