@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T02:15:27Z",
+  "updated_at": "2026-12-15T02:30:28Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "CRO",
         "name": "Cronos",
-        "price": 0.035473,
-        "change_24h": 8.63,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BDX",
-        "name": "Beldex",
-        "price": 0.070233,
-        "change_24h": 3.05,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.586735,
-        "change_24h": 2.71,
+        "price": 0.035237,
+        "change_24h": 7.36,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.024495,
-        "change_24h": 2.63,
+        "price": 0.024605,
+        "change_24h": 2.89,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.069938,
+        "change_24h": 2.67,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.587099,
+        "change_24h": 2.18,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.48035,
-        "change_24h": 2.26,
+        "price": 0.479374,
+        "change_24h": 1.89,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "KCS",
-        "name": "KuCoin",
-        "price": 3.6,
-        "change_24h": -14.1,
-        "asset": "crypto"
-      },
-      {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 633.57,
-        "change_24h": -11.16,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 21.03,
-        "change_24h": -9.61,
+        "price": 632.07,
+        "change_24h": -11.93,
         "asset": "crypto"
       },
       {
         "symbol": "JUP",
         "name": "Jupiter",
-        "price": 0.181704,
-        "change_24h": -9.54,
+        "price": 0.180447,
+        "change_24h": -10.77,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 2.27,
+        "change_24h": -10.6,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.034366,
-        "change_24h": -9.34,
+        "price": 0.034209,
+        "change_24h": -10.07,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "RENDER",
+        "name": "Render",
+        "price": 0.96316,
+        "change_24h": -9.92,
         "asset": "crypto"
       }
     ]
