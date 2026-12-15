@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T13:45:28Z",
+  "updated_at": "2026-12-15T14:00:36Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.098677,
-        "change_24h": 5.15,
+        "price": 0.09837,
+        "change_24h": 4.9,
         "asset": "crypto"
       },
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.223073,
-        "change_24h": 3.11,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 354.77,
-        "change_24h": 2.98,
+        "price": 0.223068,
+        "change_24h": 3.59,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.073819,
-        "change_24h": 2.97,
+        "price": 0.074523,
+        "change_24h": 3.48,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 353.26,
+        "change_24h": 2.65,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.482909,
-        "change_24h": 2.23,
+        "price": 0.481851,
+        "change_24h": 1.86,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 629.12,
-        "change_24h": -11.1,
+        "price": 627.12,
+        "change_24h": -11.21,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.48,
-        "change_24h": -9.88,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 3.86,
-        "change_24h": -7.97,
+        "price": 4.45,
+        "change_24h": -10.63,
         "asset": "crypto"
       },
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.194148,
-        "change_24h": -6.99,
+        "price": 0.194214,
+        "change_24h": -7.2,
         "asset": "crypto"
       },
       {
         "symbol": "JUP",
         "name": "Jupiter",
-        "price": 0.186065,
-        "change_24h": -6.86,
+        "price": 0.185692,
+        "change_24h": -7.18,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 3.89,
+        "change_24h": -7.01,
         "asset": "crypto"
       }
     ]
