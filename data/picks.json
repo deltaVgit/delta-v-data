@@ -1,101 +1,29 @@
 {
- "picks": [
-  {
-   "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-   "source": "BleepingComputer",
-   "published_at": "Tue, 15 Dec 2026 03:55:30 -0500",
-   "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
-   "score": 100
-  },
-  {
-   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-   "source": "BleepingComputer",
-   "published_at": "Tue, 15 Dec 2026 15:53:52 -0500",
-   "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-   "score": 72
-  },
-  {
-   "title": "Trend Micro discloses data breach after NemesIIS attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-   "source": "BleepingComputer",
-   "published_at": "Tue, 15 Dec 2026 11:00:30 -0500",
-   "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
-   "score": 38
-  },
-  {
-   "title": "Barnes & Noble discloses data breach exposing customer info",
-   "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-   "source": "BleepingComputer",
-   "published_at": "Tue, 15 Dec 2026 02:29:12 -0500",
-   "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
-   "score": 38
-  },
-  {
-   "title": "SoftSeal Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
-   "url": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
-   "source": "Dark Reading",
-   "published_at": "Tue, 15 Dec 2026 21:06:58 GMT",
-   "summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.",
-   "score": 34
-  },
-  {
-   "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-   "url": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
-   "source": "Decrypt",
-   "published_at": "Tue, 15 Dec 2026 14:01:02 +0000",
-   "summary": "Even excluding Binance, losses rose by a third, CertiK said, as attackers targeted the signing systems and devices surrounding the code.",
-   "score": 34
-  },
-  {
-   "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
-   "source": "Dark Reading",
-   "published_at": "Tue, 15 Dec 2026 17:46:26 GMT",
-   "summary": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation.",
-   "score": 30
-  },
-  {
-   "title": "FreeBSD Receiving $450k+ USD For Work On AI-Assisted Vulnerability Discovery",
-   "url": "https://www.phoronix.com/news/FreeBSD-450k-AI-Bug-Hunting",
-   "source": "Phoronix",
-   "published_at": "Tue, 15 Dec 2026 16:11:31 -0500",
-   "summary": "The FreeBSD Foundation announced today (well, last week originally but a mistake led them to retract the announcement and re-announce today) they are receiving more than $450k USD in additional funding to expand its use of AI to discover and prevent security vulnerabilities in FreeBSD...",
-   "score": 30
-  },
-  {
-   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
-   "source": "BleepingComputer",
-   "published_at": "Tue, 15 Dec 2026 11:18:25 -0500",
-   "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-   "score": 24
-  },
-  {
-   "title": "GOOGLE LAUNCHES GEMINI DECISION 2, ITS LATEST DECISION-MAKING MODEL, PRICED AT $0.10 PER MILLION INPUT TOKENS WITH NO CHARGE FOR OUTPUT TOKENS, ACCORDING TO A COMPANY BLOG.",
-   "url": "https://x.com/FirstSquawk/status/2132956930243215790",
-   "source": "MarketNewsFeed [STOCKS]",
-   "published_at": "2026-12-15T21:52:20Z",
-   "summary": "",
-   "score": 18
-  },
-  {
-   "title": "BLACKROCK PRIVATE INVESTMENTS FUND'S REPURCHASE OFFER WAS UNDERSUBSCRIBED, WITH THE TRUST ACCEPTING ALL TENDERED SHARES, INCLUDING 175,857.754 INSTITUTIONAL SHARES, ACCORDING TO AN SEC FILING.",
-   "url": "https://x.com/FirstSquawk/status/2132955625508450411",
-   "source": "MarketNewsFeed [STOCKS]",
-   "published_at": "2026-12-15T21:47:22Z",
-   "summary": "",
-   "score": 16
-  },
-  {
-   "title": "Senators press OCC over World Liberty Financial bank charter after WLFI token fall",
-   "url": "https://www.theblock.co/news/regulation/2026-12-15-senators-press-occ-over-world-liberty-financial-bank-charter-after-wlfi-token-fall-455693",
-   "source": "The Block",
-   "published_at": "Tue, 15 Dec 2026 20:21:25 +0000",
-   "summary": "The turbulence of President Donald Trump-backed World Liberty Financial’s token last month resurfaced Tuesday.",
-   "score": 16
-  }
- ],
- "updatedAt": "2026-12-15T22:12:35.007909+00:00"
+  "picks": [
+    {
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "source": "BleepingComputer",
+      "category": "macro",
+      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "published_at": "Tue, 15 Dec 2026 11:00:30 -0500",
+      "score": 285.0
+    },
+    {
+      "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+      "source": "Decrypt",
+      "category": "macro",
+      "url": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
+      "published_at": "Tue, 15 Dec 2026 11:50:46 +0000",
+      "score": 231.0
+    },
+    {
+      "title": "RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum",
+      "source": "The Block",
+      "category": "macro",
+      "url": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426",
+      "published_at": "Tue, 15 Dec 2026 13:35:02 +0000",
+      "score": 186.0
+    }
+  ],
+  "updatedAt": "2026-12-15T22:17:24.821603+00:00"
 }
