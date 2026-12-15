@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T06:15:28Z",
+  "updated_at": "2026-12-15T06:30:28Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,31 +80,24 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001826,
-        "change_24h": 7.71,
-        "asset": "crypto"
-      },
-      {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.59891,
-        "change_24h": 6.21,
+        "price": 0.600823,
+        "change_24h": 6.91,
         "asset": "crypto"
       },
       {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 350.97,
-        "change_24h": 0.77,
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001774,
+        "change_24h": 4.64,
         "asset": "crypto"
       },
       {
-        "symbol": "CRO",
-        "name": "Cronos",
-        "price": 0.033809,
-        "change_24h": 0.48,
+        "symbol": "USDY",
+        "name": "Ondo US Dollar Yield",
+        "price": 1.16,
+        "change_24h": 0.13,
         "asset": "crypto"
       },
       {
@@ -113,42 +106,49 @@
         "price": 1.061,
         "change_24h": 0.04,
         "asset": "crypto"
+      },
+      {
+        "symbol": "USTB",
+        "name": "Invesco Short Duration US Government Securities ",
+        "price": 11.31,
+        "change_24h": 0.01,
+        "asset": "crypto"
       }
     ],
     "losers": [
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 628.92,
-        "change_24h": -12.51,
+        "price": 628.28,
+        "change_24h": -12.32,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.034274,
-        "change_24h": -11.74,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "JUP",
-        "name": "Jupiter",
-        "price": 0.17989,
-        "change_24h": -11.29,
+        "price": 0.034214,
+        "change_24h": -11.52,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 21.21,
-        "change_24h": -11.05,
+        "price": 21.13,
+        "change_24h": -11.11,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "JUP",
+        "name": "Jupiter",
+        "price": 0.180633,
+        "change_24h": -10.65,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.021751,
-        "change_24h": -10.85,
+        "price": 0.021705,
+        "change_24h": -10.44,
         "asset": "crypto"
       }
     ]
