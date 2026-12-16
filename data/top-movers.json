@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T00:00:38Z",
+  "updated_at": "2026-12-16T00:15:28Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.099354,
-        "change_24h": 9.63,
-        "asset": "crypto"
-      },
-      {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.59,
-        "change_24h": 8.61,
+        "change_24h": 9.41,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.099141,
+        "change_24h": 9.22,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 2.16,
-        "change_24h": 8.25,
+        "change_24h": 8.88,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 22.98,
-        "change_24h": 6.69,
+        "price": 22.81,
+        "change_24h": 6.86,
         "asset": "crypto"
       },
       {
         "symbol": "FIGR_HELOC",
         "name": "Figure Heloc",
         "price": 1.043,
-        "change_24h": 4.03,
+        "change_24h": 4.02,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.526714,
+        "change_24h": -10.29,
+        "asset": "crypto"
+      },
+      {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.41,
-        "change_24h": -10.21,
+        "price": 4.46,
+        "change_24h": -9.37,
         "asset": "crypto"
       },
       {
         "symbol": "CRO",
         "name": "Cronos",
-        "price": 0.033275,
-        "change_24h": -7.84,
+        "price": 0.032937,
+        "change_24h": -8.12,
         "asset": "crypto"
       },
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.199343,
-        "change_24h": -6.9,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.53991,
-        "change_24h": -6.15,
+        "price": 0.197229,
+        "change_24h": -7.39,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.052167,
-        "change_24h": -6.09,
+        "price": 0.052452,
+        "change_24h": -7.07,
         "asset": "crypto"
       }
     ]
