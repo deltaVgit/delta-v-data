@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T23:45:28Z",
+  "updated_at": "2026-12-16T00:00:38Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.100062,
-        "change_24h": 10.61,
+        "price": 0.099354,
+        "change_24h": 9.63,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.62,
-        "change_24h": 10.41,
+        "price": 1.59,
+        "change_24h": 8.61,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 2.16,
-        "change_24h": 8.84,
+        "change_24h": 8.25,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 23.01,
-        "change_24h": 7.23,
+        "price": 22.98,
+        "change_24h": 6.69,
         "asset": "crypto"
       },
       {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.072788,
-        "change_24h": 4.62,
+        "symbol": "FIGR_HELOC",
+        "name": "Figure Heloc",
+        "price": 1.043,
+        "change_24h": 4.03,
         "asset": "crypto"
       }
     ],
@@ -120,35 +120,35 @@
         "symbol": "PIEVERSE",
         "name": "Pieverse",
         "price": 4.41,
-        "change_24h": -10.39,
+        "change_24h": -10.21,
         "asset": "crypto"
       },
       {
         "symbol": "CRO",
         "name": "Cronos",
-        "price": 0.033133,
-        "change_24h": -8.5,
+        "price": 0.033275,
+        "change_24h": -7.84,
         "asset": "crypto"
       },
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.200073,
-        "change_24h": -6.44,
+        "price": 0.199343,
+        "change_24h": -6.9,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.53991,
+        "change_24h": -6.15,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.052469,
-        "change_24h": -5.78,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "GRAM",
-        "name": "Gram (prev. Toncoin)",
-        "price": 0.699253,
-        "change_24h": -5.3,
+        "price": 0.052167,
+        "change_24h": -6.09,
         "asset": "crypto"
       }
     ]

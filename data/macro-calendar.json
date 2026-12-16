@@ -1,35 +1,7 @@
 {
-  "updated": "2026-12-15T23:45:28.685088Z",
-  "period": "2026-12-15 \u2192 2027-01-29",
+  "updated": "2026-12-16T00:00:38.567163Z",
+  "period": "2026-12-16 \u2192 2027-01-30",
   "events": [
-    {
-      "date": "2026-12-15",
-      "label": "US Retail Sales (MoM)",
-      "currency": "USD",
-      "impact": "medium",
-      "country": "US"
-    },
-    {
-      "date": "2026-12-15",
-      "label": "ECB Speech",
-      "currency": "EUR",
-      "impact": "medium",
-      "country": "EU"
-    },
-    {
-      "date": "2026-12-15",
-      "label": "UK Unemployment Rate",
-      "currency": "GBP",
-      "impact": "medium",
-      "country": "UK"
-    },
-    {
-      "date": "2026-12-15",
-      "label": "China Industrial Production",
-      "currency": "CNY",
-      "impact": "medium",
-      "country": "CN"
-    },
     {
       "date": "2026-12-16",
       "label": "UK CPI (YoY)",
@@ -281,6 +253,34 @@
       "currency": "EUR",
       "impact": "high",
       "country": "EU"
+    },
+    {
+      "date": "2027-01-14",
+      "label": "Japan GDP (QoQ)",
+      "currency": "JPY",
+      "impact": "medium",
+      "country": "JP"
+    },
+    {
+      "date": "2027-01-15",
+      "label": "US PPI (MoM)",
+      "currency": "USD",
+      "impact": "medium",
+      "country": "US"
+    },
+    {
+      "date": "2027-01-15",
+      "label": "US Retail Sales (MoM)",
+      "currency": "USD",
+      "impact": "medium",
+      "country": "US"
+    },
+    {
+      "date": "2027-01-15",
+      "label": "US Durable Goods Orders",
+      "currency": "USD",
+      "impact": "medium",
+      "country": "US"
     }
   ]
 }
