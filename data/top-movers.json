@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T03:30:28Z",
+  "updated_at": "2026-12-16T03:45:29Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 23.92,
-        "change_24h": 12.46,
+        "price": 24.13,
+        "change_24h": 12.13,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.6,
-        "change_24h": 10.27,
+        "price": 1.62,
+        "change_24h": 11.29,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.100035,
+        "change_24h": 8.09,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 2.18,
-        "change_24h": 7.68,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.099522,
-        "change_24h": 7.23,
+        "change_24h": 7.8,
         "asset": "crypto"
       },
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 42.25,
-        "change_24h": 7.15,
+        "price": 42.22,
+        "change_24h": 7.35,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.39,
-        "change_24h": -10.06,
+        "price": 4.4,
+        "change_24h": -9.92,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.546194,
-        "change_24h": -7.67,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "CRO",
-        "name": "Cronos",
-        "price": 0.033123,
-        "change_24h": -4.85,
+        "price": 0.546706,
+        "change_24h": -7.79,
         "asset": "crypto"
       },
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.202774,
-        "change_24h": -4.74,
+        "price": 0.203706,
+        "change_24h": -4.3,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "CRO",
+        "name": "Cronos",
+        "price": 0.033127,
+        "change_24h": -4.28,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.023562,
-        "change_24h": -3.97,
+        "price": 0.023646,
+        "change_24h": -3.47,
         "asset": "crypto"
       }
     ]
