@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-16T05:05:28Z",
+  "updated": "2026-12-16T11:35:27Z",
   "items": [
+    {
+      "title": "datasette 1.0a49",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "source": "Simon Willison",
+      "published_at": "2026-12-16T05:30:37+00:00",
+      "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also feature",
+      "tag": "ai"
+    },
+    {
+      "title": "Artificial Intelligence for Predicting Patient Reported Outcome Measures (PROMs) Scores from Free Text: A Proof-of-Concept Study with the EuroQol-5D-3L and Transformer Models",
+      "url": "https://arxiv.org/abs/2612.23052",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-16T05:00:00+00:00",
+      "summary": "arXiv:2612.23052v1 Announce Type: new Abstract: Background: Patient-reported outcome measures (PROMs) typically use standardized questionnaires that may not capture individual health experiences. Natural language processing offers opportunities to predict PROM scores from free-te",
+      "tag": "ai"
+    },
+    {
+      "title": "PACE: Progress-Aware Curriculum from Execution Feedback for Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.23090",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-16T05:00:00+00:00",
+      "summary": "arXiv:2612.23090v1 Announce Type: new Abstract: Reinforcement learning for LLM agents is costly because trajectory collection requires repeated model generation and environment interaction. Partial rollouts from historical pre-error contexts avoid regenerating prefixes and concen",
+      "tag": "ai"
+    },
+    {
+      "title": "Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling",
+      "url": "https://arxiv.org/abs/2612.23275",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-16T05:00:00+00:00",
+      "summary": "arXiv:2612.23275v1 Announce Type: new Abstract: For readers with cognitive or language impairments, text-based psychosocial counselling is often written in inaccessibly complex German. Our mobile counselling app therefore translates counsellor messages into simplified language on",
+      "tag": "ai"
+    },
     {
       "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
       "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
@@ -15,14 +47,6 @@
       "source": "Simon Willison",
       "published_at": "2026-12-15T22:58:14+00:00",
       "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
-      "tag": "ai"
-    },
-    {
-      "title": "datasette-agent-sandbox 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-      "source": "Simon Willison",
-      "published_at": "2026-12-15T22:50:58+00:00",
-      "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
       "tag": "ai"
     },
     {
