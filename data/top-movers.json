@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:46:05Z",
+  "updated_at": "2026-12-16T13:01:04Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 24.28,
-        "change_24h": 10.28,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 2.18,
-        "change_24h": 7.88,
+        "price": 24.06,
+        "change_24h": 9.99,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.63,
-        "change_24h": 7.16,
+        "change_24h": 7.54,
         "asset": "crypto"
       },
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.74,
-        "change_24h": 5.26,
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 2.16,
+        "change_24h": 6.96,
         "asset": "crypto"
       },
       {
-        "symbol": "LTC",
-        "name": "Litecoin",
-        "price": 40.91,
-        "change_24h": 4.36,
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.076593,
+        "change_24h": 4.97,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "JST",
+        "name": "JUST",
+        "price": 0.158271,
+        "change_24h": 3.83,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.533106,
-        "change_24h": -11.15,
+        "symbol": "KCS",
+        "name": "KuCoin",
+        "price": 2.82,
+        "change_24h": -11.77,
         "asset": "crypto"
       },
       {
-        "symbol": "KCS",
-        "name": "KuCoin",
-        "price": 2.87,
-        "change_24h": -10.22,
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.532253,
+        "change_24h": -11.16,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.033401,
-        "change_24h": -8.08,
+        "price": 0.033492,
+        "change_24h": -7.22,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.092828,
-        "change_24h": -6.96,
+        "price": 0.092571,
+        "change_24h": -7.1,
         "asset": "crypto"
       },
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.210337,
-        "change_24h": -6.08,
+        "price": 0.210525,
+        "change_24h": -6.27,
         "asset": "crypto"
       }
     ]
