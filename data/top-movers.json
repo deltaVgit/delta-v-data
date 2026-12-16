@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T21:30:20Z",
+  "updated_at": "2026-12-16T21:45:18Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 24.52,
-        "change_24h": 6.18,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.68,
+        "change_24h": 6.38,
         "asset": "crypto"
       },
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.69,
-        "change_24h": 6.02,
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 24.5,
+        "change_24h": 3.83,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": 3.44,
+        "change_24h": 2.77,
         "asset": "crypto"
       },
       {
         "symbol": "ARB",
         "name": "Arbitrum",
-        "price": 0.099588,
-        "change_24h": 2.31,
+        "price": 0.099475,
+        "change_24h": 2.49,
         "asset": "crypto"
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 148.96,
-        "change_24h": 2.26,
+        "price": 148.53,
+        "change_24h": 1.88,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.508061,
-        "change_24h": -7.86,
+        "price": 0.503229,
+        "change_24h": -8.96,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.032483,
-        "change_24h": -6.24,
+        "price": 0.032433,
+        "change_24h": -6.12,
         "asset": "crypto"
       },
       {
         "symbol": "ICP",
         "name": "Internet Computer",
-        "price": 1.35,
-        "change_24h": -6.11,
+        "price": 1.36,
+        "change_24h": -5.95,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "price": 2.22,
-        "change_24h": -6.03,
+        "change_24h": -5.8,
         "asset": "crypto"
       },
       {
         "symbol": "XLM",
         "name": "Stellar",
-        "price": 0.112746,
-        "change_24h": -5.18,
+        "price": 0.112856,
+        "change_24h": -4.96,
         "asset": "crypto"
       }
     ]
