@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-16T16:46:05Z",
+  "updated_at": "2026-12-16T17:01:05Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "XENE",
         "name": "Xenon Pharmaceuticals Inc.",
-        "price": 52.33,
-        "change_24h": 23.62,
+        "price": 52.41,
+        "change_24h": 23.81,
         "asset": "equity"
       },
       {
         "symbol": "ALKS",
         "name": "Alkermes plc",
-        "price": 65.34,
-        "change_24h": 22.39,
+        "price": 65.88,
+        "change_24h": 23.39,
         "asset": "equity"
       },
       {
         "symbol": "FRVO",
         "name": "Fervo Energy Company",
-        "price": 16.12,
-        "change_24h": 19.44,
+        "price": 16.42,
+        "change_24h": 21.6,
         "asset": "equity"
       },
       {
         "symbol": "WOR",
         "name": "Worthington Enterprises, Inc.",
-        "price": 62.98,
-        "change_24h": 15.98,
+        "price": 63.12,
+        "change_24h": 16.23,
         "asset": "equity"
       },
       {
         "symbol": "ORKA",
         "name": "Oruka Therapeutics, Inc.",
-        "price": 120.0,
-        "change_24h": 13.97,
+        "price": 120.81,
+        "change_24h": 14.74,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "AG",
         "name": "First Majestic Silver Corp.",
-        "price": 10.12,
-        "change_24h": -14.06,
-        "asset": "equity"
-      },
-      {
-        "symbol": "RKLB",
-        "name": "Rocket Lab Corporation",
-        "price": 51.7,
-        "change_24h": -9.32,
+        "price": 10.23,
+        "change_24h": -13.04,
         "asset": "equity"
       },
       {
         "symbol": "AXSM",
         "name": "Axsome Therapeutics, Inc.",
-        "price": 136.64,
-        "change_24h": -9.11,
+        "price": 135.76,
+        "change_24h": -9.69,
+        "asset": "equity"
+      },
+      {
+        "symbol": "RKLB",
+        "name": "Rocket Lab Corporation",
+        "price": 52.12,
+        "change_24h": -8.6,
         "asset": "equity"
       },
       {
         "symbol": "MSTR",
         "name": "Strategy Inc",
-        "price": 52.25,
-        "change_24h": -7.95,
+        "price": 52.36,
+        "change_24h": -7.75,
         "asset": "equity"
       },
       {
-        "symbol": "TTAN",
-        "name": "ServiceTitan, Inc.",
-        "price": 65.89,
-        "change_24h": -7.63,
+        "symbol": "HEI",
+        "name": "Heico Corporation",
+        "price": 332.39,
+        "change_24h": -7.02,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 23.9,
-        "change_24h": 7.61,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.53,
-        "change_24h": 3.0,
+        "price": 23.93,
+        "change_24h": 7.86,
         "asset": "crypto"
       },
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 40.41,
-        "change_24h": 2.62,
+        "price": 40.39,
+        "change_24h": 2.52,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "price": 147.51,
+        "change_24h": 2.46,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": 2.31,
+        "change_24h": 2.35,
         "asset": "crypto"
       },
       {
-        "symbol": "JST",
-        "name": "JUST",
-        "price": 0.157885,
-        "change_24h": 1.99,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.53,
+        "change_24h": 2.34,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.509619,
-        "change_24h": -9.95,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.091903,
-        "change_24h": -6.31,
+        "price": 0.50771,
+        "change_24h": -10.38,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.03259,
-        "change_24h": -5.89,
+        "price": 0.032427,
+        "change_24h": -7.0,
         "asset": "crypto"
       },
       {
-        "symbol": "ICP",
-        "name": "Internet Computer",
-        "price": 1.32,
-        "change_24h": -5.83,
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.091883,
+        "change_24h": -6.59,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "price": 1310.09,
+        "change_24h": -5.38,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 2.15,
-        "change_24h": -5.65,
+        "price": 2.16,
+        "change_24h": -5.16,
         "asset": "crypto"
       }
     ]
