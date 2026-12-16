@@ -1,78 +1,78 @@
 {
-  "updated_at": "2026-12-16T14:16:04Z",
+  "updated_at": "2026-12-16T14:31:05Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
-        "symbol": "RLAY",
-        "name": "Relay Therapeutics, Inc.",
-        "price": 22.81,
-        "change_24h": 16.5,
+        "symbol": "XENE",
+        "name": "Xenon Pharmaceuticals Inc.",
+        "price": 52.92,
+        "change_24h": 25.03,
         "asset": "equity"
       },
       {
-        "symbol": "MANE",
-        "name": "Veradermics, Incorporated",
-        "price": 147.17,
-        "change_24h": 14.31,
+        "symbol": "JBL",
+        "name": "Jabil Inc.",
+        "price": 292.5,
+        "change_24h": 23.0,
         "asset": "equity"
       },
       {
-        "symbol": "NET",
-        "name": "Cloudflare, Inc.",
-        "price": 343.54,
-        "change_24h": 10.27,
+        "symbol": "EXK",
+        "name": "Endeavour Silver Corporation",
+        "price": 7.6805,
+        "change_24h": 14.72,
         "asset": "equity"
       },
       {
-        "symbol": "ORCL",
-        "name": "Oracle Corporation",
-        "price": 108.32,
-        "change_24h": 9.86,
+        "symbol": "WOR",
+        "name": "Worthington Enterprises, Inc.",
+        "price": 62.01,
+        "change_24h": 14.37,
         "asset": "equity"
       },
       {
-        "symbol": "IQMX",
-        "name": "IQM Quantum Computers Oyj",
-        "price": 12.3,
-        "change_24h": 9.33,
+        "symbol": "ALKS",
+        "name": "Alkermes plc",
+        "price": 60.77,
+        "change_24h": 13.81,
         "asset": "equity"
       }
     ],
     "losers": [
       {
-        "symbol": "SLS",
-        "name": "SELLAS Life Sciences Group, Inc",
-        "price": 11.38,
-        "change_24h": -19.6,
-        "asset": "equity"
-      },
-      {
-        "symbol": "ACI",
-        "name": "Albertsons Companies, Inc.",
-        "price": 10.58,
-        "change_24h": -11.24,
-        "asset": "equity"
-      },
-      {
         "symbol": "GRAL",
         "name": "GRAIL, Inc.",
-        "price": 87.0,
-        "change_24h": -11.19,
+        "price": 93.41,
+        "change_24h": 7.36,
         "asset": "equity"
       },
       {
         "symbol": "WRBY",
         "name": "Warby Parker Inc.",
-        "price": 19.92,
-        "change_24h": -10.83,
+        "price": 19.32,
+        "change_24h": -2.95,
         "asset": "equity"
       },
       {
-        "symbol": "VIRT",
-        "name": "Virtu Financial, Inc.",
-        "price": 49.65,
-        "change_24h": -10.56,
+        "symbol": "AG",
+        "name": "First Majestic Silver Corp.",
+        "price": 10.39,
+        "change_24h": -11.69,
+        "asset": "equity"
+      },
+      {
+        "symbol": "ZGN",
+        "name": "Ermenegildo Zegna N.V.",
+        "price": 10.57,
+        "change_24h": -4.77,
+        "asset": "equity"
+      },
+      {
+        "symbol": "KSS",
+        "name": "Kohl's Corporation",
+        "price": 20.77,
+        "change_24h": -1.24,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 23.74,
-        "change_24h": 9.05,
+        "price": 23.69,
+        "change_24h": 7.79,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.12,
-        "change_24h": 7.6,
+        "price": 2.11,
+        "change_24h": 6.06,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.62,
-        "change_24h": 6.94,
+        "price": 1.63,
+        "change_24h": 5.58,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "JST",
+        "name": "JUST",
+        "price": 0.158936,
+        "change_24h": 3.47,
         "asset": "crypto"
       },
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 41.15,
-        "change_24h": 4.41,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.32,
-        "change_24h": 3.58,
+        "price": 40.9,
+        "change_24h": 3.2,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.524358,
-        "change_24h": -9.73,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 3.59,
-        "change_24h": -8.07,
+        "price": 0.521997,
+        "change_24h": -8.64,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.033236,
-        "change_24h": -7.02,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.208304,
-        "change_24h": -5.15,
+        "price": 0.033259,
+        "change_24h": -6.92,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 2.19,
-        "change_24h": -5.03,
+        "price": 2.17,
+        "change_24h": -6.27,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.207084,
+        "change_24h": -5.56,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.092258,
+        "change_24h": -5.3,
         "asset": "crypto"
       }
     ]
