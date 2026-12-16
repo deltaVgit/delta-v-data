@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-16T20:45:18Z",
+  "updated_at": "2026-12-16T21:00:30Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "ALKS",
         "name": "Alkermes plc",
-        "price": 68.02,
-        "change_24h": 27.4,
+        "price": 67.86,
+        "change_24h": 27.1,
         "asset": "equity"
       },
       {
         "symbol": "XENE",
         "name": "Xenon Pharmaceuticals Inc.",
-        "price": 53.34,
-        "change_24h": 26.01,
+        "price": 52.87,
+        "change_24h": 24.9,
         "asset": "equity"
       },
       {
         "symbol": "FRVO",
         "name": "Fervo Energy Company",
-        "price": 16.55,
-        "change_24h": 22.63,
+        "price": 16.57,
+        "change_24h": 22.7,
         "asset": "equity"
       },
       {
         "symbol": "JBL",
         "name": "Jabil Inc.",
-        "price": 285.96,
-        "change_24h": 20.38,
+        "price": 287.12,
+        "change_24h": 20.86,
         "asset": "equity"
       },
       {
-        "symbol": "CBRS",
-        "name": "Cerebras Systems Inc.",
-        "price": 128.42,
-        "change_24h": 17.85,
+        "symbol": "WOR",
+        "name": "Worthington Enterprises, Inc.",
+        "price": 64.21,
+        "change_24h": 18.25,
         "asset": "equity"
       }
     ],
@@ -43,15 +43,22 @@
       {
         "symbol": "AG",
         "name": "First Majestic Silver Corp.",
-        "price": 10.57,
-        "change_24h": -10.2,
+        "price": 10.52,
+        "change_24h": -10.66,
         "asset": "equity"
       },
       {
         "symbol": "AXSM",
         "name": "Axsome Therapeutics, Inc.",
-        "price": 136.28,
-        "change_24h": -9.35,
+        "price": 135.52,
+        "change_24h": -9.85,
+        "asset": "equity"
+      },
+      {
+        "symbol": "PRAX",
+        "name": "Praxis Precision Medicines, Inc",
+        "price": 355.5,
+        "change_24h": -8.53,
         "asset": "equity"
       },
       {
@@ -62,17 +69,10 @@
         "asset": "equity"
       },
       {
-        "symbol": "PRAX",
-        "name": "Praxis Precision Medicines, Inc",
-        "price": 357.48,
-        "change_24h": -8.02,
-        "asset": "equity"
-      },
-      {
-        "symbol": "TTAN",
-        "name": "ServiceTitan, Inc.",
-        "price": 66.45,
-        "change_24h": -6.84,
+        "symbol": "GHC",
+        "name": "Graham Holdings Company",
+        "price": 1071.28,
+        "change_24h": -6.72,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 24.67,
-        "change_24h": 6.43,
+        "price": 24.5,
+        "change_24h": 6.15,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
         "price": 4.67,
-        "change_24h": 5.66,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ZRO",
-        "name": "LayerZero",
-        "price": 0.648936,
-        "change_24h": 3.1,
+        "change_24h": 6.06,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": 2.91,
+        "change_24h": 4.77,
         "asset": "crypto"
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 150.08,
-        "change_24h": 2.22,
+        "price": 150.22,
+        "change_24h": 3.18,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ZRO",
+        "name": "LayerZero",
+        "price": 0.645409,
+        "change_24h": 2.78,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.507332,
-        "change_24h": -8.98,
+        "price": 0.506964,
+        "change_24h": -9.21,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.032295,
-        "change_24h": -7.15,
+        "price": 0.032381,
+        "change_24h": -6.9,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "price": 2.22,
-        "change_24h": -6.94,
+        "change_24h": -6.32,
         "asset": "crypto"
       },
       {
         "symbol": "ICP",
         "name": "Internet Computer",
         "price": 1.36,
-        "change_24h": -5.83,
+        "change_24h": -5.07,
         "asset": "crypto"
       },
       {
         "symbol": "XLM",
         "name": "Stellar",
-        "price": 0.112868,
-        "change_24h": -5.39,
+        "price": 0.113228,
+        "change_24h": -5.0,
         "asset": "crypto"
       }
     ]
