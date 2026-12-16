@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T06:16:04Z",
-  "source": "Yahoo Finance screener + CoinGecko markets",
+  "updated_at": "2026-12-16T06:31:06Z",
+  "source": "Yahoo Finance screener + Binance 24hr ticker (fallback)",
   "equities": {
     "gainers": [
       {
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.63,
-        "change_24h": 14.35,
+        "symbol": "FRAX",
+        "name": "FRAX",
+        "price": 0.2909,
+        "change_24h": 75.56,
         "asset": "crypto"
       },
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 24.13,
-        "change_24h": 13.62,
+        "symbol": "LUMIA",
+        "name": "LUMIA",
+        "price": 0.0466,
+        "change_24h": 30.53,
         "asset": "crypto"
       },
       {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 2.15,
-        "change_24h": 7.77,
+        "symbol": "VTHO",
+        "name": "VTHO",
+        "price": 0.000396,
+        "change_24h": 26.11,
         "asset": "crypto"
       },
       {
-        "symbol": "LTC",
-        "name": "Litecoin",
-        "price": 42.26,
-        "change_24h": 7.76,
+        "symbol": "ARK",
+        "name": "ARK",
+        "price": 0.1304,
+        "change_24h": 23.37,
         "asset": "crypto"
       },
       {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.099626,
-        "change_24h": 6.41,
+        "symbol": "TRUMP",
+        "name": "TRUMP",
+        "price": 0.821,
+        "change_24h": 13.87,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 3.46,
-        "change_24h": -13.93,
+        "symbol": "EDEN",
+        "name": "EDEN",
+        "price": 0.06259,
+        "change_24h": -59.59,
         "asset": "crypto"
       },
       {
-        "symbol": "KCS",
-        "name": "KuCoin",
-        "price": 2.89,
-        "change_24h": -12.12,
+        "symbol": "PNUT",
+        "name": "PNUT",
+        "price": 0.0115,
+        "change_24h": -45.24,
         "asset": "crypto"
       },
       {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.551176,
-        "change_24h": -7.86,
+        "symbol": "MIRA",
+        "name": "MIRA",
+        "price": 0.02721,
+        "change_24h": -17.97,
         "asset": "crypto"
       },
       {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.201344,
-        "change_24h": -7.73,
+        "symbol": "SNXXB",
+        "name": "SNXXB",
+        "price": 14.14,
+        "change_24h": -8.42,
         "asset": "crypto"
       },
       {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001723,
-        "change_24h": -6.63,
+        "symbol": "CFG",
+        "name": "CFG",
+        "price": 0.0525,
+        "change_24h": -5.58,
         "asset": "crypto"
       }
     ]
