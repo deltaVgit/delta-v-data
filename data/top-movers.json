@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T05:01:04Z",
+  "updated_at": "2026-12-16T05:16:05Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,15 +82,22 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 24.1,
-        "change_24h": 13.78,
+        "price": 24.11,
+        "change_24h": 13.77,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.62,
-        "change_24h": 12.08,
+        "change_24h": 12.7,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "LTC",
+        "name": "Litecoin",
+        "price": 42.54,
+        "change_24h": 8.5,
         "asset": "crypto"
       },
       {
@@ -101,54 +108,47 @@
         "asset": "crypto"
       },
       {
-        "symbol": "LTC",
-        "name": "Litecoin",
-        "price": 42.64,
-        "change_24h": 8.03,
-        "asset": "crypto"
-      },
-      {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.099437,
-        "change_24h": 6.5,
+        "price": 0.099344,
+        "change_24h": 7.74,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.4,
-        "change_24h": -10.0,
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 3.44,
+        "change_24h": -14.74,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.543071,
-        "change_24h": -8.93,
+        "price": 0.546168,
+        "change_24h": -9.0,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.4,
+        "change_24h": -8.82,
         "asset": "crypto"
       },
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.203478,
-        "change_24h": -6.28,
+        "price": 0.20367,
+        "change_24h": -5.86,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.096489,
-        "change_24h": -4.47,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "WLD",
-        "name": "Worldcoin",
-        "price": 0.187836,
-        "change_24h": -3.4,
+        "price": 0.09686,
+        "change_24h": -4.21,
         "asset": "crypto"
       }
     ]
