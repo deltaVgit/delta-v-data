@@ -1,92 +1,204 @@
 {
-  "updated": "2026-12-05T05:08:44Z",
+  "updated": "2026-12-16T04:44:18Z",
   "items": [
     {
-      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
       "source": "Simon Willison",
-      "published_at": "2026-12-04T23:54:46+00:00",
-      "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python",
+      "published_at": "2026-12-15T23:54:07+00:00",
+      "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed co",
       "tag": "ai"
     },
     {
-      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
       "source": "Simon Willison",
-      "published_at": "2026-12-04T23:34:10+00:00",
-      "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's u",
+      "published_at": "2026-12-15T22:58:14+00:00",
+      "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
       "tag": "ai"
     },
     {
-      "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
-      "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+      "title": "datasette-agent-sandbox 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+      "source": "Simon Willison",
+      "published_at": "2026-12-15T22:50:58+00:00",
+      "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
+      "tag": "ai"
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-15T18:01:30+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-15T18:00:53+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "tag": "ai"
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-15T17:53:30+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-15T15:47:52+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-15T15:13:08+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-15T15:00:00+00:00",
+      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "tag": "ai"
+    },
+    {
+      "title": "Can you trust Hugging Face downloads as a metric of success?",
+      "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "source": "Interconnects",
+      "published_at": "2026-12-15T12:02:51+00:00",
+      "summary": "+ a constant acceleration in local model adoption across 2026.",
+      "tag": "ai"
+    },
+    {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-15T09:55:26+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
+      "title": "The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs",
+      "url": "https://arxiv.org/abs/2612.19047",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "summary": "arXiv:2612.19047v1 Announce Type: new Abstract: Standard approaches to benchmark redundancy rely on Spearman correlation, which implicitly treats dependence as uniform across the performance spectrum. Using copula-based dependence modeling on 4,497 models (779 deduplicated models",
+      "tag": "ai"
+    },
+    {
+      "title": "HOJO-ASR Technical Report",
+      "url": "https://arxiv.org/abs/2612.19049",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "summary": "arXiv:2612.19049v1 Announce Type: new Abstract: Multilingual and multi-dialect speech recognition in real-world scenarios remain challenging due to complex acoustic conditions, frequent code-switching, and non-standard pronunciation. We present Hojo-ASR, a family of speech recogn",
+      "tag": "ai"
+    },
+    {
+      "title": "Future-Context Requirements for Streaming Accent Conversion: A Controlled Study Using Causal Phone Translation",
+      "url": "https://arxiv.org/abs/2612.19050",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "summary": "arXiv:2612.19050v1 Announce Type: new Abstract: Streaming foreign accent conversion systems choose a lookahead budget and report a single end-to-end latency, but to our knowledge no prior work densely sweeps that budget while reporting algorithmic and computational latency separa",
+      "tag": "ai"
+    },
+    {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
+      "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+      "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
       "source": "Meta Engineering",
-      "published_at": "2026-12-04T18:56:54+00:00",
-      "summary": "Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques ",
+      "published_at": "2026-12-14T17:00:41+00:00",
+      "summary": "Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against. We’re experimenting with an AI-assisted pipeline that takes our large library of privacy requirements as input, ",
       "tag": "ai"
     },
     {
-      "title": "November sponsors-only newsletter",
-      "url": "https://simonwillison.net/2026/Dec/4/november/",
-      "source": "Simon Willison",
-      "published_at": "2026-12-04T18:48:52+00:00",
-      "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 Ext",
+      "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+      "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+      "source": "Meta Engineering",
+      "published_at": "2026-12-14T16:59:59+00:00",
+      "summary": "We’re sharing how we applied the methodology we recently used to migrate Meta’s data ingestion system to the migration of our ads ranking data pipelines. This post covers what we reused, what we had to build from scratch, and where we see opportunities to make the next migration ",
       "tag": "ai"
     },
     {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-04T15:30:06+00:00",
-      "summary": "",
+      "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "source": "Interconnects",
+      "published_at": "2026-12-14T13:46:03+00:00",
+      "summary": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo",
       "tag": "ai"
     },
     {
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "summary": "",
+      "title": "Which Tokens Lead to Emergent Misalignment?",
+      "url": "https://blog.eleuther.ai/em-tokens/",
+      "source": "EleutherAI",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "summary": "Token-level influence functions find the tokens in bad advice that cause emergent misalignment. Masking the top 20% of reply tokens removes most of it, and the change follows the masked tokens' summed influence.",
       "tag": "ai"
     },
     {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-03T18:00:00+00:00",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-11T14:59:34+00:00",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
       "tag": "ai"
     },
     {
-      "title": "The latest AI news we announced in November 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-03T17:00:00+00:00",
-      "summary": "Here are Google’s latest AI updates from November 2026",
+      "title": "Advice for new people in ML",
+      "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+      "source": "Interconnects",
+      "published_at": "2026-12-11T14:29:50+00:00",
+      "summary": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
       "tag": "ai"
     },
     {
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-03T15:55:32+00:00",
-      "summary": "",
+      "title": "Distributed AI training is less scary than I thought",
+      "url": "https://www.lesswrong.com/posts/7SxFBD5jrQMsC7bk7/distributed-ai-training-is-less-scary-than-i-thought",
+      "source": "LessWrong",
+      "published_at": "2026-12-10T22:22:28+00:00",
+      "summary": "Existing power-grid infrastructure can tell us what we need to know Right now, almost all AI training takes place in enormous datacenters; tracking it all down is an important component of 'verification', the nascent technology that would let us reliably make agreements about how",
       "tag": "ai"
     },
     {
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-03T14:00:00+00:00",
-      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
+      "url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
+      "source": "Meta Engineering",
+      "published_at": "2026-12-10T18:00:32+00:00",
+      "summary": "As part of our ongoing commitment to enhancing privacy across our products and services, we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger. OHTTP is used to separate a user’s identity from the requests they make on WhatsApp and Messenger to help ensure t",
       "tag": "ai"
     },
     {
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-03T05:01:31+00:00",
-      "summary": "",
+      "title": "The Seven Virtues of Informing",
+      "url": "https://www.lesswrong.com/posts/HdDzazyjGtw9u6nrt/the-seven-virtues-of-informing",
+      "source": "LessWrong",
+      "published_at": "2026-12-07T21:00:03+00:00",
+      "summary": "As an individual, your strength as a rationalist is your ability to be more confused by fiction than reality . In a group, a strong rationalist is someone for whom the truth flows through them freely, but falsehood encounters friction. Does the information you emit reliably come ",
       "tag": "ai"
     },
     {
@@ -98,91 +210,11 @@
       "tag": "ai"
     },
     {
-      "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
-      "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
-      "source": "Interconnects",
-      "published_at": "2026-12-02T19:56:47+00:00",
-      "summary": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.",
-      "tag": "ai"
-    },
-    {
-      "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
-      "url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
-      "source": "Meta Engineering",
-      "published_at": "2026-12-02T18:00:15+00:00",
-      "summary": "We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier published work, and they needed only a tiny fra",
-      "tag": "ai"
-    },
-    {
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "source": "Google DeepMind",
-      "published_at": "2026-12-01T17:01:46+00:00",
-      "summary": "",
-      "tag": "ai"
-    },
-    {
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "source": "Google DeepMind",
-      "published_at": "2026-12-01T16:58:29+00:00",
-      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "tag": "ai"
-    },
-    {
-      "title": "My recent talks on the state of post-training & open models",
-      "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
-      "source": "Interconnects",
-      "published_at": "2026-11-30T14:15:28+00:00",
-      "summary": "Some things I’ve spent a lot of time on in the last few months.",
-      "tag": "ai"
-    },
-    {
-      "title": "Human military relevance is more important than economic relevance",
-      "url": "https://www.lesswrong.com/posts/MSk9tqAmrmeasFgAZ/human-military-relevance-is-more-important-than-economic",
-      "source": "LessWrong",
-      "published_at": "2026-11-26T23:31:00+00:00",
-      "summary": "A very simple point that I've had to explain to many people, so I thought I'd make a post on it. Some classes of people in the past were economically necessary for their labor, but militarily irrelevant and coercible: slaves, serfs. Others didn't do any economic work, but were mi",
-      "tag": "ai"
-    },
-    {
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "source": "Google DeepMind",
-      "published_at": "2026-11-24T13:07:53+00:00",
-      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "tag": "ai"
-    },
-    {
-      "title": "Pacing AI via Compute Reallocation",
-      "url": "https://www.lesswrong.com/posts/dBEDh2WeZfhuiDnJ5/pacing-ai-via-compute-reallocation",
-      "source": "LessWrong",
-      "published_at": "2026-11-24T07:43:49+00:00",
-      "summary": "This is a linkpost for pacing-ai.com . I encourage folks to read it via the site (which has interactive graphs and expandables), but we’ve copied the text here as well . We offer a concrete proposal for pacing the frontier. 1. Transparency: Verified Compute Allocation Disclosures",
-      "tag": "ai"
-    },
-    {
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "source": "Google DeepMind",
-      "published_at": "2026-11-23T16:59:40+00:00",
-      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "tag": "ai"
-    },
-    {
-      "title": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models",
-      "url": "https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/",
-      "source": "Meta Engineering",
-      "published_at": "2026-11-18T17:00:00+00:00",
-      "summary": "Our previous post in this series introduced the Ranking Engineer Agent (REA), an autonomous system that generates hypotheses, designs experiments, and proves new machine learning (ML) techniques on ads ranking models. Now, we’re sharing how we propagate ranking model improvements",
-      "tag": "ai"
-    },
-    {
-      "title": "Open-source AI without Jensen",
-      "url": "https://www.interconnects.ai/p/open-source-ai-without-jensen",
-      "source": "Interconnects",
-      "published_at": "2026-11-14T12:23:15+00:00",
-      "summary": "A decapitation. It’s time to rebuild.",
+      "title": "Tracing Subliminal Learning Through Pretraining",
+      "url": "https://blog.eleuther.ai/subliminal-learning-pretraining/",
+      "source": "EleutherAI",
+      "published_at": "2026-10-25T00:00:00+00:00",
+      "summary": "Cross-model distillation shows subliminal learning survives differences in initialization, data order, corpus, size, and architecture — and that transmitting and acquiring a preference are separable abilities.",
       "tag": "ai"
     },
     {
@@ -191,6 +223,14 @@
       "source": "NVIDIA AI",
       "published_at": "2026-10-15T15:00:24+00:00",
       "summary": "NVIDIA today released Nemotron 3.5 Super VL, an open 120-billion-parameter model that delivers the fastest task completion and highest accuracy for specialized always-on agents. Joining it are two new edge models: Nemotron 3.5 Bolt 74B-A9B 24GB, optimized to balance intelligence ",
+      "tag": "ai"
+    },
+    {
+      "title": "Investigating the Stability of Natural Language Autoencoders",
+      "url": "https://blog.eleuther.ai/nla-stability/",
+      "source": "EleutherAI",
+      "published_at": "2026-09-22T00:00:00+00:00",
+      "summary": "Testing how robust Natural Language Autoencoder verbalizations are to changes in training seed, paraphrasing, and targeted text edits. Work done during SOAR 2026, by Kaylee, Daniel and Abhinav, with author order randomized.",
       "tag": "ai"
     },
     {
