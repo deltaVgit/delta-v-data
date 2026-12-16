@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:07:05Z",
+  "updated_at": "2026-12-16T19:06:20Z",
   "source": "https://api.llama.fi/overview/dexs",
   "weekly": [
     {
@@ -1258,9 +1258,9 @@
     },
     {
       "week": "2026-W51",
-      "curated": 19829936534.110004,
-      "filtered": 19829936534.110004,
-      "raw": 19829936534.110004
+      "curated": 19903306437.550003,
+      "filtered": 19903306437.550003,
+      "raw": 19903306437.550003
     }
   ],
   "chains": [
@@ -1270,14 +1270,14 @@
       "delta_pct": -5.93
     },
     {
-      "chain": "Raydium AMM",
-      "volume_24h": 142529882.0,
-      "delta_pct": 16.97
+      "chain": "Curve DEX",
+      "volume_24h": 142259115.0,
+      "delta_pct": 163.52
     },
     {
-      "chain": "Curve DEX",
-      "volume_24h": 140953875.0,
-      "delta_pct": 161.11
+      "chain": "Raydium AMM",
+      "volume_24h": 140939838.0,
+      "delta_pct": 15.67
     },
     {
       "chain": "PancakeSwap AMM",
@@ -1286,23 +1286,23 @@
     },
     {
       "chain": "DODO AMM",
-      "volume_24h": 3482423.0,
-      "delta_pct": 70.05
+      "volume_24h": 3418604.0,
+      "delta_pct": 66.94
     },
     {
       "chain": "Quickswap Dex",
-      "volume_24h": 2880836.0,
-      "delta_pct": 105.25
+      "volume_24h": 2906609.0,
+      "delta_pct": 107.09
     },
     {
       "chain": "SushiSwap",
-      "volume_24h": 550514.0,
-      "delta_pct": -61.88
+      "volume_24h": 588657.0,
+      "delta_pct": -59.24
     },
     {
       "chain": "Bancor V2.1",
-      "volume_24h": 81962.0,
-      "delta_pct": -72.19
+      "volume_24h": 82895.0,
+      "delta_pct": -71.87
     },
     {
       "chain": "Nerve",
@@ -1315,14 +1315,14 @@
       "delta_pct": -58.42
     },
     {
+      "chain": "Pangolin V2",
+      "volume_24h": 42588.0,
+      "delta_pct": -51.33
+    },
+    {
       "chain": "Balancer V1",
       "volume_24h": 42122.0,
       "delta_pct": -20.98
-    },
-    {
-      "chain": "Pangolin V2",
-      "volume_24h": 41359.0,
-      "delta_pct": -52.73
     }
   ]
 }
