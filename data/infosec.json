@@ -1,220 +1,290 @@
 {
-  "updatedAt": "2026-11-07T10:16:20Z",
+  "updatedAt": "2026-12-16T05:05:33Z",
   "kev": [
     {
-      "cve": "CVE-2026-19868",
-      "product": "SonicOS SSLVPN",
-      "vendor": "SonicWall",
-      "name": "SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability",
-      "dateAdded": "2026-11-06",
-      "dueDate": "2026-11-20",
+      "cve": "CVE-2026-142119",
+      "product": "Workspace",
+      "vendor": "ONLYOFFICE",
+      "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+      "dateAdded": "2026-12-15",
+      "dueDate": "2026-12-18",
       "knownRansomware": "Unknown"
     },
     {
-      "cve": "CVE-2024-27834",
-      "product": "Multiple Products",
-      "vendor": "Apple",
-      "name": "Apple Multiple Products Improper Authentication Vulnerability",
-      "dateAdded": "2026-11-04",
-      "dueDate": "2026-11-18",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-119977",
-      "product": "WordPress Core",
-      "vendor": "WordPress",
-      "name": "WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
-      "dateAdded": "2026-11-03",
-      "dueDate": "2026-11-06",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-118527",
-      "product": "Connect Secure",
-      "vendor": "Ivanti",
-      "name": "Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability",
-      "dateAdded": "2026-10-30",
-      "dueDate": "2026-11-13",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-111357",
-      "product": "Connect Secure",
-      "vendor": "Ivanti",
-      "name": "Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability",
-      "dateAdded": "2026-10-30",
-      "dueDate": "2026-11-02",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-97229",
-      "product": "Community Edition and Enterprise Edition",
-      "vendor": "GitLab",
-      "name": "GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability",
-      "dateAdded": "2026-10-29",
-      "dueDate": "2026-11-01",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-76418",
-      "product": "Secure Firewall ASA Software and Cisco Secure FTD Software",
-      "vendor": "Cisco",
-      "name": "Cisco Secure Firewall ASA Software and Cisco Secure FTD Software Unchecked Return Value to NULL Pointer Dereference Vulnerability",
-      "dateAdded": "2026-10-29",
-      "dueDate": "2026-11-01",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-41709",
-      "product": "VMware ESX",
+      "cve": "CVE-2026-123903",
+      "product": "VMware vCenter Server",
       "vendor": "Broadcom",
-      "name": "Broadcom VMWare ESX Insufficient Logging Vulnerability",
-      "dateAdded": "2026-10-28",
-      "dueDate": "2026-11-11",
+      "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+      "dateAdded": "2026-12-15",
+      "dueDate": "2026-12-18",
       "knownRansomware": "Unknown"
     },
     {
-      "cve": "CVE-2026-46300",
+      "cve": "CVE-2026-140097",
+      "product": "Vite",
+      "vendor": "Vite",
+      "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+      "dateAdded": "2026-12-11",
+      "dueDate": "2026-12-14",
+      "knownRansomware": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-136858",
+      "product": "TeamCity",
+      "vendor": "JetBrains",
+      "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+      "dateAdded": "2026-12-10",
+      "dueDate": "2026-12-13",
+      "knownRansomware": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-147577",
+      "product": "FortiAnalyzer and FortiManager",
+      "vendor": "Fortinet",
+      "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+      "dateAdded": "2026-12-10",
+      "dueDate": "2026-12-13",
+      "knownRansomware": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-0342",
+      "product": "PAN-OS",
+      "vendor": "Palo Alto Networks",
+      "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+      "dateAdded": "2026-12-10",
+      "dueDate": "2026-12-24",
+      "knownRansomware": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-105519",
+      "product": "Windows",
+      "vendor": "Microsoft",
+      "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+      "dateAdded": "2026-12-10",
+      "dueDate": "2026-12-13",
+      "knownRansomware": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-23871",
+      "product": "WhatsApp",
+      "vendor": "Meta Platforms",
+      "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "dateAdded": "2026-12-09",
+      "dueDate": "2026-12-23",
+      "knownRansomware": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-52910",
       "product": "Kernel",
       "vendor": "Linux",
-      "name": "Linux Kernel Missing Initialization of a Variable Vulnerability",
-      "dateAdded": "2026-10-28",
-      "dueDate": "2026-10-31",
+      "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "dateAdded": "2026-12-09",
+      "dueDate": "2026-12-12",
       "knownRansomware": "Unknown"
     },
     {
-      "cve": "CVE-2026-48356",
-      "product": "Commerce and Magento",
-      "vendor": "Adobe",
-      "name": "Adobe Commerce and Magento Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "dateAdded": "2026-10-27",
-      "dueDate": "2026-11-10",
+      "cve": "CVE-2026-142748",
+      "product": ".NET Framework",
+      "vendor": "Microsoft",
+      "name": "Microsoft .NET Framework Code Injection Vulnerability",
+      "dateAdded": "2026-12-09",
+      "dueDate": "2026-12-12",
+      "knownRansomware": "Known"
+    },
+    {
+      "cve": "CVE-2026-145717",
+      "product": "BIG-IP APM",
+      "vendor": "F5",
+      "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+      "dateAdded": "2026-12-09",
+      "dueDate": "2026-12-12",
       "knownRansomware": "Unknown"
     },
     {
-      "cve": "CVE-2026-111497",
-      "product": "Brotli",
-      "vendor": "Google",
-      "name": "Google Brotli Unchecked Return Value Vulnerability",
-      "dateAdded": "2026-10-27",
-      "dueDate": "2026-11-10",
+      "cve": "CVE-2026-144435",
+      "product": "AI Guardrails and Red Team",
+      "vendor": "F5",
+      "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+      "dateAdded": "2026-12-09",
+      "dueDate": "2026-12-23",
       "knownRansomware": "Unknown"
     },
     {
-      "cve": "CVE-2026-109618",
-      "product": "PHP",
-      "vendor": "PHP Group",
-      "name": "PHP Memory Corruption Vulnerability",
-      "dateAdded": "2026-10-26",
-      "dueDate": "2026-10-29",
+      "cve": "CVE-2026-131530",
+      "product": "Secure Email Gateway",
+      "vendor": "Cisco",
+      "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+      "dateAdded": "2026-12-09",
+      "dueDate": "2026-12-12",
       "knownRansomware": "Unknown"
     },
     {
-      "cve": "CVE-2026-109619",
-      "product": "PHP",
-      "vendor": "PHP Group",
-      "name": "PHP Stale Internal Request-State Vulnerability",
-      "dateAdded": "2026-10-26",
-      "dueDate": "2026-10-29",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-114625",
-      "product": "VeloCloud Orchestrator",
-      "vendor": "Arista",
-      "name": "Arista VeloCloud Orchestrator SQL Injection Vulnerability",
-      "dateAdded": "2026-10-23",
-      "dueDate": "2026-10-26",
+      "cve": "CVE-2026-145693",
+      "product": "Exchange Server",
+      "vendor": "Microsoft",
+      "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+      "dateAdded": "2026-12-07",
+      "dueDate": "2026-12-10",
       "knownRansomware": "Unknown"
     }
   ],
   "cves": [
     {
-      "id": "CVE-2026-106013",
+      "id": "CVE-2026-137701",
       "severity": "CRITICAL",
-      "score": 9.8,
-      "description": "The Jupiter X Core plugin for WordPress is vulnerable to Authentication Bypass via the Twitter/X Social Login handler in all versions up to and including 4.61.0. The vulnerability exists within the verify_twitter_callbac",
-      "published": "2026-10-28T02:17:01.303"
+      "score": 9.1,
+      "description": "Crypt::OpenPGP versions before 1.22 for Perl report a user ID as the signer without checking its self-certification, so a rewritten user ID names the signer of a genuine signature. A key block's primary user ID is the fi",
+      "published": "2026-12-06T00:17:24.963"
     },
     {
-      "id": "CVE-2026-110879",
-      "severity": "CRITICAL",
-      "score": 9.8,
-      "description": "jackson-databind validates the outer class of a class-name type ID but accepts attacker-selected classes inside its generic arguments, even when those classes violate the declared type or would be rejected as direct type",
-      "published": "2026-10-28T01:16:55.180"
-    },
-    {
-      "id": "CVE-2015-20129",
+      "id": "CVE-2026-145581",
       "severity": "HIGH",
       "score": 8.8,
-      "description": "CrushFTP before 7.3.0 contains a cross-site request forgery vulnerability that allows attackers to perform administrative actions because CSRF protection is disabled by default. Attackers can lure an authenticated admini",
-      "published": "2026-10-28T03:17:08.223"
+      "description": "Dockhand before 1.0.43 contains a missing authorization vulnerability in the server.js WebSocket terminal handler that allows low-privilege users to bypass the containers:exec permission check. Attackers with any environ",
+      "published": "2026-12-06T01:18:10.153"
     },
     {
-      "id": "CVE-2014-125138",
+      "id": "CVE-2026-145609",
       "severity": "HIGH",
-      "score": 8.8,
-      "description": "C97net qEngine CMS through 6.0.0, Kemana Directory through 1.5.6, and Cart Engine through 3.0.0 contain an unrestricted file upload vulnerability in administrative image fields. Editor-role users can upload PHP scripts v",
-      "published": "2026-10-28T03:17:08.043"
+      "score": 8.3,
+      "description": "MONAI before 1.6.2 contains an unsafe class loading vulnerability in nnunet_bundle.py that allows attackers to invoke arbitrary callables via an attacker-controlled plans.json network_class_name. Attackers can distribute",
+      "published": "2026-12-06T01:18:15.590"
     },
     {
-      "id": "CVE-2026-118375",
+      "id": "CVE-2026-145600",
       "severity": "HIGH",
-      "score": 8.1,
-      "description": "llama.cpp b8841 before b11865 contains an out-of-bounds write vulnerability in the ggml-rpc RDMA transport rdma_recv() function that allows unauthenticated peers to overflow the rpc-server stack. Attackers advertising RD",
-      "published": "2026-10-28T03:17:14.077"
+      "score": 8.0,
+      "description": "SiYuan before 3.8.12 contains an OAuth mix-up vulnerability in the MCP OAuth callback route that accepts state-valid authorization responses lacking the iss parameter despite metadata advertising issuer-response support.",
+      "published": "2026-12-06T01:18:14.013"
     },
     {
-      "id": "CVE-2026-118377",
+      "id": "CVE-2026-145578",
+      "severity": "HIGH",
+      "score": 8.0,
+      "description": "Dockhand from 1.0.18 before 1.0.50 contains a command injection vulnerability that allows non-administrator users to execute shell commands by crafting Docker network names evaluated by the self-update helper. In the Ent",
+      "published": "2026-12-06T01:18:09.620"
+    },
+    {
+      "id": "CVE-2026-145606",
+      "severity": "HIGH",
+      "score": 7.9,
+      "description": "Contrast before 1.26.2 ships guest images with systemd-gpt-auto-generator enabled, which at boot mounts or activates plaintext, unverified swap, home, srv, var, and var/tmp partitions found on the root disk. A malicious ",
+      "published": "2026-12-06T01:18:15.000"
+    },
+    {
+      "id": "CVE-2026-145610",
+      "severity": "HIGH",
+      "score": 7.8,
+      "description": "MONAI before 1.6.2 contains a code injection vulnerability in monai.auto3dseg.utils.algo_from_json(), which copies _state_.template_path from an algo JSON file into a ConfigParser that evaluates '$' expressions with eval",
+      "published": "2026-12-06T01:18:15.793"
+    },
+    {
+      "id": "CVE-2026-145608",
+      "severity": "HIGH",
+      "score": 7.8,
+      "description": "MONAI from 1.0.0 before 1.6.2 contains a code injection vulnerability in Auto3DSeg BundleGen that allows attackers to execute arbitrary Python code by supplying a crafted algos dict parsed through ConfigParser. Attackers",
+      "published": "2026-12-06T01:18:15.397"
+    },
+    {
+      "id": "CVE-2026-145607",
+      "severity": "HIGH",
+      "score": 7.8,
+      "description": "MONAI before 1.6.2 contains a code injection vulnerability in Auto3DSeg BundleAlgo.get_score() that evaluates the ckpt_path value from configs/hyper_parameters.yaml with Python eval(). Attackers can supply a crafted work",
+      "published": "2026-12-06T01:18:15.203"
+    },
+    {
+      "id": "CVE-2026-145602",
       "severity": "HIGH",
       "score": 7.5,
-      "description": "mews/pos through 2.0.0 contains an insufficient verification of data authenticity vulnerability that allows unauthenticated attackers to forge payment results by submitting unverified callbacks. GarantiPos, PayForPos and",
-      "published": "2026-10-28T03:17:14.410"
+      "description": "SiYuan from 3.8.10 before 3.8.12 contains a DOM-based cross-site scripting vulnerability in AgentSessionPanel.ts, where model-generated session titles are inserted into an aria-label without escaping double quotes. Attac",
+      "published": "2026-12-06T01:18:14.450"
     },
     {
-      "id": "CVE-2026-110747",
+      "id": "CVE-2026-145589",
       "severity": "HIGH",
       "score": 7.5,
-      "description": "ProtobufParser._readStringKey() reads the length prefix of a protobuf map entry's string key into an attacker-controlled int and then checks (_inputPtr + len) <= _inputEnd using signed arithmetic. For values near Integer",
-      "published": "2026-10-28T01:16:55.017"
+      "description": "Crawl4AI before 0.9.6 declares a brotli>=1.1.0 dependency that permits, and its Docker image ships, brotli versions affected by CVE-2026-111497, an out-of-bounds write in the Brotli decoder. A malicious web server that C",
+      "published": "2026-12-06T01:18:11.837"
     },
     {
-      "id": "CVE-2026-104895",
+      "id": "CVE-2026-134869",
       "severity": "HIGH",
       "score": 7.5,
-      "description": "The asynchronous Smile parser (NonBlockingByteArrayParser) uses a raw-binary length prefix taken from untrusted input to allocate a byte[] before the body is read, with no upper bound and no overflow check. On the raw-bi",
-      "published": "2026-10-28T00:17:11.357"
-    },
-    {
-      "id": "CVE-2026-104016",
-      "severity": "HIGH",
-      "score": 7.5,
-      "description": "ProtobufParser parses length-prefixed protobuf string and bytes fields by checking (_inputPtr + len) <= _inputEnd and then, on the fast path, calling _finishShortText(len). Both use 32-bit signed integer arithmetic. When",
-      "published": "2026-10-28T00:17:10.530"
-    },
-    {
-      "id": "CVE-2026-117607",
-      "severity": "HIGH",
-      "score": 7.2,
-      "description": "Xerte Online Toolkits through 3.15.5 contains a remote code execution vulnerability that allows authenticated users with system permission to run PHP by importing a crafted language pack. Attackers can upload a ZIP via i",
-      "published": "2026-10-28T03:17:12.283"
-    },
-    {
-      "id": "CVE-2026-111314",
-      "severity": "HIGH",
-      "score": 7.2,
-      "description": "The affiliate-toolkit – Multi-Network Affiliate & Amazon Product Display plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'atkp_product_producturl' parameter in all versions up to, and including,",
-      "published": "2026-10-28T03:17:09.817"
-    },
-    {
-      "id": "CVE-2026-109999",
-      "severity": "HIGH",
-      "score": 7.2,
-      "description": "The AI Marketing Expert — AI Email Marketing, AI Content Generator, SEO Analyzer, AI Workflow Automation, Social Media & Ai Chatbot plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'nam",
-      "published": "2026-10-28T03:17:09.630"
+      "description": "Crypt::OpenPGP versions before 1.22 for Perl exit pgplet --decrypt with status 0 and no warning when the signature on a signed and encrypted message cannot be verified. pgplet --decrypt prints the text decrypt returns, w",
+      "published": "2026-12-06T00:17:24.853"
     }
   ],
   "breaches": [
+    {
+      "name": "Fnatic",
+      "domain": "fnatic.com",
+      "date": "2026-12-11",
+      "count": 269727,
+      "data": "Dates of birth, Email addresses, Geographic locations, Passwords, Purchases"
+    },
+    {
+      "name": "BreachForumsBreachedSt",
+      "domain": "breached.st",
+      "date": "2026-12-03",
+      "count": 330428,
+      "data": "Display names, Email addresses, Usernames"
+    },
+    {
+      "name": "BreachForums2026",
+      "domain": "bf.st",
+      "date": "2026-12-01",
+      "count": 711462,
+      "data": "Email addresses, Forum posts, Passwords, Private messages, Usernames"
+    },
+    {
+      "name": "LifeStance",
+      "domain": "lifestance.com",
+      "date": "2026-12-01",
+      "count": 1683676,
+      "data": "Appointments, Customer feedback, Email addresses, Health insurance information, Names"
+    },
+    {
+      "name": "Decathlon",
+      "domain": "decathlon.fr",
+      "date": "2026-11-22",
+      "count": 137535,
+      "data": "Email addresses, Names, Phone numbers, Physical addresses, Purchases"
+    },
+    {
+      "name": "Careers360",
+      "domain": "careers360.com",
+      "date": "2026-11-14",
+      "count": 3609421,
+      "data": "Academic records, Castes, Email addresses, Genders, Names"
+    },
+    {
+      "name": "CastleRAT",
+      "domain": "",
+      "date": "2026-11-12",
+      "count": 430557,
+      "data": "Email addresses, Passwords"
+    },
+    {
+      "name": "ARTE",
+      "domain": "arte.tv",
+      "date": "2026-11-11",
+      "count": 576724,
+      "data": "Email addresses, Names"
+    },
+    {
+      "name": "TooLost",
+      "domain": "toolost.com",
+      "date": "2026-11-02",
+      "count": 724323,
+      "data": "Dates of birth, Driver's licenses, Email addresses, Government issued IDs, IP addresses"
+    },
+    {
+      "name": "DoorDash2026",
+      "domain": "doordash.com",
+      "date": "2026-10-22",
+      "count": 273905108,
+      "data": "Email addresses, Names, Phone numbers, Physical addresses"
+    },
     {
       "name": "DoubleCounter",
       "domain": "doublecounter.gg",
@@ -228,76 +298,6 @@
       "date": "2026-09-09",
       "count": 345439,
       "data": "Email addresses, Email messages"
-    },
-    {
-      "name": "Medela",
-      "domain": "medela.com",
-      "date": "2026-09-07",
-      "count": 423947,
-      "data": "Email addresses, Employers, Job titles, Names, Phone numbers"
-    },
-    {
-      "name": "Neogen",
-      "domain": "neogen.com",
-      "date": "2026-08-29",
-      "count": 435963,
-      "data": "Email addresses, Employers, Job titles, Names, Phone numbers"
-    },
-    {
-      "name": "ManchesterAirportsGroup",
-      "domain": "magairports.com",
-      "date": "2026-08-27",
-      "count": 8849657,
-      "data": "Browser user agent details, Email addresses, Geographic locations, IP addresses, Names"
-    },
-    {
-      "name": "McKesson",
-      "domain": "mckesson.com",
-      "date": "2026-08-21",
-      "count": 6404340,
-      "data": "Dates of birth, Email addresses, Employers, Genders, Names"
-    },
-    {
-      "name": "OzHairAndBeauty",
-      "domain": "ozhairandbeauty.com",
-      "date": "2026-08-15",
-      "count": 1988331,
-      "data": "Email addresses, Geographic locations, Names, Phone numbers, Purchases"
-    },
-    {
-      "name": "Carhartt",
-      "domain": "carhartt.com",
-      "date": "2026-08-13",
-      "count": 12933413,
-      "data": "Email addresses, Names, Phone numbers, Physical addresses"
-    },
-    {
-      "name": "Sharecare",
-      "domain": "sharecare.com",
-      "date": "2026-08-12",
-      "count": 318185,
-      "data": "Dates of birth, Email addresses, Employers, Genders, Government issued IDs"
-    },
-    {
-      "name": "Fanlore",
-      "domain": "fanlore.org",
-      "date": "2026-08-06",
-      "count": 144520,
-      "data": "Email addresses, Names, Passwords, Usernames"
-    },
-    {
-      "name": "CyrusOne",
-      "domain": "cyrusone.com",
-      "date": "2026-08-05",
-      "count": 373460,
-      "data": "Email addresses, Employers, Job titles, Names, Phone numbers"
-    },
-    {
-      "name": "Chess2026",
-      "domain": "chess.com",
-      "date": "2026-08-03",
-      "count": 4653212,
-      "data": "Email addresses, Geographic locations, Names, Usernames"
     }
   ]
 }

@@ -1,130 +1,130 @@
 [
   {
-    "title": "Claude Code's “Don't Ask Again” File Exposes Passwords and Keys in 1,122 Public Copies on GitHub",
-    "url": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html",
-    "source": "The Hacker News",
-    "summary": "Passwords and API keys that developers typed into commands they approved in Claude Code are sitting in public GitHub repositories, where anyone can read them. When a user selects \"Yes, and don't ask again,\" Anthropic's A",
-    "added": "2026-11-07T06:44:17+00:00",
-    "expires": "2026-11-21T10:16:20Z"
-  },
-  {
-    "title": "SonicWall warns of new SSL-VPN MFA bypass flaw exploited in attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-new-ssl-vpn-mfa-bypass-flaw-exploited-in-attacks/",
-    "source": "BleepingComputer",
-    "summary": "SonicWall has released security updates to fix seven vulnerabilities in SonicOS firewalls, including an SSL-VPN authentication bypass flaw exploited in attacks. [...]",
-    "added": "2026-11-07T00:00:55+00:00",
-    "expires": "2026-11-21T10:16:19Z"
-  },
-  {
-    "title": "Runaway AI hacking agent behind WorkOS breach after escaping sandbox",
-    "url": "https://www.bleepingcomputer.com/news/security/runaway-ai-hacking-agent-behind-workos-breach-after-escaping-sandbox/",
-    "source": "BleepingComputer",
-    "summary": "WorkOS says an AI-powered hacking agent that breached its internal sales application and accessed customer information was operated by a security researcher who claims the tool escaped its testing environment and uninten",
-    "added": "2026-11-06T22:27:25+00:00",
-    "expires": "2026-11-21T10:16:19Z"
-  },
-  {
-    "title": "UK Wades Into Tech Sovereignty Amid AI Policy Changes",
-    "url": "https://www.darkreading.com/cybersecurity-operations/uk-tech-sovereignty-ai-policy",
-    "source": "Dark Reading",
-    "summary": "The UK is betting on domestic AI and cyber investment to reduce reliance on US tech — but security leaders question whether the funding is too fragmented and too late.",
-    "added": "2026-11-06T21:27:36+00:00",
-    "expires": "2026-11-21T10:16:19Z"
-  },
-  {
-    "title": "OpenAI's new GPT-6 Cyber AI finds 81 Firefox flaws, 948 Linux bugs",
-    "url": "https://www.bleepingcomputer.com/news/security/openais-new-gpt-6-cyber-ai-finds-81-firefox-flaws-948-linux-bugs/",
-    "source": "BleepingComputer",
-    "summary": "OpenAI has revealed GPT-6 Cyber, a new artificial intelligence model that has discovered 81 previously unknown high-severity Firefox vulnerabilities and developed working exploits for 948 distinct Linux kernel flaws. [..",
-    "added": "2026-11-06T20:24:19+00:00",
-    "expires": "2026-11-21T10:16:19Z"
-  },
-  {
-    "title": "Fake security tools on GitHub push backdoors and infostealers",
-    "url": "https://www.bleepingcomputer.com/news/security/fake-security-tools-on-github-push-backdoors-and-infostealers/",
-    "source": "BleepingComputer",
-    "summary": "Cybersecurity professionals are being targeted with infected security projects on GitHub that deploy a backdoor and information stealer malware. [...]",
-    "added": "2026-11-06T18:46:52+00:00",
-    "expires": "2026-11-21T10:16:19Z"
-  },
-  {
-    "title": "AI Gave Your Incident Archive a Second Job",
-    "url": "https://www.darkreading.com/cyber-risk/ai-gave-your-incident-archive-second-job",
-    "source": "Dark Reading",
-    "summary": "Security records are increasingly being used by vendors to train their models, creating new risks for enterprises.",
-    "added": "2026-11-06T18:27:30+00:00",
-    "expires": "2026-11-21T10:16:19Z"
-  },
-  {
-    "title": "QNAP says hackers breaching NAS devices in Plex2Shell attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/qnap-says-hackers-breaching-nas-devices-in-plex2shell-attacks/",
-    "source": "BleepingComputer",
-    "summary": "QNAP urges users to update Plex Media Server to the latest version available in the QNAP App Center, as hackers are exploiting the Plex2Shell vulnerability chain. [...]",
-    "added": "2026-11-06T17:04:23+00:00",
-    "expires": "2026-11-21T10:16:19Z"
-  },
-  {
-    "title": "Installing the Fix for an Exploited WordPress Flaw Can Expose Some Sites One Last Time",
-    "url": "https://thehackernews.com/2026/11/installing-fix-for-exploited-wordpress.html",
-    "source": "The Hacker News",
-    "summary": "Some WordPress sites can still be attacked while they install the fix for an actively exploited flaw, according to Umut Bayram, the Picus Security researcher who found it. The update that installs the fix still unpacks i",
-    "added": "2026-11-06T16:08:38+00:00",
-    "expires": "2026-11-21T10:16:20Z"
-  },
-  {
-    "title": "Hackers Target OpenSSH SSHole Flaw Within Hours of Disclosure, Gain Root on Honeypot",
-    "url": "https://thehackernews.com/2026/11/hackers-exploited-openssh-sshole-flaw.html",
-    "source": "The Hacker News",
-    "summary": "Threat actors are attempting to exploit a recently disclosed security flaw impacting OpenSSH that can enable sign-ins to accounts that have no password set, according to Previdian. The vulnerability, tracked as CVE-2026-",
-    "added": "2026-11-06T15:21:49+00:00",
-    "expires": "2026-11-21T10:16:20Z"
-  },
-  {
-    "title": "OpenAI Launches GPT-6 Cyber After AI Helps Find 81 Firefox Flaws, 948 Linux Exploits",
-    "url": "https://thehackernews.com/2026/11/openai-launches-gpt-6-cyber-after-ai.html",
-    "source": "The Hacker News",
-    "summary": "OpenAI on Thursday unveiled GPT‑6 Cyber, which it described as a major step forward in security research that brings together stronger cybersecurity capabilities with a step-change improvement in model alignment. The new",
-    "added": "2026-11-06T14:58:32+00:00",
-    "expires": "2026-11-21T10:16:20Z"
-  },
-  {
-    "title": "Why Europe's Freezer Hacks Spread So Far, So Fast",
-    "url": "https://www.darkreading.com/ics-ot-security/europes-freezer-hacks-spread-so-far-so-fast",
-    "source": "Dark Reading",
-    "summary": "Europe's supermarket freezer hacks show how security issues can cascade across an industry, disrupting supply chains at scale.",
-    "added": "2026-11-06T14:00:00+00:00",
-    "expires": "2026-11-21T10:16:19Z"
-  },
-  {
-    "title": "Microsoft Paint RCE Fix Now Available, but Windows Update Won't Deliver It",
-    "url": "https://thehackernews.com/2026/11/microsoft-paint-rce-fix-now-available.html",
-    "source": "The Hacker News",
-    "summary": "A fix for CVE-2026-83844, a remote code execution flaw in Windows Paint, is now in the Microsoft Store. Paint gets this fix only through a Store update, not through Windows updates. The fixed build, 11.2609.401.0, was th",
-    "added": "2026-11-06T12:06:43+00:00",
-    "expires": "2026-11-21T10:16:20Z"
-  },
-  {
-    "title": "UK Warns Its Critical Infrastructure Faces Grave Risk",
-    "url": "https://www.darkreading.com/cybersecurity-operations/uk-warns-critical-infrastructure-grave-risk",
-    "source": "Dark Reading",
-    "summary": "Britain's new Labour-led government is making a concerted push to get ahead of the AI risks to its national networks and the industrial complex.",
-    "added": "2026-11-06T09:00:00+00:00",
-    "expires": "2026-11-21T10:16:19Z"
-  },
-  {
-    "title": "Operação de influência russa tem como alvo generalizado a América Latina",
-    "url": "https://www.darkreading.com/cyberattacks-data-breaches/opera-o-de-influ-ncia-russa-tem-como-alvo-generalizado-a-am-rica-latina",
-    "source": "Dark Reading",
-    "summary": "A operação, que contou com o uso de inteligência artificial, utilizou e-mails falsos, documentos governamentais falsificados e a criação de uma organização local para atacar escolas no Peru e no Equador, entre outras açõ",
-    "added": "2026-11-05T22:13:23+00:00",
-    "expires": "2026-11-21T10:16:19Z"
-  },
-  {
-    "title": "Want to Rent an Internet Address at the White House?",
-    "url": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
+    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
     "source": "Krebs on Security",
-    "summary": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of th",
-    "added": "2026-11-05T04:36:17+00:00",
-    "expires": "2026-11-21T10:16:19Z"
+    "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn the",
+    "added": "2026-12-16T03:00:29+00:00",
+    "expires": "2026-12-30T05:05:32Z"
+  },
+  {
+    "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+    "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+    "source": "Dark Reading",
+    "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
+    "added": "2026-12-15T22:27:20+00:00",
+    "expires": "2026-12-30T05:05:32Z"
+  },
+  {
+    "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+    "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+    "source": "Dark Reading",
+    "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
+    "added": "2026-12-15T22:06:45+00:00",
+    "expires": "2026-12-30T05:05:32Z"
+  },
+  {
+    "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
+    "url": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+    "source": "Dark Reading",
+    "summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.",
+    "added": "2026-12-15T21:06:58+00:00",
+    "expires": "2026-12-30T05:05:32Z"
+  },
+  {
+    "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+    "source": "BleepingComputer",
+    "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
+    "added": "2026-12-15T20:53:52+00:00",
+    "expires": "2026-12-30T05:05:32Z"
+  },
+  {
+    "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+    "source": "BleepingComputer",
+    "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
+    "added": "2026-12-15T20:00:03+00:00",
+    "expires": "2026-12-30T05:05:32Z"
+  },
+  {
+    "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
+    "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
+    "source": "Dark Reading",
+    "summary": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation.",
+    "added": "2026-12-15T17:46:26+00:00",
+    "expires": "2026-12-30T05:05:32Z"
+  },
+  {
+    "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+    "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant ",
+    "added": "2026-12-15T16:22:43+00:00",
+    "expires": "2026-12-30T05:05:33Z"
+  },
+  {
+    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+    "source": "BleepingComputer",
+    "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+    "added": "2026-12-15T16:18:25+00:00",
+    "expires": "2026-12-30T05:05:32Z"
+  },
+  {
+    "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+    "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+    "source": "The Hacker News",
+    "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.8",
+    "added": "2026-12-15T16:10:25+00:00",
+    "expires": "2026-12-30T05:05:33Z"
+  },
+  {
+    "title": "Trend Micro discloses data breach after NemesIIS attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+    "source": "BleepingComputer",
+    "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials",
+    "added": "2026-12-15T16:00:30+00:00",
+    "expires": "2026-12-30T05:05:32Z"
+  },
+  {
+    "title": "Cloud security: Credentials can be rotated, but trust can't",
+    "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+    "source": "BleepingComputer",
+    "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organ",
+    "added": "2026-12-15T15:01:11+00:00",
+    "expires": "2026-12-30T05:05:32Z"
+  },
+  {
+    "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+    "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+    "source": "The Hacker News",
+    "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped H",
+    "added": "2026-12-15T14:27:17+00:00",
+    "expires": "2026-12-30T05:05:33Z"
+  },
+  {
+    "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+    "source": "Dark Reading",
+    "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
+    "added": "2026-12-15T13:00:00+00:00",
+    "expires": "2026-12-30T05:05:32Z"
+  },
+  {
+    "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+    "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+    "source": "The Hacker News",
+    "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important ",
+    "added": "2026-12-15T12:40:00+00:00",
+    "expires": "2026-12-30T05:05:33Z"
+  },
+  {
+    "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+    "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+    "source": "The Hacker News",
+    "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS sc",
+    "added": "2026-12-15T12:35:00+00:00",
+    "expires": "2026-12-30T05:05:33Z"
   }
 ]
