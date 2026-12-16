@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T04:44:18Z",
+  "updated": "2026-12-16T05:05:28Z",
   "items": [
     {
       "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
@@ -26,14 +26,6 @@
       "tag": "ai"
     },
     {
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "source": "Google DeepMind",
-      "published_at": "2026-12-15T18:01:30+00:00",
-      "summary": "",
-      "tag": "ai"
-    },
-    {
       "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
       "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
       "source": "Hugging Face Blog",
@@ -51,10 +43,10 @@
     },
     {
       "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "source": "Google DeepMind",
-      "published_at": "2026-12-15T17:53:30+00:00",
-      "summary": "",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-15T17:30:00+00:00",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
       "tag": "ai"
     },
     {
@@ -87,38 +79,6 @@
       "source": "Interconnects",
       "published_at": "2026-12-15T12:02:51+00:00",
       "summary": "+ a constant acceleration in local model adoption across 2026.",
-      "tag": "ai"
-    },
-    {
-      "title": "Gemini Decision 2: A frontier decision model",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "source": "Google DeepMind",
-      "published_at": "2026-12-15T09:55:26+00:00",
-      "summary": "",
-      "tag": "ai"
-    },
-    {
-      "title": "The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs",
-      "url": "https://arxiv.org/abs/2612.19047",
-      "source": "arXiv cs.CL",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "summary": "arXiv:2612.19047v1 Announce Type: new Abstract: Standard approaches to benchmark redundancy rely on Spearman correlation, which implicitly treats dependence as uniform across the performance spectrum. Using copula-based dependence modeling on 4,497 models (779 deduplicated models",
-      "tag": "ai"
-    },
-    {
-      "title": "HOJO-ASR Technical Report",
-      "url": "https://arxiv.org/abs/2612.19049",
-      "source": "arXiv cs.CL",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "summary": "arXiv:2612.19049v1 Announce Type: new Abstract: Multilingual and multi-dialect speech recognition in real-world scenarios remain challenging due to complex acoustic conditions, frequent code-switching, and non-standard pronunciation. We present Hojo-ASR, a family of speech recogn",
-      "tag": "ai"
-    },
-    {
-      "title": "Future-Context Requirements for Streaming Accent Conversion: A Controlled Study Using Causal Phone Translation",
-      "url": "https://arxiv.org/abs/2612.19050",
-      "source": "arXiv cs.CL",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "summary": "arXiv:2612.19050v1 Announce Type: new Abstract: Streaming foreign accent conversion systems choose a lookahead budget and report a single end-to-end latency, but to our knowledge no prior work densely sweeps that budget while reporting algorithmic and computational latency separa",
       "tag": "ai"
     },
     {
@@ -162,14 +122,6 @@
       "tag": "ai"
     },
     {
-      "title": "Easing power grid congestion",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "source": "Google DeepMind",
-      "published_at": "2026-12-11T14:59:34+00:00",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "tag": "ai"
-    },
-    {
       "title": "Advice for new people in ML",
       "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
       "source": "Interconnects",
@@ -202,11 +154,27 @@
       "tag": "ai"
     },
     {
+      "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
+      "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
+      "source": "Import AI",
+      "published_at": "2026-12-07T14:02:45+00:00",
+      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. A shorter issue than usual this week because one of my kids has a fever so my weekend has been spent replenishing popsicles and having multiple ‘tea parties’ at ",
+      "tag": "ai"
+    },
+    {
       "title": "A cat-belling problem for FDT",
       "url": "https://www.lesswrong.com/posts/drteSvhc4fX3Tu9y7/a-cat-belling-problem-for-fdt",
       "source": "LessWrong",
       "published_at": "2026-12-02T22:44:51+00:00",
       "summary": "[AI disclosure: I used Opus 5.5 for light edits after my first draft] Functional decision theory (Yudkowsky and Soares 2017) proposes choosing actions as follows (equation 4 in the paper): mjx-container[jax=\"CHTML\"] { line-height: 0; } mjx-container [space=\"1\"] { margin-left: .11",
+      "tag": "ai"
+    },
+    {
+      "title": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+      "url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
+      "source": "Import AI",
+      "published_at": "2026-11-30T13:31:36+00:00",
+      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now WorldLeague says powerful AI systems are beginning to get good at general-purpose robotics:…Once AI systems are generally good at robots, the singu",
       "tag": "ai"
     },
     {
