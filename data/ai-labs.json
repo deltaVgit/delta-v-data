@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-17T13:05:12Z",
+  "updated": "2026-12-17T19:35:11Z",
   "items": [
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-17T19:24:18+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-17T17:52:43+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "tag": "ai"
+    },
+    {
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "tag": "ai"
+    },
+    {
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-17T14:00:00+00:00",
+      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "tag": "ai"
+    },
     {
       "title": "Probably Set Up Security Keys",
       "url": "https://www.lesswrong.com/posts/tquxZw73BZifo8sy7/probably-set-up-security-keys",
@@ -74,6 +114,22 @@
       "tag": "ai"
     },
     {
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
       "title": "Datasette Enrichments (Datasette Advent Day 16)",
       "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
       "source": "Simon Willison",
@@ -114,22 +170,6 @@
       "tag": "ai"
     },
     {
-      "title": "Hugging Face Memo Series",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-16T12:20:44+00:00",
-      "summary": "",
-      "tag": "ai"
-    },
-    {
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "summary": "",
-      "tag": "ai"
-    },
-    {
       "title": "Lyria 4: Evolving music generation into co-production",
       "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
       "source": "Google DeepMind",
@@ -138,34 +178,10 @@
       "tag": "ai"
     },
     {
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-15T18:00:53+00:00",
-      "summary": "",
-      "tag": "ai"
-    },
-    {
-      "title": "A more helpful creative agent in Google Flow",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-15T18:00:00+00:00",
-      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-      "tag": "ai"
-    },
-    {
       "title": "How Gemini 4 is helping scientists accelerate their research",
       "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
       "source": "Google DeepMind",
       "published_at": "2026-12-15T17:53:30+00:00",
-      "summary": "",
-      "tag": "ai"
-    },
-    {
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-15T15:47:52+00:00",
       "summary": "",
       "tag": "ai"
     },
@@ -303,22 +319,6 @@
       "source": "Qwen (Alibaba)",
       "published_at": "2025-08-18T17:30:00+00:00",
       "summary": "QWEN CHAT GITHUB HUGGING FACE MODELSCOPE DISCORD We are excited to introduce Qwen-Image-Edit, the image editing version of Qwen-Image. Built upon our 20B Qwen-Image model, Qwen-Image-Edit successfully extends Qwen-Image’s unique text rendering capabilities to image editing tasks,",
-      "tag": "ai"
-    },
-    {
-      "title": "Qwen-Image: Crafting with Native Text Rendering",
-      "url": "https://qwenlm.github.io/blog/qwen-image/",
-      "source": "Qwen (Alibaba)",
-      "published_at": "2025-08-04T14:08:30+00:00",
-      "summary": "GITHUB HUGGING FACE MODELSCOPE DEMO DISCORD We are thrilled to release Qwen-Image, a 20B MMDiT image foundation model that achieves significant advances in complex text rendering and precise image editing. To try the latest model, feel free to visit Qwen Chat and choose “Image Ge",
-      "tag": "ai"
-    },
-    {
-      "title": "GSPO: Towards Scalable Reinforcement Learning for Language Models",
-      "url": "https://qwenlm.github.io/blog/gspo/",
-      "source": "Qwen (Alibaba)",
-      "published_at": "2025-07-27T07:00:00+00:00",
-      "summary": "PAPER DISCORD Introduction Reinforcement Learning (RL) has emerged as a pivotal paradigm for scaling language models and enhancing their deep reasoning and problem-solving capabilities. To scale RL, the foremost prerequisite is maintaining stable and robust training dynamics. How",
       "tag": "ai"
     }
   ],
