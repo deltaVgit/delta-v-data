@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T04:30:19Z",
+  "updated_at": "2026-12-17T04:45:17Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -89,52 +89,52 @@
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.106481,
-        "change_24h": 9.33,
+        "price": 0.106832,
+        "change_24h": 10.61,
         "asset": "crypto"
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.002549,
-        "change_24h": 8.81,
+        "price": 0.002573,
+        "change_24h": 10.29,
         "asset": "crypto"
       },
       {
         "symbol": "ZRO",
         "name": "LayerZero",
-        "price": 0.661605,
-        "change_24h": 8.4,
+        "price": 0.661805,
+        "change_24h": 8.59,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": 6.71,
+        "change_24h": 8.05,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.192825,
-        "change_24h": -5.87,
-        "asset": "crypto"
-      },
-      {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 40.14,
-        "change_24h": -5.51,
+        "price": 40.21,
+        "change_24h": -5.77,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.513872,
-        "change_24h": -5.19,
+        "price": 0.513692,
+        "change_24h": -5.4,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.194279,
+        "change_24h": -4.61,
         "asset": "crypto"
       },
       {
@@ -145,10 +145,10 @@
         "asset": "crypto"
       },
       {
-        "symbol": "ICP",
-        "name": "Internet Computer",
-        "price": 1.39,
-        "change_24h": -3.65,
+        "symbol": "LEO",
+        "name": "LEO Token",
+        "price": 9.17,
+        "change_24h": -3.27,
         "asset": "crypto"
       }
     ]
