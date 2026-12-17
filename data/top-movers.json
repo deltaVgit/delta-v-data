@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:30:48Z",
+  "updated_at": "2026-12-17T21:45:48Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "LINK",
         "name": "Chainlink",
-        "price": 7.63,
-        "change_24h": 11.1,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "DOT",
-        "name": "Polkadot",
-        "price": 0.585591,
-        "change_24h": 10.98,
+        "price": 7.64,
+        "change_24h": 11.17,
         "asset": "crypto"
       },
       {
         "symbol": "AAVE",
         "name": "Aave",
-        "price": 94.04,
-        "change_24h": 10.63,
+        "price": 94.22,
+        "change_24h": 10.89,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.47,
-        "change_24h": 10.58,
+        "change_24h": 10.62,
         "asset": "crypto"
       },
       {
-        "symbol": "SUI",
-        "name": "Sui",
-        "price": 0.577035,
-        "change_24h": 10.48,
+        "symbol": "DOT",
+        "name": "Polkadot",
+        "price": 0.584633,
+        "change_24h": 10.51,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "JUP",
+        "name": "Jupiter",
+        "price": 0.198877,
+        "change_24h": 10.33,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.0,
-        "change_24h": -14.53,
+        "price": 3.97,
+        "change_24h": -14.8,
         "asset": "crypto"
       },
       {
         "symbol": "LEO",
         "name": "LEO Token",
         "price": 9.01,
-        "change_24h": -2.38,
+        "change_24h": -1.97,
         "asset": "crypto"
       },
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.068201,
-        "change_24h": -1.59,
+        "price": 0.068133,
+        "change_24h": -1.23,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "HTX",
+        "name": "HTX DAO",
+        "price": 1e-06,
+        "change_24h": -0.14,
         "asset": "crypto"
       },
       {
         "symbol": "OUSD",
         "name": "Open USD",
-        "price": 0.999129,
+        "price": 0.999381,
         "change_24h": -0.05,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BUIDL",
-        "name": "BlackRock USD Institutional Digital Liquidity Fu",
-        "price": 1.0,
-        "change_24h": 0.0,
         "asset": "crypto"
       }
     ]
