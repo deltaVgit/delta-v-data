@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-17T14:45:47Z",
+  "updated_at": "2026-12-17T15:00:48Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "CIFR",
         "name": "Cipher Digital Inc.",
-        "price": 7.67,
-        "change_24h": 16.39,
+        "price": 7.9528,
+        "change_24h": 20.69,
         "asset": "equity"
       },
       {
         "symbol": "MRNA",
         "name": "Moderna, Inc.",
-        "price": 252.13,
-        "change_24h": 14.18,
-        "asset": "equity"
-      },
-      {
-        "symbol": "ARM",
-        "name": "Arm Holdings plc",
-        "price": 190.21,
-        "change_24h": 11.36,
-        "asset": "equity"
-      },
-      {
-        "symbol": "NBIS",
-        "name": "Nebius Group N.V.",
-        "price": 103.78,
-        "change_24h": 11.12,
+        "price": 255.03,
+        "change_24h": 15.49,
         "asset": "equity"
       },
       {
         "symbol": "ASTS",
         "name": "AST SpaceMobile, Inc.",
-        "price": 25.45,
-        "change_24h": 10.56,
+        "price": 25.98,
+        "change_24h": 12.86,
+        "asset": "equity"
+      },
+      {
+        "symbol": "NVTS",
+        "name": "Navitas Semiconductor Corporati",
+        "price": 7.77,
+        "change_24h": 12.27,
+        "asset": "equity"
+      },
+      {
+        "symbol": "KMX",
+        "name": "CarMax Inc",
+        "price": 55.63,
+        "change_24h": 12.57,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "GRAL",
         "name": "GRAIL, Inc.",
-        "price": 93.23,
-        "change_24h": -6.14,
+        "price": 92.76,
+        "change_24h": -6.61,
+        "asset": "equity"
+      },
+      {
+        "symbol": "LEN-B",
+        "name": "Lennar Corporation",
+        "price": 64.43,
+        "change_24h": -5.36,
         "asset": "equity"
       },
       {
         "symbol": "LEN",
         "name": "Lennar Corporation",
-        "price": 65.61,
-        "change_24h": -6.08,
+        "price": 66.57,
+        "change_24h": -4.8,
         "asset": "equity"
       },
       {
         "symbol": "HNI",
         "name": "HNI Corporation",
-        "price": 46.73,
-        "change_24h": -4.71,
+        "price": 46.83,
+        "change_24h": -4.53,
         "asset": "equity"
       },
       {
-        "symbol": "DNKEY",
-        "name": "Danske Bank A/S",
-        "price": 24.82,
-        "change_24h": -4.35,
-        "asset": "equity"
-      },
-      {
-        "symbol": "NAVN",
-        "name": "Navan, Inc.",
-        "price": 31.0,
-        "change_24h": -4.2,
+        "symbol": "STLD",
+        "name": "Steel Dynamics, Inc.",
+        "price": 201.52,
+        "change_24h": -3.67,
         "asset": "equity"
       }
     ]
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "ENA",
-        "name": "Ethena",
-        "price": 0.11403,
-        "change_24h": 14.72,
-        "asset": "crypto"
-      },
-      {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 664.21,
-        "change_24h": 9.69,
+        "price": 677.45,
+        "change_24h": 12.22,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.45,
-        "change_24h": 9.57,
+        "price": 1.48,
+        "change_24h": 12.14,
         "asset": "crypto"
       },
       {
         "symbol": "AAVE",
         "name": "Aave",
-        "price": 92.31,
-        "change_24h": 9.23,
+        "price": 93.94,
+        "change_24h": 11.43,
         "asset": "crypto"
       },
       {
         "symbol": "LINK",
         "name": "Chainlink",
-        "price": 7.47,
-        "change_24h": 9.21,
+        "price": 7.59,
+        "change_24h": 11.3,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "price": 0.002546,
+        "change_24h": 11.27,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.02,
-        "change_24h": -8.81,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.195972,
-        "change_24h": -5.97,
+        "price": 4.01,
+        "change_24h": -10.0,
         "asset": "crypto"
       },
       {
         "symbol": "LEO",
         "name": "LEO Token",
         "price": 9.0,
-        "change_24h": -4.79,
+        "change_24h": -4.8,
         "asset": "crypto"
       },
       {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.477927,
-        "change_24h": -0.65,
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.199125,
+        "change_24h": -4.14,
         "asset": "crypto"
       },
       {
         "symbol": "HTX",
         "name": "HTX DAO",
         "price": 1e-06,
-        "change_24h": -0.63,
+        "change_24h": -0.72,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "price": 1.62,
+        "change_24h": -0.49,
         "asset": "crypto"
       }
     ]
