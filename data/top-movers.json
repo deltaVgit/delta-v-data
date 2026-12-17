@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:15:48Z",
+  "updated_at": "2026-12-17T21:30:48Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -69,10 +69,10 @@
         "asset": "equity"
       },
       {
-        "symbol": "LEN-B",
-        "name": "Lennar Corporation",
-        "price": 64.79,
-        "change_24h": -4.83,
+        "symbol": "SPOT",
+        "name": "Spotify Technology S.A.",
+        "price": 582.15,
+        "change_24h": -4.96,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "LINK",
         "name": "Chainlink",
-        "price": 7.64,
-        "change_24h": 11.59,
+        "price": 7.63,
+        "change_24h": 11.1,
         "asset": "crypto"
       },
       {
         "symbol": "DOT",
         "name": "Polkadot",
-        "price": 0.586795,
-        "change_24h": 10.94,
+        "price": 0.585591,
+        "change_24h": 10.98,
         "asset": "crypto"
       },
       {
-        "symbol": "JUP",
-        "name": "Jupiter",
-        "price": 0.199774,
-        "change_24h": 10.62,
+        "symbol": "AAVE",
+        "name": "Aave",
+        "price": 94.04,
+        "change_24h": 10.63,
         "asset": "crypto"
       },
       {
-        "symbol": "ICP",
-        "name": "Internet Computer",
-        "price": 1.49,
-        "change_24h": 10.62,
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.47,
+        "change_24h": 10.58,
         "asset": "crypto"
       },
       {
         "symbol": "SUI",
         "name": "Sui",
-        "price": 0.57902,
-        "change_24h": 10.5,
+        "price": 0.577035,
+        "change_24h": 10.48,
         "asset": "crypto"
       }
     ],
@@ -119,29 +119,29 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.05,
-        "change_24h": -12.93,
+        "price": 4.0,
+        "change_24h": -14.53,
         "asset": "crypto"
       },
       {
         "symbol": "LEO",
         "name": "LEO Token",
         "price": 9.01,
-        "change_24h": -2.95,
+        "change_24h": -2.38,
         "asset": "crypto"
       },
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.068293,
-        "change_24h": -2.49,
+        "price": 0.068201,
+        "change_24h": -1.59,
         "asset": "crypto"
       },
       {
-        "symbol": "HTX",
-        "name": "HTX DAO",
-        "price": 1e-06,
-        "change_24h": -0.13,
+        "symbol": "OUSD",
+        "name": "Open USD",
+        "price": 0.999129,
+        "change_24h": -0.05,
         "asset": "crypto"
       },
       {
