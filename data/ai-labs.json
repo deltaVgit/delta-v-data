@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-16T18:05:31Z",
+  "updated": "2026-12-17T00:34:41Z",
   "items": [
+    {
+      "title": "A Framework for Anonymizing Unstructured Data",
+      "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+      "source": "Meta Engineering",
+      "published_at": "2026-12-17T00:30:37+00:00",
+      "summary": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an external intruder or",
+      "tag": "ai"
+    },
+    {
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "source": "Simon Willison",
+      "published_at": "2026-12-16T23:54:15+00:00",
+      "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now ",
+      "tag": "ai"
+    },
+    {
+      "title": "datasette-enrichments 0.7a0",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "source": "Simon Willison",
+      "published_at": "2026-12-16T22:37:40+00:00",
+      "summary": "Release: datasette-enrichments 0.7a0 Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding. This new release of the base plugin upgrades enrichments for Datas",
+      "tag": "ai"
+    },
+    {
+      "title": "xkcd 3338: Internet Friends",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "source": "Simon Willison",
+      "published_at": "2026-12-16T22:17:40+00:00",
+      "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
+      "tag": "ai"
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-16T20:03:38+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
     {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
@@ -15,14 +55,6 @@
       "source": "Hugging Face Blog",
       "published_at": "2026-12-16T12:20:44+00:00",
       "summary": "",
-      "tag": "ai"
-    },
-    {
-      "title": "datasette 1.0a49",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
-      "source": "Simon Willison",
-      "published_at": "2026-12-16T05:30:37+00:00",
-      "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also feature",
       "tag": "ai"
     },
     {
@@ -55,22 +87,6 @@
       "source": "Hugging Face Blog",
       "published_at": "2026-12-16T00:00:00+00:00",
       "summary": "",
-      "tag": "ai"
-    },
-    {
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-      "source": "Simon Willison",
-      "published_at": "2026-12-15T23:54:07+00:00",
-      "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed co",
-      "tag": "ai"
-    },
-    {
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-      "source": "Simon Willison",
-      "published_at": "2026-12-15T22:58:14+00:00",
-      "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
       "tag": "ai"
     },
     {
@@ -122,14 +138,6 @@
       "tag": "ai"
     },
     {
-      "title": "Gemini Decision 2: A frontier decision model",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "source": "Google DeepMind",
-      "published_at": "2026-12-15T09:55:26+00:00",
-      "summary": "",
-      "tag": "ai"
-    },
-    {
       "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
       "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
       "source": "Meta Engineering",
@@ -175,14 +183,6 @@
       "source": "LessWrong",
       "published_at": "2026-12-10T22:22:28+00:00",
       "summary": "Existing power-grid infrastructure can tell us what we need to know Right now, almost all AI training takes place in enormous datacenters; tracking it all down is an important component of 'verification', the nascent technology that would let us reliably make agreements about how",
-      "tag": "ai"
-    },
-    {
-      "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
-      "url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
-      "source": "Meta Engineering",
-      "published_at": "2026-12-10T18:00:32+00:00",
-      "summary": "As part of our ongoing commitment to enhancing privacy across our products and services, we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger. OHTTP is used to separate a user’s identity from the requests they make on WhatsApp and Messenger to help ensure t",
       "tag": "ai"
     },
     {
