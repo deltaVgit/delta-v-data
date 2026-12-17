@@ -1,6 +1,70 @@
 {
-  "updated": "2026-12-17T00:34:41Z",
+  "updated": "2026-12-17T06:35:09Z",
   "items": [
+    {
+      "title": "Probably Set Up Security Keys",
+      "url": "https://www.lesswrong.com/posts/tquxZw73BZifo8sy7/probably-set-up-security-keys",
+      "source": "LessWrong",
+      "published_at": "2026-12-17T06:19:48+00:00",
+      "summary": "A lot of people are recommending setting up \"security keys\", which are small electronic devices that act like keys to protect your accounts. I've also recommended this , and as AI continues to make it easier to hack software I think it's increasingly important. A security key (or",
+      "tag": "ai"
+    },
+    {
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "url": "https://arxiv.org/abs/2612.25152",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "summary": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to p",
+      "tag": "ai"
+    },
+    {
+      "title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "url": "https://arxiv.org/abs/2612.25160",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "summary": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, wh",
+      "tag": "ai"
+    },
+    {
+      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+      "url": "https://arxiv.org/abs/2612.25177",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "summary": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce GradeDescent, which directly stud",
+      "tag": "ai"
+    },
+    {
+      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+      "url": "https://arxiv.org/abs/2612.25198",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "summary": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-",
+      "tag": "ai"
+    },
+    {
+      "title": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
+      "url": "https://arxiv.org/abs/2612.25259",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "summary": "arXiv:2612.25259v1 Announce Type: new Abstract: RAG systems often verify citations only after retrieval and shortlisting have selected which passages will be tested. A verifier calibrated on random passage--claim pairs is therefore applied to a different population: shortlisted p",
+      "tag": "ai"
+    },
+    {
+      "title": "CulTURLU: Learning Turkish Culture, Keeping General Skills",
+      "url": "https://arxiv.org/abs/2612.25428",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "summary": "arXiv:2612.25428v1 Announce Type: new Abstract: Open language models are trained mostly on English text and often give fluent but incorrect answers about the culture of less-represented languages such as Turkish. The goal was to produce small open models with strong knowledge of ",
+      "tag": "ai"
+    },
+    {
+      "title": "Temporal Accuracy Changes and Prompt Sensitivity in Zero-Shot LLM Classifiers",
+      "url": "https://arxiv.org/abs/2612.25438",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "summary": "arXiv:2612.25438v1 Announce Type: new Abstract: A later-to-earlier accuracy ratio, termed the Drift Responsiveness Score (DRS) in this study, describes relative performance change, but does not distinguish changing class proportions from changing performance within classes. We st",
+      "tag": "ai"
+    },
     {
       "title": "A Framework for Anonymizing Unstructured Data",
       "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
@@ -55,30 +119,6 @@
       "source": "Hugging Face Blog",
       "published_at": "2026-12-16T12:20:44+00:00",
       "summary": "",
-      "tag": "ai"
-    },
-    {
-      "title": "Artificial Intelligence for Predicting Patient Reported Outcome Measures (PROMs) Scores from Free Text: A Proof-of-Concept Study with the EuroQol-5D-3L and Transformer Models",
-      "url": "https://arxiv.org/abs/2612.23052",
-      "source": "arXiv cs.CL",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "summary": "arXiv:2612.23052v1 Announce Type: new Abstract: Background: Patient-reported outcome measures (PROMs) typically use standardized questionnaires that may not capture individual health experiences. Natural language processing offers opportunities to predict PROM scores from free-te",
-      "tag": "ai"
-    },
-    {
-      "title": "PACE: Progress-Aware Curriculum from Execution Feedback for Agentic Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.23090",
-      "source": "arXiv cs.CL",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "summary": "arXiv:2612.23090v1 Announce Type: new Abstract: Reinforcement learning for LLM agents is costly because trajectory collection requires repeated model generation and environment interaction. Partial rollouts from historical pre-error contexts avoid regenerating prefixes and concen",
-      "tag": "ai"
-    },
-    {
-      "title": "Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling",
-      "url": "https://arxiv.org/abs/2612.23275",
-      "source": "arXiv cs.CL",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "summary": "arXiv:2612.23275v1 Announce Type: new Abstract: For readers with cognitive or language impairments, text-based psychosocial counselling is often written in inaccessibly complex German. Our mobile counselling app therefore translates counsellor messages into simplified language on",
       "tag": "ai"
     },
     {
@@ -199,14 +239,6 @@
       "source": "Import AI",
       "published_at": "2026-12-07T14:02:45+00:00",
       "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. A shorter issue than usual this week because one of my kids has a fever so my weekend has been spent replenishing popsicles and having multiple ‘tea parties’ at ",
-      "tag": "ai"
-    },
-    {
-      "title": "A cat-belling problem for FDT",
-      "url": "https://www.lesswrong.com/posts/drteSvhc4fX3Tu9y7/a-cat-belling-problem-for-fdt",
-      "source": "LessWrong",
-      "published_at": "2026-12-02T22:44:51+00:00",
-      "summary": "[AI disclosure: I used Opus 5.5 for light edits after my first draft] Functional decision theory (Yudkowsky and Soares 2017) proposes choosing actions as follows (equation 4 in the paper): mjx-container[jax=\"CHTML\"] { line-height: 0; } mjx-container [space=\"1\"] { margin-left: .11",
       "tag": "ai"
     },
     {
