@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-17T15:30:48Z",
+  "updated_at": "2026-12-17T15:45:46Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "MRNA",
         "name": "Moderna, Inc.",
-        "price": 272.29,
-        "change_24h": 23.3,
+        "price": 276.2,
+        "change_24h": 25.07,
         "asset": "equity"
       },
       {
         "symbol": "CIFR",
         "name": "Cipher Digital Inc.",
-        "price": 7.71,
-        "change_24h": 17.0,
-        "asset": "equity"
-      },
-      {
-        "symbol": "GLXY",
-        "name": "Galaxy Digital Inc.",
-        "price": 10.33,
-        "change_24h": 14.52,
+        "price": 7.69,
+        "change_24h": 16.69,
         "asset": "equity"
       },
       {
         "symbol": "KMX",
         "name": "CarMax Inc",
-        "price": 56.15,
-        "change_24h": 13.62,
+        "price": 56.96,
+        "change_24h": 15.26,
+        "asset": "equity"
+      },
+      {
+        "symbol": "GLXY",
+        "name": "Galaxy Digital Inc.",
+        "price": 10.28,
+        "change_24h": 13.97,
         "asset": "equity"
       },
       {
         "symbol": "AGLT",
         "name": "Agility Robotics, Inc.",
-        "price": 11.61,
-        "change_24h": 12.94,
+        "price": 11.66,
+        "change_24h": 13.42,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "GRAL",
         "name": "GRAIL, Inc.",
-        "price": 91.82,
-        "change_24h": -7.56,
+        "price": 91.2,
+        "change_24h": -8.18,
         "asset": "equity"
       },
       {
         "symbol": "HNI",
         "name": "HNI Corporation",
-        "price": 46.42,
-        "change_24h": -5.37,
+        "price": 46.49,
+        "change_24h": -5.22,
         "asset": "equity"
       },
       {
         "symbol": "LEN-B",
         "name": "Lennar Corporation",
-        "price": 64.83,
-        "change_24h": -4.77,
-        "asset": "equity"
-      },
-      {
-        "symbol": "LEN",
-        "name": "Lennar Corporation",
-        "price": 66.91,
-        "change_24h": -4.33,
+        "price": 64.52,
+        "change_24h": -5.23,
         "asset": "equity"
       },
       {
         "symbol": "FA",
         "name": "First Advantage Corporation",
-        "price": 20.25,
-        "change_24h": -4.86,
+        "price": 20.29,
+        "change_24h": -4.67,
+        "asset": "equity"
+      },
+      {
+        "symbol": "CAR",
+        "name": "Avis Budget Group, Inc.",
+        "price": 131.61,
+        "change_24h": -4.08,
         "asset": "equity"
       }
     ]
@@ -83,35 +83,35 @@
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.45,
-        "change_24h": 10.96,
+        "change_24h": 11.43,
         "asset": "crypto"
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price": 1460.95,
-        "change_24h": 10.46,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ICP",
-        "name": "Internet Computer",
-        "price": 1.46,
-        "change_24h": 10.45,
+        "price": 1460.96,
+        "change_24h": 11.15,
         "asset": "crypto"
       },
       {
         "symbol": "LINK",
         "name": "Chainlink",
-        "price": 7.5,
-        "change_24h": 10.38,
+        "price": 7.52,
+        "change_24h": 11.11,
         "asset": "crypto"
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.002528,
-        "change_24h": 10.34,
+        "price": 0.002536,
+        "change_24h": 10.96,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.101452,
+        "change_24h": 10.43,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.0,
-        "change_24h": -11.37,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.195144,
-        "change_24h": -5.12,
+        "price": 3.96,
+        "change_24h": -12.04,
         "asset": "crypto"
       },
       {
         "symbol": "LEO",
         "name": "LEO Token",
-        "price": 9.02,
-        "change_24h": -4.51,
+        "price": 8.98,
+        "change_24h": -5.17,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.196875,
+        "change_24h": -4.3,
         "asset": "crypto"
       },
       {
         "symbol": "HTX",
         "name": "HTX DAO",
         "price": 1e-06,
-        "change_24h": -0.5,
+        "change_24h": -0.26,
         "asset": "crypto"
       },
       {
         "symbol": "USDD",
         "name": "USDD",
-        "price": 0.996207,
-        "change_24h": -0.12,
+        "price": 0.996225,
+        "change_24h": -0.1,
         "asset": "crypto"
       }
     ]
