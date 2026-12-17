@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T12:15:46Z",
+  "updated_at": "2026-12-17T12:30:47Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 2.47,
-        "change_24h": 13.97,
+        "symbol": "ENA",
+        "name": "Ethena",
+        "price": 0.112882,
+        "change_24h": 12.86,
         "asset": "crypto"
       },
       {
-        "symbol": "ENA",
-        "name": "Ethena",
-        "price": 0.112854,
-        "change_24h": 13.67,
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 2.46,
+        "change_24h": 12.56,
         "asset": "crypto"
       },
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.206266,
-        "change_24h": 10.84,
+        "price": 0.206379,
+        "change_24h": 10.14,
         "asset": "crypto"
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.002551,
-        "change_24h": 10.14,
+        "price": 0.002553,
+        "change_24h": 9.99,
         "asset": "crypto"
       },
       {
         "symbol": "GRAM",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.770374,
-        "change_24h": 9.68,
+        "price": 0.772839,
+        "change_24h": 9.78,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.13,
-        "change_24h": -11.88,
+        "price": 4.1,
+        "change_24h": -13.28,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 3.58,
-        "change_24h": -9.5,
+        "price": 3.51,
+        "change_24h": -10.13,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.502871,
-        "change_24h": -5.49,
+        "price": 0.502188,
+        "change_24h": -5.72,
         "asset": "crypto"
       },
       {
         "symbol": "LEO",
         "name": "LEO Token",
-        "price": 8.99,
-        "change_24h": -4.96,
+        "price": 9.0,
+        "change_24h": -4.83,
         "asset": "crypto"
       },
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.203388,
-        "change_24h": -2.14,
+        "price": 0.201538,
+        "change_24h": -3.59,
         "asset": "crypto"
       }
     ]
