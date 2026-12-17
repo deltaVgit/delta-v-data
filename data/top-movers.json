@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-17T19:45:47Z",
+  "updated_at": "2026-12-17T20:00:48Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "AGLT",
         "name": "Agility Robotics, Inc.",
-        "price": 12.64,
-        "change_24h": 22.96,
+        "price": 12.48,
+        "change_24h": 21.4,
         "asset": "equity"
       },
       {
         "symbol": "BMNR",
         "name": "BitMine Immersion Technologies,",
         "price": 12.34,
-        "change_24h": 15.76,
-        "asset": "equity"
-      },
-      {
-        "symbol": "SITM",
-        "name": "SiTime Corporation",
-        "price": 178.78,
-        "change_24h": 15.16,
+        "change_24h": 15.71,
         "asset": "equity"
       },
       {
         "symbol": "GLXY",
         "name": "Galaxy Digital Inc.",
         "price": 10.36,
-        "change_24h": 14.86,
+        "change_24h": 14.8,
         "asset": "equity"
       },
       {
-        "symbol": "PENG",
-        "name": "Penguin Solutions, Inc.",
-        "price": 43.39,
-        "change_24h": 14.33,
+        "symbol": "SITM",
+        "name": "SiTime Corporation",
+        "price": 177.95,
+        "change_24h": 14.63,
+        "asset": "equity"
+      },
+      {
+        "symbol": "CRDO",
+        "name": "Credo Technology Group Holding ",
+        "price": 106.11,
+        "change_24h": 14.55,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "GRAL",
         "name": "GRAIL, Inc.",
-        "price": 90.12,
-        "change_24h": -9.27,
+        "price": 90.42,
+        "change_24h": -8.97,
         "asset": "equity"
       },
       {
         "symbol": "PPC",
         "name": "Pilgrim's Pride Corporation",
-        "price": 28.12,
-        "change_24h": -5.8,
+        "price": 28.25,
+        "change_24h": -5.37,
+        "asset": "equity"
+      },
+      {
+        "symbol": "FA",
+        "name": "First Advantage Corporation",
+        "price": 20.11,
+        "change_24h": -5.5,
         "asset": "equity"
       },
       {
         "symbol": "JBS",
         "name": "JBS N.V.",
-        "price": 12.95,
-        "change_24h": -5.79,
+        "price": 12.99,
+        "change_24h": -5.42,
         "asset": "equity"
       },
       {
         "symbol": "LEN-B",
         "name": "Lennar Corporation",
-        "price": 64.83,
-        "change_24h": -4.77,
-        "asset": "equity"
-      },
-      {
-        "symbol": "LEN",
-        "name": "Lennar Corporation",
-        "price": 66.71,
-        "change_24h": -4.6,
+        "price": 64.76,
+        "change_24h": -4.88,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "LINK",
         "name": "Chainlink",
-        "price": 7.63,
-        "change_24h": 11.47,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "JUP",
-        "name": "Jupiter",
-        "price": 0.200403,
-        "change_24h": 11.17,
+        "price": 7.64,
+        "change_24h": 11.11,
         "asset": "crypto"
       },
       {
         "symbol": "AAVE",
         "name": "Aave",
-        "price": 93.9,
-        "change_24h": 10.86,
+        "price": 94.06,
+        "change_24h": 10.96,
         "asset": "crypto"
       },
       {
-        "symbol": "ICP",
-        "name": "Internet Computer",
-        "price": 1.5,
-        "change_24h": 10.76,
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.47,
+        "change_24h": 10.46,
         "asset": "crypto"
       },
       {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.00256,
-        "change_24h": 10.68,
+        "symbol": "JUP",
+        "name": "Jupiter",
+        "price": 0.200046,
+        "change_24h": 10.39,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "price": 1486.78,
+        "change_24h": 10.14,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.08,
-        "change_24h": -11.92,
+        "price": 4.14,
+        "change_24h": -10.97,
         "asset": "crypto"
       },
       {
         "symbol": "LEO",
         "name": "LEO Token",
-        "price": 9.0,
-        "change_24h": -4.96,
+        "price": 8.98,
+        "change_24h": -5.24,
         "asset": "crypto"
       },
       {
         "symbol": "HTX",
         "name": "HTX DAO",
         "price": 1e-06,
-        "change_24h": -0.14,
+        "change_24h": -0.03,
         "asset": "crypto"
       },
       {
-        "symbol": "SOFID",
-        "name": "SoFiUSD",
-        "price": 0.999345,
+        "symbol": "GHO",
+        "name": "GHO",
+        "price": 0.998871,
         "change_24h": -0.01,
         "asset": "crypto"
       },
       {
-        "symbol": "JAAA",
-        "name": "Janus Henderson Anemoy AAA CLO Fund",
-        "price": 1.061,
-        "change_24h": 0.0,
+        "symbol": "USDG",
+        "name": "Global Dollar",
+        "price": 1.0,
+        "change_24h": -0.01,
         "asset": "crypto"
       }
     ]
