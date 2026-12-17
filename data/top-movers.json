@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T08:15:47Z",
+  "updated_at": "2026-12-17T08:30:46Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.46,
-        "change_24h": 12.58,
+        "price": 2.48,
+        "change_24h": 14.1,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.107301,
-        "change_24h": 11.05,
+        "price": 0.108723,
+        "change_24h": 12.5,
         "asset": "crypto"
       },
       {
         "symbol": "GRAM",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.769575,
-        "change_24h": 8.32,
+        "price": 0.771871,
+        "change_24h": 9.16,
         "asset": "crypto"
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.00253,
-        "change_24h": 8.22,
+        "price": 0.002543,
+        "change_24h": 9.12,
         "asset": "crypto"
       },
       {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 659.33,
-        "change_24h": 6.98,
+        "symbol": "AAVE",
+        "name": "Aave",
+        "price": 92.44,
+        "change_24h": 7.02,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.506927,
+        "price": 0.503409,
         "change_24h": -6.72,
         "asset": "crypto"
       },
       {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.197328,
-        "change_24h": -5.06,
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 3.66,
+        "change_24h": -4.89,
         "asset": "crypto"
       },
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 40.16,
-        "change_24h": -4.85,
+        "price": 40.2,
+        "change_24h": -4.26,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.199315,
+        "change_24h": -3.93,
         "asset": "crypto"
       },
       {
         "symbol": "LEO",
         "name": "LEO Token",
         "price": 9.18,
-        "change_24h": -3.4,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 3.62,
-        "change_24h": -3.23,
+        "change_24h": -3.38,
         "asset": "crypto"
       }
     ]
