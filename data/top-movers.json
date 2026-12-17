@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:30:26Z",
+  "updated_at": "2026-12-17T01:45:17Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 3.87,
-        "change_24h": 19.55,
+        "price": 3.9,
+        "change_24h": 20.57,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.35,
-        "change_24h": 9.4,
+        "price": 2.37,
+        "change_24h": 10.9,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 25.07,
-        "change_24h": 9.2,
+        "price": 25.23,
+        "change_24h": 9.53,
         "asset": "crypto"
       },
       {
         "symbol": "ZRO",
         "name": "LayerZero",
-        "price": 0.652847,
-        "change_24h": 9.16,
+        "price": 0.656022,
+        "change_24h": 8.67,
         "asset": "crypto"
       },
       {
-        "symbol": "KCS",
-        "name": "KuCoin",
-        "price": 2.87,
-        "change_24h": 6.99,
+        "symbol": "PEPE",
+        "name": "Pepe",
+        "price": 4e-06,
+        "change_24h": 8.33,
         "asset": "crypto"
       }
     ],
@@ -120,21 +120,7 @@
         "symbol": "ICP",
         "name": "Internet Computer",
         "price": 1.37,
-        "change_24h": -5.17,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.25,
-        "change_24h": -4.27,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.033295,
-        "change_24h": -3.79,
+        "change_24h": -5.3,
         "asset": "crypto"
       },
       {
@@ -147,8 +133,22 @@
       {
         "symbol": "LEO",
         "name": "LEO Token",
-        "price": 9.12,
-        "change_24h": -3.68,
+        "price": 9.13,
+        "change_24h": -3.64,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 2.27,
+        "change_24h": -3.09,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ASTER",
+        "name": "Aster",
+        "price": 0.390905,
+        "change_24h": -2.07,
         "asset": "crypto"
       }
     ]
