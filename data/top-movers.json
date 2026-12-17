@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T02:15:17Z",
+  "updated_at": "2026-12-17T02:30:21Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 3.84,
-        "change_24h": 15.7,
+        "price": 3.74,
+        "change_24h": 14.76,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.39,
-        "change_24h": 12.15,
+        "price": 2.38,
+        "change_24h": 11.72,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.104283,
-        "change_24h": 8.94,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 25.2,
-        "change_24h": 8.49,
+        "price": 0.104088,
+        "change_24h": 8.67,
         "asset": "crypto"
       },
       {
         "symbol": "ZRO",
         "name": "LayerZero",
-        "price": 0.659257,
-        "change_24h": 8.14,
+        "price": 0.657627,
+        "change_24h": 8.11,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 25.07,
+        "change_24h": 7.95,
         "asset": "crypto"
       }
     ],
@@ -119,15 +119,15 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.515765,
-        "change_24h": -6.25,
+        "price": 0.512724,
+        "change_24h": -6.66,
         "asset": "crypto"
       },
       {
         "symbol": "ICP",
         "name": "Internet Computer",
         "price": 1.38,
-        "change_24h": -4.98,
+        "change_24h": -4.86,
         "asset": "crypto"
       },
       {
@@ -140,15 +140,15 @@
       {
         "symbol": "LEO",
         "name": "LEO Token",
-        "price": 9.14,
-        "change_24h": -3.47,
+        "price": 9.15,
+        "change_24h": -3.43,
         "asset": "crypto"
       },
       {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.29,
-        "change_24h": -2.94,
+        "symbol": "LTC",
+        "name": "Litecoin",
+        "price": 40.14,
+        "change_24h": -3.43,
         "asset": "crypto"
       }
     ]
