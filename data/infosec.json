@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-17T13:05:17Z",
+  "updatedAt": "2026-12-17T19:35:23Z",
   "kev": [
+    {
+      "cve": "CVE-2026-151754",
+      "product": "Email Security Gateway (ESG)",
+      "vendor": "Barracuda Networks",
+      "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-17",
+      "dueDate": "2026-12-20",
+      "knownRansomware": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-154269",
+      "product": "Core",
+      "vendor": "Drupal",
+      "name": "Drupal Core Missing Authorization Vulnerability",
+      "dateAdded": "2026-12-17",
+      "dueDate": "2026-12-20",
+      "knownRansomware": "Unknown"
+    },
     {
       "cve": "CVE-2022-32793",
       "product": "Multiple Products",
@@ -107,24 +125,6 @@
       "name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
       "dateAdded": "2026-12-16",
       "dueDate": "2026-12-30",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2025-4388",
-      "product": "Portal and DXP",
-      "vendor": "Liferay",
-      "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2025-46337",
-      "product": "ADOdb",
-      "vendor": "ADOdb",
-      "name": "ADOdb SQL Injection Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
       "knownRansomware": "Unknown"
     }
   ],
