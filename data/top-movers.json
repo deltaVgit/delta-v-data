@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:15:47Z",
+  "updated_at": "2026-12-17T22:30:47Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "LINK",
-        "name": "Chainlink",
-        "price": 7.64,
-        "change_24h": 10.45,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.035785,
-        "change_24h": 10.42,
-        "asset": "crypto"
-      },
-      {
         "symbol": "DOT",
         "name": "Polkadot",
-        "price": 0.584638,
-        "change_24h": 10.37,
+        "price": 0.582563,
+        "change_24h": 10.79,
         "asset": "crypto"
       },
       {
-        "symbol": "ETH",
-        "name": "Ethereum",
-        "price": 1486.69,
-        "change_24h": 9.94,
+        "symbol": "LINK",
+        "name": "Chainlink",
+        "price": 7.61,
+        "change_24h": 10.26,
         "asset": "crypto"
       },
       {
         "symbol": "AAVE",
         "name": "Aave",
-        "price": 93.77,
-        "change_24h": 9.83,
+        "price": 93.28,
+        "change_24h": 9.62,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.035481,
+        "change_24h": 9.37,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "JUP",
+        "name": "Jupiter",
+        "price": 0.19741,
+        "change_24h": 9.14,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.068152,
-        "change_24h": -1.82,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LEO",
-        "name": "LEO Token",
-        "price": 9.01,
-        "change_24h": -0.22,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "TRX",
-        "name": "TRON",
-        "price": 0.280345,
-        "change_24h": -0.17,
+        "price": 0.068171,
+        "change_24h": -2.09,
         "asset": "crypto"
       },
       {
         "symbol": "HTX",
         "name": "HTX DAO",
         "price": 1e-06,
-        "change_24h": -0.17,
+        "change_24h": -0.32,
         "asset": "crypto"
       },
       {
-        "symbol": "SOFID",
-        "name": "SoFiUSD",
-        "price": 0.998801,
-        "change_24h": -0.03,
+        "symbol": "TRX",
+        "name": "TRON",
+        "price": 0.28002,
+        "change_24h": -0.31,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "LEO",
+        "name": "LEO Token",
+        "price": 9.01,
+        "change_24h": -0.28,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "OUSD",
+        "name": "Open USD",
+        "price": 0.999211,
+        "change_24h": -0.17,
         "asset": "crypto"
       }
     ]
