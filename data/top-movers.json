@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T10:15:46Z",
+  "updated_at": "2026-12-17T10:30:47Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.47,
-        "change_24h": 13.42,
+        "price": 2.48,
+        "change_24h": 13.64,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.109998,
-        "change_24h": 12.7,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.002542,
-        "change_24h": 9.52,
+        "price": 0.110165,
+        "change_24h": 12.55,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 26.41,
-        "change_24h": 9.32,
+        "price": 26.52,
+        "change_24h": 10.76,
         "asset": "crypto"
       },
       {
-        "symbol": "GRAM",
-        "name": "Gram (prev. Toncoin)",
-        "price": 0.770366,
-        "change_24h": 8.61,
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "price": 0.002541,
+        "change_24h": 9.82,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "price": 0.206522,
+        "change_24h": 9.8,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 3.64,
-        "change_24h": -7.35,
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.505248,
+        "change_24h": -6.37,
         "asset": "crypto"
       },
       {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.506025,
-        "change_24h": -5.99,
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 3.71,
+        "change_24h": -6.36,
         "asset": "crypto"
       },
       {
         "symbol": "LEO",
         "name": "LEO Token",
-        "price": 9.16,
-        "change_24h": -3.67,
+        "price": 9.11,
+        "change_24h": -4.83,
         "asset": "crypto"
       },
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 39.99,
-        "change_24h": -3.08,
+        "price": 40.04,
+        "change_24h": -3.19,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.033535,
-        "change_24h": -2.86,
+        "price": 0.033517,
+        "change_24h": -3.14,
         "asset": "crypto"
       }
     ]
