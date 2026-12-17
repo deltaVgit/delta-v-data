@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "source": "lmarena-mirror+openrouter",
   "perf_meta": {
     "arena_pub": "2026-12-15",
@@ -96,70 +96,70 @@
       "rank": 1,
       "name": "DeepSeek V4.1 Flash 1017",
       "vendor": "deepseek",
-      "score": "84.6T",
+      "score": "79.5T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 2,
-      "name": "Muse Ember 1.1 (free)",
-      "vendor": "meta",
-      "score": "22.6T",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "vendor": "deepseek",
+      "score": "34.9T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 3,
-      "name": "GLM 5.3 Flash",
-      "vendor": "z-ai",
-      "score": "13.5T",
+      "name": "Muse Ember 1.1 (free)",
+      "vendor": "meta",
+      "score": "22.4T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 4,
-      "name": "DeepSeek V4.1 Flash 1214",
+      "name": "DeepSeek V4.1 Flash",
       "vendor": "deepseek",
-      "score": "12.4T",
+      "score": "12.3T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 5,
-      "name": "DeepSeek V4.1 Flash",
-      "vendor": "deepseek",
-      "score": "12.4T",
+      "name": "GLM 5.3 Flash",
+      "vendor": "z-ai",
+      "score": "12.2T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 6,
       "name": "Claude Opus 5.5",
       "vendor": "anthropic",
-      "score": "10.9T",
+      "score": "10.3T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 7,
       "name": "GPT-6 Luna",
       "vendor": "openai",
-      "score": "8.62T",
+      "score": "8.76T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 8,
       "name": "Kimi K3.1 Pro",
       "vendor": "moonshotai",
-      "score": "7.53T",
+      "score": "6.63T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 9,
       "name": "Hy4 flash",
       "vendor": "tencent",
-      "score": "6.89T",
+      "score": "6.57T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 10,
-      "name": "MiniMax M3.1 Flash",
-      "vendor": "minimax",
-      "score": "4.01T",
+      "name": "Jev 1.13",
+      "vendor": "typesafe",
+      "score": "4.35T",
       "metric": "usage_tokens_7d"
     }
   ]
