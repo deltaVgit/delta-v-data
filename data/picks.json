@@ -1,29 +1,101 @@
 {
-  "picks": [
-    {
-      "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-      "source": "Decrypt",
-      "category": "market",
-      "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
-      "published_at": "Thu, 17 Dec 2026 20:05:41 +0000",
-      "score": 216.0
-    },
-    {
-      "title": "Germany sends Android device alerts to Keenadu malware victims",
-      "source": "BleepingComputer",
-      "category": "macro",
-      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-      "published_at": "Thu, 17 Dec 2026 12:32:37 -0500",
-      "score": 210.0
-    },
-    {
-      "title": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
-      "source": "The Block",
-      "category": "macro",
-      "url": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
-      "published_at": "Thu, 17 Dec 2026 07:16:27 +0000",
-      "score": 177.0
-    }
-  ],
-  "updatedAt": "2026-12-17T20:47:23.559530+00:00"
+ "picks": [
+  {
+   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+   "source": "BleepingComputer",
+   "published_at": "Thu, 17 Dec 2026 09:27:54 -0500",
+   "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+   "score": 74
+  },
+  {
+   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+   "source": "BleepingComputer",
+   "published_at": "Thu, 17 Dec 2026 10:01:11 -0500",
+   "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
+   "score": 72
+  },
+  {
+   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+   "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+   "source": "BleepingComputer",
+   "published_at": "Thu, 17 Dec 2026 05:00:00 -0500",
+   "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+   "score": 66
+  },
+  {
+   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+   "source": "BleepingComputer",
+   "published_at": "Thu, 17 Dec 2026 06:19:46 -0500",
+   "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+   "score": 40
+  },
+  {
+   "title": "Booking.com warns of third-party breach exposing ID verification data",
+   "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "source": "BleepingComputer",
+   "published_at": "Thu, 17 Dec 2026 15:19:23 -0500",
+   "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+   "score": 38
+  },
+  {
+   "title": "Redis suffers security breach exposing customer database backups",
+   "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "source": "BleepingComputer",
+   "published_at": "Thu, 17 Dec 2026 14:24:00 -0500",
+   "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+   "score": 38
+  },
+  {
+   "title": "MERCADO BITCOIN REOPENS CRYPTO WITHDRAWALS 45 DAYS AFTER NOVEMBER HACK",
+   "url": "https://www.tradingview.com/news/cryptobriefing:c60d784fb094b:0-mercado-bitcoin-reopens-crypto-withdrawals-45-days-after-november-hack/",
+   "source": "MarketNewsFeed [CRYPTO]",
+   "published_at": "2026-12-17T20:27:19Z",
+   "summary": "",
+   "score": 34
+  },
+  {
+   "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+   "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+   "source": "Decrypt",
+   "published_at": "Thu, 17 Dec 2026 20:05:41 +0000",
+   "summary": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
+   "score": 34
+  },
+  {
+   "title": "Advantage Hacking: Group-Relative RL May Reinforce Sabotage and Spite",
+   "url": "https://www.lesswrong.com/posts/AsoyBQdaTz6nFNFQN/advantage-hacking-group-relative-rl-may-reinforce-sabotage",
+   "source": "LessWrong",
+   "published_at": "Thu, 17 Dec 2026 07:43:18 GMT",
+   "summary": "TLDR Advantage hacking [1] . Group-relative reinforcement learning (RL) algorithms (e.g., GRPO, RLOO) score each rollout (attempt) based on its relative performance to the other rollouts of its group (its “siblings”). This difference in performance between a rollout and the average of its group is c",
+   "score": 34
+  },
+  {
+   "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+   "source": "Dark Reading",
+   "published_at": "Thu, 17 Dec 2026 06:00:00 GMT",
+   "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
+   "score": 34
+  },
+  {
+   "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+   "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+   "source": "Y Combinator News",
+   "published_at": "Thu, 17 Dec 2026 14:22:02 +0000",
+   "summary": "Comments",
+   "score": 28
+  },
+  {
+   "title": "Germany sends Android device alerts to Keenadu malware victims",
+   "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+   "source": "BleepingComputer",
+   "published_at": "Thu, 17 Dec 2026 12:32:37 -0500",
+   "summary": "Germany s Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+   "score": 26
+  }
+ ],
+ "updatedAt": "2026-12-17T21:00:20.432335+00:00"
 }
