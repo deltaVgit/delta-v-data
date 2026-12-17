@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-17T18:45:47Z",
+  "updated_at": "2026-12-17T19:00:52Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "AGLT",
         "name": "Agility Robotics, Inc.",
-        "price": 12.65,
-        "change_24h": 23.05,
+        "price": 12.56,
+        "change_24h": 22.18,
         "asset": "equity"
       },
       {
         "symbol": "MRNA",
         "name": "Moderna, Inc.",
-        "price": 261.49,
-        "change_24h": 18.41,
+        "price": 262.4,
+        "change_24h": 18.82,
         "asset": "equity"
       },
       {
         "symbol": "BMNR",
         "name": "BitMine Immersion Technologies,",
-        "price": 12.28,
-        "change_24h": 15.2,
-        "asset": "equity"
-      },
-      {
-        "symbol": "ALAB",
-        "name": "Astera Labs, Inc.",
-        "price": 237.95,
-        "change_24h": 14.72,
+        "price": 12.3,
+        "change_24h": 15.39,
         "asset": "equity"
       },
       {
         "symbol": "SITM",
         "name": "SiTime Corporation",
-        "price": 177.78,
-        "change_24h": 14.52,
+        "price": 177.69,
+        "change_24h": 14.46,
+        "asset": "equity"
+      },
+      {
+        "symbol": "KMX",
+        "name": "CarMax Inc",
+        "price": 56.67,
+        "change_24h": 14.67,
         "asset": "equity"
       }
     ],
@@ -43,22 +43,22 @@
       {
         "symbol": "GRAL",
         "name": "GRAIL, Inc.",
-        "price": 90.88,
-        "change_24h": -8.51,
-        "asset": "equity"
-      },
-      {
-        "symbol": "FA",
-        "name": "First Advantage Corporation",
-        "price": 20.0,
-        "change_24h": -6.06,
+        "price": 90.89,
+        "change_24h": -8.5,
         "asset": "equity"
       },
       {
         "symbol": "WIX",
         "name": "Wix.com Ltd.",
-        "price": 55.25,
-        "change_24h": -5.8,
+        "price": 55.24,
+        "change_24h": -5.81,
+        "asset": "equity"
+      },
+      {
+        "symbol": "FA",
+        "name": "First Advantage Corporation",
+        "price": 20.11,
+        "change_24h": -5.5,
         "asset": "equity"
       },
       {
@@ -82,36 +82,36 @@
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.228224,
-        "change_24h": 14.62,
+        "price": 0.226092,
+        "change_24h": 12.92,
         "asset": "crypto"
       },
       {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.002607,
-        "change_24h": 13.43,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "AAVE",
-        "name": "Aave",
-        "price": 94.43,
-        "change_24h": 12.82,
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 2.51,
+        "change_24h": 12.2,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.47,
-        "change_24h": 12.61,
+        "change_24h": 11.95,
         "asset": "crypto"
       },
       {
         "symbol": "LINK",
         "name": "Chainlink",
-        "price": 7.61,
-        "change_24h": 12.53,
+        "price": 7.58,
+        "change_24h": 10.85,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "AAVE",
+        "name": "Aave",
+        "price": 94.01,
+        "change_24h": 10.85,
         "asset": "crypto"
       }
     ],
@@ -119,21 +119,21 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 3.89,
-        "change_24h": -14.89,
+        "price": 3.9,
+        "change_24h": -14.28,
         "asset": "crypto"
       },
       {
         "symbol": "LEO",
         "name": "LEO Token",
         "price": 9.01,
-        "change_24h": -4.92,
+        "change_24h": -4.94,
         "asset": "crypto"
       },
       {
-        "symbol": "OUSD",
-        "name": "Open USD",
-        "price": 0.998452,
+        "symbol": "HTX",
+        "name": "HTX DAO",
+        "price": 1e-06,
         "change_24h": -0.14,
         "asset": "crypto"
       },
