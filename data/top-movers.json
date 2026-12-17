@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T08:45:47Z",
+  "updated_at": "2026-12-17T09:00:47Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "ENA",
-        "name": "Ethena",
-        "price": 0.110784,
-        "change_24h": 14.72,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 2.47,
-        "change_24h": 14.58,
+        "symbol": "GRAM",
+        "name": "Gram (prev. Toncoin)",
+        "price": 0.775851,
+        "change_24h": 9.89,
         "asset": "crypto"
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.002552,
-        "change_24h": 10.11,
+        "price": 0.002545,
+        "change_24h": 9.84,
         "asset": "crypto"
       },
       {
-        "symbol": "GRAM",
-        "name": "Gram (prev. Toncoin)",
-        "price": 0.776527,
-        "change_24h": 9.85,
+        "symbol": "ZRO",
+        "name": "LayerZero",
+        "price": 0.663042,
+        "change_24h": 7.72,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 657.39,
+        "change_24h": 7.37,
         "asset": "crypto"
       },
       {
         "symbol": "AAVE",
         "name": "Aave",
-        "price": 92.45,
-        "change_24h": 7.45,
+        "price": 92.08,
+        "change_24h": 7.33,
         "asset": "crypto"
       }
     ],
@@ -119,21 +119,21 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.505906,
-        "change_24h": -6.34,
+        "price": 0.503313,
+        "change_24h": -6.82,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 3.61,
-        "change_24h": -5.89,
+        "price": 3.6,
+        "change_24h": -5.79,
         "asset": "crypto"
       },
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 40.08,
+        "price": 40.07,
         "change_24h": -4.24,
         "asset": "crypto"
       },
@@ -141,14 +141,14 @@
         "symbol": "LEO",
         "name": "LEO Token",
         "price": 9.18,
-        "change_24h": -3.34,
+        "change_24h": -3.38,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.033456,
-        "change_24h": -2.55,
+        "price": 0.033308,
+        "change_24h": -2.63,
         "asset": "crypto"
       }
     ]
