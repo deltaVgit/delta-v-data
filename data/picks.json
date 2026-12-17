@@ -1,29 +1,101 @@
 {
-  "picks": [
-    {
-      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-      "source": "BleepingComputer",
-      "category": "macro",
-      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-      "published_at": "Wed, 16 Dec 2026 20:34:34 -0500",
-      "score": 240.0
-    },
-    {
-      "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin s Cryptography—Should Holders Be Worried?",
-      "source": "Decrypt",
-      "category": "market",
-      "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
-      "published_at": "Wed, 16 Dec 2026 20:36:03 +0000",
-      "score": 207.0
-    },
-    {
-      "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-      "source": "Dark Reading",
-      "category": "macro",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
-      "published_at": "Wed, 16 Dec 2026 20:38:20 GMT",
-      "score": 201.0
-    }
-  ],
-  "updatedAt": "2026-12-17T14:02:21.853010+00:00"
+ "picks": [
+  {
+   "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+   "url": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
+   "source": "Decrypt",
+   "published_at": "Wed, 16 Dec 2026 18:19:29 +0000",
+   "summary": "The Justice Department s emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate servers across dozens of countries.",
+   "score": 74
+  },
+  {
+   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "source": "BleepingComputer",
+   "published_at": "Wed, 16 Dec 2026 15:42:34 -0500",
+   "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+   "score": 74
+  },
+  {
+   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+   "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+   "source": "BleepingComputer",
+   "published_at": "Thu, 17 Dec 2026 05:00:00 -0500",
+   "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+   "score": 66
+  },
+  {
+   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+   "source": "BleepingComputer",
+   "published_at": "Thu, 17 Dec 2026 06:19:46 -0500",
+   "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+   "score": 40
+  },
+  {
+   "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
+   "source": "The Block",
+   "published_at": "Wed, 16 Dec 2026 16:07:03 +0000",
+   "summary": "Three exploits on Initia since late October have resulted in roughly $6.8 million in losses.",
+   "score": 40
+  },
+  {
+   "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+   "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+   "source": "Hacker News Frontpage",
+   "published_at": "Wed, 16 Dec 2026 18:45:47 +0000",
+   "summary": "Comments URL: Points: 11",
+   "score": 38
+  },
+  {
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "source": "BleepingComputer",
+   "published_at": "Wed, 16 Dec 2026 17:32:21 -0500",
+   "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers personal data. [...]",
+   "score": 38
+  },
+  {
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "source": "BleepingComputer",
+   "published_at": "Wed, 16 Dec 2026 16:37:40 -0500",
+   "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+   "score": 38
+  },
+  {
+   "title": "Advantage Hacking: Group-Relative RL May Reinforce Sabotage and Spite",
+   "url": "https://www.lesswrong.com/posts/AsoyBQdaTz6nFNFQN/advantage-hacking-group-relative-rl-may-reinforce-sabotage",
+   "source": "LessWrong",
+   "published_at": "Thu, 17 Dec 2026 07:43:18 GMT",
+   "summary": "TLDR Advantage hacking [1] . Group-relative reinforcement learning (RL) algorithms (e.g., GRPO, RLOO) score each rollout (attempt) based on its relative performance to the other rollouts of its group (its “siblings”). This difference in performance between a rollout and the average of its group is c",
+   "score": 34
+  },
+  {
+   "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+   "source": "Dark Reading",
+   "published_at": "Thu, 17 Dec 2026 06:00:00 GMT",
+   "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
+   "score": 34
+  },
+  {
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "source": "BleepingComputer",
+   "published_at": "Wed, 16 Dec 2026 20:34:34 -0500",
+   "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+   "score": 34
+  },
+  {
+   "title": "Two stolen trailers containing $200 million in Nvidia chips recovered in California; police say investigation is ongoing",
+   "url": "https://www.tomshardware.com/pc-components/gpus/two-stolen-trailers-containing-usd200-million-in-nvidia-chips-recovered-in-california-police-say-investigation-is-ongoing-two-arrested-after-tractor-trailer-reported-on-freeway-pulled-over",
+   "source": "Tom's Hardware",
+   "published_at": "Wed, 16 Dec 2026 16:03:03 +0000",
+   "summary": "Police managed to catch the first Nvidia-filled trailer after tracking its run from Ontario. The second trailer, also full of Nvidia hardware, was uncovered later. Two men have been arrested as part of this investigation, and police suggest that more arrests may come.",
+   "score": 30
+  }
+ ],
+ "updatedAt": "2026-12-17T14:13:53.825200+00:00"
 }
