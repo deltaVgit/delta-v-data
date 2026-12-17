@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-17T17:45:53Z",
+  "updated_at": "2026-12-17T18:00:52Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "AGLT",
         "name": "Agility Robotics, Inc.",
-        "price": 12.48,
-        "change_24h": 21.4,
+        "price": 12.53,
+        "change_24h": 21.94,
         "asset": "equity"
       },
       {
         "symbol": "MRNA",
         "name": "Moderna, Inc.",
-        "price": 268.96,
-        "change_24h": 21.8,
+        "price": 269.1,
+        "change_24h": 21.86,
         "asset": "equity"
       },
       {
         "symbol": "BMNR",
         "name": "BitMine Immersion Technologies,",
-        "price": 12.22,
-        "change_24h": 14.68,
-        "asset": "equity"
-      },
-      {
-        "symbol": "KMX",
-        "name": "CarMax Inc",
-        "price": 56.78,
-        "change_24h": 14.89,
+        "price": 12.28,
+        "change_24h": 15.15,
         "asset": "equity"
       },
       {
         "symbol": "ALAB",
         "name": "Astera Labs, Inc.",
-        "price": 235.93,
-        "change_24h": 13.75,
+        "price": 237.25,
+        "change_24h": 14.39,
+        "asset": "equity"
+      },
+      {
+        "symbol": "KMX",
+        "name": "CarMax Inc",
+        "price": 56.59,
+        "change_24h": 14.52,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "GRAL",
         "name": "GRAIL, Inc.",
-        "price": 90.91,
-        "change_24h": -8.48,
+        "price": 90.72,
+        "change_24h": -8.67,
         "asset": "equity"
       },
       {
         "symbol": "FA",
         "name": "First Advantage Corporation",
-        "price": 19.95,
-        "change_24h": -6.27,
+        "price": 19.91,
+        "change_24h": -6.44,
         "asset": "equity"
       },
       {
         "symbol": "WIX",
         "name": "Wix.com Ltd.",
-        "price": 55.4,
-        "change_24h": -5.55,
+        "price": 55.15,
+        "change_24h": -5.97,
         "asset": "equity"
       },
       {
         "symbol": "JBS",
         "name": "JBS N.V.",
-        "price": 13.07,
-        "change_24h": -4.84,
+        "price": 13.06,
+        "change_24h": -4.95,
         "asset": "equity"
       },
       {
-        "symbol": "CAR",
-        "name": "Avis Budget Group, Inc.",
-        "price": 131.18,
-        "change_24h": -4.39,
+        "symbol": "SPOT",
+        "name": "Spotify Technology S.A.",
+        "price": 582.03,
+        "change_24h": -4.97,
         "asset": "equity"
       }
     ]
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
+        "symbol": "CRO",
+        "name": "Cronos",
+        "price": 0.0369,
+        "change_24h": 14.76,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "price": 0.229157,
+        "change_24h": 14.58,
+        "asset": "crypto"
+      },
+      {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.002608,
-        "change_24h": 14.49,
+        "price": 0.002601,
+        "change_24h": 14.31,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "price": 1490.58,
+        "change_24h": 13.39,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.46,
-        "change_24h": 13.57,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "CRO",
-        "name": "Cronos",
-        "price": 0.036719,
-        "change_24h": 13.53,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ICP",
-        "name": "Internet Computer",
-        "price": 1.5,
-        "change_24h": 13.46,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ETH",
-        "name": "Ethereum",
-        "price": 1491.66,
-        "change_24h": 13.3,
+        "change_24h": 13.32,
         "asset": "crypto"
       }
     ],
@@ -119,35 +119,35 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.05,
-        "change_24h": -12.62,
+        "price": 4.04,
+        "change_24h": -12.14,
         "asset": "crypto"
       },
       {
         "symbol": "LEO",
         "name": "LEO Token",
         "price": 9.03,
-        "change_24h": -4.77,
+        "change_24h": -4.71,
         "asset": "crypto"
       },
       {
-        "symbol": "HTX",
-        "name": "HTX DAO",
-        "price": 1e-06,
-        "change_24h": -0.04,
+        "symbol": "OUSD",
+        "name": "Open USD",
+        "price": 0.998681,
+        "change_24h": -0.03,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "USDY",
+        "name": "Ondo US Dollar Yield",
+        "price": 1.16,
+        "change_24h": -0.01,
         "asset": "crypto"
       },
       {
         "symbol": "JAAA",
         "name": "Janus Henderson Anemoy AAA CLO Fund",
         "price": 1.061,
-        "change_24h": 0.0,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BUIDL",
-        "name": "BlackRock USD Institutional Digital Liquidity Fu",
-        "price": 1.0,
         "change_24h": 0.0,
         "asset": "crypto"
       }
