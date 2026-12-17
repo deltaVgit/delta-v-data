@@ -1,29 +1,101 @@
 {
-  "picks": [
-    {
-      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-      "source": "BleepingComputer",
-      "category": "macro",
-      "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-      "published_at": "Wed, 16 Dec 2026 10:00:10 -0500",
-      "score": 240.0
-    },
-    {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "source": "Krebs on Security",
-      "category": "macro",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "published_at": "Wed, 16 Dec 2026 03:00:29 +0000",
-      "score": 231.0
-    },
-    {
-      "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
-      "source": "The Block",
-      "category": "market",
-      "url": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
-      "published_at": "Wed, 16 Dec 2026 15:15:50 +0000",
-      "score": 225.0
-    }
-  ],
-  "updatedAt": "2026-12-17T01:02:10.864208+00:00"
+ "picks": [
+  {
+   "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+   "url": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
+   "source": "Decrypt",
+   "published_at": "Wed, 16 Dec 2026 18:19:29 +0000",
+   "summary": "The Justice Department s emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate servers across dozens of countries.",
+   "score": 74
+  },
+  {
+   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "source": "BleepingComputer",
+   "published_at": "Wed, 16 Dec 2026 15:42:34 -0500",
+   "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+   "score": 74
+  },
+  {
+   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+   "source": "BleepingComputer",
+   "published_at": "Wed, 16 Dec 2026 03:29:14 -0500",
+   "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+   "score": 72
+  },
+  {
+   "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
+   "source": "The Block",
+   "published_at": "Wed, 16 Dec 2026 16:07:03 +0000",
+   "summary": "Three exploits on Initia since late October have resulted in roughly $6.8 million in losses.",
+   "score": 40
+  },
+  {
+   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "published_at": "Wed, 16 Dec 2026 14:04:36 -0500",
+   "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+   "score": 40
+  },
+  {
+   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "published_at": "Wed, 16 Dec 2026 10:28:51 -0500",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+   "score": 40
+  },
+  {
+   "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+   "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+   "source": "Hacker News Frontpage",
+   "published_at": "Wed, 16 Dec 2026 18:45:47 +0000",
+   "summary": "Comments URL: Points: 11",
+   "score": 38
+  },
+  {
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "source": "BleepingComputer",
+   "published_at": "Wed, 16 Dec 2026 17:32:21 -0500",
+   "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers personal data. [...]",
+   "score": 38
+  },
+  {
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "source": "BleepingComputer",
+   "published_at": "Wed, 16 Dec 2026 16:37:40 -0500",
+   "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+   "score": 38
+  },
+  {
+   "title": "Pwned Rewind: Your Data Breach History in Review",
+   "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+   "source": "Hacker News Frontpage",
+   "published_at": "Wed, 16 Dec 2026 10:19:51 +0000",
+   "summary": "Comments URL: Points: 4",
+   "score": 38
+  },
+  {
+   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+   "source": "BleepingComputer",
+   "published_at": "Wed, 16 Dec 2026 02:19:18 -0500",
+   "summary": "MetLife, one of the world s largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+   "score": 38
+  },
+  {
+   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+   "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+   "source": "BleepingComputer",
+   "published_at": "Wed, 16 Dec 2026 13:15:05 -0500",
+   "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database s default configuration could allow attackers to execute commands with system privileges. [...]",
+   "score": 34
+  }
+ ],
+ "updatedAt": "2026-12-17T01:06:05.167021+00:00"
 }
