@@ -1,11 +1,35 @@
 [
   {
+    "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+    "source": "Dark Reading",
+    "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
+    "added": "2026-12-17T06:00:00+00:00",
+    "expires": "2026-12-31T06:35:14Z"
+  },
+  {
+    "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+    "source": "The Hacker News",
+    "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the G",
+    "added": "2026-12-17T05:16:22+00:00",
+    "expires": "2026-12-31T06:35:14Z"
+  },
+  {
+    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+    "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+    "source": "BleepingComputer",
+    "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+    "added": "2026-12-17T01:34:34+00:00",
+    "expires": "2026-12-31T06:35:14Z"
+  },
+  {
     "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
     "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
     "source": "BleepingComputer",
     "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
     "added": "2026-12-16T22:32:21+00:00",
-    "expires": "2026-12-31T00:34:46Z"
+    "expires": "2026-12-31T06:35:14Z"
   },
   {
     "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
@@ -13,7 +37,7 @@
     "source": "Dark Reading",
     "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
     "added": "2026-12-16T22:23:17+00:00",
-    "expires": "2026-12-31T00:34:46Z"
+    "expires": "2026-12-31T06:35:14Z"
   },
   {
     "title": "Hostelworld data breach exposes guest bookings, contact details",
@@ -21,7 +45,7 @@
     "source": "BleepingComputer",
     "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
     "added": "2026-12-16T21:37:40+00:00",
-    "expires": "2026-12-31T00:34:46Z"
+    "expires": "2026-12-31T06:35:14Z"
   },
   {
     "title": "Resy dining reservation service taken offline after security incident",
@@ -29,7 +53,7 @@
     "source": "BleepingComputer",
     "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
     "added": "2026-12-16T20:46:03+00:00",
-    "expires": "2026-12-31T00:34:46Z"
+    "expires": "2026-12-31T06:35:14Z"
   },
   {
     "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
@@ -37,7 +61,7 @@
     "source": "BleepingComputer",
     "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
     "added": "2026-12-16T20:42:34+00:00",
-    "expires": "2026-12-31T00:34:46Z"
+    "expires": "2026-12-31T06:35:14Z"
   },
   {
     "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
@@ -45,7 +69,7 @@
     "source": "Dark Reading",
     "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
     "added": "2026-12-16T20:38:20+00:00",
-    "expires": "2026-12-31T00:34:46Z"
+    "expires": "2026-12-31T06:35:14Z"
   },
   {
     "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
@@ -53,15 +77,7 @@
     "source": "The Hacker News",
     "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host unde",
     "added": "2026-12-16T19:26:51+00:00",
-    "expires": "2026-12-31T00:34:46Z"
-  },
-  {
-    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-    "source": "BleepingComputer",
-    "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices",
-    "added": "2026-12-16T19:04:36+00:00",
-    "expires": "2026-12-31T00:34:46Z"
+    "expires": "2026-12-31T06:35:14Z"
   },
   {
     "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
@@ -69,7 +85,7 @@
     "source": "The Hacker News",
     "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login acc",
     "added": "2026-12-16T18:49:03+00:00",
-    "expires": "2026-12-31T00:34:46Z"
+    "expires": "2026-12-31T06:35:14Z"
   },
   {
     "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
@@ -77,7 +93,7 @@
     "source": "The Hacker News",
     "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps",
     "added": "2026-12-16T17:00:55+00:00",
-    "expires": "2026-12-31T00:34:46Z"
+    "expires": "2026-12-31T06:35:14Z"
   },
   {
     "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
@@ -85,7 +101,7 @@
     "source": "The Hacker News",
     "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed ",
     "added": "2026-12-16T16:56:17+00:00",
-    "expires": "2026-12-31T00:34:46Z"
+    "expires": "2026-12-31T06:35:14Z"
   },
   {
     "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
@@ -93,15 +109,7 @@
     "source": "Dark Reading",
     "summary": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
     "added": "2026-12-16T15:48:55+00:00",
-    "expires": "2026-12-31T00:34:46Z"
-  },
-  {
-    "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-    "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-    "source": "The Hacker News",
-    "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusion",
-    "added": "2026-12-16T15:16:11+00:00",
-    "expires": "2026-12-31T00:34:46Z"
+    "expires": "2026-12-31T06:35:14Z"
   },
   {
     "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
@@ -109,7 +117,7 @@
     "source": "Dark Reading",
     "summary": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
     "added": "2026-12-16T14:46:24+00:00",
-    "expires": "2026-12-31T00:34:46Z"
+    "expires": "2026-12-31T06:35:14Z"
   },
   {
     "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
@@ -117,14 +125,6 @@
     "source": "Krebs on Security",
     "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn the",
     "added": "2026-12-16T03:00:29+00:00",
-    "expires": "2026-12-31T00:34:46Z"
-  },
-  {
-    "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
-    "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
-    "source": "Dark Reading",
-    "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
-    "added": "2026-12-16T01:00:00+00:00",
-    "expires": "2026-12-31T00:34:46Z"
+    "expires": "2026-12-31T06:35:14Z"
   }
 ]
