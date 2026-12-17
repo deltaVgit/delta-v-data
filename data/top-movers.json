@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T02:30:21Z",
+  "updated_at": "2026-12-17T02:45:17Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 3.74,
-        "change_24h": 14.76,
+        "price": 3.69,
+        "change_24h": 16.38,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.38,
-        "change_24h": 11.72,
+        "price": 2.41,
+        "change_24h": 12.06,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.104088,
-        "change_24h": 8.67,
+        "price": 0.104416,
+        "change_24h": 8.05,
         "asset": "crypto"
       },
       {
         "symbol": "ZRO",
         "name": "LayerZero",
-        "price": 0.657627,
-        "change_24h": 8.11,
+        "price": 0.657204,
+        "change_24h": 6.7,
         "asset": "crypto"
       },
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 25.07,
-        "change_24h": 7.95,
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "price": 0.00251,
+        "change_24h": 6.61,
         "asset": "crypto"
       }
     ],
@@ -119,15 +119,22 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.512724,
-        "change_24h": -6.66,
+        "price": 0.5178,
+        "change_24h": -6.63,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "LTC",
+        "name": "Litecoin",
+        "price": 40.04,
+        "change_24h": -6.19,
         "asset": "crypto"
       },
       {
         "symbol": "ICP",
         "name": "Internet Computer",
         "price": 1.38,
-        "change_24h": -4.86,
+        "change_24h": -5.5,
         "asset": "crypto"
       },
       {
@@ -138,17 +145,10 @@
         "asset": "crypto"
       },
       {
-        "symbol": "LEO",
-        "name": "LEO Token",
-        "price": 9.15,
-        "change_24h": -3.43,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LTC",
-        "name": "Litecoin",
-        "price": 40.14,
-        "change_24h": -3.43,
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.095972,
+        "change_24h": -3.7,
         "asset": "crypto"
       }
     ]
