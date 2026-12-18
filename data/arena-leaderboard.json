@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "source": "lmarena-mirror+openrouter",
   "perf_meta": {
     "arena_pub": "2026-12-15",
@@ -96,70 +96,70 @@
       "rank": 1,
       "name": "DeepSeek V4.1 Flash 1017",
       "vendor": "deepseek",
-      "score": "79.5T",
+      "score": "75T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 2,
       "name": "DeepSeek V4.1 Flash 1214",
       "vendor": "deepseek",
-      "score": "34.9T",
+      "score": "63.6T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 3,
       "name": "Muse Ember 1.1 (free)",
       "vendor": "meta",
-      "score": "22.4T",
+      "score": "19.8T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 4,
       "name": "DeepSeek V4.1 Flash",
       "vendor": "deepseek",
-      "score": "12.3T",
+      "score": "12T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 5,
       "name": "GLM 5.3 Flash",
       "vendor": "z-ai",
-      "score": "12.2T",
+      "score": "11.7T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 6,
       "name": "Claude Opus 5.5",
       "vendor": "anthropic",
-      "score": "10.3T",
+      "score": "9.67T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 7,
       "name": "GPT-6 Luna",
       "vendor": "openai",
-      "score": "8.76T",
+      "score": "8.69T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 8,
-      "name": "Kimi K3.1 Pro",
-      "vendor": "moonshotai",
-      "score": "6.63T",
+      "name": "Hy4 flash",
+      "vendor": "tencent",
+      "score": "6.4T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 9,
-      "name": "Hy4 flash",
-      "vendor": "tencent",
-      "score": "6.57T",
+      "name": "Kimi K3.1 Pro",
+      "vendor": "moonshotai",
+      "score": "5.9T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 10,
       "name": "Jev 1.13",
       "vendor": "typesafe",
-      "score": "4.35T",
+      "score": "4.36T",
       "metric": "usage_tokens_7d"
     }
   ]
