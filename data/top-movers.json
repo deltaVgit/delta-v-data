@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T02:00:47Z",
+  "updated_at": "2026-12-18T02:15:47Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.118804,
-        "change_24h": 14.03,
+        "price": 0.118311,
+        "change_24h": 13.52,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.046761,
-        "change_24h": 10.35,
+        "price": 0.046467,
+        "change_24h": 9.52,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.552535,
+        "change_24h": 7.65,
         "asset": "crypto"
       },
       {
         "symbol": "DOT",
         "name": "Polkadot",
-        "price": 0.583577,
-        "change_24h": 7.61,
+        "price": 0.582531,
+        "change_24h": 7.37,
         "asset": "crypto"
       },
       {
-        "symbol": "LINK",
-        "name": "Chainlink",
-        "price": 7.58,
-        "change_24h": 7.51,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ADA",
-        "name": "Cardano",
-        "price": 0.130109,
-        "change_24h": 7.24,
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.45,
+        "change_24h": 7.33,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.0,
-        "change_24h": -13.13,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 3.53,
-        "change_24h": -5.98,
+        "price": 3.99,
+        "change_24h": -10.69,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 62.86,
-        "change_24h": -4.93,
+        "price": 62.87,
+        "change_24h": -5.22,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 3.6,
+        "change_24h": -4.97,
         "asset": "crypto"
       },
       {
         "symbol": "LEO",
         "name": "LEO Token",
-        "price": 9.0,
-        "change_24h": -1.36,
+        "price": 8.99,
+        "change_24h": -2.06,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "price": 2.25,
-        "change_24h": -0.88,
+        "change_24h": -1.71,
         "asset": "crypto"
       }
     ]
