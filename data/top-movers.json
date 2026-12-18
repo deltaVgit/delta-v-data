@@ -1,8 +1,15 @@
 {
-  "updated_at": "2026-12-18T21:15:10Z",
+  "updated_at": "2026-12-18T21:30:15Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
+      {
+        "symbol": "LBTYB",
+        "name": "Liberty Global Ltd.",
+        "price": 17.0,
+        "change_24h": 22.3,
+        "asset": "equity"
+      },
       {
         "symbol": "RGTI",
         "name": "Rigetti Computing, Inc.",
@@ -29,13 +36,6 @@
         "name": "Firefly Aerospace Inc.",
         "price": 21.27,
         "change_24h": 12.24,
-        "asset": "equity"
-      },
-      {
-        "symbol": "DAN",
-        "name": "Dana Incorporated",
-        "price": 20.95,
-        "change_24h": 11.67,
         "asset": "equity"
       }
     ],
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 28.33,
+        "change_24h": 7.22,
+        "asset": "crypto"
+      },
+      {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.002732,
-        "change_24h": 6.55,
+        "price": 0.002723,
+        "change_24h": 6.09,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.574549,
-        "change_24h": 6.02,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 27.75,
-        "change_24h": 4.26,
+        "price": 0.575243,
+        "change_24h": 5.94,
         "asset": "crypto"
       },
       {
         "symbol": "UNI",
         "name": "Uniswap",
-        "price": 4.28,
-        "change_24h": 3.79,
+        "price": 4.27,
+        "change_24h": 3.62,
         "asset": "crypto"
       },
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.235025,
-        "change_24h": 3.05,
+        "price": 0.23457,
+        "change_24h": 3.16,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.59,
-        "change_24h": -6.64,
-        "asset": "crypto"
-      },
-      {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.194205,
-        "change_24h": -5.87,
+        "price": 0.194055,
+        "change_24h": -6.29,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.045676,
-        "change_24h": -5.28,
+        "price": 0.045689,
+        "change_24h": -5.17,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "price": 1.62,
+        "change_24h": -4.07,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.021922,
-        "change_24h": -4.37,
+        "price": 0.021923,
+        "change_24h": -3.95,
         "asset": "crypto"
       },
       {
         "symbol": "XLM",
         "name": "Stellar",
-        "price": 0.116332,
-        "change_24h": -3.9,
+        "price": 0.116359,
+        "change_24h": -3.86,
         "asset": "crypto"
       }
     ]
