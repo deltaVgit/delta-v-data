@@ -1,42 +1,7 @@
 {
-  "updated": "2026-12-17T23:45:47.770648Z",
-  "period": "2026-12-17 \u2192 2027-01-31",
+  "updated": "2026-12-18T00:00:51.010196Z",
+  "period": "2026-12-18 \u2192 2027-02-01",
   "events": [
-    {
-      "date": "2026-12-17",
-      "label": "US ISM Services PMI",
-      "currency": "USD",
-      "impact": "medium",
-      "country": "US"
-    },
-    {
-      "date": "2026-12-17",
-      "label": "US Initial Jobless Claims",
-      "currency": "USD",
-      "impact": "medium",
-      "country": "US"
-    },
-    {
-      "date": "2026-12-17",
-      "label": "EU GDP (QoQ flash)",
-      "currency": "EUR",
-      "impact": "medium",
-      "country": "EU"
-    },
-    {
-      "date": "2026-12-17",
-      "label": "BoE Rate Decision",
-      "currency": "GBP",
-      "impact": "high",
-      "country": "UK"
-    },
-    {
-      "date": "2026-12-17",
-      "label": "SNB Rate Decision",
-      "currency": "CHF",
-      "impact": "high",
-      "country": "CH"
-    },
     {
       "date": "2026-12-18",
       "label": "US Durable Goods Orders",
@@ -281,6 +246,41 @@
       "currency": "EUR",
       "impact": "medium",
       "country": "EU"
+    },
+    {
+      "date": "2027-01-15",
+      "label": "BoJ Rate Decision",
+      "currency": "JPY",
+      "impact": "high",
+      "country": "JP"
+    },
+    {
+      "date": "2027-01-15",
+      "label": "Japan CPI (YoY)",
+      "currency": "JPY",
+      "impact": "medium",
+      "country": "JP"
+    },
+    {
+      "date": "2027-01-15",
+      "label": "China Industrial Production",
+      "currency": "CNY",
+      "impact": "medium",
+      "country": "CN"
+    },
+    {
+      "date": "2027-01-19",
+      "label": "UK Unemployment Rate",
+      "currency": "GBP",
+      "impact": "medium",
+      "country": "UK"
+    },
+    {
+      "date": "2027-01-20",
+      "label": "UK CPI (YoY)",
+      "currency": "GBP",
+      "impact": "high",
+      "country": "UK"
     }
   ]
 }
