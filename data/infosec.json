@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:35:23Z",
+  "updatedAt": "2026-12-18T02:05:18Z",
   "kev": [
     {
       "cve": "CVE-2026-151754",
@@ -15,6 +15,15 @@
       "product": "Core",
       "vendor": "Drupal",
       "name": "Drupal Core Missing Authorization Vulnerability",
+      "dateAdded": "2026-12-17",
+      "dueDate": "2026-12-20",
+      "knownRansomware": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-133146",
+      "product": "PingAM",
+      "vendor": "Ping Identity",
+      "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
       "dateAdded": "2026-12-17",
       "dueDate": "2026-12-20",
       "knownRansomware": "Unknown"
@@ -117,101 +126,92 @@
       "dateAdded": "2026-12-16",
       "dueDate": "2026-12-19",
       "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2025-4123",
-      "product": "Grafana",
-      "vendor": "Grafana",
-      "name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-30",
-      "knownRansomware": "Unknown"
     }
   ],
   "cves": [
     {
-      "id": "CVE-2026-145771",
+      "id": "CVE-2026-120171",
       "severity": "CRITICAL",
       "score": 10.0,
-      "description": "A security flaw has been discovered in Edimax BR-6288ACL up to 1.12. This impacts the function wlgetHiddenSSIDinfo5g of the file /goform/formWlbasic5G. The manipulation of the argument repeaterSSID results in os command ",
-      "published": "2026-12-07T01:17:31.980"
+      "description": "A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended external access to a component within the environment. An unauthenticated attacker could use this access to perform unauthorized ope",
+      "published": "2026-12-08T02:18:38.223"
     },
     {
-      "id": "CVE-2026-145770",
+      "id": "CVE-2026-146728",
       "severity": "CRITICAL",
-      "score": 10.0,
-      "description": "A vulnerability was identified in Edimax BR-6288ACL 1.12. This affects the function formWlbasic of the file /goform/formWlbasic of the component POST Request Handler. The manipulation of the argument repeaterSSID leads t",
-      "published": "2026-12-07T01:17:31.663"
+      "score": 9.9,
+      "description": "A security flaw has been discovered in D-Link DCS-931L 1.12.02/1.12.03. This impacts the function setSystemNetwork of the component alphapd. Performing a manipulation of the argument BonjourName results in os command inj",
+      "published": "2026-12-08T01:17:34.220"
     },
     {
-      "id": "CVE-2026-145769",
+      "id": "CVE-2026-120166",
       "severity": "CRITICAL",
-      "score": 10.0,
-      "description": "A vulnerability was determined in Edimax BR-6288ACL up to 1.12. The impacted element is an unknown function of the file /goform/formWlanMP. Executing a manipulation of the argument e2pTxFreqOffset can lead to os command ",
-      "published": "2026-12-07T01:17:31.363"
+      "score": 9.6,
+      "description": "The SAP Cloud SDK for JavaScript OpenAPI Generator contains a code injection vulnerability when processing specially crafted OpenAPI specifications. The operation.pathPattern value is interpolated directly into a generat",
+      "published": "2026-12-08T02:18:37.567"
     },
     {
-      "id": "CVE-2026-145768",
+      "id": "CVE-2026-120172",
       "severity": "CRITICAL",
-      "score": 10.0,
-      "description": "A vulnerability was found in Edimax BR-6288ACL 1.12. The affected element is an unknown function of the file /goform/formAutoFWupgrade. Performing a manipulation of the argument tftpsIP results in os command injection. I",
-      "published": "2026-12-07T00:18:34.837"
+      "score": 9.1,
+      "description": "SAP HANA allows an unauthenticated attacker with access to the SQL port(s) to leverage logical errors in memory management to cause a memory corruption. An unauthenticated attacker could exploit a crafted network request",
+      "published": "2026-12-08T02:18:38.383"
     },
     {
-      "id": "CVE-2026-145767",
+      "id": "CVE-2026-120161",
       "severity": "CRITICAL",
-      "score": 10.0,
-      "description": "A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is the function formAccept of the file /goform/formAccept. Such manipulation of the argument submit-url leads to command injection. The attack may be per",
-      "published": "2026-12-07T00:18:34.550"
+      "score": 9.0,
+      "description": "A memory corruption vulnerability in the Extended Passport Protocol (EPP) processing library also exists in SAP Web Dispatcher. With a specific undocumented configuration, under specific conditions, an unauthenticated at",
+      "published": "2026-12-08T02:18:36.890"
     },
     {
-      "id": "CVE-2026-103639",
-      "severity": "CRITICAL",
-      "score": 9.3,
-      "description": "Improper input validation vulnerability in Genians Genian ZTNA V6.0 allows Authentication Bypass and Privilege Escalation. This issue affects Genian ZTNA V6.0: from Genian ZTNA 6.0.26 LTS Release(Revision 129270) before ",
-      "published": "2026-12-07T02:18:13.197"
-    },
-    {
-      "id": "CVE-2026-144700",
+      "id": "CVE-2026-144465",
       "severity": "HIGH",
       "score": 8.3,
-      "description": "In affected versions of Octopus Server, insufficient validation of login usernames when Active Directory authentication is enabled would allow an unauthenticated user to control which server Octopus Server contacted duri",
-      "published": "2026-12-07T00:18:33.817"
+      "description": "Payload 3.0.0 before 3.89.0 and 4.0.0-canary.0 before 4.0.0-canary.29 contains a missing authorization vulnerability in the internal payload-jobs collection built by getDefaultJobsCollection() in packages/payload/src/que",
+      "published": "2026-12-08T01:17:32.930"
     },
     {
-      "id": "CVE-2026-143489",
+      "id": "CVE-2026-146836",
       "severity": "HIGH",
       "score": 7.8,
-      "description": "In the Linux kernel, the following vulnerability has been resolved: i915/vma: use kfree_rcu to make sure vma are freed after a rcu grace period There is a race in the vma lookup and the vma freeing that can race object c",
-      "published": "2026-12-07T02:18:16.877"
+      "description": "GitKraken Desktop before 12.7.1 contains a code execution vulnerability that allows attackers to run commands by setting core.fsmonitor in a repository's .git/config. Attackers can deliver a crafted repository via zip ar",
+      "published": "2026-12-08T01:17:35.270"
     },
     {
-      "id": "CVE-2026-143483",
+      "id": "CVE-2026-120179",
       "severity": "HIGH",
-      "score": 7.8,
-      "description": "In the Linux kernel, the following vulnerability has been resolved: ALSA: timer: Protect the slave instance flags with the timer lock snd_timer_start_slave() and snd_timer_stop_slave() set and clear SNDRV_TIMER_IFLG_RUNN",
-      "published": "2026-12-07T02:18:16.150"
+      "score": 7.5,
+      "description": "SAP NetWeaver (Message Server) does not perform authentication checks for certain functionality. An unauthenticated attacker could invoke the affected functionality to retrieve sensitive information. This results in a hi",
+      "published": "2026-12-08T02:18:39.350"
     },
     {
-      "id": "CVE-2026-143480",
+      "id": "CVE-2026-120174",
       "severity": "HIGH",
-      "score": 7.8,
-      "description": "In the Linux kernel, the following vulnerability has been resolved: KEYS: Fix userspace buffer overflow in keyctl_pkey_e_d_s() Commit cb481e59ea6c (\"KEYS: fix overflow in keyctl_pkey_params_get_2()\") changed keyctl_pkey_",
-      "published": "2026-12-07T02:18:15.803"
+      "score": 7.5,
+      "description": "The SAP Extended Passport library did not properly validate certain incoming requests. An unauthenticated attacker could send specially crafted requests to crash the affected process. Repeated exploitation could sustain ",
+      "published": "2026-12-08T02:18:38.713"
     },
     {
-      "id": "CVE-2026-143477",
+      "id": "CVE-2026-120162",
       "severity": "HIGH",
-      "score": 7.8,
-      "description": "In the Linux kernel, the following vulnerability has been resolved: ext4: fix OOB memmove in ext4_xattr_set_entry A corrupted filesystem can leave an inode marked as having inline data while the system.data xattr is miss",
-      "published": "2026-12-07T02:18:15.443"
+      "score": 7.5,
+      "description": "SAP Gateway does not properly initialize memory before including it in certain responses. An unauthenticated attacker could send a specially crafted request to receive a response containing sensitive memory contents. Thi",
+      "published": "2026-12-08T02:18:37.070"
     },
     {
-      "id": "CVE-2026-143475",
+      "id": "CVE-2026-109792",
       "severity": "HIGH",
-      "score": 7.8,
-      "description": "In the Linux kernel, the following vulnerability has been resolved: accel/rocket: Fix drm_mm UAF on close vs in-flight job The drm_mm and its mutex live in rocket_file_priv, which rocket_postclose() frees on fd close. Bu",
-      "published": "2026-12-07T02:18:15.237"
+      "score": 7.5,
+      "description": "SAP NetWeaver Application Server for ABAP does not sufficiently validate certain input processed by an underlying cryptographic library. An unauthenticated attacker could send a specially crafted request that triggers an",
+      "published": "2026-12-08T02:18:35.543"
+    },
+    {
+      "id": "CVE-2026-135833",
+      "severity": "HIGH",
+      "score": 7.4,
+      "description": "SAP NetWeaver Application Server ABAP (CCMS Monitoring) does not perform sufficient authorization checks in certain monitoring functions, allowing a low-privileged user to send specially crafted requests that could invok",
+      "published": "2026-12-08T02:18:40.170"
     }
   ],
   "breaches": [
