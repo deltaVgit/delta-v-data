@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:00:48Z",
+  "updated_at": "2026-12-18T12:15:48Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.556611,
-        "change_24h": 10.15,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "WLD",
-        "name": "Worldcoin",
-        "price": 0.221082,
-        "change_24h": 8.07,
+        "price": 0.554765,
+        "change_24h": 10.16,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.046401,
-        "change_24h": 6.95,
+        "price": 0.046662,
+        "change_24h": 7.9,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "price": 0.222196,
+        "change_24h": 7.51,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.104975,
-        "change_24h": 6.84,
+        "price": 0.104939,
+        "change_24h": 6.3,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
         "price": 4.3,
-        "change_24h": 3.23,
+        "change_24h": 4.83,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.190075,
-        "change_24h": -6.79,
+        "price": 0.189092,
+        "change_24h": -6.68,
         "asset": "crypto"
       },
       {
         "symbol": "INJ",
         "name": "Injective",
         "price": 4.71,
-        "change_24h": -5.32,
+        "change_24h": -5.16,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 174.57,
-        "change_24h": -5.29,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.24,
-        "change_24h": -4.19,
+        "price": 174.77,
+        "change_24h": -5.1,
         "asset": "crypto"
       },
       {
         "symbol": "GRAM",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.737051,
-        "change_24h": -3.89,
+        "price": 0.740526,
+        "change_24h": -3.93,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 2.25,
+        "change_24h": -3.74,
         "asset": "crypto"
       }
     ]
