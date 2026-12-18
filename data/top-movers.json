@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-18T20:30:15Z",
+  "updated_at": "2026-12-18T20:45:10Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
-        "symbol": "IQMX",
-        "name": "IQM Quantum Computers Oyj",
-        "price": 15.95,
-        "change_24h": 18.78,
+        "symbol": "RGTI",
+        "name": "Rigetti Computing, Inc.",
+        "price": 12.95,
+        "change_24h": 15.1,
         "asset": "equity"
       },
       {
-        "symbol": "RGTI",
-        "name": "Rigetti Computing, Inc.",
-        "price": 12.93,
-        "change_24h": 14.93,
+        "symbol": "IQMX",
+        "name": "IQM Quantum Computers Oyj",
+        "price": 15.15,
+        "change_24h": 12.81,
         "asset": "equity"
       },
       {
         "symbol": "QNT",
         "name": "Quantinuum Inc.",
-        "price": 66.58,
-        "change_24h": 14.32,
+        "price": 66.38,
+        "change_24h": 13.98,
         "asset": "equity"
       },
       {
         "symbol": "FLY",
         "name": "Firefly Aerospace Inc.",
-        "price": 21.11,
-        "change_24h": 11.4,
+        "price": 21.22,
+        "change_24h": 11.98,
         "asset": "equity"
       },
       {
-        "symbol": "BB",
-        "name": "BlackBerry Limited",
-        "price": 12.9,
-        "change_24h": 10.2,
+        "symbol": "DAN",
+        "name": "Dana Incorporated",
+        "price": 20.89,
+        "change_24h": 11.38,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "PRAX",
         "name": "Praxis Precision Medicines, Inc",
-        "price": 316.68,
-        "change_24h": -12.41,
+        "price": 317.4,
+        "change_24h": -12.21,
         "asset": "equity"
       },
       {
         "symbol": "BRVE",
         "name": "Braveheart Bio, Inc.",
-        "price": 35.13,
-        "change_24h": -12.0,
+        "price": 35.09,
+        "change_24h": -12.1,
         "asset": "equity"
       },
       {
         "symbol": "KOD",
         "name": "Kodiak Sciences Inc",
-        "price": 123.5,
-        "change_24h": -8.11,
+        "price": 122.34,
+        "change_24h": -8.97,
         "asset": "equity"
       },
       {
-        "symbol": "XENE",
-        "name": "Xenon Pharmaceuticals Inc.",
-        "price": 51.66,
-        "change_24h": -8.03,
+        "symbol": "MU",
+        "name": "Micron Technology, Inc.",
+        "price": 802.21,
+        "change_24h": -6.7,
         "asset": "equity"
       },
       {
-        "symbol": "XNCR",
-        "name": "Xencor, Inc.",
-        "price": 38.08,
-        "change_24h": -5.0,
+        "symbol": "RCUS",
+        "name": "Arcus Biosciences, Inc.",
+        "price": 16.13,
+        "change_24h": -6.11,
         "asset": "equity"
       }
     ]
@@ -82,73 +82,73 @@
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.002738,
-        "change_24h": 7.4,
+        "price": 0.002743,
+        "change_24h": 7.02,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.577699,
-        "change_24h": 7.28,
+        "price": 0.577418,
+        "change_24h": 6.96,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 27.55,
-        "change_24h": 4.85,
+        "price": 27.66,
+        "change_24h": 5.59,
         "asset": "crypto"
       },
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.23321,
-        "change_24h": 3.38,
+        "price": 0.234133,
+        "change_24h": 3.84,
         "asset": "crypto"
       },
       {
         "symbol": "UNI",
         "name": "Uniswap",
         "price": 4.25,
-        "change_24h": 2.6,
+        "change_24h": 2.83,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
+        "symbol": "SKY",
+        "name": "Sky",
+        "price": 0.045828,
+        "change_24h": -6.49,
+        "asset": "crypto"
+      },
+      {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.196377,
-        "change_24h": -5.32,
+        "price": 0.195021,
+        "change_24h": -6.09,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.6,
-        "change_24h": -4.41,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "SKY",
-        "name": "Sky",
-        "price": 0.045869,
-        "change_24h": -4.24,
+        "change_24h": -4.98,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.021972,
-        "change_24h": -4.22,
+        "price": 0.021957,
+        "change_24h": -4.33,
         "asset": "crypto"
       },
       {
         "symbol": "XLM",
         "name": "Stellar",
-        "price": 0.117007,
-        "change_24h": -3.73,
+        "price": 0.116828,
+        "change_24h": -3.76,
         "asset": "crypto"
       }
     ]
