@@ -1,36 +1,60 @@
 {
-  "updated": "2026-12-18T02:05:13Z",
+  "updated": "2026-12-18T08:35:11Z",
   "items": [
+    {
+      "title": "Quoting Hang Xu",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "source": "Simon Willison",
+      "published_at": "2026-12-18T08:03:51+00:00",
+      "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which featu",
+      "tag": "ai"
+    },
+    {
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "source": "Simon Willison",
+      "published_at": "2026-12-18T07:10:13+00:00",
+      "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+      "tag": "ai"
+    },
+    {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-18T05:00:13+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
+      "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
+      "url": "https://arxiv.org/abs/2612.27273",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-18T05:00:00+00:00",
+      "summary": "arXiv:2612.27273v1 Announce Type: new Abstract: Unlike chunk-based Retrieval-Augmented Generation (RAG) methods which retrieve information only from text passages, graph-based RAG methods improve their performance through entity-relation graphs. However, existing graph-based RAG ",
+      "tag": "ai"
+    },
+    {
+      "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+      "url": "https://arxiv.org/abs/2612.27322",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-18T05:00:00+00:00",
+      "summary": "arXiv:2612.27322v1 Announce Type: new Abstract: Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While recent open-source efforts improve reproducibility, they remain largely English-cent",
+      "tag": "ai"
+    },
+    {
+      "title": "Toward Living Surveys: A Typed Relation Graph for Generating and Updating Literature Reviews",
+      "url": "https://arxiv.org/abs/2612.27329",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-18T05:00:00+00:00",
+      "summary": "arXiv:2612.27329v1 Announce Type: new Abstract: Automatic survey generation is typically cast as multi-document summarization: each paper is compressed into a summary before writing, the relations between papers are never represented, and the survey must be regenerated from scrat",
+      "tag": "ai"
+    },
     {
       "title": "Quoting Gilad Edelman",
       "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
       "source": "Simon Willison",
       "published_at": "2026-12-18T00:27:27+00:00",
       "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world …",
-      "tag": "ai"
-    },
-    {
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-17T22:51:03+00:00",
-      "summary": "",
-      "tag": "ai"
-    },
-    {
-      "title": "UK mountains in the Grand Canyon",
-      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-      "source": "Simon Willison",
-      "published_at": "2026-12-17T22:32:19+00:00",
-      "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would ",
-      "tag": "ai"
-    },
-    {
-      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
-      "source": "Simon Willison",
-      "published_at": "2026-12-17T21:14:21+00:00",
-      "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Pape",
       "tag": "ai"
     },
     {
@@ -82,62 +106,6 @@
       "tag": "ai"
     },
     {
-      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
-      "url": "https://arxiv.org/abs/2612.25152",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "summary": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to p",
-      "tag": "ai"
-    },
-    {
-      "title": "Calibrating Agentic LLMs for Clinical Prediction",
-      "url": "https://arxiv.org/abs/2612.25160",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "summary": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, wh",
-      "tag": "ai"
-    },
-    {
-      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
-      "url": "https://arxiv.org/abs/2612.25177",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "summary": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce GradeDescent, which directly stud",
-      "tag": "ai"
-    },
-    {
-      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
-      "url": "https://arxiv.org/abs/2612.25198",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "summary": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-",
-      "tag": "ai"
-    },
-    {
-      "title": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
-      "url": "https://arxiv.org/abs/2612.25259",
-      "source": "arXiv cs.CL",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "summary": "arXiv:2612.25259v1 Announce Type: new Abstract: RAG systems often verify citations only after retrieval and shortlisting have selected which passages will be tested. A verifier calibrated on random passage--claim pairs is therefore applied to a different population: shortlisted p",
-      "tag": "ai"
-    },
-    {
-      "title": "CulTURLU: Learning Turkish Culture, Keeping General Skills",
-      "url": "https://arxiv.org/abs/2612.25428",
-      "source": "arXiv cs.CL",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "summary": "arXiv:2612.25428v1 Announce Type: new Abstract: Open language models are trained mostly on English text and often give fluent but incorrect answers about the culture of less-represented languages such as Turkish. The goal was to produce small open models with strong knowledge of ",
-      "tag": "ai"
-    },
-    {
-      "title": "Temporal Accuracy Changes and Prompt Sensitivity in Zero-Shot LLM Classifiers",
-      "url": "https://arxiv.org/abs/2612.25438",
-      "source": "arXiv cs.CL",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "summary": "arXiv:2612.25438v1 Announce Type: new Abstract: A later-to-earlier accuracy ratio, termed the Drift Responsiveness Score (DRS) in this study, describes relative performance change, but does not distinguish changing class proportions from changing performance within classes. We st",
-      "tag": "ai"
-    },
-    {
       "title": "A Framework for Anonymizing Unstructured Data",
       "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
       "source": "Meta Engineering",
@@ -150,6 +118,38 @@
       "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
       "source": "Hugging Face Blog",
       "published_at": "2026-12-17T00:00:00+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-16T20:03:38+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-16T16:00:35+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-15T18:01:30+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-15T17:53:30+00:00",
       "summary": "",
       "tag": "ai"
     },
