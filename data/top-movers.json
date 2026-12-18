@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-18T18:45:10Z",
+  "updated_at": "2026-12-18T19:00:17Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "QNT",
         "name": "Quantinuum Inc.",
-        "price": 66.25,
-        "change_24h": 13.74,
-        "asset": "equity"
-      },
-      {
-        "symbol": "IQMX",
-        "name": "IQM Quantum Computers Oyj",
-        "price": 15.16,
-        "change_24h": 12.88,
-        "asset": "equity"
-      },
-      {
-        "symbol": "RGTI",
-        "name": "Rigetti Computing, Inc.",
-        "price": 12.74,
-        "change_24h": 13.24,
+        "price": 66.84,
+        "change_24h": 14.78,
         "asset": "equity"
       },
       {
         "symbol": "LEGN",
         "name": "Legend Biotech Corporation",
         "price": 20.43,
-        "change_24h": 13.03,
+        "change_24h": 13.06,
+        "asset": "equity"
+      },
+      {
+        "symbol": "IQMX",
+        "name": "IQM Quantum Computers Oyj",
+        "price": 15.35,
+        "change_24h": 14.31,
+        "asset": "equity"
+      },
+      {
+        "symbol": "RGTI",
+        "name": "Rigetti Computing, Inc.",
+        "price": 12.86,
+        "change_24h": 14.36,
         "asset": "equity"
       },
       {
         "symbol": "IONQ",
         "name": "IonQ, Inc.",
-        "price": 36.16,
-        "change_24h": 9.41,
+        "price": 36.4,
+        "change_24h": 10.14,
         "asset": "equity"
       }
     ],
@@ -43,15 +43,15 @@
       {
         "symbol": "PRAX",
         "name": "Praxis Precision Medicines, Inc",
-        "price": 326.72,
-        "change_24h": -9.64,
+        "price": 323.62,
+        "change_24h": -10.49,
         "asset": "equity"
       },
       {
-        "symbol": "KOD",
-        "name": "Kodiak Sciences Inc",
-        "price": 123.47,
-        "change_24h": -8.13,
+        "symbol": "BRVE",
+        "name": "Braveheart Bio, Inc.",
+        "price": 36.03,
+        "change_24h": -9.74,
         "asset": "equity"
       },
       {
@@ -62,17 +62,17 @@
         "asset": "equity"
       },
       {
-        "symbol": "SNDK",
-        "name": "Sandisk Corporation",
-        "price": 89.92,
-        "change_24h": -6.86,
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "price": 123.81,
+        "change_24h": -7.88,
         "asset": "equity"
       },
       {
-        "symbol": "BRVE",
-        "name": "Braveheart Bio, Inc.",
-        "price": 37.0,
-        "change_24h": -7.31,
+        "symbol": "SNDK",
+        "name": "Sandisk Corporation",
+        "price": 90.24,
+        "change_24h": -6.54,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.590822,
-        "change_24h": 10.29,
+        "price": 0.591229,
+        "change_24h": 10.12,
         "asset": "crypto"
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.002731,
-        "change_24h": 4.91,
+        "price": 0.002741,
+        "change_24h": 6.71,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 27.34,
-        "change_24h": 4.47,
+        "price": 27.45,
+        "change_24h": 5.01,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.0463,
-        "change_24h": 4.16,
+        "price": 0.046288,
+        "change_24h": 4.29,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 3.63,
-        "change_24h": 2.41,
+        "price": 3.62,
+        "change_24h": 2.51,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.196038,
-        "change_24h": -5.38,
+        "price": 0.196048,
+        "change_24h": -6.04,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.6,
-        "change_24h": -3.51,
+        "price": 1.59,
+        "change_24h": -3.5,
         "asset": "crypto"
       },
       {
-        "symbol": "BDX",
-        "name": "Beldex",
-        "price": 0.067401,
-        "change_24h": -3.26,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ZRO",
-        "name": "LayerZero",
-        "price": 0.663945,
-        "change_24h": -3.22,
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 655.95,
+        "change_24h": -3.32,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 179.5,
-        "change_24h": -2.78,
+        "price": 178.79,
+        "change_24h": -3.31,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.06747,
+        "change_24h": -3.2,
         "asset": "crypto"
       }
     ]
