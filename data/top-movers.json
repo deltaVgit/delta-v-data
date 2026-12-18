@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T02:15:47Z",
+  "updated_at": "2026-12-18T02:30:47Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.118311,
-        "change_24h": 13.52,
+        "price": 0.116761,
+        "change_24h": 11.96,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.046467,
-        "change_24h": 9.52,
+        "price": 0.0462,
+        "change_24h": 9.13,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.552535,
-        "change_24h": 7.65,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "DOT",
-        "name": "Polkadot",
-        "price": 0.582531,
-        "change_24h": 7.37,
+        "price": 0.55523,
+        "change_24h": 8.39,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.45,
-        "change_24h": 7.33,
+        "change_24h": 7.01,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "LINK",
+        "name": "Chainlink",
+        "price": 7.53,
+        "change_24h": 6.6,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 3.99,
-        "change_24h": -10.69,
+        "price": 3.98,
+        "change_24h": -11.24,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 62.87,
-        "change_24h": -5.22,
+        "price": 62.54,
+        "change_24h": -6.0,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 3.6,
-        "change_24h": -4.97,
+        "price": 3.58,
+        "change_24h": -4.27,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PI",
+        "name": "Pi Network",
+        "price": 0.050792,
+        "change_24h": -2.29,
         "asset": "crypto"
       },
       {
         "symbol": "LEO",
         "name": "LEO Token",
-        "price": 8.99,
-        "change_24h": -2.06,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.25,
-        "change_24h": -1.71,
+        "price": 8.98,
+        "change_24h": -1.91,
         "asset": "crypto"
       }
     ]
