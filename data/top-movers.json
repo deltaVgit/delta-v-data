@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:00:47Z",
+  "updated_at": "2026-12-18T10:15:47Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.223124,
-        "change_24h": 10.76,
+        "price": 0.22213,
+        "change_24h": 9.32,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.553076,
-        "change_24h": 9.19,
+        "price": 0.5514,
+        "change_24h": 8.79,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.104423,
-        "change_24h": 7.31,
+        "price": 0.104102,
+        "change_24h": 6.65,
         "asset": "crypto"
       },
       {
         "symbol": "CRO",
         "name": "Cronos",
-        "price": 0.034759,
-        "change_24h": 4.08,
+        "price": 0.034679,
+        "change_24h": 3.75,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.113903,
-        "change_24h": 3.61,
+        "price": 0.113656,
+        "change_24h": 3.43,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.04,
+        "change_24h": -6.89,
+        "asset": "crypto"
+      },
+      {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.189961,
-        "change_24h": -5.99,
+        "price": 0.190316,
+        "change_24h": -5.76,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 174.17,
-        "change_24h": -5.06,
+        "price": 174.29,
+        "change_24h": -4.97,
         "asset": "crypto"
       },
       {
         "symbol": "INJ",
         "name": "Injective",
         "price": 4.72,
-        "change_24h": -4.07,
+        "change_24h": -3.99,
         "asset": "crypto"
       },
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.15,
-        "change_24h": -3.34,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "GRAM",
-        "name": "Gram (prev. Toncoin)",
-        "price": 0.744714,
-        "change_24h": -3.3,
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 636.09,
+        "change_24h": -3.94,
         "asset": "crypto"
       }
     ]
