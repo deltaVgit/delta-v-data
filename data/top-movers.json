@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-18T16:00:48Z",
+  "updated_at": "2026-12-18T16:15:48Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "BB",
         "name": "BlackBerry Limited",
-        "price": 13.35,
-        "change_24h": 14.01,
+        "price": 13.27,
+        "change_24h": 13.28,
         "asset": "equity"
       },
       {
         "symbol": "QNT",
         "name": "Quantinuum Inc.",
-        "price": 64.94,
-        "change_24h": 11.49,
+        "price": 65.24,
+        "change_24h": 12.02,
         "asset": "equity"
       },
       {
-        "symbol": "RGTI",
-        "name": "Rigetti Computing, Inc.",
-        "price": 12.41,
-        "change_24h": 10.31,
+        "symbol": "LEGN",
+        "name": "Legend Biotech Corporation",
+        "price": 20.03,
+        "change_24h": 10.85,
+        "asset": "equity"
+      },
+      {
+        "symbol": "NTSK",
+        "name": "Netskope, Inc.",
+        "price": 39.88,
+        "change_24h": 10.65,
         "asset": "equity"
       },
       {
         "symbol": "RDWR",
         "name": "Radware Ltd.",
-        "price": 49.64,
-        "change_24h": 10.8,
-        "asset": "equity"
-      },
-      {
-        "symbol": "TENB",
-        "name": "Tenable Holdings, Inc.",
-        "price": 58.5,
-        "change_24h": 10.31,
+        "price": 49.34,
+        "change_24h": 10.12,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "BRVE",
         "name": "Braveheart Bio, Inc.",
-        "price": 34.34,
-        "change_24h": -13.99,
+        "price": 34.66,
+        "change_24h": -13.19,
+        "asset": "equity"
+      },
+      {
+        "symbol": "PRAX",
+        "name": "Praxis Precision Medicines, Inc",
+        "price": 326.69,
+        "change_24h": -9.65,
         "asset": "equity"
       },
       {
         "symbol": "MU",
         "name": "Micron Technology, Inc.",
-        "price": 776.38,
-        "change_24h": -9.7,
+        "price": 782.22,
+        "change_24h": -9.02,
         "asset": "equity"
       },
       {
         "symbol": "SNDK",
         "name": "Sandisk Corporation",
-        "price": 87.7,
-        "change_24h": -9.17,
+        "price": 87.96,
+        "change_24h": -8.9,
         "asset": "equity"
       },
       {
-        "symbol": "AAOI",
-        "name": "Applied Optoelectronics, Inc.",
-        "price": 34.63,
-        "change_24h": -7.01,
-        "asset": "equity"
-      },
-      {
-        "symbol": "WDC",
-        "name": "Western Digital Corporation",
-        "price": 356.44,
-        "change_24h": -6.21,
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "price": 125.03,
+        "change_24h": -6.97,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.046524,
-        "change_24h": 7.53,
+        "price": 0.04627,
+        "change_24h": 6.85,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 27.68,
-        "change_24h": 6.67,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.547203,
-        "change_24h": 5.17,
+        "price": 27.73,
+        "change_24h": 6.63,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.104043,
-        "change_24h": 3.67,
+        "price": 0.104172,
+        "change_24h": 4.77,
         "asset": "crypto"
       },
       {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.002624,
-        "change_24h": 3.62,
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.54675,
+        "change_24h": 4.55,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "QNT",
+        "name": "Quant",
+        "price": 119.78,
+        "change_24h": 3.79,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.221555,
-        "change_24h": -6.09,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 3.54,
-        "change_24h": -4.61,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.477831,
-        "change_24h": -4.36,
+        "price": 0.22163,
+        "change_24h": -5.86,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 176.51,
-        "change_24h": -4.15,
+        "price": 175.83,
+        "change_24h": -4.38,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XDC",
+        "name": "XDC Network",
+        "price": 0.024891,
+        "change_24h": -3.74,
         "asset": "crypto"
       },
       {
         "symbol": "INJ",
         "name": "Injective",
-        "price": 4.83,
-        "change_24h": -3.58,
+        "price": 4.85,
+        "change_24h": -3.03,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.478596,
+        "change_24h": -3.0,
         "asset": "crypto"
       }
     ]
