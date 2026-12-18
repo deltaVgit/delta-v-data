@@ -1,6 +1,96 @@
 {
-  "updatedAt": "2026-12-18T15:05:17Z",
+  "updatedAt": "2026-12-18T21:34:37Z",
   "kev": [
+    {
+      "cve": "CVE-2026-152070",
+      "product": "Acronis Backup",
+      "vendor": "Acronis",
+      "name": "Acronis Backup Improper Authorization Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2027-01-01",
+      "knownRansomware": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-152079",
+      "product": "Acronis Backup",
+      "vendor": "Acronis",
+      "name": "Acronis Backup OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2027-01-01",
+      "knownRansomware": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-146888",
+      "product": "MiCollab",
+      "vendor": "Mitel",
+      "name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "knownRansomware": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-146879",
+      "product": "MiCollab",
+      "vendor": "Mitel",
+      "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "knownRansomware": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-146868",
+      "product": "MiCollab and MiVoice",
+      "vendor": "Mitel",
+      "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "knownRansomware": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-146859",
+      "product": "MiCollab",
+      "vendor": "Mitel",
+      "name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "knownRansomware": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-146857",
+      "product": "MiCollab",
+      "vendor": "Mitel",
+      "name": "Mitel MiCollab SQL Injection Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "knownRansomware": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-155117",
+      "product": "MiCollab",
+      "vendor": "Mitel",
+      "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "knownRansomware": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-155111",
+      "product": "MiCollab",
+      "vendor": "Mitel",
+      "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "knownRansomware": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-155112",
+      "product": "MiCollab",
+      "vendor": "Mitel",
+      "name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "knownRansomware": "Unknown"
+    },
     {
       "cve": "CVE-2026-151754",
       "product": "Email Security Gateway (ESG)",
@@ -33,96 +123,6 @@
       "product": "Multiple Products",
       "vendor": "Apple",
       "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2022-26771",
-      "product": "Multiple Products",
-      "vendor": "Apple",
-      "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2024-3157",
-      "product": "Chromium",
-      "vendor": "Google",
-      "name": "Google Chromium Out-of-Bounds Write Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-30",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-120017",
-      "product": "NetWeaver AS ABAP and ABAP Platform",
-      "vendor": "SAP",
-      "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2025-29927",
-      "product": "Next.js",
-      "vendor": "Vercel",
-      "name": "Vercel Next.js Improper Authorization Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-86934",
-      "product": "FileMaker Server",
-      "vendor": "Claris",
-      "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-58072",
-      "product": "Service Provider Console",
-      "vendor": "Veeam",
-      "name": "Veeam Service Provider Console Path Traversal Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-58073",
-      "product": "Service Provider Console",
-      "vendor": "Veeam",
-      "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-41225",
-      "product": "BIG-IP",
-      "vendor": "F5",
-      "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2025-54249",
-      "product": "Experience Manager",
-      "vendor": "Adobe",
-      "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-30",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2025-4576",
-      "product": "Portal and DXP",
-      "vendor": "Liferay",
-      "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
       "dateAdded": "2026-12-16",
       "dueDate": "2026-12-19",
       "knownRansomware": "Unknown"
