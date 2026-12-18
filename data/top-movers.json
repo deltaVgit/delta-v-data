@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T11:15:47Z",
+  "updated_at": "2026-12-18T11:30:47Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.555383,
-        "change_24h": 10.28,
+        "price": 0.555547,
+        "change_24h": 10.45,
         "asset": "crypto"
       },
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.223523,
-        "change_24h": 10.11,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.104035,
-        "change_24h": 5.95,
+        "price": 0.222656,
+        "change_24h": 9.53,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.04559,
-        "change_24h": 4.29,
+        "price": 0.045994,
+        "change_24h": 6.16,
         "asset": "crypto"
       },
       {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.002612,
-        "change_24h": 3.01,
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.103806,
+        "change_24h": 5.96,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "CRO",
+        "name": "Cronos",
+        "price": 0.03474,
+        "change_24h": 2.95,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.190082,
-        "change_24h": -6.95,
+        "price": 0.189886,
+        "change_24h": -6.57,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 175.12,
-        "change_24h": -4.96,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.09,
-        "change_24h": -4.26,
+        "price": 174.88,
+        "change_24h": -5.02,
         "asset": "crypto"
       },
       {
         "symbol": "INJ",
         "name": "Injective",
-        "price": 4.72,
-        "change_24h": -4.04,
+        "price": 4.71,
+        "change_24h": -4.23,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 63.66,
-        "change_24h": -4.03,
+        "price": 63.73,
+        "change_24h": -3.85,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "GRAM",
+        "name": "Gram (prev. Toncoin)",
+        "price": 0.739922,
+        "change_24h": -3.72,
         "asset": "crypto"
       }
     ]
