@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T01:00:47Z",
+  "updated_at": "2026-12-18T01:15:47Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.046944,
-        "change_24h": 12.04,
+        "price": 0.046703,
+        "change_24h": 10.73,
         "asset": "crypto"
       },
       {
         "symbol": "DOT",
         "name": "Polkadot",
-        "price": 0.581682,
-        "change_24h": 9.39,
+        "price": 0.581748,
+        "change_24h": 9.36,
         "asset": "crypto"
       },
       {
         "symbol": "HBAR",
         "name": "Hedera",
-        "price": 0.047769,
-        "change_24h": 8.44,
+        "price": 0.047842,
+        "change_24h": 8.13,
         "asset": "crypto"
       },
       {
         "symbol": "LINK",
         "name": "Chainlink",
-        "price": 7.56,
-        "change_24h": 8.23,
+        "price": 7.55,
+        "change_24h": 7.95,
         "asset": "crypto"
       },
       {
-        "symbol": "SUI",
-        "name": "Sui",
-        "price": 0.568393,
-        "change_24h": 7.89,
+        "symbol": "ADA",
+        "name": "Cardano",
+        "price": 0.129949,
+        "change_24h": 7.72,
         "asset": "crypto"
       }
     ],
@@ -120,35 +120,35 @@
         "symbol": "BTW",
         "name": "Bitway",
         "price": 3.53,
-        "change_24h": -5.83,
+        "change_24h": -6.75,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 62.79,
-        "change_24h": -3.31,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LEO",
-        "name": "LEO Token",
-        "price": 8.98,
-        "change_24h": -1.57,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PI",
-        "name": "Pi Network",
-        "price": 0.051434,
-        "change_24h": -1.12,
+        "price": 62.82,
+        "change_24h": -3.24,
         "asset": "crypto"
       },
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.194207,
-        "change_24h": -0.92,
+        "price": 0.190631,
+        "change_24h": -2.52,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "LEO",
+        "name": "LEO Token",
+        "price": 8.97,
+        "change_24h": -1.61,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PI",
+        "name": "Pi Network",
+        "price": 0.05149,
+        "change_24h": -1.06,
         "asset": "crypto"
       }
     ]
