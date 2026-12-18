@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:30:15Z",
+  "updated_at": "2026-12-18T21:45:11Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 28.33,
-        "change_24h": 7.22,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.002723,
-        "change_24h": 6.09,
+        "price": 28.36,
+        "change_24h": 7.39,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.575243,
-        "change_24h": 5.94,
+        "price": 0.575647,
+        "change_24h": 6.13,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "price": 0.002718,
+        "change_24h": 5.6,
         "asset": "crypto"
       },
       {
         "symbol": "UNI",
         "name": "Uniswap",
-        "price": 4.27,
-        "change_24h": 3.62,
+        "price": 4.3,
+        "change_24h": 4.6,
         "asset": "crypto"
       },
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.23457,
-        "change_24h": 3.16,
+        "price": 0.234662,
+        "change_24h": 4.27,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.194055,
-        "change_24h": -6.29,
-        "asset": "crypto"
-      },
-      {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.045689,
-        "change_24h": -5.17,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.62,
-        "change_24h": -4.07,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.021923,
-        "change_24h": -3.95,
+        "price": 0.045705,
+        "change_24h": -5.13,
         "asset": "crypto"
       },
       {
         "symbol": "XLM",
         "name": "Stellar",
-        "price": 0.116359,
-        "change_24h": -3.86,
+        "price": 0.116563,
+        "change_24h": -4.1,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BCH",
+        "name": "Bitcoin Cash",
+        "price": 178.45,
+        "change_24h": -3.6,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "price": 0.021932,
+        "change_24h": -3.6,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.200097,
+        "change_24h": -3.4,
         "asset": "crypto"
       }
     ]
