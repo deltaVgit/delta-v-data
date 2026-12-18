@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:45:47Z",
+  "updated_at": "2026-12-18T08:00:48Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.224459,
-        "change_24h": 12.69,
+        "price": 0.223643,
+        "change_24h": 12.19,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.551627,
-        "change_24h": 10.46,
+        "price": 0.54581,
+        "change_24h": 8.65,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.115163,
-        "change_24h": 7.82,
+        "price": 0.115481,
+        "change_24h": 7.62,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.103983,
-        "change_24h": 5.99,
+        "price": 0.104177,
+        "change_24h": 6.69,
         "asset": "crypto"
       },
       {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.035337,
-        "change_24h": 5.69,
+        "symbol": "SKY",
+        "name": "Sky",
+        "price": 0.045866,
+        "change_24h": 5.72,
         "asset": "crypto"
       }
     ],
@@ -119,22 +119,29 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 3.97,
-        "change_24h": -10.39,
+        "price": 3.99,
+        "change_24h": -10.47,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.470045,
+        "change_24h": -3.63,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 177.22,
-        "change_24h": -3.57,
+        "price": 177.08,
+        "change_24h": -3.62,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 63.43,
-        "change_24h": -3.38,
+        "price": 63.17,
+        "change_24h": -3.57,
         "asset": "crypto"
       },
       {
@@ -142,13 +149,6 @@
         "name": "Figure Heloc",
         "price": 1.014,
         "change_24h": -3.14,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.193067,
-        "change_24h": -2.91,
         "asset": "crypto"
       }
     ]
