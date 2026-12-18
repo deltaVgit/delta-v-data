@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-18T14:15:55Z",
+  "updated_at": "2026-12-18T14:30:48Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "AGLT",
         "name": "Agility Robotics, Inc.",
-        "price": 12.73,
-        "change_24h": 23.83,
-        "asset": "equity"
-      },
-      {
-        "symbol": "BMNR",
-        "name": "BitMine Immersion Technologies,",
-        "price": 12.51,
-        "change_24h": 17.35,
+        "price": 12.87,
+        "change_24h": 1.11,
         "asset": "equity"
       },
       {
         "symbol": "GLXY",
         "name": "Galaxy Digital Inc.",
-        "price": 10.48,
-        "change_24h": 16.19,
+        "price": 10.24,
+        "change_24h": -2.29,
         "asset": "equity"
       },
       {
-        "symbol": "CRDO",
-        "name": "Credo Technology Group Holding ",
-        "price": 107.14,
-        "change_24h": 15.66,
+        "symbol": "PENG",
+        "name": "Penguin Solutions, Inc.",
+        "price": 42.16,
+        "change_24h": -2.6,
         "asset": "equity"
       },
       {
-        "symbol": "ALAB",
-        "name": "Astera Labs, Inc.",
-        "price": 237.81,
-        "change_24h": 14.66,
+        "symbol": "KMX",
+        "name": "CarMax Inc",
+        "price": 58.64,
+        "change_24h": 4.3,
+        "asset": "equity"
+      },
+      {
+        "symbol": "AMD",
+        "name": "Advanced Micro Devices, Inc.",
+        "price": 501.07,
+        "change_24h": -1.2,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "GRAL",
         "name": "GRAIL, Inc.",
-        "price": 90.87,
-        "change_24h": -8.52,
+        "price": 89.39,
+        "change_24h": -1.64,
         "asset": "equity"
       },
       {
-        "symbol": "FA",
-        "name": "First Advantage Corporation",
-        "price": 19.97,
-        "change_24h": -6.18,
+        "symbol": "SNDK",
+        "name": "Sandisk Corporation",
+        "price": 89.09,
+        "change_24h": -7.73,
         "asset": "equity"
       },
       {
-        "symbol": "LEN",
-        "name": "Lennar Corporation",
-        "price": 66.09,
-        "change_24h": -5.49,
+        "symbol": "MSTR",
+        "name": "Strategy Inc",
+        "price": 56.12,
+        "change_24h": -4.57,
         "asset": "equity"
       },
       {
-        "symbol": "PPC",
-        "name": "Pilgrim's Pride Corporation",
-        "price": 28.31,
-        "change_24h": -5.16,
+        "symbol": "SKHY",
+        "name": "SK hynix Inc.",
+        "price": 129.61,
+        "change_24h": -5.27,
         "asset": "equity"
       },
       {
         "symbol": "SPOT",
         "name": "Spotify Technology S.A.",
-        "price": 582.15,
-        "change_24h": -4.96,
+        "price": 578.35,
+        "change_24h": -0.62,
         "asset": "equity"
       }
     ]
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "SKY",
-        "name": "Sky",
-        "price": 0.046907,
-        "change_24h": 8.65,
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.547463,
+        "change_24h": 8.98,
         "asset": "crypto"
       },
       {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.544886,
-        "change_24h": 8.3,
+        "symbol": "SKY",
+        "name": "Sky",
+        "price": 0.046978,
+        "change_24h": 8.61,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 27.04,
-        "change_24h": 3.21,
+        "price": 27.28,
+        "change_24h": 4.71,
         "asset": "crypto"
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.002593,
-        "change_24h": 2.99,
+        "price": 0.002619,
+        "change_24h": 4.13,
         "asset": "crypto"
       },
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.220428,
-        "change_24h": 2.52,
+        "price": 0.221651,
+        "change_24h": 3.52,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 171.87,
-        "change_24h": -6.25,
+        "price": 172.63,
+        "change_24h": -5.61,
         "asset": "crypto"
       },
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.184963,
-        "change_24h": -5.71,
+        "price": 0.186607,
+        "change_24h": -4.85,
         "asset": "crypto"
       },
       {
         "symbol": "INJ",
         "name": "Injective",
-        "price": 4.7,
-        "change_24h": -5.2,
+        "price": 4.72,
+        "change_24h": -4.68,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.032772,
-        "change_24h": -5.0,
+        "price": 0.032893,
+        "change_24h": -3.91,
         "asset": "crypto"
       },
       {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 636.06,
-        "change_24h": -4.16,
+        "symbol": "XLM",
+        "name": "Stellar",
+        "price": 0.114518,
+        "change_24h": -3.71,
         "asset": "crypto"
       }
     ]
