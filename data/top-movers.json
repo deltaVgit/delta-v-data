@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T14:00:48Z",
+  "updated_at": "2026-12-18T14:15:55Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.541641,
-        "change_24h": 9.44,
-        "asset": "crypto"
-      },
-      {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.046988,
-        "change_24h": 8.15,
+        "price": 0.046907,
+        "change_24h": 8.65,
         "asset": "crypto"
       },
       {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.00261,
-        "change_24h": 3.05,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "WLD",
-        "name": "Worldcoin",
-        "price": 0.220185,
-        "change_24h": 2.82,
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.544886,
+        "change_24h": 8.3,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 26.9,
-        "change_24h": 2.09,
+        "price": 27.04,
+        "change_24h": 3.21,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "price": 0.002593,
+        "change_24h": 2.99,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "price": 0.220428,
+        "change_24h": 2.52,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 172.25,
-        "change_24h": -6.45,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "INJ",
-        "name": "Injective",
-        "price": 4.71,
-        "change_24h": -5.25,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.03292,
-        "change_24h": -5.18,
+        "price": 171.87,
+        "change_24h": -6.25,
         "asset": "crypto"
       },
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.187513,
-        "change_24h": -4.7,
+        "price": 0.184963,
+        "change_24h": -5.71,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "INJ",
+        "name": "Injective",
+        "price": 4.7,
+        "change_24h": -5.2,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.032772,
+        "change_24h": -5.0,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 637.43,
-        "change_24h": -4.24,
+        "price": 636.06,
+        "change_24h": -4.16,
         "asset": "crypto"
       }
     ]
