@@ -1,11 +1,59 @@
 [
   {
+    "title": "1password links November security breach to fake job interview",
+    "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+    "source": "BleepingComputer",
+    "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+    "added": "2026-12-18T08:13:51+00:00",
+    "expires": "2027-01-01T08:35:15Z"
+  },
+  {
+    "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+    "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+    "source": "The Hacker News",
+    "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in tw",
+    "added": "2026-12-18T06:04:58+00:00",
+    "expires": "2027-01-01T08:35:16Z"
+  },
+  {
+    "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+    "source": "The Hacker News",
+    "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalatio",
+    "added": "2026-12-18T06:00:54+00:00",
+    "expires": "2027-01-01T08:35:16Z"
+  },
+  {
+    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+    "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+    "source": "The Hacker News",
+    "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (C",
+    "added": "2026-12-18T05:21:43+00:00",
+    "expires": "2027-01-01T08:35:16Z"
+  },
+  {
+    "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+    "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+    "source": "The Hacker News",
+    "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-1",
+    "added": "2026-12-18T05:21:26+00:00",
+    "expires": "2027-01-01T08:35:16Z"
+  },
+  {
+    "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+    "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+    "source": "The Hacker News",
+    "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbit",
+    "added": "2026-12-18T05:18:19+00:00",
+    "expires": "2027-01-01T08:35:16Z"
+  },
+  {
     "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
     "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
     "source": "Dark Reading",
     "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
     "added": "2026-12-17T22:35:32+00:00",
-    "expires": "2027-01-01T02:05:17Z"
+    "expires": "2027-01-01T08:35:16Z"
   },
   {
     "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
@@ -13,7 +61,7 @@
     "source": "Dark Reading",
     "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
     "added": "2026-12-17T21:30:07+00:00",
-    "expires": "2027-01-01T02:05:17Z"
+    "expires": "2027-01-01T08:35:16Z"
   },
   {
     "title": "Booking.com warns of third-party breach exposing ID verification data",
@@ -21,15 +69,7 @@
     "source": "BleepingComputer",
     "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
     "added": "2026-12-17T20:19:23+00:00",
-    "expires": "2027-01-01T02:05:17Z"
-  },
-  {
-    "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-    "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-    "source": "The Hacker News",
-    "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's",
-    "added": "2026-12-17T19:48:21+00:00",
-    "expires": "2027-01-01T02:05:17Z"
+    "expires": "2027-01-01T08:35:15Z"
   },
   {
     "title": "Redis suffers security breach exposing customer database backups",
@@ -37,15 +77,7 @@
     "source": "BleepingComputer",
     "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
     "added": "2026-12-17T19:24:00+00:00",
-    "expires": "2027-01-01T02:05:17Z"
-  },
-  {
-    "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-    "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-    "source": "The Hacker News",
-    "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather goo",
-    "added": "2026-12-17T18:55:47+00:00",
-    "expires": "2027-01-01T02:05:17Z"
+    "expires": "2027-01-01T08:35:15Z"
   },
   {
     "title": "Germany sends Android device alerts to Keenadu malware victims",
@@ -53,7 +85,7 @@
     "source": "BleepingComputer",
     "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
     "added": "2026-12-17T17:32:37+00:00",
-    "expires": "2027-01-01T02:05:17Z"
+    "expires": "2027-01-01T08:35:15Z"
   },
   {
     "title": "PHP fixes two critical RCE flaws in Apache mod_php",
@@ -61,39 +93,7 @@
     "source": "BleepingComputer",
     "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
     "added": "2026-12-17T16:38:25+00:00",
-    "expires": "2027-01-01T02:05:17Z"
-  },
-  {
-    "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-    "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-    "source": "BleepingComputer",
-    "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
-    "added": "2026-12-17T15:29:51+00:00",
-    "expires": "2027-01-01T02:05:17Z"
-  },
-  {
-    "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-    "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-    "source": "The Hacker News",
-    "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the",
-    "added": "2026-12-17T14:55:00+00:00",
-    "expires": "2027-01-01T02:05:17Z"
-  },
-  {
-    "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-    "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-    "source": "The Hacker News",
-    "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence ",
-    "added": "2026-12-17T14:49:19+00:00",
-    "expires": "2027-01-01T02:05:17Z"
-  },
-  {
-    "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-    "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-    "source": "The Hacker News",
-    "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human ",
-    "added": "2026-12-17T14:24:20+00:00",
-    "expires": "2027-01-01T02:05:17Z"
+    "expires": "2027-01-01T08:35:15Z"
   },
   {
     "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
@@ -101,7 +101,7 @@
     "source": "Dark Reading",
     "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
     "added": "2026-12-17T06:00:00+00:00",
-    "expires": "2027-01-01T02:05:17Z"
+    "expires": "2027-01-01T08:35:16Z"
   },
   {
     "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
@@ -109,7 +109,7 @@
     "source": "Dark Reading",
     "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
     "added": "2026-12-16T22:23:17+00:00",
-    "expires": "2027-01-01T02:05:17Z"
+    "expires": "2027-01-01T08:35:16Z"
   },
   {
     "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
@@ -117,7 +117,7 @@
     "source": "Dark Reading",
     "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
     "added": "2026-12-16T20:38:20+00:00",
-    "expires": "2027-01-01T02:05:17Z"
+    "expires": "2027-01-01T08:35:16Z"
   },
   {
     "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
@@ -125,6 +125,6 @@
     "source": "Krebs on Security",
     "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn the",
     "added": "2026-12-16T03:00:29+00:00",
-    "expires": "2027-01-01T02:05:17Z"
+    "expires": "2027-01-01T08:35:15Z"
   }
 ]
