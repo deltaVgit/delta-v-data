@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:15:47Z",
+  "updated_at": "2026-12-18T05:30:47Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.224883,
-        "change_24h": 14.95,
+        "price": 0.223857,
+        "change_24h": 14.33,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.045699,
-        "change_24h": 8.37,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.553676,
-        "change_24h": 7.85,
+        "price": 0.045584,
+        "change_24h": 7.84,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.116752,
-        "change_24h": 7.64,
+        "price": 0.116422,
+        "change_24h": 7.59,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.551404,
+        "change_24h": 7.32,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.10333,
-        "change_24h": 6.94,
+        "price": 0.103058,
+        "change_24h": 6.69,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.03,
-        "change_24h": -9.44,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "price": 63.14,
-        "change_24h": -4.18,
+        "price": 4.06,
+        "change_24h": -9.6,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.050405,
-        "change_24h": -3.54,
+        "price": 0.050176,
+        "change_24h": -4.06,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "price": 62.9,
+        "change_24h": -4.03,
         "asset": "crypto"
       },
       {
         "symbol": "INJ",
         "name": "Injective",
-        "price": 4.73,
-        "change_24h": -3.48,
+        "price": 4.72,
+        "change_24h": -3.52,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "price": 2.24,
-        "change_24h": -2.54,
+        "change_24h": -2.88,
         "asset": "crypto"
       }
     ]
