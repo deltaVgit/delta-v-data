@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T03:15:11Z",
+  "updated_at": "2026-12-19T03:30:14Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "PEPE",
-        "name": "Pepe",
-        "price": 4e-06,
-        "change_24h": 12.28,
-        "asset": "crypto"
-      },
-      {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.002847,
-        "change_24h": 11.73,
+        "price": 0.002867,
+        "change_24h": 12.21,
         "asset": "crypto"
       },
       {
         "symbol": "UNI",
         "name": "Uniswap",
-        "price": 4.41,
-        "change_24h": 11.44,
+        "price": 4.43,
+        "change_24h": 11.51,
         "asset": "crypto"
       },
       {
-        "symbol": "ETH",
-        "name": "Ethereum",
-        "price": 1555.65,
-        "change_24h": 9.85,
+        "symbol": "PEPE",
+        "name": "Pepe",
+        "price": 4e-06,
+        "change_24h": 11.5,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.57,
-        "change_24h": 9.33,
+        "price": 1.58,
+        "change_24h": 9.55,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "price": 1556.91,
+        "change_24h": 9.53,
         "asset": "crypto"
       }
     ],
@@ -120,35 +120,35 @@
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.59,
-        "change_24h": -3.02,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "SKY",
-        "name": "Sky",
-        "price": 0.045471,
-        "change_24h": -1.73,
+        "change_24h": -2.83,
         "asset": "crypto"
       },
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.067463,
-        "change_24h": -1.62,
+        "price": 0.067322,
+        "change_24h": -1.94,
         "asset": "crypto"
       },
       {
-        "symbol": "PAXG",
-        "name": "PAX Gold",
-        "price": 3633.19,
-        "change_24h": -0.69,
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001705,
+        "change_24h": -1.93,
         "asset": "crypto"
       },
       {
-        "symbol": "XAUT",
-        "name": "Tether Gold",
-        "price": 3639.85,
-        "change_24h": -0.57,
+        "symbol": "SKY",
+        "name": "Sky",
+        "price": 0.045667,
+        "change_24h": -1.51,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XDC",
+        "name": "XDC Network",
+        "price": 0.024704,
+        "change_24h": -0.96,
         "asset": "crypto"
       }
     ]
