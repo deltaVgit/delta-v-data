@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T11:30:12Z",
+  "updated_at": "2026-12-19T11:45:10Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 180.57,
-        "change_24h": 14.17,
+        "price": 180.21,
+        "change_24h": 14.59,
         "asset": "crypto"
       },
       {
         "symbol": "ZRO",
         "name": "LayerZero",
-        "price": 0.73862,
-        "change_24h": 12.45,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "UNI",
-        "name": "Uniswap",
-        "price": 4.5,
-        "change_24h": 12.0,
+        "price": 0.736139,
+        "change_24h": 12.48,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": 11.44,
+        "change_24h": 12.01,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "UNI",
+        "name": "Uniswap",
+        "price": 4.48,
+        "change_24h": 11.8,
         "asset": "crypto"
       },
       {
         "symbol": "SUI",
         "name": "Sui",
-        "price": 0.618134,
-        "change_24h": 10.29,
+        "price": 0.617801,
+        "change_24h": 10.58,
         "asset": "crypto"
       }
     ],
@@ -119,21 +119,21 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 3.67,
-        "change_24h": -10.73,
+        "price": 3.69,
+        "change_24h": -12.27,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.58,
-        "change_24h": -1.39,
+        "change_24h": -1.03,
         "asset": "crypto"
       },
       {
-        "symbol": "BDX",
-        "name": "Beldex",
-        "price": 0.067592,
+        "symbol": "EURC",
+        "name": "EURC",
+        "price": 1.066,
         "change_24h": -0.46,
         "asset": "crypto"
       },
@@ -141,14 +141,14 @@
         "symbol": "EURCV",
         "name": "EUR CoinVertible",
         "price": 1.066,
-        "change_24h": -0.46,
+        "change_24h": -0.45,
         "asset": "crypto"
       },
       {
-        "symbol": "EURC",
-        "name": "EURC",
-        "price": 1.066,
-        "change_24h": -0.45,
+        "symbol": "EUTBL",
+        "name": "Spiko EU T-Bills Money Market Fund",
+        "price": 1.14,
+        "change_24h": -0.36,
         "asset": "crypto"
       }
     ]
