@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T12:00:16Z",
+  "updated_at": "2026-12-19T12:15:11Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,61 +80,61 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "ZRO",
-        "name": "LayerZero",
-        "price": 0.729364,
-        "change_24h": 11.33,
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "price": 179.4,
+        "change_24h": 14.23,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": 11.25,
+        "change_24h": 11.34,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ZRO",
+        "name": "LayerZero",
+        "price": 0.730274,
+        "change_24h": 10.86,
         "asset": "crypto"
       },
       {
         "symbol": "UNI",
         "name": "Uniswap",
-        "price": 4.44,
-        "change_24h": 11.01,
+        "price": 4.43,
+        "change_24h": 10.29,
         "asset": "crypto"
       },
       {
         "symbol": "SUI",
         "name": "Sui",
-        "price": 0.617231,
-        "change_24h": 10.26,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "DOGE",
-        "name": "Dogecoin",
-        "price": 0.050147,
-        "change_24h": 9.48,
+        "price": 0.615811,
+        "change_24h": 9.8,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 3.67,
-        "change_24h": -14.64,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BDX",
-        "name": "Beldex",
-        "price": 0.067526,
-        "change_24h": -0.82,
-        "asset": "crypto"
-      },
-      {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.58,
-        "change_24h": -0.48,
+        "change_24h": -0.88,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NEXO",
+        "name": "NEXO",
+        "price": 0.518977,
+        "change_24h": -0.85,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "EURC",
+        "name": "EURC",
+        "price": 1.066,
+        "change_24h": -0.44,
         "asset": "crypto"
       },
       {
@@ -145,10 +145,10 @@
         "asset": "crypto"
       },
       {
-        "symbol": "EURC",
-        "name": "EURC",
-        "price": 1.066,
-        "change_24h": -0.44,
+        "symbol": "EUTBL",
+        "name": "Spiko EU T-Bills Money Market Fund",
+        "price": 1.14,
+        "change_24h": -0.35,
         "asset": "crypto"
       }
     ]
