@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:30:15Z",
+  "updated_at": "2026-12-19T23:45:11Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "ENA",
-        "name": "Ethena",
-        "price": 0.134706,
-        "change_24h": 12.61,
-        "asset": "crypto"
-      },
-      {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.71,
-        "change_24h": 12.08,
+        "change_24h": 12.11,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ENA",
+        "name": "Ethena",
+        "price": 0.133302,
+        "change_24h": 10.97,
         "asset": "crypto"
       },
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.26101,
-        "change_24h": 11.07,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "TAO",
-        "name": "Bittensor",
-        "price": 178.58,
-        "change_24h": 8.86,
+        "price": 0.26103,
+        "change_24h": 10.82,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.038878,
-        "change_24h": 8.72,
+        "price": 0.038998,
+        "change_24h": 9.33,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "price": 178.71,
+        "change_24h": 8.82,
         "asset": "crypto"
       }
     ],
@@ -120,35 +120,35 @@
         "symbol": "PIEVERSE",
         "name": "Pieverse",
         "price": 3.6,
-        "change_24h": -12.2,
+        "change_24h": -13.13,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.46,
-        "change_24h": -8.74,
+        "change_24h": -8.7,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 3.35,
-        "change_24h": -8.14,
+        "price": 3.41,
+        "change_24h": -6.88,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001682,
-        "change_24h": -3.42,
+        "price": 0.001681,
+        "change_24h": -3.5,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.051833,
-        "change_24h": -2.33,
+        "price": 0.051858,
+        "change_24h": -2.03,
         "asset": "crypto"
       }
     ]
