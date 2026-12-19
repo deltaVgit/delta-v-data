@@ -1,17 +1,13 @@
 {
-  "updated_at": "2026-12-19T00:06:07.943572Z",
+  "updated_at": "2026-12-19T02:06:03.865316Z",
   "source": "Farside Investors via haturatu/crypto-etf-flow",
   "btc": {
-    "latest_total": -89.4,
-    "latest_date": "2026-12-17",
-    "prev_total": -281.6,
-    "change": 192.20000000000002,
-    "ytd_flows": -7468.900000000001,
+    "latest_total": -10.2,
+    "latest_date": "2026-12-18",
+    "prev_total": -89.4,
+    "change": 79.2,
+    "ytd_flows": -7479.1,
     "sparkline": [
-      {
-        "d": "2026-11-05",
-        "v": -430.2
-      },
       {
         "d": "2026-11-06",
         "v": -411.9
@@ -127,15 +123,19 @@
       {
         "d": "2026-12-17",
         "v": -89.4
+      },
+      {
+        "d": "2026-12-18",
+        "v": -10.2
       }
     ]
   },
   "eth": {
-    "latest_total": 9.6,
+    "latest_total": 5.1,
     "latest_date": "2026-12-18",
     "prev_total": 49.2,
-    "change": -39.6,
-    "ytd_flows": -1759.8,
+    "change": -44.1,
+    "ytd_flows": -1764.3,
     "sparkline": [
       {
         "d": "2026-11-06",
@@ -255,7 +255,7 @@
       },
       {
         "d": "2026-12-18",
-        "v": 9.6
+        "v": 5.1
       }
     ]
   }
