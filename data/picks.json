@@ -1,29 +1,101 @@
 {
-  "picks": [
-    {
-      "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
-      "source": "The Block",
-      "category": "macro",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
-      "published_at": "Fri, 18 Dec 2026 16:53:55 +0000",
-      "score": 222.0
-    },
-    {
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "source": "BleepingComputer",
-      "category": "macro",
-      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "published_at": "Fri, 18 Dec 2026 06:24:48 -0500",
-      "score": 195.0
-    },
-    {
-      "title": "Bitcoin Developers Drop Tripwire in Revised Quantum-Era Upgrade Plan Dubbed Waystone",
-      "source": "Decrypt",
-      "category": "market",
-      "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
-      "published_at": "Fri, 18 Dec 2026 11:40:30 +0000",
-      "score": 153.0
-    }
-  ],
-  "updatedAt": "2026-12-19T01:16:51.553665+00:00"
+ "picks": [
+  {
+   "title": "GALA EXPLOIT ALERT: UNISWAP, AAVE AND CURVE TOKENS REPORTEDLY STOLEN",
+   "url": "https://www.tradingview.com/news/u_today:8660ce425094b:0-gala-exploit-alert-uniswap-aave-and-curve-tokens-reportedly-stolen/",
+   "source": "MarketNewsFeed [CRYPTO]",
+   "published_at": "2026-12-18T23:12:49Z",
+   "summary": "",
+   "score": 70
+  },
+  {
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "published_at": "Fri, 18 Dec 2026 06:24:48 -0500",
+   "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+   "score": 70
+  },
+  {
+   "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+   "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+   "source": "Hacker News Frontpage",
+   "published_at": "Fri, 18 Dec 2026 20:56:56 +0000",
+   "summary": "Comments URL: Points: 6",
+   "score": 38
+  },
+  {
+   "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+   "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+   "source": "Decrypt",
+   "published_at": "Fri, 18 Dec 2026 17:52:03 +0000",
+   "summary": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’s customers.",
+   "score": 38
+  },
+  {
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "source": "BleepingComputer",
+   "published_at": "Fri, 18 Dec 2026 17:41:27 -0500",
+   "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+   "score": 38
+  },
+  {
+   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+   "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+   "source": "BleepingComputer",
+   "published_at": "Fri, 18 Dec 2026 05:20:40 -0500",
+   "summary": "Deloitte, one of the world s largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+   "score": 38
+  },
+  {
+   "title": "1password links November security breach to fake job interview",
+   "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+   "source": "BleepingComputer",
+   "published_at": "Fri, 18 Dec 2026 03:13:51 -0500",
+   "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer s personal computer with malware in a fake job interview. [...]",
+   "score": 38
+  },
+  {
+   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+   "source": "Dark Reading",
+   "published_at": "Fri, 18 Dec 2026 21:36:22 GMT",
+   "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland s will grow more and more common in the AI era.",
+   "score": 34
+  },
+  {
+   "title": "North Korean Hackers Posed as Crypto Firm CITA Lab to Target DevOps Staff: FBI",
+   "url": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+   "source": "Decrypt",
+   "published_at": "Fri, 18 Dec 2026 13:18:36 +0000",
+   "summary": "The FBI said North Korea s TraderTraitor used fake job listings and code review tests to plant malware and steal crypto from companies.",
+   "score": 34
+  },
+  {
+   "title": "SEC Adopts Repeal of US Stock Order Protection Rule",
+   "url": "https://thedefiant.io/converge/regulation/sec-adopts-repeal-of-us-stock-order-protection-rule",
+   "source": "The Defiant",
+   "published_at": "Fri, 18 Dec 2026 23:46:53 GMT",
+   "summary": "Brokers will have more leeway to route stock orders, but their best-execution duty remains. The changes take effect 180 days after Federal Register publication.",
+   "score": 16
+  },
+  {
+   "title": "JUST IN: 🇺🇸 SEC RESCINDS 21-YEAR-OLD RULE REQUIRING STOCK TRADES TO HONOR BETTER PRICES AVAILABLE ON OTHER EXCHANGES.",
+   "url": "https://x.com/WatcherGuru/status/2134069192890470432",
+   "source": "MarketNewsFeed [OTHER]",
+   "published_at": "2026-12-18T23:32:13Z",
+   "summary": "",
+   "score": 16
+  },
+  {
+   "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+   "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+   "source": "The Block",
+   "published_at": "Fri, 18 Dec 2026 22:09:09 +0000",
+   "summary": "The SEC said it would not recommend charges against Equiniti and Bullish as they seek to enable the conversion of traditional stock shares.",
+   "score": 16
+  }
+ ],
+ "updatedAt": "2026-12-19T01:26:59.913806+00:00"
 }
