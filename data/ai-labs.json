@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T04:04:34Z",
+  "updated": "2026-12-19T10:34:33Z",
   "items": [
     {
       "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
@@ -39,30 +39,6 @@
       "source": "Hugging Face Blog",
       "published_at": "2026-12-18T05:00:13+00:00",
       "summary": "",
-      "tag": "ai"
-    },
-    {
-      "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
-      "url": "https://arxiv.org/abs/2612.27273",
-      "source": "arXiv cs.CL",
-      "published_at": "2026-12-18T05:00:00+00:00",
-      "summary": "arXiv:2612.27273v1 Announce Type: new Abstract: Unlike chunk-based Retrieval-Augmented Generation (RAG) methods which retrieve information only from text passages, graph-based RAG methods improve their performance through entity-relation graphs. However, existing graph-based RAG ",
-      "tag": "ai"
-    },
-    {
-      "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
-      "url": "https://arxiv.org/abs/2612.27322",
-      "source": "arXiv cs.CL",
-      "published_at": "2026-12-18T05:00:00+00:00",
-      "summary": "arXiv:2612.27322v1 Announce Type: new Abstract: Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While recent open-source efforts improve reproducibility, they remain largely English-cent",
-      "tag": "ai"
-    },
-    {
-      "title": "Toward Living Surveys: A Typed Relation Graph for Generating and Updating Literature Reviews",
-      "url": "https://arxiv.org/abs/2612.27329",
-      "source": "arXiv cs.CL",
-      "published_at": "2026-12-18T05:00:00+00:00",
-      "summary": "arXiv:2612.27329v1 Announce Type: new Abstract: Automatic survey generation is typically cast as multi-document summarization: each paper is compressed into a summary before writing, the relations between papers are never represented, and the survey must be regenerated from scrat",
       "tag": "ai"
     },
     {
@@ -119,6 +95,38 @@
       "source": "Meta Engineering",
       "published_at": "2026-12-17T00:30:37+00:00",
       "summary": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an external intruder or",
+      "tag": "ai"
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-16T20:03:38+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-16T16:00:35+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-15T18:01:30+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-15T17:53:30+00:00",
+      "summary": "",
       "tag": "ai"
     },
     {
