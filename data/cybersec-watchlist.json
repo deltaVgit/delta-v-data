@@ -1,11 +1,35 @@
 [
   {
+    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+    "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "source": "The Hacker News",
+    "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is ",
+    "added": "2026-12-19T07:23:54+00:00",
+    "expires": "2027-01-02T10:34:38Z"
+  },
+  {
+    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+    "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+    "source": "The Hacker News",
+    "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help persona",
+    "added": "2026-12-19T06:57:04+00:00",
+    "expires": "2027-01-02T10:34:38Z"
+  },
+  {
+    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+    "source": "The Hacker News",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Ex",
+    "added": "2026-12-19T06:49:06+00:00",
+    "expires": "2027-01-02T10:34:38Z"
+  },
+  {
     "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
     "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
     "source": "BleepingComputer",
     "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
     "added": "2026-12-18T22:41:27+00:00",
-    "expires": "2027-01-02T04:04:39Z"
+    "expires": "2027-01-02T10:34:37Z"
   },
   {
     "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
@@ -13,7 +37,7 @@
     "source": "Dark Reading",
     "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
     "added": "2026-12-18T21:36:22+00:00",
-    "expires": "2027-01-02T04:04:40Z"
+    "expires": "2027-01-02T10:34:38Z"
   },
   {
     "title": "FreshBooks takes accounting platform offline after security threat",
@@ -21,7 +45,7 @@
     "source": "BleepingComputer",
     "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
     "added": "2026-12-18T21:11:31+00:00",
-    "expires": "2027-01-02T04:04:39Z"
+    "expires": "2027-01-02T10:34:37Z"
   },
   {
     "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
@@ -29,7 +53,7 @@
     "source": "BleepingComputer",
     "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
     "added": "2026-12-18T20:12:09+00:00",
-    "expires": "2027-01-02T04:04:39Z"
+    "expires": "2027-01-02T10:34:37Z"
   },
   {
     "title": "Side-channel attack could leak 1Password vault data to any site",
@@ -37,7 +61,7 @@
     "source": "BleepingComputer",
     "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
     "added": "2026-12-18T19:54:51+00:00",
-    "expires": "2027-01-02T04:04:39Z"
+    "expires": "2027-01-02T10:34:37Z"
   },
   {
     "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
@@ -45,7 +69,7 @@
     "source": "Dark Reading",
     "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
     "added": "2026-12-18T18:38:26+00:00",
-    "expires": "2027-01-02T04:04:40Z"
+    "expires": "2027-01-02T10:34:38Z"
   },
   {
     "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
@@ -53,7 +77,7 @@
     "source": "The Hacker News",
     "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is de",
     "added": "2026-12-18T17:45:31+00:00",
-    "expires": "2027-01-02T04:04:40Z"
+    "expires": "2027-01-02T10:34:38Z"
   },
   {
     "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
@@ -61,7 +85,7 @@
     "source": "The Hacker News",
     "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help custom",
     "added": "2026-12-18T17:44:35+00:00",
-    "expires": "2027-01-02T04:04:40Z"
+    "expires": "2027-01-02T10:34:38Z"
   },
   {
     "title": "Chatbots Are Your Frontline and Your Biggest Risk",
@@ -69,7 +93,7 @@
     "source": "BleepingComputer",
     "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing",
     "added": "2026-12-18T15:00:10+00:00",
-    "expires": "2027-01-02T04:04:39Z"
+    "expires": "2027-01-02T10:34:37Z"
   },
   {
     "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
@@ -77,7 +101,7 @@
     "source": "Dark Reading",
     "summary": "If your team can't report time to ownership, you need to build that metric.",
     "added": "2026-12-18T15:00:00+00:00",
-    "expires": "2027-01-02T04:04:40Z"
+    "expires": "2027-01-02T10:34:38Z"
   },
   {
     "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
@@ -85,31 +109,7 @@
     "source": "Dark Reading",
     "summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
     "added": "2026-12-18T14:00:00+00:00",
-    "expires": "2027-01-02T04:04:40Z"
-  },
-  {
-    "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-    "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-    "source": "The Hacker News",
-    "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers dis",
-    "added": "2026-12-18T12:02:23+00:00",
-    "expires": "2027-01-02T04:04:40Z"
-  },
-  {
-    "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-    "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-    "source": "The Hacker News",
-    "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is ",
-    "added": "2026-12-18T11:37:38+00:00",
-    "expires": "2027-01-02T04:04:40Z"
-  },
-  {
-    "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-    "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-    "source": "The Hacker News",
-    "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications ha",
-    "added": "2026-12-18T11:25:19+00:00",
-    "expires": "2027-01-02T04:04:40Z"
+    "expires": "2027-01-02T10:34:38Z"
   },
   {
     "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
@@ -117,7 +117,7 @@
     "source": "Dark Reading",
     "summary": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
     "added": "2026-12-17T22:55:02+00:00",
-    "expires": "2027-01-02T04:04:40Z"
+    "expires": "2027-01-02T10:34:38Z"
   },
   {
     "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
@@ -125,6 +125,6 @@
     "source": "Krebs on Security",
     "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn the",
     "added": "2026-12-16T03:00:29+00:00",
-    "expires": "2027-01-02T04:04:39Z"
+    "expires": "2027-01-02T10:34:37Z"
   }
 ]
