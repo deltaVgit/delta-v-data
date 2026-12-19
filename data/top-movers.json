@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:15:11Z",
+  "updated_at": "2026-12-19T18:30:14Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "WLD",
-        "name": "Worldcoin",
-        "price": 0.261473,
-        "change_24h": 14.47,
-        "asset": "crypto"
-      },
-      {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.038347,
-        "change_24h": 13.54,
+        "price": 0.038311,
+        "change_24h": 11.1,
         "asset": "crypto"
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 178.38,
-        "change_24h": 9.27,
+        "price": 178.56,
+        "change_24h": 9.08,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.126424,
-        "change_24h": 9.18,
+        "price": 0.12588,
+        "change_24h": 8.87,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": 7.88,
+        "change_24h": 7.84,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ZRO",
+        "name": "LayerZero",
+        "price": 0.715392,
+        "change_24h": 7.21,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 3.68,
-        "change_24h": -7.33,
+        "price": 3.69,
+        "change_24h": -6.96,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.49,
-        "change_24h": -6.48,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEXO",
-        "name": "NEXO",
-        "price": 0.513141,
-        "change_24h": -3.45,
+        "change_24h": -6.92,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
         "price": 3.49,
-        "change_24h": -3.37,
+        "change_24h": -4.41,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NEXO",
+        "name": "NEXO",
+        "price": 0.513354,
+        "change_24h": -3.83,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.050984,
-        "change_24h": -2.92,
+        "price": 0.051109,
+        "change_24h": -3.03,
         "asset": "crypto"
       }
     ]
