@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:30:14Z",
+  "updated_at": "2026-12-19T10:45:10Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "ZRO",
-        "name": "LayerZero",
-        "price": 0.7416,
-        "change_24h": 13.73,
-        "asset": "crypto"
-      },
-      {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 179.01,
-        "change_24h": 13.57,
+        "price": 179.25,
+        "change_24h": 13.27,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": 12.59,
+        "change_24h": 12.79,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ZRO",
+        "name": "LayerZero",
+        "price": 0.742165,
+        "change_24h": 12.73,
         "asset": "crypto"
       },
       {
         "symbol": "UNI",
         "name": "Uniswap",
-        "price": 4.46,
-        "change_24h": 12.15,
+        "price": 4.48,
+        "change_24h": 11.9,
         "asset": "crypto"
       },
       {
         "symbol": "SUI",
         "name": "Sui",
-        "price": 0.615021,
-        "change_24h": 10.25,
+        "price": 0.616858,
+        "change_24h": 10.18,
         "asset": "crypto"
       }
     ],
@@ -119,29 +119,29 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 3.74,
-        "change_24h": -7.96,
+        "price": 3.7,
+        "change_24h": -10.01,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.58,
-        "change_24h": -1.97,
+        "change_24h": -2.08,
         "asset": "crypto"
       },
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.067198,
-        "change_24h": -1.77,
+        "price": 0.067302,
+        "change_24h": -1.5,
         "asset": "crypto"
       },
       {
         "symbol": "EURC",
         "name": "EURC",
         "price": 1.066,
-        "change_24h": -0.51,
+        "change_24h": -0.5,
         "asset": "crypto"
       },
       {
