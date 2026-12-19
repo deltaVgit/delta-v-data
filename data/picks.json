@@ -1,29 +1,101 @@
 {
-  "picks": [
-    {
-      "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
-      "source": "The Block",
-      "category": "macro",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
-      "published_at": "Fri, 18 Dec 2026 16:53:55 +0000",
-      "score": 222.0
-    },
-    {
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "source": "BleepingComputer",
-      "category": "macro",
-      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "published_at": "Fri, 18 Dec 2026 06:24:48 -0500",
-      "score": 195.0
-    },
-    {
-      "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
-      "source": "Decrypt",
-      "category": "market",
-      "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
-      "published_at": "Sat, 19 Dec 2026 15:01:03 +0000",
-      "score": 162.0
-    }
-  ],
-  "updatedAt": "2026-12-19T17:46:41.113841+00:00"
+ "picks": [
+  {
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "published_at": "Fri, 18 Dec 2026 06:24:48 -0500",
+   "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+   "score": 70
+  },
+  {
+   "title": "JUST IN: 🇺🇸 ONE OF AMERICA'S LARGEST MEDICAL TESTING COMPANIES 'QUEST DIAGNOSTICS' HIT BY CYBERATTACK.QUEST SAYS IT WAS BREACHED IN OCTOBER, AFFECTING APPROXIMATELY 2.45 MILLION PEOPLE AND POTENTIALLY",
+   "url": "https://x.com/WatcherGuru/status/2134326251305488810",
+   "source": "MarketNewsFeed [STOCKS]",
+   "published_at": "2026-12-19T16:33:38Z",
+   "summary": "",
+   "score": 38
+  },
+  {
+   "title": "1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach",
+   "url": "https://m.slashdot.org/story/459730",
+   "source": "Hacker News Frontpage",
+   "published_at": "Sat, 19 Dec 2026 15:15:45 +0000",
+   "summary": "Comments URL: Points: 16",
+   "score": 38
+  },
+  {
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "source": "BleepingComputer",
+   "published_at": "Sat, 19 Dec 2026 10:17:34 -0500",
+   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+   "score": 38
+  },
+  {
+   "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+   "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+   "source": "Hacker News Frontpage",
+   "published_at": "Fri, 18 Dec 2026 20:56:56 +0000",
+   "summary": "Comments URL: Points: 6",
+   "score": 38
+  },
+  {
+   "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+   "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+   "source": "Decrypt",
+   "published_at": "Fri, 18 Dec 2026 17:52:03 +0000",
+   "summary": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’s customers.",
+   "score": 38
+  },
+  {
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "source": "BleepingComputer",
+   "published_at": "Fri, 18 Dec 2026 17:41:27 -0500",
+   "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+   "score": 38
+  },
+  {
+   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+   "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+   "source": "BleepingComputer",
+   "published_at": "Fri, 18 Dec 2026 05:20:40 -0500",
+   "summary": "Deloitte, one of the world s largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+   "score": 38
+  },
+  {
+   "title": "1password links November security breach to fake job interview",
+   "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+   "source": "BleepingComputer",
+   "published_at": "Fri, 18 Dec 2026 03:13:51 -0500",
+   "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer s personal computer with malware in a fake job interview. [...]",
+   "score": 38
+  },
+  {
+   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+   "source": "Dark Reading",
+   "published_at": "Fri, 18 Dec 2026 21:36:22 GMT",
+   "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland s will grow more and more common in the AI era.",
+   "score": 34
+  },
+  {
+   "title": "North Korean Hackers Posed as Crypto Firm CITA Lab to Target DevOps Staff: FBI",
+   "url": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+   "source": "Decrypt",
+   "published_at": "Fri, 18 Dec 2026 13:18:36 +0000",
+   "summary": "The FBI said North Korea s TraderTraitor used fake job listings and code review tests to plant malware and steal crypto from companies.",
+   "score": 34
+  },
+  {
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "source": "BleepingComputer",
+   "published_at": "Sat, 19 Dec 2026 10:26:32 -0500",
+   "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI s Codex and Anthropic s Claude Code repositories, among dozens of other projects. [...]",
+   "score": 26
+  }
+ ],
+ "updatedAt": "2026-12-19T17:54:19.688023+00:00"
 }
