@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T08:30:17Z",
+  "updated_at": "2026-12-19T08:45:09Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.039952,
-        "change_24h": 14.92,
+        "symbol": "ZRO",
+        "name": "LayerZero",
+        "price": 0.741525,
+        "change_24h": 13.34,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": 12.62,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ZRO",
-        "name": "LayerZero",
-        "price": 0.734069,
-        "change_24h": 12.05,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "UNI",
-        "name": "Uniswap",
-        "price": 4.47,
-        "change_24h": 11.76,
+        "change_24h": 13.06,
         "asset": "crypto"
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 177.06,
-        "change_24h": 11.58,
+        "price": 177.21,
+        "change_24h": 12.06,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "UNI",
+        "name": "Uniswap",
+        "price": 4.48,
+        "change_24h": 12.01,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "SUI",
+        "name": "Sui",
+        "price": 0.619855,
+        "change_24h": 10.82,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 3.86,
-        "change_24h": -3.81,
+        "price": 3.85,
+        "change_24h": -4.13,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.57,
-        "change_24h": -2.22,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "SKY",
-        "name": "Sky",
-        "price": 0.045664,
-        "change_24h": -1.01,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001732,
-        "change_24h": -0.93,
+        "change_24h": -2.36,
         "asset": "crypto"
       },
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.067414,
-        "change_24h": -0.92,
+        "price": 0.067272,
+        "change_24h": -1.09,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001733,
+        "change_24h": -0.71,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "EURC",
+        "name": "EURC",
+        "price": 1.066,
+        "change_24h": -0.5,
         "asset": "crypto"
       }
     ]
