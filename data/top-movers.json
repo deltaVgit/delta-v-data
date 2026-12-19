@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T07:00:19Z",
+  "updated_at": "2026-12-19T07:15:10Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.65,
-        "change_24h": 14.61,
+        "price": 1.64,
+        "change_24h": 13.9,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "UNI",
+        "name": "Uniswap",
+        "price": 4.47,
+        "change_24h": 11.87,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.03965,
-        "change_24h": 12.28,
+        "price": 0.0394,
+        "change_24h": 10.92,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": 11.44,
+        "change_24h": 10.56,
         "asset": "crypto"
       },
       {
-        "symbol": "UNI",
-        "name": "Uniswap",
-        "price": 4.43,
-        "change_24h": 11.19,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.002845,
-        "change_24h": 9.85,
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "price": 176.0,
+        "change_24h": 10.17,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.57,
-        "change_24h": -3.03,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "SKY",
-        "name": "Sky",
-        "price": 0.045032,
-        "change_24h": -1.56,
+        "price": 1.56,
+        "change_24h": -3.29,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 3.94,
-        "change_24h": -1.41,
+        "price": 3.91,
+        "change_24h": -1.72,
         "asset": "crypto"
       },
       {
-        "symbol": "CRO",
-        "name": "Cronos",
-        "price": 0.034884,
-        "change_24h": -1.27,
+        "symbol": "SKY",
+        "name": "Sky",
+        "price": 0.045062,
+        "change_24h": -1.45,
         "asset": "crypto"
       },
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.067524,
-        "change_24h": -1.09,
+        "price": 0.067851,
+        "change_24h": -1.07,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001732,
+        "change_24h": -0.78,
         "asset": "crypto"
       }
     ]
