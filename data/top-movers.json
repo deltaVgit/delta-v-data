@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T04:30:16Z",
+  "updated_at": "2026-12-19T04:45:09Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.00289,
-        "change_24h": 12.31,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 28.6,
-        "change_24h": 11.48,
-        "asset": "crypto"
-      },
-      {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.253956,
-        "change_24h": 11.0,
+        "price": 0.255089,
+        "change_24h": 11.94,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "price": 0.002881,
+        "change_24h": 11.38,
         "asset": "crypto"
       },
       {
         "symbol": "UNI",
         "name": "Uniswap",
         "price": 4.43,
-        "change_24h": 10.79,
+        "change_24h": 10.98,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 28.42,
+        "change_24h": 10.67,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.6,
-        "change_24h": 10.6,
+        "change_24h": 10.67,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.59,
-        "change_24h": -2.75,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "SKY",
-        "name": "Sky",
-        "price": 0.045156,
-        "change_24h": -2.02,
+        "price": 1.58,
+        "change_24h": -2.67,
         "asset": "crypto"
       },
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.06747,
-        "change_24h": -1.92,
+        "price": 0.067444,
+        "change_24h": -2.18,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001716,
-        "change_24h": -1.72,
+        "price": 0.00171,
+        "change_24h": -2.04,
         "asset": "crypto"
       },
       {
-        "symbol": "EURC",
-        "name": "EURC",
-        "price": 1.067,
-        "change_24h": -0.53,
+        "symbol": "SKY",
+        "name": "Sky",
+        "price": 0.045061,
+        "change_24h": -1.48,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "JST",
+        "name": "JUST",
+        "price": 0.161088,
+        "change_24h": -0.55,
         "asset": "crypto"
       }
     ]
