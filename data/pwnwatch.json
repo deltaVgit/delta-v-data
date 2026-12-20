@@ -1,20 +1,20 @@
 {
   "source": "pwn.watch",
-  "updatedAt": "2026-12-13T09:00:00Z",
-  "generatedAt": "2026-12-20T06:04:38Z",
+  "updatedAt": "2026-12-20T09:00:00Z",
+  "generatedAt": "2026-12-20T12:34:39Z",
   "stats": {
-    "total": 1089,
-    "live": 392,
-    "patchLive": 231,
-    "breachLive": 136,
-    "supplyLive": 25,
-    "criticalLive": 160,
+    "total": 1117,
+    "live": 419,
+    "patchLive": 251,
+    "breachLive": 141,
+    "supplyLive": 27,
+    "criticalLive": 179,
     "unpatchedLive": 23,
-    "partialLive": 124,
-    "patchedLive": 205,
-    "patchCriticalLive": 147,
+    "partialLive": 127,
+    "patchedLive": 224,
+    "patchCriticalLive": 164,
     "patchUnpatchedLive": 18,
-    "patchPartialLive": 26
+    "patchPartialLive": 27
   },
   "supply": [
     {
@@ -166,6 +166,46 @@
       ]
     },
     {
+      "slug": "massimotest2028-github-ci-preview-build-secret-theft-dec-2026",
+      "title": "massimotest2028 PR campaign executes code in gemini-cli & genesis-world CI and targets 7 Vercel/Netlify preview builds",
+      "url": "https://pwn.watch/i/massimotest2028-github-ci-preview-build-secret-theft-dec-2026",
+      "severity": "high",
+      "patchStatus": "partial",
+      "product": "GitHub Actions (workflow_run / pull_request_target), Vercel & Netlify preview builds",
+      "summary": "On Dec 18-19, 2026, a now-deleted GitHub account (massimotest2028, ID 337755175) opened 20 pull requests across 11 public repositories to steal CI secrets without editing workflow files. In google-gemini/gemini-cli and Genesis-Embodied-AI/genesis-world, untrusted fork code ran in",
+      "cveIds": [],
+      "startedAt": "2026-12-18",
+      "updatedAt": "2026-12-20T07:28:00Z",
+      "tags": [
+        "github-actions",
+        "node",
+        "python",
+        "github",
+        "ci-cd",
+        "vercel"
+      ]
+    },
+    {
+      "slug": "redis-ci-cd-github-token-compromise-signing-key-rotation-dec-2026",
+      "title": "Redis CI/CD breach exposes signing key environment; users must rotate packages.redis.io trust keys",
+      "url": "https://pwn.watch/i/redis-ci-cd-github-token-compromise-signing-key-rotation-dec-2026",
+      "severity": "high",
+      "patchStatus": "partial",
+      "product": "Redis Open Source Linux packages (packages.redis.io), Redis CI/CD & GitHub repositories",
+      "summary": "On Dec 13–14, 2026, an attacker breached an internal Redis test-result service, harvested credentials including two engineer GitHub tokens, and pushed 27 secret-dumping GitHub Actions workflows across internal and nine public repositories (including memtier_benchmark, RediSearch,",
+      "cveIds": [],
+      "startedAt": "2026-12-13",
+      "updatedAt": "2026-12-17T18:00:00Z",
+      "tags": [
+        "github-actions",
+        "linux",
+        "redis",
+        "supply-chain",
+        "key-compromise",
+        "secrets"
+      ]
+    },
+    {
       "slug": "fivetran-terraform-provider-ci-secret-theft-signing-key-dec-2026",
       "title": "Fivetran Terraform provider CI attack: three write-access accounts steal secrets, release-signing key likely taken",
       "url": "https://pwn.watch/i/fivetran-terraform-provider-ci-secret-theft-signing-key-dec-2026",
@@ -184,177 +224,143 @@
         "github",
         "ci-cd"
       ]
-    },
-    {
-      "slug": "hashicorp-github-bot-accounts-release-keys-stolen-dec-2026",
-      "title": "Hijacked HashiCorp bot accounts steal release-signing keys and CI secrets from Vault, Packer and Terraform provider repos",
-      "url": "https://pwn.watch/i/hashicorp-github-bot-accounts-release-keys-stolen-dec-2026",
-      "severity": "high",
-      "patchStatus": "unpatched",
-      "product": "HashiCorp Vault, Consul, Packer, Terraform providers (AWS, Google, Azure, HCP), developer.hashicorp.com and HCP Terraform (Terraform Cloud)",
-      "summary": "On Dec 5, 2026 two HashiCorp GitHub bot accounts, hc-github-team-secure-vault-core and hashibot-web, pushed branches and short-lived pull requests to 12 hashicorp repositories with GitHub Actions workflows and Go tests that dump CI/CD secrets and request cloud OIDC tokens. Aikido",
-      "cveIds": [],
-      "startedAt": "2026-12-05",
-      "updatedAt": "2026-12-12T14:30:00Z",
-      "tags": [
-        "github-actions",
-        "go",
-        "devtools",
-        "terraform",
-        "github",
-        "ci-cd"
-      ]
-    },
-    {
-      "slug": "g-skill-website-download-links-hijacked-backdoor-dec-2026",
-      "title": "G.SKILL's official site served backdoored software downloads from gskill[.]cfd",
-      "url": "https://pwn.watch/i/g-skill-website-download-links-hijacked-backdoor-dec-2026",
-      "severity": "high",
-      "patchStatus": "unpatched",
-      "product": "G.SKILL software downloads (e.g. Trident Z Lighting Control) from gskill.com",
-      "summary": "Download links on gskill.com, the site of PC memory and peripheral maker G.SKILL, were changed to point at an attacker domain, gskill[.]cfd (registered Dec 1 2026). BleepingComputer confirmed the ZIPs held an unsigned MSI that installs into a TechMaxliteTechSoft folder and abuses",
-      "cveIds": [],
-      "startedAt": "2026-12-04",
-      "updatedAt": "2026-12-05T00:00:00Z",
-      "tags": [
-        "supply-chain",
-        "watering-hole",
-        "malware",
-        "backdoor",
-        "windows",
-        "electron"
-      ]
     }
   ],
   "patch": [
     {
-      "slug": "wollomatic-socket-proxy-bind-mount-restriction-bypass-cve-2026-150514",
-      "title": "wollomatic socket-proxy 1.8.0–1.12.3: -allowbindmountfrom bypass gives host filesystem access (CVE-2026-150514)",
-      "url": "https://pwn.watch/i/wollomatic-socket-proxy-bind-mount-restriction-bypass-cve-2026-150514",
+      "slug": "agenta-default-auth-key-takeover-cve-2026-155908",
+      "title": "Agenta default AGENTA_AUTH_KEY grants unauthenticated admin takeover (CVE-2026-155908, CVSS 9.8)",
+      "url": "https://pwn.watch/i/agenta-default-auth-key-takeover-cve-2026-155908",
       "severity": "critical",
       "patchStatus": "patched",
-      "product": "wollomatic socket-proxy (Docker socket proxy)",
-      "summary": "wollomatic/socket-proxy, a Docker socket proxy often used in front of Traefik (3.4M Docker Hub pulls), has an optional `-allowbindmountfrom` / `SP_ALLOWBINDMOUNTFROM` allowlist that limits which host directories clients can bind-mount. In 1.8.0 through 1.12.3 the check did not co",
+      "product": "Agenta (self-hosted)",
+      "summary": "Self-hosted Agenta versions prior to 0.133.2 accept the placeholder credential 'replace-me' when AGENTA_AUTH_KEY is unset or unchanged (CVE-2026-155908, CVSS 9.8). Unauthenticated attackers can call /api/admin/ routes with 'Authorization: Access replace-me' to reset passwords, mi",
       "cveIds": [
-        "CVE-2026-150514"
+        "CVE-2026-155908"
       ],
-      "startedAt": "2026-12-12",
-      "updatedAt": "2026-12-12T02:10:00Z",
+      "startedAt": "2026-12-18",
+      "updatedAt": "2026-12-18T21:33:00Z",
       "tags": [
-        "docker",
-        "go",
-        "authz-bypass",
-        "container-escape",
-        "swarm",
+        "ai",
+        "python",
+        "hardcoded-credentials",
+        "auth-bypass",
+        "unauthenticated",
         "self-hosted"
       ]
     },
     {
-      "slug": "tedious-bulkload-column-name-sql-injection-cve-2026-150443",
-      "title": "tedious (Node.js SQL Server driver): T-SQL injection via BulkLoad column names (CVE-2026-150443)",
-      "url": "https://pwn.watch/i/tedious-bulkload-column-name-sql-injection-cve-2026-150443",
+      "slug": "llama-cpp-ggml-rpc-oob-cve-2026-155920",
+      "title": "llama.cpp ggml-rpc unauthenticated out-of-bounds read/write (CVE-2026-155920, CVSS 9.8)",
+      "url": "https://pwn.watch/i/llama-cpp-ggml-rpc-oob-cve-2026-155920",
       "severity": "critical",
       "patchStatus": "patched",
-      "product": "tedious (npm), and through it the mssql package",
-      "summary": "tedious, the TDS driver behind the popular `mssql` package (about 9.5M weekly npm downloads), built bulk-insert SQL by wrapping column names passed to `BulkLoad.addColumn()` in `[` `]` without escaping `]`. If an application derives bulk-load column names from attacker input, a `",
+      "product": "llama.cpp (ggml-rpc-server)",
+      "summary": "llama.cpp builds b12658 through b13467 contain a critical out-of-bounds read/write vulnerability in deserialize_tensor() inside ggml-rpc-server (CVE-2026-155920, CVSS 9.8). Unauthenticated remote attackers can send a GRAPH_COMPUTE request with a zero-stride quantized tensor to by",
       "cveIds": [
-        "CVE-2026-150443"
+        "CVE-2026-155920"
       ],
-      "startedAt": "2026-12-11",
-      "updatedAt": "2026-12-11T22:00:00Z",
+      "startedAt": "2026-12-18",
+      "updatedAt": "2026-12-18T21:33:00Z",
+      "tags": [
+        "ai",
+        "cpp",
+        "llm-inference",
+        "local-ai",
+        "memory-corruption",
+        "unauthenticated"
+      ]
+    },
+    {
+      "slug": "mitel-micollab-misa-2026-0015-exploited-flaws",
+      "title": "Eight Mitel MiCollab & MiVoice flaws exploited in the wild (MISA-2026-0015, up to CVSS 10.0)",
+      "url": "https://pwn.watch/i/mitel-micollab-misa-2026-0015-exploited-flaws",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI)",
+      "summary": "Mitel disclosed a major vulnerability cluster in MiCollab and MiVoice Business Solution Virtual Instance (MISA-2026-0015) spanning AWV conferencing, MiCollab Client Service, and NuPoint Unified Messaging. Eight CVEs (including CVE-2026-146868 CVSS 9.9, CVE-2026-146888 CVSS 9.0, a",
+      "cveIds": [
+        "CVE-2026-146857",
+        "CVE-2026-146859",
+        "CVE-2026-146868",
+        "CVE-2026-146879"
+      ],
+      "startedAt": "2026-12-18",
+      "updatedAt": "2026-12-18T20:51:00Z",
+      "tags": [
+        "mitel",
+        "rce",
+        "command-injection",
+        "sql-injection",
+        "file-upload",
+        "hardcoded-credentials"
+      ]
+    },
+    {
+      "slug": "zitadel-cross-org-takeover-iam-owner-privesc-dec-2026",
+      "title": "ZITADEL critical cross-org project takeover and IAM_OWNER escalation (CVE-2026-155592, 155594, 155597)",
+      "url": "https://pwn.watch/i/zitadel-cross-org-takeover-iam-owner-privesc-dec-2026",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "ZITADEL",
+      "summary": "ZITADEL disclosed three critical multi-tenant privilege escalation and authorization bypass vulnerabilities (CVSS 9.6–9.9) allowing org admins or project creators to take over other organizations' projects (CVE-2026-155592), self-assign IAM_OWNER/SYSTEM_OWNER via Management API V",
+      "cveIds": [
+        "CVE-2026-155592",
+        "CVE-2026-155594",
+        "CVE-2026-155597"
+      ],
+      "startedAt": "2026-12-18",
+      "updatedAt": "2026-12-18T15:31:00Z",
+      "tags": [
+        "go",
+        "zitadel",
+        "identity",
+        "authz-bypass",
+        "privilege-escalation",
+        "sso"
+      ]
+    },
+    {
+      "slug": "google-chrome-fileapi-uaf-cve-2026-155242",
+      "title": "Google Chrome 159 patches critical FileAPI use-after-free sandbox escape (CVE-2026-155242, CVSS 9.6)",
+      "url": "https://pwn.watch/i/google-chrome-fileapi-uaf-cve-2026-155242",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "Google Chrome",
+      "summary": "Google released Chrome 159.0.8154.112 on Dec 17, 2026, fixing CVE-2026-155242 (CVSS 9.6), a critical use-after-free in FileAPI that allowed a remote attacker to escape the sandbox and execute arbitrary code via a crafted HTML page.",
+      "cveIds": [
+        "CVE-2026-155242"
+      ],
+      "startedAt": "2026-12-17",
+      "updatedAt": "2026-12-17T21:34:00Z",
+      "tags": [
+        "google",
+        "chrome",
+        "browser",
+        "use-after-free",
+        "sandbox-escape"
+      ]
+    },
+    {
+      "slug": "nodejs-v8-json-parse-uaf-cve-2026-143945",
+      "title": "Node.js 26.x V8 JSON.parse() use-after-free vulnerability (CVE-2026-143945, CVSS 9.8)",
+      "url": "https://pwn.watch/i/nodejs-v8-json-parse-uaf-cve-2026-143945",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "Node.js 26.x (V8 JSON parser)",
+      "summary": "Node.js disclosed CVE-2026-143945 (CVSS 9.8), a use-after-free in V8's iterative JSON parser affecting Node.js 26.0.0 through 26.15.0. Deeply nested malformed JSON causes JsonParser::ParseJsonValue() to return early without unwinding its continuation stack, releasing HandleScopes",
+      "cveIds": [
+        "CVE-2026-143945"
+      ],
+      "startedAt": "2026-12-17",
+      "updatedAt": "2026-12-18T02:01:00Z",
       "tags": [
         "node",
-        "npm",
-        "sql-injection",
-        "sql-server",
-        "database"
-      ]
-    },
-    {
-      "slug": "vbulletin-unauthenticated-content-deletion-cve-2026-137331",
-      "title": "vBulletin CVE-2026-137331 (CVSS 9.1): unauthenticated guests can permanently delete any post, PM or channel; fixed in Patch Level 2",
-      "url": "https://pwn.watch/i/vbulletin-unauthenticated-content-deletion-cve-2026-137331",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "vBulletin (self-hosted)",
-      "summary": "A type juggling flaw in vBulletin's validateDelete() (CVE-2026-137331, CVSS 3.1 9.1 / CVSS 4.0 8.8) lets unauthenticated guests bypass delete permission checks. An attacker appends a letter to the nodeid sent to the content delete AJAX API methods, using the guest security token,",
-      "cveIds": [
-        "CVE-2026-137331"
-      ],
-      "startedAt": "2026-12-11",
-      "updatedAt": "2026-12-11T18:00:00Z",
-      "tags": [
-        "php",
-        "cms",
-        "unauthenticated",
-        "auth-bypass"
-      ]
-    },
-    {
-      "slug": "citrix-netscaler-cve-2026-141110-141123",
-      "title": "Citrix NetScaler: 6 critical flaws in ADC, Gateway, SVM and Console (CVE-2026-141110 to -141123)",
-      "url": "https://pwn.watch/i/citrix-netscaler-cve-2026-141110-141123",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "Citrix NetScaler ADC, Gateway, SVM, Console",
-      "summary": "Citrix patched six critical NetScaler bugs: an unauthenticated auth bypass on the NetScaler SVM management IP (CVE-2026-141110), memory-overflow and memory-safety bugs in Gateway/AAA, LB/CS and feature datapaths that can lead to RCE (CVE-2026-141111/141112/141113), and memory-ove",
-      "cveIds": [
-        "CVE-2026-141110",
-        "CVE-2026-141111",
-        "CVE-2026-141112",
-        "CVE-2026-141113"
-      ],
-      "startedAt": "2026-12-10",
-      "updatedAt": "2026-12-11T08:56:46Z",
-      "tags": [
-        "citrix",
-        "netscaler",
-        "rce",
-        "auth-bypass",
+        "use-after-free",
         "memory-corruption",
-        "privilege-escalation"
-      ]
-    },
-    {
-      "slug": "ledger-sdk-nonce-bias-taproot-private-key-recovery-dec-2026",
-      "title": "Ledger SDK nonce bias leaks private keys from Bitcoin Taproot and 7 other device apps; drained wallets reported",
-      "url": "https://pwn.watch/i/ledger-sdk-nonce-bias-taproot-private-key-recovery-dec-2026",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "Ledger hardware wallets (Nano S, Nano S Plus, Nano X, Nano Gen5, Flex, Stax): Bitcoin app before 2.6.0 (Taproot), Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi and Solar apps",
-      "summary": "Ledger confirmed on Dec 11, 2026 that signatures made by its hardware wallets could leak private keys. A randomness API in the Ledger SDK turned Secure Element TRNG output into signing nonces that were slightly biased, so enough signatures from one key let an attacker recover it ",
-      "cveIds": [],
-      "startedAt": "2026-12-10",
-      "updatedAt": "2026-12-12T14:30:00Z",
-      "tags": [
-        "ledger",
-        "hardware-wallet",
-        "bitcoin",
-        "crypto",
-        "firmware",
-        "key-compromise"
-      ]
-    },
-    {
-      "slug": "microsoft-iis-oob-zero-day-cve-2026-105519",
-      "title": "Microsoft IIS out-of-band fix for exploited zero-day CVE-2026-105519 (path equivalence, Forms auth bypass to RCE, CISA KEV)",
-      "url": "https://pwn.watch/i/microsoft-iis-oob-zero-day-cve-2026-105519",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "Microsoft Internet Information Services (IIS) on Windows 10, Windows 11, Windows Server 2016-2025",
-      "summary": "On Dec 10, 2026 Microsoft shipped an out-of-band Windows update for CVE-2026-105519, an improper resolution of path equivalence flaw (CWE-41) in Internet Information Services. Microsoft rates it Critical (CVSS 3.1 8.1) and marks it as both exploited and publicly disclosed. An una",
-      "cveIds": [
-        "CVE-2026-105519"
-      ],
-      "startedAt": "2026-12-10",
-      "updatedAt": "2026-12-12T11:00:00Z",
-      "tags": [
-        "dotnet",
-        "microsoft",
-        "windows",
-        "zero-day",
-        "exploited",
-        "cisa-kev"
+        "rce",
+        "unauthenticated",
+        "poc"
       ]
     }
   ]

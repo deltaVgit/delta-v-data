@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T06:04:38Z",
+  "updatedAt": "2026-12-20T12:34:39Z",
   "kev": [
     {
       "cve": "CVE-2026-152070",
@@ -223,6 +223,13 @@
       "data": "Dates of birth, Email addresses, Geographic locations, Passwords, Purchases"
     },
     {
+      "name": "Nestle",
+      "domain": "nestle.com",
+      "date": "2026-12-07",
+      "count": 1048287,
+      "data": "Email addresses, Employers, Geographic locations, Job titles, Names"
+    },
+    {
       "name": "BreachForumsBreachedSt",
       "domain": "breached.st",
       "date": "2026-12-03",
@@ -291,13 +298,6 @@
       "date": "2026-10-04",
       "count": 274922,
       "data": "Email addresses, Geographic locations, Names, Usernames"
-    },
-    {
-      "name": "AfD",
-      "domain": "afd.de",
-      "date": "2026-09-09",
-      "count": 345439,
-      "data": "Email addresses, Email messages"
     }
   ]
 }
