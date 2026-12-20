@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T16:15:12Z",
+  "updated_at": "2026-12-20T16:30:19Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,22 +82,22 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 32.03,
-        "change_24h": 13.84,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 3.87,
-        "change_24h": 6.21,
+        "price": 32.33,
+        "change_24h": 14.91,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.040795,
-        "change_24h": 5.95,
+        "price": 0.040844,
+        "change_24h": 5.69,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 3.88,
+        "change_24h": 5.46,
         "asset": "crypto"
       },
       {
@@ -108,10 +108,10 @@
         "asset": "crypto"
       },
       {
-        "symbol": "ARB",
-        "name": "Arbitrum",
-        "price": 0.11326,
-        "change_24h": 3.69,
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.108681,
+        "change_24h": 4.38,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ONDO",
         "name": "Ondo",
-        "price": 0.202864,
-        "change_24h": -8.26,
+        "price": 0.200752,
+        "change_24h": -9.55,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.045243,
-        "change_24h": -7.6,
+        "price": 0.04524,
+        "change_24h": -7.8,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "price": 0.247503,
+        "change_24h": -5.23,
         "asset": "crypto"
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 170.88,
-        "change_24h": -5.54,
+        "price": 171.92,
+        "change_24h": -5.03,
         "asset": "crypto"
       },
       {
         "symbol": "CRO",
         "name": "Cronos",
-        "price": 0.033019,
-        "change_24h": -4.9,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.021586,
-        "change_24h": -4.83,
+        "price": 0.033047,
+        "change_24h": -4.94,
         "asset": "crypto"
       }
     ]
