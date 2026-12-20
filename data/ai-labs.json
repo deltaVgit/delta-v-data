@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-19T23:34:33Z",
+  "updated": "2026-12-20T06:04:33Z",
   "items": [
+    {
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "source": "Simon Willison",
+      "published_at": "2026-12-19T23:56:01+00:00",
+      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Cla",
+      "tag": "ai"
+    },
     {
       "title": "Quoting Maciej Cegłowski",
       "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
@@ -31,14 +39,6 @@
       "source": "Simon Willison",
       "published_at": "2026-12-18T21:31:00+00:00",
       "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata",
-      "tag": "ai"
-    },
-    {
-      "title": "datasette-import-from-url 0.1a1",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-      "source": "Simon Willison",
-      "published_at": "2026-12-18T19:58:31+00:00",
-      "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
       "tag": "ai"
     },
     {
@@ -111,6 +111,38 @@
       "source": "Meta Engineering",
       "published_at": "2026-12-17T00:30:37+00:00",
       "summary": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an external intruder or",
+      "tag": "ai"
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-16T20:03:38+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-16T16:00:35+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-15T18:01:30+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-15T17:53:30+00:00",
+      "summary": "",
       "tag": "ai"
     },
     {
