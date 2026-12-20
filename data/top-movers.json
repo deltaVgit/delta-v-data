@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T09:15:11Z",
+  "updated_at": "2026-12-20T09:30:18Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,15 +82,15 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 29.46,
-        "change_24h": 6.22,
+        "price": 29.69,
+        "change_24h": 6.15,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.77,
-        "change_24h": 6.22,
+        "price": 1.78,
+        "change_24h": 6.13,
         "asset": "crypto"
       },
       {
@@ -103,15 +103,15 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 372.72,
-        "change_24h": 3.35,
+        "price": 373.04,
+        "change_24h": 3.44,
         "asset": "crypto"
       },
       {
-        "symbol": "SKY",
-        "name": "Sky",
-        "price": 0.046223,
-        "change_24h": 2.59,
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.067691,
+        "change_24h": 2.7,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.48,
-        "change_24h": -5.39,
+        "price": 1.47,
+        "change_24h": -6.21,
         "asset": "crypto"
       },
       {
         "symbol": "CRO",
         "name": "Cronos",
-        "price": 0.033149,
-        "change_24h": -5.02,
+        "price": 0.033229,
+        "change_24h": -4.88,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NEXO",
+        "name": "NEXO",
+        "price": 0.507949,
+        "change_24h": -4.88,
         "asset": "crypto"
       },
       {
         "symbol": "SUI",
         "name": "Sui",
-        "price": 0.593603,
-        "change_24h": -4.86,
+        "price": 0.595218,
+        "change_24h": -4.65,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.051781,
-        "change_24h": -4.52,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.021949,
-        "change_24h": -4.41,
+        "price": 0.05199,
+        "change_24h": -4.29,
         "asset": "crypto"
       }
     ]
