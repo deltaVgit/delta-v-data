@@ -1,101 +1,29 @@
 {
- "picks": [
-  {
-   "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
-   "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
-   "source": "The Block",
-   "published_at": "Sat, 19 Dec 2026 18:32:21 +0000",
-   "summary": "Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it.",
-   "score": 74
-  },
-  {
-   "title": "[critical] Barracuda Email Security Gateway unauthenticated command injection (CVE-2026-151754) exploited as zero-day",
-   "url": "https://pwn.watch/i/barracuda-esg-os-command-injection-cve-2026-151754",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Fri, 18 Dec 2026 22:00:00 GMT",
-   "summary": "Barracuda and Mandiant disclosed CVE-2026-151754 (CVSS 4.0 9.2), an unauthenticated OS command injection vulnerability in a mail log-related web endpoint of Barracuda Email Security Gateway (ESG). Crafted mail metadata appearing in processed logs triggers OS command execution; Barracuda observed att",
-   "score": 68
-  },
-  {
-   "title": "[high] Acronis Backup plugin for cPanel & WHM local privilege escalation flaws (CVE-2026-152070, CVE-2026-152079) exploited",
-   "url": "https://pwn.watch/i/acronis-backup-cpanel-whm-lpe-cve-2026-152070-152079",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Fri, 18 Dec 2026 20:51:00 GMT",
-   "summary": "Acronis disclosed two high-severity local privilege escalation flaws (both CVSS 8.8) in the Acronis Backup plugin for cPanel & WHM on Linux: improper authorization in system log collection (CVE-2026-152070) and OS command injection (CVE-2026-152079). CISA added both to the KEV catalog on Dec 18, 202",
-   "score": 68
-  },
-  {
-   "title": "EVAA Freezes All Lending Pools After Roughly $1.21 Million Exploit",
-   "url": "https://thedefiant.io/news/hacks/evaa-freezes-all-lending-pools-after-roughly-1-21-million-exploit",
-   "source": "The Defiant",
-   "published_at": "Sun, 20 Dec 2026 00:42:43 GMT",
-   "summary": "The TON lending protocol says all pool operations remain paused and warns that displayed tsTON balances may be inaccurate.",
-   "score": 40
-  },
-  {
-   "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
-   "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
-   "source": "The Block",
-   "published_at": "Sat, 19 Dec 2026 21:47:34 +0000",
-   "summary": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.",
-   "score": 40
-  },
-  {
-   "title": "[critical] Eight Mitel MiCollab & MiVoice flaws exploited in the wild (MISA-2026-0015, up to CVSS 10.0)",
-   "url": "https://pwn.watch/i/mitel-micollab-misa-2026-0015-exploited-flaws",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Fri, 18 Dec 2026 20:51:00 GMT",
-   "summary": "Mitel disclosed a major vulnerability cluster in MiCollab and MiVoice Business Solution Virtual Instance (MISA-2026-0015) spanning AWV conferencing, MiCollab Client Service, and NuPoint Unified Messaging. Eight CVEs (including CVE-2026-146868 CVSS 9.9, CVE-2026-146888 CVSS 9.0, and CVE-2026-155112 C",
-   "score": 40
-  },
-  {
-   "title": "1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach",
-   "url": "https://m.slashdot.org/story/459730",
-   "source": "Hacker News Frontpage",
-   "published_at": "Sat, 19 Dec 2026 15:15:45 +0000",
-   "summary": "Comments URL: Points: 16",
-   "score": 38
-  },
-  {
-   "title": "1Password to stop using Linux devices after fake job interview led to breach",
-   "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-   "source": "Y Combinator News",
-   "published_at": "Sat, 19 Dec 2026 15:15:45 +0000",
-   "summary": "Comments",
-   "score": 38
-  },
-  {
-   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-   "source": "BleepingComputer",
-   "published_at": "Sat, 19 Dec 2026 10:17:34 -0500",
-   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
-   "score": 38
-  },
-  {
-   "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
-   "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-   "source": "Hacker News Frontpage",
-   "published_at": "Fri, 18 Dec 2026 20:56:56 +0000",
-   "summary": "Comments URL: Points: 6",
-   "score": 38
-  },
-  {
-   "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-   "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
-   "source": "Decrypt",
-   "published_at": "Fri, 18 Dec 2026 17:52:03 +0000",
-   "summary": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’s customers.",
-   "score": 38
-  },
-  {
-   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-   "source": "BleepingComputer",
-   "published_at": "Fri, 18 Dec 2026 17:41:27 -0500",
-   "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
-   "score": 38
-  }
- ],
- "updatedAt": "2026-12-20T13:13:27.811301+00:00"
+  "picks": [
+    {
+      "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
+      "source": "The Block",
+      "category": "macro",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+      "published_at": "Fri, 18 Dec 2026 16:53:55 +0000",
+      "score": 222.0
+    },
+    {
+      "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+      "source": "Decrypt",
+      "category": "market",
+      "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+      "published_at": "Sat, 19 Dec 2026 15:01:03 +0000",
+      "score": 162.0
+    },
+    {
+      "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+      "source": "Dark Reading",
+      "category": "macro",
+      "url": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+      "published_at": "Fri, 18 Dec 2026 14:00:00 GMT",
+      "score": 120.0
+    }
+  ],
+  "updatedAt": "2026-12-20T13:16:47.682782+00:00"
 }
