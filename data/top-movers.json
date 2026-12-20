@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:30:17Z",
+  "updated_at": "2026-12-20T21:45:11Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 31.77,
-        "change_24h": 10.61,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.111173,
-        "change_24h": 6.8,
+        "price": 31.5,
+        "change_24h": 9.16,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 3.89,
-        "change_24h": 6.41,
+        "price": 3.88,
+        "change_24h": 6.69,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.110607,
+        "change_24h": 5.53,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.041149,
-        "change_24h": 6.0,
+        "price": 0.040883,
+        "change_24h": 5.09,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.52,
-        "change_24h": 4.3,
+        "change_24h": 4.08,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ONDO",
         "name": "Ondo",
-        "price": 0.192971,
-        "change_24h": -12.85,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "WLD",
-        "name": "Worldcoin",
-        "price": 0.242875,
-        "change_24h": -6.49,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.021375,
-        "change_24h": -4.37,
+        "price": 0.19183,
+        "change_24h": -13.6,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.127063,
-        "change_24h": -4.29,
+        "price": 0.125445,
+        "change_24h": -7.49,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "price": 0.242213,
+        "change_24h": -6.81,
         "asset": "crypto"
       },
       {
         "symbol": "ICP",
         "name": "Internet Computer",
-        "price": 1.51,
-        "change_24h": -4.03,
+        "price": 1.5,
+        "change_24h": -5.33,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "price": 0.021195,
+        "change_24h": -5.21,
         "asset": "crypto"
       }
     ]
