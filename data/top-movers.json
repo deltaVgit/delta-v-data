@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T17:30:15Z",
+  "updated_at": "2026-12-20T17:45:12Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 31.28,
-        "change_24h": 11.58,
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.11226,
+        "change_24h": 9.08,
         "asset": "crypto"
       },
       {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.109866,
-        "change_24h": 6.82,
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 30.4,
+        "change_24h": 8.62,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.040928,
-        "change_24h": 6.24,
+        "price": 0.040814,
+        "change_24h": 6.23,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 3.88,
-        "change_24h": 5.44,
+        "price": 3.89,
+        "change_24h": 5.94,
         "asset": "crypto"
       },
       {
         "symbol": "ARB",
         "name": "Arbitrum",
-        "price": 0.112396,
-        "change_24h": 3.94,
+        "price": 0.11213,
+        "change_24h": 3.9,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ONDO",
         "name": "Ondo",
-        "price": 0.201701,
-        "change_24h": -8.23,
+        "price": 0.200308,
+        "change_24h": -8.53,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.045301,
-        "change_24h": -6.06,
+        "price": 0.045263,
+        "change_24h": -6.57,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 2.43,
+        "change_24h": -4.69,
         "asset": "crypto"
       },
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.248101,
-        "change_24h": -5.02,
+        "price": 0.248141,
+        "change_24h": -4.57,
         "asset": "crypto"
       },
       {
         "symbol": "CRO",
         "name": "Cronos",
-        "price": 0.03318,
-        "change_24h": -4.56,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "TAO",
-        "name": "Bittensor",
-        "price": 172.6,
-        "change_24h": -3.38,
+        "price": 0.033228,
+        "change_24h": -4.17,
         "asset": "crypto"
       }
     ]
