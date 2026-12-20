@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T11:45:12Z",
+  "updated_at": "2026-12-20T12:00:22Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,15 +82,8 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 29.71,
-        "change_24h": 5.16,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.110812,
-        "change_24h": 4.94,
+        "price": 29.79,
+        "change_24h": 5.5,
         "asset": "crypto"
       },
       {
@@ -101,17 +94,24 @@
         "asset": "crypto"
       },
       {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.76,
-        "change_24h": 3.18,
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.109747,
+        "change_24h": 3.48,
         "asset": "crypto"
       },
       {
-        "symbol": "ENA",
-        "name": "Ethena",
-        "price": 0.125328,
-        "change_24h": 2.06,
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.76,
+        "change_24h": 3.24,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ARB",
+        "name": "Arbitrum",
+        "price": 0.112743,
+        "change_24h": 1.9,
         "asset": "crypto"
       }
     ],
@@ -120,35 +120,35 @@
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.48,
-        "change_24h": -6.15,
+        "change_24h": -6.24,
         "asset": "crypto"
       },
       {
         "symbol": "CRO",
         "name": "Cronos",
-        "price": 0.033224,
-        "change_24h": -5.05,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "TAO",
-        "name": "Bittensor",
-        "price": 173.12,
-        "change_24h": -3.96,
+        "price": 0.033202,
+        "change_24h": -5.17,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.045308,
-        "change_24h": -3.92,
+        "price": 0.045293,
+        "change_24h": -4.54,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "price": 173.04,
+        "change_24h": -4.21,
         "asset": "crypto"
       },
       {
         "symbol": "SUI",
         "name": "Sui",
-        "price": 0.593987,
-        "change_24h": -3.9,
+        "price": 0.593548,
+        "change_24h": -3.83,
         "asset": "crypto"
       }
     ]
