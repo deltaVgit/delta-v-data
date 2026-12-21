@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T11:00:34Z",
+  "updated_at": "2026-12-21T11:15:30Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 3.89,
-        "change_24h": 6.19,
-        "asset": "crypto"
-      },
-      {
         "symbol": "JST",
         "name": "JUST",
-        "price": 0.160471,
-        "change_24h": 2.3,
+        "price": 0.160462,
+        "change_24h": 2.4,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.499244,
-        "change_24h": 2.14,
+        "price": 0.498804,
+        "change_24h": 2.02,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 3.86,
+        "change_24h": 1.55,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "SKY",
+        "name": "Sky",
+        "price": 0.045929,
+        "change_24h": 1.31,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.00171,
-        "change_24h": 1.91,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 30.22,
-        "change_24h": 1.68,
+        "price": 0.001695,
+        "change_24h": 0.87,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.101717,
-        "change_24h": -8.3,
+        "price": 0.1015,
+        "change_24h": -8.72,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.64,
-        "change_24h": -7.22,
+        "change_24h": -7.72,
         "asset": "crypto"
       },
       {
         "symbol": "ZRO",
         "name": "LayerZero",
-        "price": 0.661968,
-        "change_24h": -6.37,
+        "price": 0.661498,
+        "change_24h": -6.49,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 2.45,
+        "change_24h": -6.3,
         "asset": "crypto"
       },
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.236975,
-        "change_24h": -6.33,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "DOT",
-        "name": "Polkadot",
-        "price": 0.558772,
-        "change_24h": -5.91,
+        "price": 0.237292,
+        "change_24h": -5.95,
         "asset": "crypto"
       }
     ]
