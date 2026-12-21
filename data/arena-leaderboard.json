@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "source": "lmarena-mirror+openrouter",
   "perf_meta": {
     "arena_pub": "2026-12-18",
@@ -96,70 +96,70 @@
       "rank": 1,
       "name": "DeepSeek V4.1 Flash 1214",
       "vendor": "deepseek",
-      "score": "98.3T",
+      "score": "110T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 2,
       "name": "DeepSeek V4.1 Flash 1017",
       "vendor": "deepseek",
-      "score": "58.1T",
+      "score": "50.7T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 3,
-      "name": "Muse Ember 1.1 (free)",
-      "vendor": "meta",
-      "score": "13T",
-      "metric": "usage_tokens_7d"
-    },
-    {
-      "rank": 4,
       "name": "DeepSeek V4.1 Flash",
       "vendor": "deepseek",
       "score": "11.6T",
       "metric": "usage_tokens_7d"
     },
     {
+      "rank": 4,
+      "name": "Muse Ember 1.1 (free)",
+      "vendor": "meta",
+      "score": "9.55T",
+      "metric": "usage_tokens_7d"
+    },
+    {
       "rank": 5,
       "name": "GLM 5.3 Flash",
       "vendor": "z-ai",
-      "score": "9.99T",
+      "score": "9.17T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 6,
       "name": "Claude Opus 5.5",
       "vendor": "anthropic",
-      "score": "9.14T",
+      "score": "8.91T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 7,
       "name": "GPT-6 Luna",
       "vendor": "openai",
-      "score": "8.61T",
+      "score": "8.42T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 8,
       "name": "Hy4 flash",
       "vendor": "tencent",
-      "score": "6.37T",
+      "score": "6.34T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 9,
       "name": "Kimi K3.1 Pro",
       "vendor": "moonshotai",
-      "score": "4.61T",
+      "score": "4.82T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 10,
       "name": "Jev 1.13",
       "vendor": "typesafe",
-      "score": "4.26T",
+      "score": "4.25T",
       "metric": "usage_tokens_7d"
     }
   ]
