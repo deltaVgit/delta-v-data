@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T12:45:29Z",
+  "updated_at": "2026-12-21T13:00:32Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,34 +82,34 @@
       {
         "symbol": "JST",
         "name": "JUST",
-        "price": 0.161435,
-        "change_24h": 2.93,
+        "price": 0.161245,
+        "change_24h": 2.4,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.496769,
-        "change_24h": 1.8,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 3.81,
-        "change_24h": 1.32,
+        "price": 0.497329,
+        "change_24h": 1.79,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.039978,
-        "change_24h": 0.78,
+        "price": 0.039944,
+        "change_24h": 1.08,
         "asset": "crypto"
       },
       {
-        "symbol": "EURC",
-        "name": "EURC",
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 3.82,
+        "change_24h": 0.59,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "EURCV",
+        "name": "EUR CoinVertible",
         "price": 1.07,
         "change_24h": 0.42,
         "asset": "crypto"
@@ -117,38 +117,38 @@
     ],
     "losers": [
       {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.101096,
-        "change_24h": -7.0,
-        "asset": "crypto"
-      },
-      {
         "symbol": "ZRO",
         "name": "LayerZero",
-        "price": 0.6611,
-        "change_24h": -6.99,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ARB",
-        "name": "Arbitrum",
-        "price": 0.106275,
-        "change_24h": -6.51,
+        "price": 0.658683,
+        "change_24h": -7.29,
         "asset": "crypto"
       },
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.235931,
-        "change_24h": -6.36,
+        "price": 0.234736,
+        "change_24h": -7.19,
         "asset": "crypto"
       },
       {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.65,
-        "change_24h": -6.31,
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.100422,
+        "change_24h": -6.95,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ARB",
+        "name": "Arbitrum",
+        "price": 0.106065,
+        "change_24h": -6.73,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.541564,
+        "change_24h": -6.59,
         "asset": "crypto"
       }
     ]
