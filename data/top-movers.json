@@ -1,27 +1,34 @@
 {
-  "updated_at": "2026-12-21T18:30:30Z",
+  "updated_at": "2026-12-21T18:45:30Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "ASTS",
         "name": "AST SpaceMobile, Inc.",
-        "price": 32.79,
-        "change_24h": 16.61,
+        "price": 33.08,
+        "change_24h": 17.64,
         "asset": "equity"
       },
       {
         "symbol": "AGLT",
         "name": "Agility Robotics, Inc.",
-        "price": 14.97,
-        "change_24h": 11.0,
+        "price": 15.27,
+        "change_24h": 13.19,
         "asset": "equity"
       },
       {
         "symbol": "ONDS",
         "name": "Ondas Inc",
-        "price": 5.19,
-        "change_24h": 10.9,
+        "price": 5.235,
+        "change_24h": 11.86,
+        "asset": "equity"
+      },
+      {
+        "symbol": "U",
+        "name": "Unity Software Inc.",
+        "price": 55.34,
+        "change_24h": 10.8,
         "asset": "equity"
       },
       {
@@ -30,28 +37,21 @@
         "price": 78.93,
         "change_24h": 9.85,
         "asset": "equity"
-      },
-      {
-        "symbol": "U",
-        "name": "Unity Software Inc.",
-        "price": 54.77,
-        "change_24h": 9.66,
-        "asset": "equity"
       }
     ],
     "losers": [
       {
         "symbol": "VKTX",
         "name": "Viking Therapeutics, Inc.",
-        "price": 28.29,
-        "change_24h": -27.05,
+        "price": 28.33,
+        "change_24h": -26.95,
         "asset": "equity"
       },
       {
         "symbol": "COCO",
         "name": "The Vita Coco Company, Inc.",
-        "price": 56.12,
-        "change_24h": -10.88,
+        "price": 56.27,
+        "change_24h": -10.65,
         "asset": "equity"
       },
       {
@@ -62,17 +62,17 @@
         "asset": "equity"
       },
       {
-        "symbol": "MAAS",
-        "name": "Maase Inc.",
-        "price": 18.31,
-        "change_24h": -9.48,
+        "symbol": "ALAB",
+        "name": "Astera Labs, Inc.",
+        "price": 219.89,
+        "change_24h": -8.62,
         "asset": "equity"
       },
       {
-        "symbol": "ALAB",
-        "name": "Astera Labs, Inc.",
-        "price": 219.82,
-        "change_24h": -8.64,
+        "symbol": "MAAS",
+        "name": "Maase Inc.",
+        "price": 18.64,
+        "change_24h": -7.86,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.508897,
-        "change_24h": 3.81,
+        "price": 0.508179,
+        "change_24h": 3.54,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.046644,
-        "change_24h": 3.45,
+        "price": 0.046336,
+        "change_24h": 2.35,
         "asset": "crypto"
       },
       {
         "symbol": "JST",
         "name": "JUST",
-        "price": 0.160437,
-        "change_24h": 0.85,
+        "price": 0.160553,
+        "change_24h": 1.06,
         "asset": "crypto"
       },
       {
         "symbol": "EURCV",
         "name": "EUR CoinVertible",
         "price": 1.069,
-        "change_24h": 0.3,
+        "change_24h": 0.32,
         "asset": "crypto"
       },
       {
         "symbol": "EURC",
         "name": "EURC",
-        "price": 1.069,
-        "change_24h": 0.25,
+        "price": 1.07,
+        "change_24h": 0.27,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.098369,
-        "change_24h": -13.25,
+        "price": 0.098359,
+        "change_24h": -14.17,
         "asset": "crypto"
       },
       {
         "symbol": "ZRO",
         "name": "LayerZero",
-        "price": 0.644563,
-        "change_24h": -8.8,
+        "price": 0.642248,
+        "change_24h": -8.86,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "price": 0.002608,
+        "change_24h": -8.63,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.59,
-        "change_24h": -8.55,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.002617,
-        "change_24h": -8.41,
+        "change_24h": -8.3,
         "asset": "crypto"
       },
       {
         "symbol": "ARB",
         "name": "Arbitrum",
-        "price": 0.103373,
-        "change_24h": -7.1,
+        "price": 0.103252,
+        "change_24h": -7.26,
         "asset": "crypto"
       }
     ]
