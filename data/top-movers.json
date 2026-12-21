@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T06:45:29Z",
+  "updated_at": "2026-12-21T07:00:31Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 3.82,
-        "change_24h": 6.94,
+        "price": 3.81,
+        "change_24h": 6.52,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.040546,
-        "change_24h": 4.19,
+        "price": 0.040334,
+        "change_24h": 4.03,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 30.86,
-        "change_24h": 3.92,
+        "price": 30.73,
+        "change_24h": 3.65,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.49,
-        "change_24h": 1.82,
+        "change_24h": 2.45,
         "asset": "crypto"
       },
       {
         "symbol": "JST",
         "name": "JUST",
-        "price": 0.159938,
-        "change_24h": 1.29,
+        "price": 0.160422,
+        "change_24h": 1.64,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "WLD",
-        "name": "Worldcoin",
-        "price": 0.242149,
-        "change_24h": -5.56,
-        "asset": "crypto"
-      },
-      {
         "symbol": "ZRO",
         "name": "LayerZero",
-        "price": 0.682513,
-        "change_24h": -5.17,
+        "price": 0.678965,
+        "change_24h": -5.5,
         "asset": "crypto"
       },
       {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.561461,
-        "change_24h": -4.73,
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "price": 0.241715,
+        "change_24h": -5.44,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.48,
-        "change_24h": -4.48,
+        "price": 2.47,
+        "change_24h": -5.07,
         "asset": "crypto"
       },
       {
         "symbol": "ARB",
         "name": "Arbitrum",
-        "price": 0.109684,
-        "change_24h": -4.28,
+        "price": 0.109061,
+        "change_24h": -4.93,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ICP",
+        "name": "Internet Computer",
+        "price": 1.46,
+        "change_24h": -4.23,
         "asset": "crypto"
       }
     ]
