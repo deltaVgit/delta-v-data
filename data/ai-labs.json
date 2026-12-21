@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-21T14:34:55Z",
+  "updated": "2026-12-21T21:04:53Z",
   "items": [
+    {
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "source": "Simon Willison",
+      "published_at": "2026-12-21T20:27:51+00:00",
+      "summary": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows",
+      "tag": "ai"
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-21T18:12:39+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-21T17:08:49+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
+      "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+      "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+      "source": "Meta Engineering",
+      "published_at": "2026-12-21T17:00:08+00:00",
+      "summary": "We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards, and it makes sense for us to accelerate our tran",
+      "tag": "ai"
+    },
+    {
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-21T16:00:00+00:00",
+      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "tag": "ai"
+    },
     {
       "title": "TriAD: A Tri-Mode Autoregressive-Diffusion Language Model",
       "url": "https://arxiv.org/abs/2612.29567",
@@ -42,14 +82,6 @@
       "tag": "ai"
     },
     {
-      "title": "Quoting Maciej Cegłowski",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "source": "Simon Willison",
-      "published_at": "2026-12-19T21:53:24+00:00",
-      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants",
-      "tag": "ai"
-    },
-    {
       "title": "Are Alibaba's B300s in China?",
       "url": "https://www.lesswrong.com/posts/HEDCE4bbWJymkg4yv/are-alibaba-s-b300s-in-china",
       "source": "LessWrong",
@@ -74,14 +106,6 @@
       "tag": "ai"
     },
     {
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-18T05:00:13+00:00",
-      "summary": "",
-      "tag": "ai"
-    },
-    {
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "url": "https://huggingface.co/blog/qwen4-harness-adapters",
       "source": "Hugging Face Blog",
@@ -98,27 +122,11 @@
       "tag": "ai"
     },
     {
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-17T17:52:43+00:00",
-      "summary": "",
-      "tag": "ai"
-    },
-    {
       "title": "Introducing EmbeddingGemma for Biomedicine",
       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
       "source": "Google AI Blog",
       "published_at": "2026-12-17T17:00:00+00:00",
       "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-      "tag": "ai"
-    },
-    {
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-17T17:00:00+00:00",
-      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
       "tag": "ai"
     },
     {
@@ -138,6 +146,38 @@
       "tag": "ai"
     },
     {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-16T20:03:38+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-16T16:00:35+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-15T18:01:30+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-15T17:53:30+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
       "title": "Can you trust Hugging Face downloads as a metric of success?",
       "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
       "source": "Interconnects",
@@ -151,14 +191,6 @@
       "source": "Meta Engineering",
       "published_at": "2026-12-14T17:00:41+00:00",
       "summary": "Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against. We’re experimenting with an AI-assisted pipeline that takes our large library of privacy requirements as input, ",
-      "tag": "ai"
-    },
-    {
-      "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
-      "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
-      "source": "Meta Engineering",
-      "published_at": "2026-12-14T16:59:59+00:00",
-      "summary": "We’re sharing how we applied the methodology we recently used to migrate Meta’s data ingestion system to the migration of our ads ranking data pipelines. This post covers what we reused, what we had to build from scratch, and where we see opportunities to make the next migration ",
       "tag": "ai"
     },
     {
