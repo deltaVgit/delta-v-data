@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:04:37Z",
+  "updatedAt": "2026-12-21T01:34:39Z",
   "kev": [
     {
       "cve": "CVE-2026-152070",
@@ -130,88 +130,60 @@
   ],
   "cves": [
     {
-      "id": "CVE-2026-148952",
+      "id": "CVE-2026-149967",
       "severity": "CRITICAL",
-      "score": 9.9,
-      "description": "A vulnerability was determined in D-Link DIR-685 1.01/2.02b02. The affected element is the function is_valid_DT_TIME of the file /usr/sbin/cm.cgi of the component CGI. This manipulation of the argument starttime causes s",
-      "published": "2026-12-10T00:18:50.300"
+      "score": 9.6,
+      "description": "Pangolin before 1.27.0 contains an incorrect authorization vulnerability in createTarget() and updateTarget() that fails to verify the supplied site belongs to the resource's organization. Attackers holding an API key wi",
+      "published": "2026-12-11T00:17:17.340"
     },
     {
-      "id": "CVE-2026-148958",
-      "severity": "CRITICAL",
-      "score": 9.8,
-      "description": "Deserialization of Untrusted Data vulnerability in Drupal Persistent Visitor Parameters allows Object Injection. This issue affects Persistent Visitor Parameters versions: from 0.0.0 to 2.0.0.",
-      "published": "2026-12-10T00:18:50.550"
-    },
-    {
-      "id": "CVE-2026-142369",
-      "severity": "CRITICAL",
-      "score": 9.2,
-      "description": "Deserialization of Untrusted Data vulnerability in ChromicPDF.Plug in bitcrowd chromic_pdf allows an unauthenticated remote attacker to execute code on the server via a crafted chromic_pdf_cookie request cookie. ChromicP",
-      "published": "2026-12-10T01:17:37.053"
-    },
-    {
-      "id": "CVE-2026-138613",
+      "id": "CVE-2026-149959",
       "severity": "HIGH",
-      "score": 8.7,
-      "description": "Improper authorization in the REST entity-list API in openEQUELLA allows authenticated users to bypass entity-level access controls by supplying a caller-controlled privilege parameter allowing an attacker to retrieve OA",
-      "published": "2026-12-10T01:17:36.920"
+      "score": 8.3,
+      "description": "Kite before 0.19.0 contains a cross-site WebSocket hijacking vulnerability because the shared upgrader in pkg/wsutil/wsutil.go accepts every request origin. Attackers controlling a same-site page can lure signed-in users",
+      "published": "2026-12-11T00:17:15.857"
     },
     {
-      "id": "CVE-2026-138609",
-      "severity": "HIGH",
-      "score": 8.7,
-      "description": "Missing authorization in the RemoteTLEUserService.searchUsers method in openEQUELLA before 2026.1 allows any authenticated non-guest user to retrieve the complete internal user directory via Spring HTTP Invoker endpoints",
-      "published": "2026-12-10T01:17:36.653"
-    },
-    {
-      "id": "CVE-2026-138608",
-      "severity": "HIGH",
-      "score": 8.6,
-      "description": "Missing authorization in the RemoteUserService.getReadOnlyPluginConfig method in openEQUELLA allows any authenticated non-guest user to retrieve sensitive configuration data via Spring HTTP Invoker endpoints. An attacker",
-      "published": "2026-12-10T01:17:36.497"
-    },
-    {
-      "id": "CVE-2026-148959",
-      "severity": "HIGH",
-      "score": 8.2,
-      "description": "Authentication Bypass Using an Alternate Path or Channel vulnerability in Drupal BankID allows Authentication Bypass. This issue affects BankID versions: from 0.0.0 to 1.0.15.",
-      "published": "2026-12-10T00:18:50.667"
-    },
-    {
-      "id": "CVE-2026-148967",
-      "severity": "HIGH",
-      "score": 8.1,
-      "description": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in Drupal Webform allows Path Traversal. This issue affects Webform versions: from 0.0.0 to 6.2.13, from 6.3.0 to 6.3.2.",
-      "published": "2026-12-10T00:18:51.510"
-    },
-    {
-      "id": "CVE-2026-148966",
-      "severity": "HIGH",
-      "score": 8.1,
-      "description": "Improperly Controlled Modification of Dynamically-Determined Object Attributes vulnerability in Drupal Webform allows Object Injection. This issue affects Webform versions: from 0.0.0 to 6.2.13, from 6.3.0 to 6.3.2.",
-      "published": "2026-12-10T00:18:51.377"
-    },
-    {
-      "id": "CVE-2026-148951",
+      "id": "CVE-2026-149986",
       "severity": "HIGH",
       "score": 7.5,
-      "description": "A vulnerability was found in D-Link DIR-830M and DWR-921 up to 20261118. Impacted is the function json_loads of the file /usr/sbin/anweb of the component JSON Request Parser. The manipulation results in uncontrolled recu",
-      "published": "2026-12-10T00:18:50.050"
+      "description": "Mailu before 2024.06.74 contains an incorrect authorization vulnerability in its Nginx configuration that allows unauthenticated attackers to bypass the /internal route restriction via the unanchored ~ /api regex locatio",
+      "published": "2026-12-11T00:17:20.950"
     },
     {
-      "id": "CVE-2026-148960",
+      "id": "CVE-2026-149978",
       "severity": "HIGH",
-      "score": 7.4,
-      "description": "Deserialization of Untrusted Data vulnerability in Drupal Spambot allows Object Injection. This issue affects Spambot versions: from 0.0.0 to 1.5.0.",
-      "published": "2026-12-10T00:18:50.767"
+      "score": 7.5,
+      "description": "Bastillion before 6.0.5 contains an insufficient session expiration vulnerability in the /admin/terms.ws terminal WebSocket because SecureShellWS checks authentication only in onOpen(). Users with an already open WebSock",
+      "published": "2026-12-11T00:17:19.410"
     },
     {
-      "id": "CVE-2026-148938",
+      "id": "CVE-2026-149957",
       "severity": "HIGH",
-      "score": 7.3,
-      "description": "A security flaw has been discovered in SourceCodester Online Job Portal 1.0. Affected is an unknown function of the file Admin/EditUser.php. The manipulation of the argument UserId results in missing authentication. The ",
-      "published": "2026-12-10T00:18:49.553"
+      "score": 7.5,
+      "description": "VoidAuth 1.18.1 before 1.19.2 contains an infinite loop vulnerability in its optional LDAP server where readLength() decodes four-byte BER lengths into negative values. Unauthenticated attackers can send a six-byte frame",
+      "published": "2026-12-11T00:17:15.487"
+    },
+    {
+      "id": "CVE-2026-149956",
+      "severity": "HIGH",
+      "score": 7.5,
+      "description": "aiortc before 1.17.0 contains an infinite loop vulnerability in decode_params() that allows remote WebRTC peers to exhaust memory by sending zero-length SCTP chunk parameters. Attackers completing the DTLS handshake can ",
+      "published": "2026-12-11T00:17:15.230"
+    },
+    {
+      "id": "CVE-2026-149952",
+      "severity": "HIGH",
+      "score": 7.5,
+      "description": "Pangolin 1.19.3 before 1.27.2 contains a missing authorization vulnerability in the /rdp, /ssh and /vnc browser gateway pages that trusts the client-supplied p-host header. Unauthenticated attackers who know a resource's",
+      "published": "2026-12-11T00:17:14.473"
+    },
+    {
+      "id": "CVE-2026-149954",
+      "severity": "HIGH",
+      "score": 7.1,
+      "description": "smolvm before 1.36.0 contains a link following vulnerability in safe_unpack_skipping() that allows attackers to escape the extraction root via symlinks planted in earlier layers of multi-layer .smolmachine packs. Attacke",
+      "published": "2026-12-11T00:17:14.847"
     }
   ],
   "breaches": [
