@@ -1,101 +1,29 @@
 {
- "picks": [
-  {
-   "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
-   "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
-   "source": "The Block",
-   "published_at": "Sat, 19 Dec 2026 18:32:21 +0000",
-   "summary": "Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it.",
-   "score": 74
-  },
-  {
-   "title": "[critical] Barracuda Email Security Gateway unauthenticated command injection (CVE-2026-151754) exploited as zero-day",
-   "url": "https://pwn.watch/i/barracuda-esg-os-command-injection-cve-2026-151754",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Fri, 18 Dec 2026 22:00:00 GMT",
-   "summary": "Barracuda and Mandiant disclosed CVE-2026-151754 (CVSS 4.0 9.2), an unauthenticated OS command injection vulnerability in a mail log-related web endpoint of Barracuda Email Security Gateway (ESG). Crafted mail metadata appearing in processed logs triggers OS command execution; Barracuda observed att",
-   "score": 68
-  },
-  {
-   "title": "[high] Acronis Backup plugin for cPanel & WHM local privilege escalation flaws (CVE-2026-152070, CVE-2026-152079) exploited",
-   "url": "https://pwn.watch/i/acronis-backup-cpanel-whm-lpe-cve-2026-152070-152079",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Fri, 18 Dec 2026 20:51:00 GMT",
-   "summary": "Acronis disclosed two high-severity local privilege escalation flaws (both CVSS 8.8) in the Acronis Backup plugin for cPanel & WHM on Linux: improper authorization in system log collection (CVE-2026-152070) and OS command injection (CVE-2026-152079). CISA added both to the KEV catalog on Dec 18, 202",
-   "score": 68
-  },
-  {
-   "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
-   "url": "https://www.petervijeh.com/projects/hacks-and-outages",
-   "source": "Hacker News Frontpage",
-   "published_at": "Sun, 20 Dec 2026 23:18:37 +0000",
-   "summary": "Comments URL: Points: 201",
-   "score": 62
-  },
-  {
-   "title": "SlowMist Warns of Wider Use of Two iPhone Exploits",
-   "url": "https://thedefiant.io/news/security/slowmist-warns-of-wider-use-of-two-iphone-exploits",
-   "source": "The Defiant",
-   "published_at": "Mon, 21 Dec 2026 05:54:34 GMT",
-   "summary": "The firm’s security chief cited banking sites and food-delivery apps. Apple has issued fixes for the known exploits.",
-   "score": 40
-  },
-  {
-   "title": "Doge.gay Bridge Exploit Yields 1,353 ETH in One Sale",
-   "url": "https://thedefiant.io/news/hacks/doge-gay-bridge-exploit-yields-1-353-eth-in-one-sale",
-   "source": "The Defiant",
-   "published_at": "Mon, 21 Dec 2026 05:05:21 GMT",
-   "summary": "The Ethereum trade involved about 100 billion newly minted tokens. The bridge’s wrapped DOGE is distinct from native Dogecoin.",
-   "score": 40
-  },
-  {
-   "title": "Panoptic and EVAA Keep Markets Paused After Exploits",
-   "url": "https://thedefiant.io/news/hacks/panoptic-and-evaa-keep-markets-paused-after-exploits",
-   "source": "The Defiant",
-   "published_at": "Mon, 21 Dec 2026 04:36:06 GMT",
-   "summary": "Panoptic’s V2 trading interface is still disabled, and EVAA says users cannot borrow or withdraw from any of its four lending pools.",
-   "score": 40
-  },
-  {
-   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-   "source": "BleepingComputer",
-   "published_at": "Sun, 20 Dec 2026 22:53:54 -0500",
-   "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
-   "score": 40
-  },
-  {
-   "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
-   "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
-   "source": "The Block",
-   "published_at": "Sat, 19 Dec 2026 21:47:34 +0000",
-   "summary": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.",
-   "score": 40
-  },
-  {
-   "title": "[critical] Eight Mitel MiCollab & MiVoice flaws exploited in the wild (MISA-2026-0015, up to CVSS 10.0)",
-   "url": "https://pwn.watch/i/mitel-micollab-misa-2026-0015-exploited-flaws",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Fri, 18 Dec 2026 20:51:00 GMT",
-   "summary": "Mitel disclosed a major vulnerability cluster in MiCollab and MiVoice Business Solution Virtual Instance (MISA-2026-0015) spanning AWV conferencing, MiCollab Client Service, and NuPoint Unified Messaging. Eight CVEs (including CVE-2026-146868 CVSS 9.9, CVE-2026-146888 CVSS 9.0, and CVE-2026-155112 C",
-   "score": 40
-  },
-  {
-   "title": "1Password to stop using Linux devices after fake job interview led to breach",
-   "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-   "source": "Y Combinator News",
-   "published_at": "Sat, 19 Dec 2026 15:15:45 +0000",
-   "summary": "Comments",
-   "score": 38
-  },
-  {
-   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-   "source": "BleepingComputer",
-   "published_at": "Sat, 19 Dec 2026 10:17:34 -0500",
-   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
-   "score": 38
-  }
- ],
- "updatedAt": "2026-12-21T09:51:15.114356+00:00"
+  "picks": [
+    {
+      "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+      "source": "The Block",
+      "category": "cyber",
+      "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+      "published_at": "Sat, 19 Dec 2026 18:32:21 +0000",
+      "score": 207.0
+    },
+    {
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "source": "BleepingComputer",
+      "category": "cyber",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "published_at": "Sun, 20 Dec 2026 22:53:54 -0500",
+      "score": 180.0
+    },
+    {
+      "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+      "source": "Decrypt",
+      "category": "market",
+      "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+      "published_at": "Sat, 19 Dec 2026 15:01:03 +0000",
+      "score": 162.0
+    }
+  ],
+  "updatedAt": "2026-12-21T10:02:22.766994+00:00"
 }
