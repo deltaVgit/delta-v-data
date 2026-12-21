@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T22:30:31Z",
+  "updated_at": "2026-12-21T22:45:30Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.078483,
-        "change_24h": 3.65,
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.508287,
+        "change_24h": 4.24,
         "asset": "crypto"
       },
       {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.507016,
-        "change_24h": 3.55,
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.07854,
+        "change_24h": 4.0,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "INJ",
+        "name": "Injective",
+        "price": 4.92,
+        "change_24h": 1.77,
         "asset": "crypto"
       },
       {
         "symbol": "JST",
         "name": "JUST",
-        "price": 0.160574,
-        "change_24h": 0.71,
+        "price": 0.160773,
+        "change_24h": 1.08,
         "asset": "crypto"
       },
       {
-        "symbol": "EURSAFO",
-        "name": "Spiko Amundi Overnight Swap Fund (EUR)",
-        "price": 1.092,
-        "change_24h": 0.31,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "EUTBL",
-        "name": "Spiko EU T-Bills Money Market Fund",
-        "price": 1.14,
-        "change_24h": 0.3,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 3.85,
+        "change_24h": 0.85,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.098218,
-        "change_24h": -9.19,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 617.0,
-        "change_24h": -7.13,
+        "price": 0.098486,
+        "change_24h": -6.92,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.59,
-        "change_24h": -6.97,
+        "change_24h": -6.61,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 29.16,
-        "change_24h": -6.92,
+        "price": 29.36,
+        "change_24h": -6.3,
         "asset": "crypto"
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.002611,
-        "change_24h": -6.81,
+        "price": 0.002615,
+        "change_24h": -6.17,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 618.98,
+        "change_24h": -6.04,
         "asset": "crypto"
       }
     ]
