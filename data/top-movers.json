@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T04:15:11Z",
+  "updated_at": "2026-12-21T04:30:17Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 3.73,
-        "change_24h": 6.23,
-        "asset": "crypto"
-      },
-      {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.040978,
-        "change_24h": 5.8,
+        "price": 0.040995,
+        "change_24h": 7.08,
         "asset": "crypto"
       },
       {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.107483,
-        "change_24h": 4.34,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 3.72,
+        "change_24h": 5.22,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 30.76,
-        "change_24h": 3.64,
+        "price": 30.87,
+        "change_24h": 4.13,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.106469,
+        "change_24h": 3.29,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 67.09,
-        "change_24h": 1.68,
+        "price": 67.55,
+        "change_24h": 2.09,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ONDO",
         "name": "Ondo",
-        "price": 0.18847,
-        "change_24h": -13.75,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "SKY",
-        "name": "Sky",
-        "price": 0.044437,
-        "change_24h": -5.47,
+        "price": 0.187966,
+        "change_24h": -14.18,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.45,
-        "change_24h": -4.94,
+        "price": 2.47,
+        "change_24h": -4.63,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "SKY",
+        "name": "Sky",
+        "price": 0.04471,
+        "change_24h": -4.59,
         "asset": "crypto"
       },
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.243508,
-        "change_24h": -4.74,
+        "price": 0.24411,
+        "change_24h": -4.21,
         "asset": "crypto"
       },
       {
-        "symbol": "ZRO",
-        "name": "LayerZero",
-        "price": 0.683624,
-        "change_24h": -4.22,
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "price": 0.002765,
+        "change_24h": -3.86,
         "asset": "crypto"
       }
     ]
