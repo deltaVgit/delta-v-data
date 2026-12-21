@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-21T01:34:34Z",
+  "updated": "2026-12-21T08:04:54Z",
   "items": [
+    {
+      "title": "TriAD: A Tri-Mode Autoregressive-Diffusion Language Model",
+      "url": "https://arxiv.org/abs/2612.29567",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "summary": "arXiv:2612.29567v1 Announce Type: new Abstract: Standard autoregressive (AR) decoding generates one token per sequence per forward pass, limiting throughput. Diffusion language models predict multiple tokens in parallel, but many AR-to-diffusion conversion methods rely on costly ",
+      "tag": "ai"
+    },
+    {
+      "title": "LLMs Judge You Harshly When You Speak Figuratively",
+      "url": "https://arxiv.org/abs/2612.29571",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "summary": "arXiv:2612.29571v1 Announce Type: new Abstract: LLMs are increasingly used to judge people and their work, from moral advice to scientific paper review. We show that these judgments become harsher when the question is phrased figuratively. Given a moral scenario, we rewrite only ",
+      "tag": "ai"
+    },
+    {
+      "title": "Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood",
+      "url": "https://arxiv.org/abs/2612.29610",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "summary": "arXiv:2612.29610v1 Announce Type: new Abstract: Item Response Theory (IRT) is increasingly used to rank language models, analyze benchmarks, and reduce evaluation cost. Yet conventional IRT estimation was developed for a response matrix geometry with many examinees and comparativ",
+      "tag": "ai"
+    },
     {
       "title": "The Web Component (Datasette Advent Day 20)",
       "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
