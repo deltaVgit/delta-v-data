@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T14:00:33Z",
+  "updated_at": "2026-12-21T14:15:30Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.498616,
-        "change_24h": 1.57,
+        "price": 0.497585,
+        "change_24h": 1.82,
         "asset": "crypto"
       },
       {
         "symbol": "FIGR_HELOC",
         "name": "Figure Heloc",
         "price": 1.075,
-        "change_24h": 0.95,
+        "change_24h": 0.8,
         "asset": "crypto"
       },
       {
         "symbol": "JST",
         "name": "JUST",
-        "price": 0.160497,
-        "change_24h": 0.84,
+        "price": 0.160365,
+        "change_24h": 0.75,
         "asset": "crypto"
       },
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 3.84,
-        "change_24h": 0.7,
+        "symbol": "EURCV",
+        "name": "EUR CoinVertible",
+        "price": 1.07,
+        "change_24h": 0.45,
         "asset": "crypto"
       },
       {
-        "symbol": "EURC",
-        "name": "EURC",
-        "price": 1.071,
-        "change_24h": 0.42,
+        "symbol": "EURSAFO",
+        "name": "Spiko Amundi Overnight Swap Fund (EUR)",
+        "price": 1.093,
+        "change_24h": 0.44,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "ZRO",
-        "name": "LayerZero",
-        "price": 0.654997,
-        "change_24h": -9.93,
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.525179,
+        "change_24h": -10.32,
         "asset": "crypto"
       },
       {
         "symbol": "ARB",
         "name": "Arbitrum",
-        "price": 0.105497,
-        "change_24h": -9.5,
+        "price": 0.105175,
+        "change_24h": -8.35,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ZRO",
+        "name": "LayerZero",
+        "price": 0.65449,
+        "change_24h": -8.24,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.099206,
+        "change_24h": -7.64,
         "asset": "crypto"
       },
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.232823,
-        "change_24h": -9.44,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 643.23,
-        "change_24h": -8.32,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 2.43,
-        "change_24h": -7.99,
+        "price": 0.232346,
+        "change_24h": -7.43,
         "asset": "crypto"
       }
     ]
