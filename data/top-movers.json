@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:00:30Z",
+  "updated_at": "2026-12-21T21:15:30Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -20,22 +20,22 @@
       {
         "symbol": "LYNX",
         "name": "Lyntris Inc.",
-        "price": 17.5,
-        "change_24h": 15.75,
+        "price": 17.49,
+        "change_24h": 15.67,
         "asset": "equity"
       },
       {
         "symbol": "HAWK",
         "name": "HawkEye 360, Inc.",
-        "price": 22.99,
-        "change_24h": 12.64,
+        "price": 23.0,
+        "change_24h": 12.69,
         "asset": "equity"
       },
       {
-        "symbol": "ONDS",
-        "name": "Ondas Inc",
-        "price": 5.15,
-        "change_24h": 10.04,
+        "symbol": "RIVN",
+        "name": "Rivian Automotive, Inc.",
+        "price": 13.86,
+        "change_24h": 10.26,
         "asset": "equity"
       }
     ],
@@ -43,8 +43,8 @@
       {
         "symbol": "VKTX",
         "name": "Viking Therapeutics, Inc.",
-        "price": 28.02,
-        "change_24h": -27.73,
+        "price": 28.03,
+        "change_24h": -27.72,
         "asset": "equity"
       },
       {
@@ -57,15 +57,15 @@
       {
         "symbol": "MBX",
         "name": "MBX Biosciences, Inc.",
-        "price": 69.71,
-        "change_24h": -11.67,
+        "price": 69.86,
+        "change_24h": -11.48,
         "asset": "equity"
       },
       {
         "symbol": "ELF",
         "name": "e.l.f. Beauty, Inc.",
-        "price": 101.23,
-        "change_24h": -9.45,
+        "price": 101.29,
+        "change_24h": -9.4,
         "asset": "equity"
       },
       {
@@ -82,22 +82,22 @@
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.506239,
-        "change_24h": 2.94,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "JST",
-        "name": "JUST",
-        "price": 0.160443,
-        "change_24h": 0.63,
+        "price": 0.507328,
+        "change_24h": 3.26,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.076596,
-        "change_24h": 0.49,
+        "price": 0.077339,
+        "change_24h": 1.84,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "JST",
+        "name": "JUST",
+        "price": 0.160519,
+        "change_24h": 0.6,
         "asset": "crypto"
       },
       {
@@ -110,45 +110,45 @@
       {
         "symbol": "EURC",
         "name": "EURC",
-        "price": 1.07,
-        "change_24h": 0.26,
+        "price": 1.069,
+        "change_24h": 0.24,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.35,
-        "change_24h": -12.11,
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.097458,
+        "change_24h": -12.71,
         "asset": "crypto"
       },
       {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.09742,
-        "change_24h": -12.1,
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "price": 1.34,
+        "change_24h": -12.64,
         "asset": "crypto"
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.002602,
-        "change_24h": -9.07,
+        "price": 0.002601,
+        "change_24h": -8.86,
         "asset": "crypto"
       },
       {
         "symbol": "ZRO",
         "name": "LayerZero",
-        "price": 0.638927,
-        "change_24h": -8.52,
+        "price": 0.637189,
+        "change_24h": -8.85,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 618.64,
-        "change_24h": -8.31,
+        "price": 619.58,
+        "change_24h": -7.99,
         "asset": "crypto"
       }
     ]
