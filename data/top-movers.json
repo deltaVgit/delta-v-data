@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T08:30:30Z",
+  "updated_at": "2026-12-21T08:45:29Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 3.8,
-        "change_24h": 4.75,
+        "price": 3.81,
+        "change_24h": 3.74,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 30.34,
-        "change_24h": 2.75,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.040094,
-        "change_24h": 2.09,
+        "price": 30.41,
+        "change_24h": 2.92,
         "asset": "crypto"
       },
       {
         "symbol": "JST",
         "name": "JUST",
-        "price": 0.158806,
-        "change_24h": 1.75,
+        "price": 0.15969,
+        "change_24h": 2.62,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001708,
-        "change_24h": 1.53,
+        "price": 0.001714,
+        "change_24h": 1.89,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.039963,
+        "change_24h": 1.74,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
+        "symbol": "NEXO",
+        "name": "NEXO",
+        "price": 0.502849,
+        "change_24h": -8.12,
+        "asset": "crypto"
+      },
+      {
         "symbol": "ZRO",
         "name": "LayerZero",
-        "price": 0.666096,
-        "change_24h": -7.17,
+        "price": 0.667976,
+        "change_24h": -6.65,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.64,
-        "change_24h": -6.89,
+        "change_24h": -6.59,
         "asset": "crypto"
       },
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.237638,
-        "change_24h": -6.34,
+        "price": 0.23917,
+        "change_24h": -5.74,
         "asset": "crypto"
       },
       {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.102327,
-        "change_24h": -5.13,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ARB",
-        "name": "Arbitrum",
-        "price": 0.107508,
-        "change_24h": -5.04,
+        "symbol": "ATOM",
+        "name": "Cosmos Hub",
+        "price": 0.927984,
+        "change_24h": -4.62,
         "asset": "crypto"
       }
     ]
