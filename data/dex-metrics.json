@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T10:06:32Z",
+  "updated_at": "2026-12-21T11:06:31Z",
   "source": "https://api.llama.fi/overview/dexs",
   "weekly": [
     {
@@ -1246,21 +1246,21 @@
     },
     {
       "week": "2026-W50",
-      "curated": 42479072000.53,
-      "filtered": 42479072000.53,
-      "raw": 42479072000.53
+      "curated": 42479716818.53,
+      "filtered": 42479716818.53,
+      "raw": 42479716818.53
     },
     {
       "week": "2026-W51",
-      "curated": 41886426113.55,
-      "filtered": 41886426113.55,
-      "raw": 41886426113.55
+      "curated": 41971071702.55,
+      "filtered": 41971071702.55,
+      "raw": 41971071702.55
     },
     {
       "week": "2026-W52",
-      "curated": 4245966053.520001,
-      "filtered": 4245966053.520001,
-      "raw": 4245966053.520001
+      "curated": 4363900760.95,
+      "filtered": 4363900760.95,
+      "raw": 4363900760.95
     }
   ],
   "chains": [
@@ -1271,8 +1271,13 @@
     },
     {
       "chain": "Raydium AMM",
-      "volume_24h": 100881420.0,
-      "delta_pct": -10.58
+      "volume_24h": 109315753.0,
+      "delta_pct": -3.11
+    },
+    {
+      "chain": "Curve DEX",
+      "volume_24h": 36640212.0,
+      "delta_pct": 6.01
     },
     {
       "chain": "PancakeSwap AMM",
@@ -1280,34 +1285,29 @@
       "delta_pct": 60.15
     },
     {
-      "chain": "Curve DEX",
-      "volume_24h": 35789135.0,
-      "delta_pct": 3.55
-    },
-    {
       "chain": "DODO AMM",
-      "volume_24h": 3631335.0,
-      "delta_pct": -39.12
+      "volume_24h": 3910721.0,
+      "delta_pct": -34.44
     },
     {
       "chain": "Quickswap Dex",
-      "volume_24h": 1292947.0,
-      "delta_pct": 24.38
+      "volume_24h": 1304430.0,
+      "delta_pct": 25.49
     },
     {
       "chain": "SushiSwap",
-      "volume_24h": 518700.0,
-      "delta_pct": -9.88
+      "volume_24h": 516217.0,
+      "delta_pct": -10.31
     },
     {
       "chain": "Bancor V2.1",
-      "volume_24h": 71187.0,
-      "delta_pct": -44.3
+      "volume_24h": 78387.0,
+      "delta_pct": -38.67
     },
     {
       "chain": "Balancer V1",
-      "volume_24h": 42760.0,
-      "delta_pct": -53.57
+      "volume_24h": 45073.0,
+      "delta_pct": -51.06
     },
     {
       "chain": "Pangolin V2",
@@ -1316,13 +1316,13 @@
     },
     {
       "chain": "Defi Swap",
-      "volume_24h": 30829.0,
-      "delta_pct": 10.07
+      "volume_24h": 34050.0,
+      "delta_pct": 21.57
     },
     {
-      "chain": "Nerve",
-      "volume_24h": 10488.0,
-      "delta_pct": -91.48
+      "chain": "Ellipsis Finance",
+      "volume_24h": 17439.0,
+      "delta_pct": -92.35
     }
   ]
 }
