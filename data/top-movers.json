@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T23:30:30Z",
+  "updated_at": "2026-12-21T23:45:30Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.51094,
-        "change_24h": 4.44,
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.08006,
+        "change_24h": 5.14,
         "asset": "crypto"
       },
       {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.079255,
-        "change_24h": 4.29,
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.512239,
+        "change_24h": 4.67,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 3.84,
-        "change_24h": 1.39,
+        "price": 3.86,
+        "change_24h": 1.48,
         "asset": "crypto"
       },
       {
         "symbol": "JST",
         "name": "JUST",
-        "price": 0.160865,
-        "change_24h": 0.9,
+        "price": 0.16118,
+        "change_24h": 1.2,
         "asset": "crypto"
       },
       {
         "symbol": "EURSAFO",
         "name": "Spiko Amundi Overnight Swap Fund (EUR)",
         "price": 1.092,
-        "change_24h": 0.32,
+        "change_24h": 0.29,
         "asset": "crypto"
       }
     ],
@@ -120,35 +120,35 @@
         "symbol": "BTW",
         "name": "Bitway",
         "price": 1.61,
-        "change_24h": -11.28,
+        "change_24h": -10.12,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.097875,
-        "change_24h": -8.13,
+        "price": 0.097482,
+        "change_24h": -8.14,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 612.04,
-        "change_24h": -7.46,
+        "price": 610.56,
+        "change_24h": -8.04,
         "asset": "crypto"
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.002595,
-        "change_24h": -6.95,
+        "price": 0.002591,
+        "change_24h": -7.17,
         "asset": "crypto"
       },
       {
         "symbol": "ZRO",
         "name": "LayerZero",
-        "price": 0.640141,
-        "change_24h": -6.56,
+        "price": 0.641087,
+        "change_24h": -6.76,
         "asset": "crypto"
       }
     ]
