@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T23:00:30Z",
+  "updated_at": "2026-12-21T23:15:30Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.510144,
-        "change_24h": 4.78,
+        "price": 0.510566,
+        "change_24h": 4.5,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.078629,
-        "change_24h": 4.13,
+        "price": 0.078631,
+        "change_24h": 3.63,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 3.86,
+        "change_24h": 1.34,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "JST",
+        "name": "JUST",
+        "price": 0.160856,
+        "change_24h": 0.92,
         "asset": "crypto"
       },
       {
         "symbol": "INJ",
         "name": "Injective",
         "price": 4.92,
-        "change_24h": 1.52,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "JST",
-        "name": "JUST",
-        "price": 0.161082,
-        "change_24h": 1.39,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 3.85,
-        "change_24h": 0.97,
+        "change_24h": 0.43,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.09849,
-        "change_24h": -7.42,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.59,
-        "change_24h": -6.18,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.002615,
-        "change_24h": -5.98,
+        "price": 0.098619,
+        "change_24h": -7.54,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 616.89,
-        "change_24h": -5.89,
+        "price": 612.79,
+        "change_24h": -7.39,
         "asset": "crypto"
       },
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 29.35,
-        "change_24h": -5.38,
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "price": 0.002606,
+        "change_24h": -6.84,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ZRO",
+        "name": "LayerZero",
+        "price": 0.639468,
+        "change_24h": -6.81,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.6,
+        "change_24h": -6.43,
         "asset": "crypto"
       }
     ]
