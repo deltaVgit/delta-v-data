@@ -1,78 +1,78 @@
 {
-  "updated_at": "2026-12-21T14:30:34Z",
+  "updated_at": "2026-12-21T14:45:31Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
-        "symbol": "LBTYB",
-        "name": "Liberty Global Ltd.",
-        "price": 17.05,
-        "change_24h": 0.29,
+        "symbol": "ASTS",
+        "name": "AST SpaceMobile, Inc.",
+        "price": 34.34,
+        "change_24h": 22.13,
         "asset": "equity"
       },
       {
-        "symbol": "RGTI",
-        "name": "Rigetti Computing, Inc.",
-        "price": 13.52,
-        "change_24h": 2.35,
+        "symbol": "XE",
+        "name": "X-Energy, Inc.",
+        "price": 11.02,
+        "change_24h": 15.88,
         "asset": "equity"
       },
       {
-        "symbol": "QNT",
-        "name": "Quantinuum Inc.",
-        "price": 67.0,
-        "change_24h": -1.03,
+        "symbol": "ONDS",
+        "name": "Ondas Inc",
+        "price": 5.335,
+        "change_24h": 14.0,
         "asset": "equity"
       },
       {
-        "symbol": "ANT",
-        "name": "Anthropic, PBC",
-        "price": 150.55,
-        "change_24h": -2.92,
+        "symbol": "AGLT",
+        "name": "Agility Robotics, Inc.",
+        "price": 14.9,
+        "change_24h": 10.46,
         "asset": "equity"
       },
       {
-        "symbol": "FLY",
-        "name": "Firefly Aerospace Inc.",
-        "price": 22.17,
-        "change_24h": 4.25,
+        "symbol": "KRMN",
+        "name": "Karman Holdings Inc.",
+        "price": 41.85,
+        "change_24h": 8.9,
         "asset": "equity"
       }
     ],
     "losers": [
       {
-        "symbol": "PRAX",
-        "name": "Praxis Precision Medicines, Inc",
-        "price": 316.0,
-        "change_24h": 0.57,
+        "symbol": "VKTX",
+        "name": "Viking Therapeutics, Inc.",
+        "price": 30.62,
+        "change_24h": -21.04,
         "asset": "equity"
       },
       {
-        "symbol": "KOD",
-        "name": "Kodiak Sciences Inc",
-        "price": 120.5,
-        "change_24h": -0.47,
+        "symbol": "IQMX",
+        "name": "IQM Quantum Computers Oyj",
+        "price": 12.79,
+        "change_24h": -11.15,
         "asset": "equity"
       },
       {
-        "symbol": "XENE",
-        "name": "Xenon Pharmaceuticals Inc.",
-        "price": 52.39,
-        "change_24h": 0.48,
+        "symbol": "COCO",
+        "name": "The Vita Coco Company, Inc.",
+        "price": 57.4,
+        "change_24h": -8.91,
         "asset": "equity"
       },
       {
-        "symbol": "BRVE",
-        "name": "Braveheart Bio, Inc.",
-        "price": 36.02,
-        "change_24h": -2.84,
+        "symbol": "ANT",
+        "name": "Anthropic, PBC",
+        "price": 142.36,
+        "change_24h": -8.2,
         "asset": "equity"
       },
       {
-        "symbol": "NKE",
-        "name": "Nike, Inc.",
-        "price": 31.41,
-        "change_24h": -1.19,
+        "symbol": "ALAB",
+        "name": "Astera Labs, Inc.",
+        "price": 222.63,
+        "change_24h": -7.48,
         "asset": "equity"
       }
     ]
@@ -82,35 +82,35 @@
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.499997,
-        "change_24h": 2.38,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "JST",
-        "name": "JUST",
-        "price": 0.160866,
-        "change_24h": 0.99,
+        "price": 0.504126,
+        "change_24h": 3.41,
         "asset": "crypto"
       },
       {
         "symbol": "NEXO",
         "name": "NEXO",
-        "price": 0.509117,
-        "change_24h": 0.9,
+        "price": 0.507601,
+        "change_24h": 1.23,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "JST",
+        "name": "JUST",
+        "price": 0.160292,
+        "change_24h": 1.08,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.076454,
+        "change_24h": 0.6,
         "asset": "crypto"
       },
       {
         "symbol": "EURCV",
         "name": "EUR CoinVertible",
         "price": 1.07,
-        "change_24h": 0.43,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "EUTBL",
-        "name": "Spiko EU T-Bills Money Market Fund",
-        "price": 1.14,
         "change_24h": 0.42,
         "asset": "crypto"
       }
@@ -119,36 +119,36 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.527241,
-        "change_24h": -10.16,
+        "price": 0.53103,
+        "change_24h": -8.96,
         "asset": "crypto"
       },
       {
         "symbol": "ARB",
         "name": "Arbitrum",
-        "price": 0.105382,
-        "change_24h": -8.52,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "WLD",
-        "name": "Worldcoin",
-        "price": 0.233521,
-        "change_24h": -7.72,
+        "price": 0.104856,
+        "change_24h": -8.4,
         "asset": "crypto"
       },
       {
         "symbol": "ZRO",
         "name": "LayerZero",
-        "price": 0.657126,
-        "change_24h": -7.46,
+        "price": 0.655935,
+        "change_24h": -7.12,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.61,
-        "change_24h": -6.7,
+        "change_24h": -6.62,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "price": 0.002661,
+        "change_24h": -6.6,
         "asset": "crypto"
       }
     ]
