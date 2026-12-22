@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T11:45:30Z",
+  "updated_at": "2026-12-22T12:00:38Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.084595,
-        "change_24h": 11.11,
+        "price": 0.084529,
+        "change_24h": 11.23,
         "asset": "crypto"
       },
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.250386,
-        "change_24h": 5.91,
+        "price": 0.250651,
+        "change_24h": 6.09,
         "asset": "crypto"
       },
       {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.103052,
-        "change_24h": 2.29,
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.068208,
+        "change_24h": 1.76,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 373.02,
+        "change_24h": 1.67,
         "asset": "crypto"
       },
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 42.18,
-        "change_24h": 1.95,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ETC",
-        "name": "Ethereum Classic",
-        "price": 4.88,
-        "change_24h": 1.85,
+        "price": 42.07,
+        "change_24h": 1.51,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ONDO",
         "name": "Ondo",
-        "price": 0.154351,
-        "change_24h": -13.0,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 1.4,
-        "change_24h": -7.01,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 2.29,
-        "change_24h": -6.69,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.54,
-        "change_24h": -5.92,
+        "price": 0.155381,
+        "change_24h": -11.79,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.043317,
-        "change_24h": -5.74,
+        "price": 0.043204,
+        "change_24h": -6.35,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.53,
+        "change_24h": -6.35,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 2.3,
+        "change_24h": -6.34,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 2.13,
+        "change_24h": -6.13,
         "asset": "crypto"
       }
     ]
