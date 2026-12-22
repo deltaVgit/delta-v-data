@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T06:30:30Z",
+  "updated_at": "2026-12-22T06:45:30Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.082163,
-        "change_24h": 7.76,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LEO",
-        "name": "LEO Token",
-        "price": 9.16,
-        "change_24h": 2.87,
+        "price": 0.082344,
+        "change_24h": 8.6,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.507516,
-        "change_24h": 2.8,
+        "price": 0.509726,
+        "change_24h": 3.93,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "LEO",
+        "name": "LEO Token",
+        "price": 9.18,
+        "change_24h": 2.98,
         "asset": "crypto"
       },
       {
         "symbol": "JST",
         "name": "JUST",
-        "price": 0.161644,
-        "change_24h": 0.8,
+        "price": 0.161559,
+        "change_24h": 1.07,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
         "price": 3.85,
-        "change_24h": 0.73,
+        "change_24h": 1.01,
         "asset": "crypto"
       }
     ],
@@ -120,35 +120,35 @@
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "price": 2.1,
-        "change_24h": -9.2,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 601.51,
-        "change_24h": -8.0,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.54,
-        "change_24h": -7.88,
+        "change_24h": -9.11,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.3,
-        "change_24h": -7.88,
+        "price": 2.28,
+        "change_24h": -8.19,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.53,
+        "change_24h": -8.14,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ARB",
+        "name": "Arbitrum",
+        "price": 0.101203,
+        "change_24h": -7.66,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.095351,
-        "change_24h": -7.84,
+        "price": 0.09518,
+        "change_24h": -7.5,
         "asset": "crypto"
       }
     ]
