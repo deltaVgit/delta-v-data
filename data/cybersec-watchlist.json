@@ -1,11 +1,67 @@
 [
   {
-    "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
-    "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+    "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
     "source": "BleepingComputer",
-    "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
-    "added": "2026-12-22T09:01:11+00:00",
-    "expires": "2027-01-05T10:05:02Z"
+    "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions",
+    "added": "2026-12-22T16:32:08+00:00",
+    "expires": "2027-01-05T16:35:06Z"
+  },
+  {
+    "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+    "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+    "source": "BleepingComputer",
+    "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+    "added": "2026-12-22T15:36:47+00:00",
+    "expires": "2027-01-05T16:35:06Z"
+  },
+  {
+    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+    "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, Sa",
+    "added": "2026-12-22T14:53:38+00:00",
+    "expires": "2027-01-05T16:35:07Z"
+  },
+  {
+    "title": "Archetyp dark web marketplace admin gets nine years in prison",
+    "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+    "source": "BleepingComputer",
+    "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+    "added": "2026-12-22T12:17:34+00:00",
+    "expires": "2027-01-05T16:35:06Z"
+  },
+  {
+    "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+    "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+    "source": "The Hacker News",
+    "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Cl",
+    "added": "2026-12-22T12:01:04+00:00",
+    "expires": "2027-01-05T16:35:07Z"
+  },
+  {
+    "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+    "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+    "source": "The Hacker News",
+    "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its M",
+    "added": "2026-12-22T12:00:00+00:00",
+    "expires": "2027-01-05T16:35:07Z"
+  },
+  {
+    "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+    "source": "BleepingComputer",
+    "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+    "added": "2026-12-22T11:11:31+00:00",
+    "expires": "2027-01-05T16:35:06Z"
+  },
+  {
+    "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+    "source": "BleepingComputer",
+    "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+    "added": "2026-12-22T10:05:05+00:00",
+    "expires": "2027-01-05T16:35:06Z"
   },
   {
     "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
@@ -13,7 +69,7 @@
     "source": "The Hacker News",
     "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server e",
     "added": "2026-12-22T08:51:20+00:00",
-    "expires": "2027-01-05T10:05:03Z"
+    "expires": "2027-01-05T16:35:07Z"
   },
   {
     "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
@@ -21,31 +77,15 @@
     "source": "The Hacker News",
     "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 202",
     "added": "2026-12-22T07:33:08+00:00",
-    "expires": "2027-01-05T10:05:03Z"
+    "expires": "2027-01-05T16:35:07Z"
   },
   {
-    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-    "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-    "source": "The Hacker News",
-    "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts ",
-    "added": "2026-12-22T02:39:40+00:00",
-    "expires": "2027-01-05T10:05:03Z"
-  },
-  {
-    "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-    "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-    "source": "The Hacker News",
-    "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026",
-    "added": "2026-12-22T02:28:11+00:00",
-    "expires": "2027-01-05T10:05:03Z"
-  },
-  {
-    "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-    "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-    "source": "The Hacker News",
-    "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken ou",
-    "added": "2026-12-22T02:26:28+00:00",
-    "expires": "2027-01-05T10:05:03Z"
+    "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+    "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
+    "source": "Dark Reading",
+    "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+    "added": "2026-12-21T23:18:38+00:00",
+    "expires": "2027-01-05T16:35:06Z"
   },
   {
     "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
@@ -53,15 +93,7 @@
     "source": "Krebs on Security",
     "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader o",
     "added": "2026-12-21T23:05:56+00:00",
-    "expires": "2027-01-05T10:05:02Z"
-  },
-  {
-    "title": "Yazio data breach exposes personal data of 26.5 million users",
-    "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-    "source": "BleepingComputer",
-    "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
-    "added": "2026-12-21T23:00:16+00:00",
-    "expires": "2027-01-05T10:05:02Z"
+    "expires": "2027-01-05T16:35:06Z"
   },
   {
     "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
@@ -69,15 +101,7 @@
     "source": "Dark Reading",
     "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
     "added": "2026-12-21T21:48:37+00:00",
-    "expires": "2027-01-05T10:05:03Z"
-  },
-  {
-    "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-    "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-    "source": "BleepingComputer",
-    "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
-    "added": "2026-12-21T21:02:55+00:00",
-    "expires": "2027-01-05T10:05:02Z"
+    "expires": "2027-01-05T16:35:06Z"
   },
   {
     "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
@@ -85,23 +109,7 @@
     "source": "Dark Reading",
     "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
     "added": "2026-12-21T19:31:58+00:00",
-    "expires": "2027-01-05T10:05:03Z"
-  },
-  {
-    "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-    "source": "BleepingComputer",
-    "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
-    "added": "2026-12-21T19:02:59+00:00",
-    "expires": "2027-01-05T10:05:02Z"
-  },
-  {
-    "title": "LastPass warns of new phishing attacks targeting master passwords",
-    "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-    "source": "BleepingComputer",
-    "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
-    "added": "2026-12-21T16:01:21+00:00",
-    "expires": "2027-01-05T10:05:02Z"
+    "expires": "2027-01-05T16:35:06Z"
   },
   {
     "title": "How SelectQuote Turned Compliance Into Better Access Control",
@@ -109,7 +117,7 @@
     "source": "Dark Reading",
     "summary": "Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.",
     "added": "2026-12-21T15:27:39+00:00",
-    "expires": "2027-01-05T10:05:03Z"
+    "expires": "2027-01-05T16:35:06Z"
   },
   {
     "title": "America's Cybersecurity Wake-Up Call",
@@ -117,14 +125,6 @@
     "source": "Dark Reading",
     "summary": "How the US cybersecurity community can put its expertise and know-how behind solutions to today's mounting risk.",
     "added": "2026-12-21T14:00:24+00:00",
-    "expires": "2027-01-05T10:05:03Z"
-  },
-  {
-    "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
-    "url": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
-    "source": "Dark Reading",
-    "summary": "Hollie Hennessy of Omdia explains why air gapping and legacy defenses no longer protect OT environments, and how AI, weak visibility and slow identity management adoption widen security gaps.",
-    "added": "2026-12-21T11:30:35+00:00",
-    "expires": "2027-01-05T10:05:03Z"
+    "expires": "2027-01-05T16:35:06Z"
   }
 ]
