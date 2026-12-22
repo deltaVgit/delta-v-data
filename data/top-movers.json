@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T07:30:30Z",
+  "updated_at": "2026-12-22T07:45:30Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.082091,
-        "change_24h": 8.6,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LEO",
-        "name": "LEO Token",
-        "price": 9.16,
-        "change_24h": 2.98,
+        "price": 0.081863,
+        "change_24h": 8.38,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.506561,
-        "change_24h": 2.96,
+        "price": 0.510063,
+        "change_24h": 3.68,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "LEO",
+        "name": "LEO Token",
+        "price": 9.17,
+        "change_24h": 3.43,
         "asset": "crypto"
       },
       {
         "symbol": "JST",
         "name": "JUST",
-        "price": 0.162152,
-        "change_24h": 1.13,
+        "price": 0.162102,
+        "change_24h": 1.33,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 3.86,
-        "change_24h": 1.03,
+        "price": 3.85,
+        "change_24h": 0.66,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 1.43,
+        "change_24h": -14.85,
+        "asset": "crypto"
+      },
+      {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "price": 2.09,
-        "change_24h": -8.9,
+        "change_24h": -9.08,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 596.99,
+        "change_24h": -8.42,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.52,
-        "change_24h": -8.17,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 599.23,
         "change_24h": -7.96,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.29,
-        "change_24h": -7.42,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ARB",
-        "name": "Arbitrum",
-        "price": 0.100983,
-        "change_24h": -7.35,
+        "price": 2.27,
+        "change_24h": -7.87,
         "asset": "crypto"
       }
     ]
