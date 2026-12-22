@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "source": "lmarena-mirror+openrouter",
   "perf_meta": {
     "arena_pub": "2026-12-18",
@@ -96,14 +96,14 @@
       "rank": 1,
       "name": "DeepSeek V4.1 Flash 1214",
       "vendor": "deepseek",
-      "score": "110T",
+      "score": "121T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 2,
       "name": "DeepSeek V4.1 Flash 1017",
       "vendor": "deepseek",
-      "score": "50.7T",
+      "score": "44T",
       "metric": "usage_tokens_7d"
     },
     {
@@ -115,51 +115,51 @@
     },
     {
       "rank": 4,
-      "name": "Muse Ember 1.1 (free)",
-      "vendor": "meta",
-      "score": "9.55T",
+      "name": "Claude Opus 5.5",
+      "vendor": "anthropic",
+      "score": "8.57T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 5,
       "name": "GLM 5.3 Flash",
       "vendor": "z-ai",
-      "score": "9.17T",
-      "metric": "usage_tokens_7d"
-    },
-    {
-      "rank": 6,
-      "name": "Claude Opus 5.5",
-      "vendor": "anthropic",
-      "score": "8.91T",
-      "metric": "usage_tokens_7d"
-    },
-    {
-      "rank": 7,
-      "name": "GPT-6 Luna",
-      "vendor": "openai",
       "score": "8.42T",
       "metric": "usage_tokens_7d"
     },
     {
-      "rank": 8,
+      "rank": 6,
+      "name": "GPT-6 Luna",
+      "vendor": "openai",
+      "score": "8.19T",
+      "metric": "usage_tokens_7d"
+    },
+    {
+      "rank": 7,
       "name": "Hy4 flash",
       "vendor": "tencent",
-      "score": "6.34T",
+      "score": "6.27T",
+      "metric": "usage_tokens_7d"
+    },
+    {
+      "rank": 8,
+      "name": "Muse Ember 1.1 (free)",
+      "vendor": "meta",
+      "score": "5.8T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 9,
       "name": "Kimi K3.1 Pro",
       "vendor": "moonshotai",
-      "score": "4.82T",
+      "score": "4.8T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 10,
-      "name": "Jev 1.13",
-      "vendor": "typesafe",
-      "score": "4.25T",
+      "name": "Muse Ember 1.1",
+      "vendor": "meta",
+      "score": "4.61T",
       "metric": "usage_tokens_7d"
     }
   ]
