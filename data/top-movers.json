@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T03:00:33Z",
+  "updated_at": "2026-12-22T03:15:31Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.550491,
-        "change_24h": 13.12,
+        "price": 0.546486,
+        "change_24h": 11.82,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.081406,
-        "change_24h": 6.71,
+        "price": 0.081495,
+        "change_24h": 7.2,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 3.87,
-        "change_24h": 4.06,
+        "price": 3.94,
+        "change_24h": 5.98,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "INJ",
+        "name": "Injective",
+        "price": 5.0,
+        "change_24h": 1.7,
         "asset": "crypto"
       },
       {
         "symbol": "JST",
         "name": "JUST",
-        "price": 0.16165,
-        "change_24h": 1.51,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ASTER",
-        "name": "Aster",
-        "price": 0.392345,
-        "change_24h": 1.45,
+        "price": 0.161623,
+        "change_24h": 1.62,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.097122,
-        "change_24h": -9.64,
+        "price": 0.097399,
+        "change_24h": -9.21,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "price": 2.16,
-        "change_24h": -6.04,
+        "change_24h": -6.27,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 619.45,
-        "change_24h": -5.97,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "GRAM",
-        "name": "Gram (prev. Toncoin)",
-        "price": 0.716891,
-        "change_24h": -5.45,
+        "price": 623.42,
+        "change_24h": -5.56,
         "asset": "crypto"
       },
       {
         "symbol": "DOT",
         "name": "Polkadot",
-        "price": 0.548345,
-        "change_24h": -4.97,
+        "price": 0.549178,
+        "change_24h": -4.95,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "GRAM",
+        "name": "Gram (prev. Toncoin)",
+        "price": 0.720463,
+        "change_24h": -4.89,
         "asset": "crypto"
       }
     ]
