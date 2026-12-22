@@ -1,101 +1,29 @@
 {
- "picks": [
-  {
-   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-   "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-   "source": "BleepingComputer",
-   "published_at": "Tue, 22 Dec 2026 04:01:11 -0500",
-   "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
-   "score": 72
-  },
-  {
-   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "published_at": "Tue, 22 Dec 2026 05:05:05 -0500",
-   "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in extremely sophisticated targeted attacks against iOS devices. [...]",
-   "score": 40
-  },
-  {
-   "title": "OpenAI s dynamic weird machine programming shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly — shaves time-to-RCE down even further",
-   "url": "https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further",
-   "source": "Tom's Hardware",
-   "published_at": "Mon, 21 Dec 2026 17:02:09 +0000",
-   "summary": "OpenAI has detailed how AI agents can run complex chains of exploit tests in a single agentic run on its GPT-6 Cyber AI model.",
-   "score": 40
-  },
-  {
-   "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
-   "source": "Dark Reading",
-   "published_at": "Mon, 21 Dec 2026 21:48:37 GMT",
-   "summary": "A phony live coding challenge posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
-   "score": 38
-  },
-  {
-   "title": "Yazio data breach exposes personal data of 26.5 million users",
-   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-   "source": "BleepingComputer",
-   "published_at": "Mon, 21 Dec 2026 18:00:16 -0500",
-   "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
-   "score": 38
-  },
-  {
-   "title": "Orthogonalization Kind of Works for Reward Hacking",
-   "url": "https://www.lesswrong.com/posts/Xa4LYQyCPbakgQYW3/orthogonalization-kind-of-works-for-reward-hacking",
-   "source": "LessWrong",
-   "published_at": "Tue, 22 Dec 2026 12:57:41 GMT",
-   "summary": "tldr: We find that you can do something similar to abliteration for reward hacking, by gathering DoM vectors from a toy reward hacking eval and projecting that direction out on the residual stream. This generalizes strongly to more realistic evals like CheatBench, with little to no impact on model a",
-   "score": 34
-  },
-  {
-   "title": "Chinese-linked hackers reportedly hijacked The Intercept’s Signal tip line to harvest U.S. intelligence",
-   "url": "https://www.tomshardware.com/tech-industry/cyber-security/decoy-hard-drive-stuffed-with-encrypted-4k-mrbeast-videos-and-a-gps-tracker-unmasks-suspected-chinese-operatives-five-month-sting-unravels-months-long-signal-tip-line-hijack",
-   "source": "Tom's Hardware",
-   "published_at": "Tue, 22 Dec 2026 12:26:36 +0000",
-   "summary": "Chinese intelligence operatives allegedly hijacked The Intercept’s confidential Signal tip line for months via a username vulnerability to steal U.S. intelligence secrets, according to a five-month counter-espionage investigation by Heta Network.",
-   "score": 34
-  },
-  {
-   "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
-   "url": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
-   "source": "The Block",
-   "published_at": "Mon, 21 Dec 2026 16:30:54 +0000",
-   "summary": "Hong Kong is tightening crypto withdrawals safeguards following a series of hacks on crypto brokers.",
-   "score": 34
-  },
-  {
-   "title": "OpenWrt 25.12.7 fixes critical vulnerability",
-   "url": "https://lwn.net/Articles/1115634/",
-   "source": "Hacker News Frontpage",
-   "published_at": "Tue, 22 Dec 2026 13:37:05 +0000",
-   "summary": "Comments URL: Points: 4",
-   "score": 30
-  },
-  {
-   "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
-   "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
-   "source": "Dark Reading",
-   "published_at": "Mon, 21 Dec 2026 19:31:58 GMT",
-   "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
-   "score": 26
-  },
-  {
-   "title": "ASML and EU condemn new US bans on chipmaking equipment for China — warn servicing curbs could worsen chip shortages and put IP at risk",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk",
-   "source": "Tom's Hardware",
-   "published_at": "Tue, 22 Dec 2026 13:20:00 +0000",
-   "summary": "ASML and EU criticize U.S. MATCH Act, warn that it could accelerate development of Chinese immersion DUV lithography and harm economic security.",
-   "score": 16
-  },
-  {
-   "title": "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk",
-   "url": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
-   "source": "The Block",
-   "published_at": "Mon, 21 Dec 2026 20:33:31 +0000",
-   "summary": "For the better part of the year, the CFTC has said it has exclusive jurisdiction over prediction markets, but some states disagree.",
-   "score": 16
-  }
- ],
- "updatedAt": "2026-12-22T15:45:11.229644+00:00"
+  "picks": [
+    {
+      "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
+      "source": "The Block",
+      "category": "market",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+      "published_at": "Tue, 22 Dec 2026 04:45:00 +0000",
+      "score": 207.0
+    },
+    {
+      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "source": "BleepingComputer",
+      "category": "macro",
+      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "published_at": "Tue, 22 Dec 2026 05:05:05 -0500",
+      "score": 150.0
+    },
+    {
+      "title": "Physical Security at Hyperscale Data Centers in the US",
+      "source": "LessWrong",
+      "category": "macro",
+      "url": "https://www.lesswrong.com/posts/prvStvFqcvnRKs4zE/physical-security-at-hyperscale-data-centers-in-the-us",
+      "published_at": "Tue, 22 Dec 2026 04:08:32 GMT",
+      "score": 141.0
+    }
+  ],
+  "updatedAt": "2026-12-22T15:47:11.662309+00:00"
 }
