@@ -1,78 +1,78 @@
 {
-  "updated_at": "2026-12-22T14:45:31Z",
+  "updated_at": "2026-12-22T15:00:37Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "MP",
         "name": "MP Materials Corp.",
-        "price": 39.52,
-        "change_24h": 10.25,
+        "price": 40.15,
+        "change_24h": 12.06,
+        "asset": "equity"
+      },
+      {
+        "symbol": "USAR",
+        "name": "USA Rare Earth, Inc.",
+        "price": 5.535,
+        "change_24h": 6.45,
+        "asset": "equity"
+      },
+      {
+        "symbol": "KBR",
+        "name": "KBR, Inc.",
+        "price": 37.3,
+        "change_24h": 4.23,
         "asset": "equity"
       },
       {
         "symbol": "AMRZ",
         "name": "Amrize Ltd",
-        "price": 45.59,
-        "change_24h": 5.21,
+        "price": 45.18,
+        "change_24h": 4.25,
         "asset": "equity"
       },
       {
-        "symbol": "WEGZY",
-        "name": "Weg SA",
-        "price": 8.65,
-        "change_24h": 4.22,
-        "asset": "equity"
-      },
-      {
-        "symbol": "GILD",
-        "name": "Gilead Sciences, Inc.",
-        "price": 162.13,
-        "change_24h": 4.16,
-        "asset": "equity"
-      },
-      {
-        "symbol": "IRTC",
-        "name": "iRhythm Holdings, Inc.",
-        "price": 122.41,
-        "change_24h": 3.04,
+        "symbol": "IQMX",
+        "name": "IQM Quantum Computers Oyj",
+        "price": 14.24,
+        "change_24h": 5.25,
         "asset": "equity"
       }
     ],
     "losers": [
       {
-        "symbol": "LEGN",
-        "name": "Legend Biotech Corporation",
-        "price": 16.64,
-        "change_24h": -14.82,
+        "symbol": "AXTI",
+        "name": "AXT Inc",
+        "price": 34.4,
+        "change_24h": -15.48,
         "asset": "equity"
       },
       {
-        "symbol": "AXTI",
-        "name": "AXT Inc",
-        "price": 34.95,
-        "change_24h": -14.13,
+        "symbol": "LEGN",
+        "name": "Legend Biotech Corporation",
+        "price": 16.86,
+        "change_24h": -13.67,
         "asset": "equity"
       },
       {
         "symbol": "COHR",
         "name": "Coherent Corp.",
-        "price": 251.74,
-        "change_24h": -11.51,
+        "price": 251.31,
+        "change_24h": -11.68,
         "asset": "equity"
       },
       {
         "symbol": "MXL",
         "name": "MaxLinear, Inc",
-        "price": 47.98,
-        "change_24h": -9.2,
+        "price": 47.2,
+        "change_24h": -10.67,
         "asset": "equity"
       },
       {
-        "symbol": "AAOI",
-        "name": "Applied Optoelectronics, Inc.",
-        "price": 31.59,
-        "change_24h": -8.17,
+        "symbol": "TSEM",
+        "name": "Tower Semiconductor Ltd.",
+        "price": 132.54,
+        "change_24h": -9.47,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.081544,
-        "change_24h": 6.59,
+        "price": 0.082472,
+        "change_24h": 7.94,
         "asset": "crypto"
       },
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.241801,
-        "change_24h": 3.81,
+        "price": 0.242765,
+        "change_24h": 3.53,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 374.1,
-        "change_24h": 2.9,
+        "price": 374.85,
+        "change_24h": 2.43,
         "asset": "crypto"
       },
       {
         "symbol": "BCH",
         "name": "Bitcoin Cash",
-        "price": 177.24,
-        "change_24h": 2.79,
+        "price": 177.53,
+        "change_24h": 2.4,
         "asset": "crypto"
       },
       {
         "symbol": "LEO",
         "name": "LEO Token",
-        "price": 9.06,
-        "change_24h": 2.14,
+        "price": 9.08,
+        "change_24h": 1.97,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.27,
-        "change_24h": -6.87,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.51,
-        "change_24h": -6.22,
+        "price": 2.26,
+        "change_24h": -7.76,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "price": 2.1,
-        "change_24h": -5.85,
+        "change_24h": -6.53,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.51,
+        "change_24h": -6.21,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.037362,
-        "change_24h": -5.67,
+        "price": 0.037461,
+        "change_24h": -5.81,
         "asset": "crypto"
       },
       {
         "symbol": "DOT",
         "name": "Polkadot",
-        "price": 0.523906,
-        "change_24h": -4.95,
+        "price": 0.524041,
+        "change_24h": -5.3,
         "asset": "crypto"
       }
     ]
