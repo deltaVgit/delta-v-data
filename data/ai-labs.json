@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T03:34:55Z",
+  "updated": "2026-12-22T10:04:58Z",
   "items": [
     {
       "title": "Quoting Artificial Analysis",
@@ -55,30 +55,6 @@
       "source": "Google AI Blog",
       "published_at": "2026-12-21T16:00:00+00:00",
       "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-      "tag": "ai"
-    },
-    {
-      "title": "TriAD: A Tri-Mode Autoregressive-Diffusion Language Model",
-      "url": "https://arxiv.org/abs/2612.29567",
-      "source": "arXiv cs.CL",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.29567v1 Announce Type: new Abstract: Standard autoregressive (AR) decoding generates one token per sequence per forward pass, limiting throughput. Diffusion language models predict multiple tokens in parallel, but many AR-to-diffusion conversion methods rely on costly ",
-      "tag": "ai"
-    },
-    {
-      "title": "LLMs Judge You Harshly When You Speak Figuratively",
-      "url": "https://arxiv.org/abs/2612.29571",
-      "source": "arXiv cs.CL",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.29571v1 Announce Type: new Abstract: LLMs are increasingly used to judge people and their work, from moral advice to scientific paper review. We show that these judgments become harsher when the question is phrased figuratively. Given a moral scenario, we rewrite only ",
-      "tag": "ai"
-    },
-    {
-      "title": "Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood",
-      "url": "https://arxiv.org/abs/2612.29610",
-      "source": "arXiv cs.CL",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.29610v1 Announce Type: new Abstract: Item Response Theory (IRT) is increasingly used to rank language models, analyze benchmarks, and reduce evaluation cost. Yet conventional IRT estimation was developed for a response matrix geometry with many examinees and comparativ",
       "tag": "ai"
     },
     {
