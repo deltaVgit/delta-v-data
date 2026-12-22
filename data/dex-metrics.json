@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T07:06:34Z",
+  "updated_at": "2026-12-22T08:06:31Z",
   "source": "https://api.llama.fi/overview/dexs",
   "weekly": [
     {
@@ -1258,16 +1258,16 @@
     },
     {
       "week": "2026-W52",
-      "curated": 8864735447.02,
-      "filtered": 8864735447.02,
-      "raw": 8864735447.02
+      "curated": 8927268313.120003,
+      "filtered": 8927268313.120003,
+      "raw": 8927268313.120003
     }
   ],
   "chains": [
     {
       "chain": "Raydium AMM",
-      "volume_24h": 130979138.0,
-      "delta_pct": 16.15
+      "volume_24h": 132734522.0,
+      "delta_pct": 17.71
     },
     {
       "chain": "Orca DEX",
@@ -1276,8 +1276,8 @@
     },
     {
       "chain": "Curve DEX",
-      "volume_24h": 61618788.0,
-      "delta_pct": 82.24
+      "volume_24h": 63700327.0,
+      "delta_pct": 88.39
     },
     {
       "chain": "PancakeSwap AMM",
@@ -1291,13 +1291,13 @@
     },
     {
       "chain": "Quickswap Dex",
-      "volume_24h": 1222929.0,
-      "delta_pct": -3.19
+      "volume_24h": 1250586.0,
+      "delta_pct": -1.0
     },
     {
       "chain": "SushiSwap",
-      "volume_24h": 507818.0,
-      "delta_pct": -15.21
+      "volume_24h": 535713.0,
+      "delta_pct": -10.55
     },
     {
       "chain": "Ellipsis Finance",
@@ -1306,8 +1306,8 @@
     },
     {
       "chain": "Bancor V2.1",
-      "volume_24h": 74057.0,
-      "delta_pct": 2.22
+      "volume_24h": 76338.0,
+      "delta_pct": 5.36
     },
     {
       "chain": "Balancer V1",
@@ -1315,14 +1315,14 @@
       "delta_pct": 49.68
     },
     {
-      "chain": "SpookySwap V2",
-      "volume_24h": 33613.0,
-      "delta_pct": 4771.45
+      "chain": "Defi Swap",
+      "volume_24h": 35294.0,
+      "delta_pct": 24.56
     },
     {
-      "chain": "Defi Swap",
-      "volume_24h": 31918.0,
-      "delta_pct": 12.65
+      "chain": "SpookySwap V2",
+      "volume_24h": 33615.0,
+      "delta_pct": 4771.74
     }
   ]
 }
