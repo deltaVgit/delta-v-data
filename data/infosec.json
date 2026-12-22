@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:04:58Z",
+  "updatedAt": "2026-12-22T03:34:59Z",
   "kev": [
     {
       "cve": "CVE-2026-152070",
@@ -130,60 +130,88 @@
   ],
   "cves": [
     {
-      "id": "CVE-2026-149967",
+      "id": "CVE-2026-150496",
+      "severity": "CRITICAL",
+      "score": 9.9,
+      "description": "Source review identified potential privilege escalation through the AgenticRun API bundled with Lightspeed Operator. Its schema permits Secret references, skills images and MCP endpoints that may be processed using a pri",
+      "published": "2026-12-12T00:17:54.110"
+    },
+    {
+      "id": "CVE-2026-8246",
+      "severity": "CRITICAL",
+      "score": 9.8,
+      "description": "XML::LibXML versions before 2.0210_11 for Perl abort on an integer overflow when joining more than 2 GiB of SAX character data. With the join-character-data SAX feature enabled, XML::LibXML::SAX buffers each run of chara",
+      "published": "2026-12-12T03:17:05.670"
+    },
+    {
+      "id": "CVE-2026-150514",
       "severity": "CRITICAL",
       "score": 9.6,
-      "description": "Pangolin before 1.27.0 contains an incorrect authorization vulnerability in createTarget() and updateTarget() that fails to verify the supplied site belongs to the resource's organization. Attackers holding an API key wi",
-      "published": "2026-12-11T00:17:17.340"
+      "description": "Wollomatic socket-proxy 1.8.0 before 1.13.0 contains an incorrect authorization vulnerability that allows permitted clients to bypass the -allowbindmountfrom restriction because checkBindMountRestrictions inspects only v",
+      "published": "2026-12-12T01:17:12.117"
     },
     {
-      "id": "CVE-2026-149959",
+      "id": "CVE-2026-150511",
       "severity": "HIGH",
-      "score": 8.3,
-      "description": "Kite before 0.19.0 contains a cross-site WebSocket hijacking vulnerability because the shared upgrader in pkg/wsutil/wsutil.go accepts every request origin. Attackers controlling a same-site page can lure signed-in users",
-      "published": "2026-12-11T00:17:15.857"
+      "score": 8.8,
+      "description": "Wiki.js 3.0.0 before 3.3.1 contains a link following vulnerability in the Git storage module that allows attackers with repository write access to write files inside the .git directory. Attackers can commit a symlink poi",
+      "published": "2026-12-12T01:17:11.560"
     },
     {
-      "id": "CVE-2026-149986",
+      "id": "CVE-2026-150505",
       "severity": "HIGH",
-      "score": 7.5,
-      "description": "Mailu before 2024.06.74 contains an incorrect authorization vulnerability in its Nginx configuration that allows unauthenticated attackers to bypass the /internal route restriction via the unanchored ~ /api regex locatio",
-      "published": "2026-12-11T00:17:20.950"
+      "score": 8.8,
+      "description": "Cockpit CMS before 2.14.2 contains an unrestricted file upload vulnerability in modules/Assets/bootstrap.php that allows users with assets/upload permission to store executable PHP files. Attackers can upload a GIF89a-pr",
+      "published": "2026-12-12T01:17:10.433"
     },
     {
-      "id": "CVE-2026-149978",
+      "id": "CVE-2026-150494",
       "severity": "HIGH",
-      "score": 7.5,
-      "description": "Bastillion before 6.0.5 contains an insufficient session expiration vulnerability in the /admin/terms.ws terminal WebSocket because SecureShellWS checks authentication only in onOpen(). Users with an already open WebSock",
-      "published": "2026-12-11T00:17:19.410"
+      "score": 8.8,
+      "description": "Source review identified potential unauthorized OAuthClient lifecycle operations in the reviewed RHODS/OpenDataHub Operator. An annotated Secret in a tenant namespace can cause its SecretGenerator to create an OAuthClien",
+      "published": "2026-12-12T00:17:53.923"
     },
     {
-      "id": "CVE-2026-149957",
+      "id": "CVE-2026-148824",
       "severity": "HIGH",
-      "score": 7.5,
-      "description": "VoidAuth 1.18.1 before 1.19.2 contains an infinite loop vulnerability in its optional LDAP server where readLength() decodes four-byte BER lengths into negative values. Unauthenticated attackers can send a six-byte frame",
-      "published": "2026-12-11T00:17:15.487"
+      "score": 8.1,
+      "description": "The AliNext – AliExpress Dropshipping Plugin for WooCommerce plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 3.7.6 via the 'controller' parameter parameter. This makes it ",
+      "published": "2026-12-12T04:17:29.680"
     },
     {
-      "id": "CVE-2026-149956",
+      "id": "CVE-2026-150516",
       "severity": "HIGH",
-      "score": 7.5,
-      "description": "aiortc before 1.17.0 contains an infinite loop vulnerability in decode_params() that allows remote WebRTC peers to exhaust memory by sending zero-length SCTP chunk parameters. Attackers completing the DTLS handshake can ",
-      "published": "2026-12-11T00:17:15.230"
+      "score": 8.1,
+      "description": "Hacdias WebDAV 5.14.2 before 5.15.1 contains an incorrect authorization vulnerability in UserPermissions.allowedAt in lib/permissions.go that applies broader path rules to bare collection requests. Attackers can MOVE, CO",
+      "published": "2026-12-12T01:17:12.480"
     },
     {
-      "id": "CVE-2026-149952",
+      "id": "CVE-2026-150515",
       "severity": "HIGH",
-      "score": 7.5,
-      "description": "Pangolin 1.19.3 before 1.27.2 contains a missing authorization vulnerability in the /rdp, /ssh and /vnc browser gateway pages that trusts the client-supplied p-host header. Unauthenticated attackers who know a resource's",
-      "published": "2026-12-11T00:17:14.473"
+      "score": 8.1,
+      "description": "Hacdias WebDAV before 5.14.2 contains an authorization bypass vulnerability that allows users to evade path rules because newRequest and Rule.Matches evaluate unresolved request paths. Attackers can send dot-segment path",
+      "published": "2026-12-12T01:17:12.300"
     },
     {
-      "id": "CVE-2026-149954",
+      "id": "CVE-2026-150513",
       "severity": "HIGH",
-      "score": 7.1,
-      "description": "smolvm before 1.36.0 contains a link following vulnerability in safe_unpack_skipping() that allows attackers to escape the extraction root via symlinks planted in earlier layers of multi-layer .smolmachine packs. Attacke",
-      "published": "2026-12-11T00:17:14.847"
+      "score": 8.1,
+      "description": "Luzifer nginx-sso before 0.27.8 contains an incorrect authorization vulnerability that allows authenticated users to bypass ACL group deny rules depending on group ordering. Because checkAccess in acl.go returns on the f",
+      "published": "2026-12-12T01:17:11.923"
+    },
+    {
+      "id": "CVE-2026-150504",
+      "severity": "HIGH",
+      "score": 8.1,
+      "description": "Wizarr 2025.7.5 before 2026.12.0 contains an authentication bypass vulnerability that allows attackers knowing an admin password to skip the passkey second factor via /complete-2fa. Attackers can submit the password to /",
+      "published": "2026-12-12T01:17:10.210"
+    },
+    {
+      "id": "CVE-2026-150139",
+      "severity": "HIGH",
+      "score": 8.1,
+      "description": "An integer overflow flaw was found in GStreamer's IIR equalizer plugins (gst-plugins-good before 1.28.10). Processing audio with an extremely large number of channels leads to an out-of-bounds write that can crash an app",
+      "published": "2026-12-12T01:17:10.017"
     }
   ],
   "breaches": [
