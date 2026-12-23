@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T23:45:31Z",
+  "updated_at": "2026-12-23T00:00:36Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 783.27,
-        "change_24h": 28.58,
+        "price": 785.0,
+        "change_24h": 28.76,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.109555,
-        "change_24h": 12.5,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "QNT",
-        "name": "Quant",
-        "price": 124.17,
-        "change_24h": 7.38,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ATOM",
-        "name": "Cosmos Hub",
-        "price": 0.963562,
-        "change_24h": 7.23,
+        "price": 0.110052,
+        "change_24h": 14.25,
         "asset": "crypto"
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price": 0.050879,
-        "change_24h": 6.75,
+        "price": 0.051193,
+        "change_24h": 7.27,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "QNT",
+        "name": "Quant",
+        "price": 124.03,
+        "change_24h": 7.14,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ATOM",
+        "name": "Cosmos Hub",
+        "price": 0.96419,
+        "change_24h": 7.13,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.519851,
-        "change_24h": -4.72,
+        "price": 0.522422,
+        "change_24h": -4.76,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.54,
-        "change_24h": -3.53,
+        "change_24h": -3.47,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.34,
-        "change_24h": -2.09,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.039482,
-        "change_24h": -1.04,
+        "price": 2.33,
+        "change_24h": -2.22,
         "asset": "crypto"
       },
       {
         "symbol": "XAUT",
         "name": "Tether Gold",
-        "price": 3588.88,
-        "change_24h": -0.5,
+        "price": 3591.8,
+        "change_24h": -0.51,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PAXG",
+        "name": "PAX Gold",
+        "price": 3588.49,
+        "change_24h": -0.43,
         "asset": "crypto"
       }
     ]

@@ -1,21 +1,7 @@
 {
-  "updated": "2026-12-22T23:45:31.040247Z",
-  "period": "2026-12-22 \u2192 2027-02-05",
+  "updated": "2026-12-23T00:00:36.658364Z",
+  "period": "2026-12-23 \u2192 2027-02-06",
   "events": [
-    {
-      "date": "2026-12-22",
-      "label": "US ISM Manufacturing PMI",
-      "currency": "USD",
-      "impact": "medium",
-      "country": "US"
-    },
-    {
-      "date": "2026-12-22",
-      "label": "Swiss Trade Balance",
-      "currency": "CHF",
-      "impact": "low",
-      "country": "CH"
-    },
     {
       "date": "2026-12-23",
       "label": "US Existing Home Sales",
@@ -281,6 +267,20 @@
       "currency": "EUR",
       "impact": "medium",
       "country": "EU"
+    },
+    {
+      "date": "2027-01-25",
+      "label": "German Ifo Business Climate",
+      "currency": "EUR",
+      "impact": "medium",
+      "country": "DE"
+    },
+    {
+      "date": "2027-01-26",
+      "label": "US ISM Manufacturing PMI",
+      "currency": "USD",
+      "impact": "medium",
+      "country": "US"
     }
   ]
 }
