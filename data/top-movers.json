@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-23T14:15:32Z",
+  "updated_at": "2026-12-23T14:30:32Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "MP",
         "name": "MP Materials Corp.",
-        "price": 40.83,
-        "change_24h": 13.95,
+        "price": 42.91,
+        "change_24h": 5.04,
         "asset": "equity"
       },
       {
         "symbol": "DAO",
         "name": "Youdao, Inc.",
-        "price": 17.86,
-        "change_24h": 9.5,
+        "price": 18.27,
+        "change_24h": 2.38,
         "asset": "equity"
       },
       {
         "symbol": "USAR",
         "name": "USA Rare Earth, Inc.",
-        "price": 5.58,
-        "change_24h": 7.31,
+        "price": 6.22,
+        "change_24h": 11.47,
         "asset": "equity"
       },
       {
         "symbol": "TREX",
         "name": "Trex Company, Inc.",
-        "price": 51.55,
-        "change_24h": 6.18,
+        "price": 52.17,
+        "change_24h": 1.21,
         "asset": "equity"
       },
       {
         "symbol": "MSTR",
         "name": "Strategy Inc",
-        "price": 61.51,
-        "change_24h": 6.09,
+        "price": 60.92,
+        "change_24h": -0.96,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "AXTI",
         "name": "AXT Inc",
-        "price": 34.58,
-        "change_24h": -15.04,
+        "price": 33.55,
+        "change_24h": -2.98,
         "asset": "equity"
       },
       {
         "symbol": "CDNS",
         "name": "Cadence Design Systems, Inc.",
-        "price": 277.71,
-        "change_24h": -13.86,
+        "price": 276.45,
+        "change_24h": -0.45,
         "asset": "equity"
       },
       {
         "symbol": "COHR",
         "name": "Coherent Corp.",
-        "price": 248.63,
-        "change_24h": -12.62,
+        "price": 241.53,
+        "change_24h": -2.79,
         "asset": "equity"
       },
       {
         "symbol": "LEGN",
         "name": "Legend Biotech Corporation",
         "price": 17.16,
-        "change_24h": -12.14,
+        "change_24h": 0.0,
         "asset": "equity"
       },
       {
         "symbol": "RGTI",
         "name": "Rigetti Computing, Inc.",
-        "price": 11.39,
-        "change_24h": -10.88,
+        "price": 11.1,
+        "change_24h": -2.55,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 718.54,
-        "change_24h": 17.35,
+        "price": 712.82,
+        "change_24h": 16.59,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.053143,
+        "change_24h": 14.73,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.536548,
-        "change_24h": 9.32,
+        "price": 0.540719,
+        "change_24h": 10.21,
         "asset": "crypto"
       },
       {
-        "symbol": "ATOM",
-        "name": "Cosmos Hub",
-        "price": 0.954506,
-        "change_24h": 6.79,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 3.98,
+        "change_24h": 7.67,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.022398,
-        "change_24h": 6.77,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XDC",
-        "name": "XDC Network",
-        "price": 0.025439,
-        "change_24h": 6.66,
+        "price": 0.022418,
+        "change_24h": 6.88,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 354.05,
-        "change_24h": -5.43,
+        "price": 355.57,
+        "change_24h": -5.22,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.484536,
-        "change_24h": -3.67,
+        "price": 0.484017,
+        "change_24h": -4.94,
         "asset": "crypto"
       },
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.187099,
-        "change_24h": -2.97,
+        "price": 0.186587,
+        "change_24h": -3.13,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001629,
+        "change_24h": -2.1,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.079441,
-        "change_24h": -2.48,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 2.24,
-        "change_24h": -2.43,
+        "price": 0.079742,
+        "change_24h": -1.99,
         "asset": "crypto"
       }
     ]
