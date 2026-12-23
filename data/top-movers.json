@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T23:30:23Z",
+  "updated_at": "2026-12-23T23:45:23Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 32.05,
-        "change_24h": 8.21,
+        "price": 32.12,
+        "change_24h": 8.09,
         "asset": "crypto"
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.002788,
-        "change_24h": 4.48,
+        "price": 0.002784,
+        "change_24h": 6.92,
         "asset": "crypto"
       },
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.05,
-        "change_24h": 3.14,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.531329,
-        "change_24h": 2.34,
+        "symbol": "ENA",
+        "name": "Ethena",
+        "price": 0.126077,
+        "change_24h": 3.84,
         "asset": "crypto"
       },
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.256786,
-        "change_24h": 1.9,
+        "price": 0.256894,
+        "change_24h": 3.55,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.06,
+        "change_24h": 3.2,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 1.03,
-        "change_24h": -11.89,
-        "asset": "crypto"
-      },
-      {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 715.57,
-        "change_24h": -9.25,
+        "price": 713.02,
+        "change_24h": -9.06,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.036534,
-        "change_24h": -7.93,
+        "price": 0.036433,
+        "change_24h": -7.21,
         "asset": "crypto"
       },
       {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001578,
-        "change_24h": -6.31,
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 1.088,
+        "change_24h": -6.63,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.078971,
-        "change_24h": -6.03,
+        "price": 0.07897,
+        "change_24h": -6.48,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.00158,
+        "change_24h": -6.15,
         "asset": "crypto"
       }
     ]
