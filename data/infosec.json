@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:05:00Z",
+  "updatedAt": "2026-12-23T05:35:05Z",
   "kev": [
     {
       "cve": "CVE-2026-138442",
@@ -130,88 +130,88 @@
   ],
   "cves": [
     {
-      "id": "CVE-2026-150496",
+      "id": "CVE-2026-150458",
       "severity": "CRITICAL",
-      "score": 9.9,
-      "description": "Source review identified potential privilege escalation through the AgenticRun API bundled with Lightspeed Operator. Its schema permits Secret references, skills images and MCP endpoints that may be processed using a pri",
-      "published": "2026-12-12T00:17:54.110"
+      "score": 10.0,
+      "description": "A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function main of the file /res/System/www/blackvue_gps.cgi. The manipulation of the argument del results in stack-based buffer overflow. I",
+      "published": "2026-12-13T02:18:03.613"
     },
     {
-      "id": "CVE-2026-8246",
+      "id": "CVE-2026-150454",
       "severity": "CRITICAL",
-      "score": 9.8,
-      "description": "XML::LibXML versions before 2.0210_11 for Perl abort on an integer overflow when joining more than 2 GiB of SAX character data. With the join-character-data SAX feature enabled, XML::LibXML::SAX buffers each run of chara",
-      "published": "2026-12-12T03:17:05.670"
+      "score": 10.0,
+      "description": "A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this issue is the function TO_LAB_ProcessGroundCommand of the file apps/to_lab/fsw/src/to_lab_dispatch.c. Such manipulation leads",
+      "published": "2026-12-13T02:18:02.543"
     },
     {
-      "id": "CVE-2026-150514",
-      "severity": "CRITICAL",
-      "score": 9.6,
-      "description": "Wollomatic socket-proxy 1.8.0 before 1.13.0 contains an incorrect authorization vulnerability that allows permitted clients to bypass the -allowbindmountfrom restriction because checkBindMountRestrictions inspects only v",
-      "published": "2026-12-12T01:17:12.117"
-    },
-    {
-      "id": "CVE-2026-150511",
+      "id": "CVE-2026-150457",
       "severity": "HIGH",
       "score": 8.8,
-      "description": "Wiki.js 3.0.0 before 3.3.1 contains a link following vulnerability in the Git storage module that allows attackers with repository write access to write files inside the .git directory. Attackers can commit a symlink poi",
-      "published": "2026-12-12T01:17:11.560"
+      "description": "A vulnerability was identified in BlackVue DR590X-2CH 1.010. This issue affects some unknown processing of the file /mnt/nand/System/main_app. The manipulation of the argument sta_ssid leads to os command injection. An a",
+      "published": "2026-12-13T02:18:03.357"
     },
     {
-      "id": "CVE-2026-150505",
+      "id": "CVE-2026-150761",
       "severity": "HIGH",
-      "score": 8.8,
-      "description": "Cockpit CMS before 2.14.2 contains an unrestricted file upload vulnerability in modules/Assets/bootstrap.php that allows users with assets/upload permission to store executable PHP files. Attackers can upload a GIF89a-pr",
-      "published": "2026-12-12T01:17:10.433"
+      "score": 7.6,
+      "description": "SpeexDSP through 1.2.1 contains an integer overflow vulnerability in update_filter() in libspeexdsp/resample.c that allows attackers controlling resampler sample rates to write out of heap bounds. Attackers can supply cr",
+      "published": "2026-12-13T02:18:08.567"
     },
     {
-      "id": "CVE-2026-150494",
+      "id": "CVE-2026-150462",
       "severity": "HIGH",
-      "score": 8.8,
-      "description": "Source review identified potential unauthorized OAuthClient lifecycle operations in the reviewed RHODS/OpenDataHub Operator. An annotated Secret in a tenant namespace can cause its SecretGenerator to create an OAuthClien",
-      "published": "2026-12-12T00:17:53.923"
+      "score": 7.3,
+      "description": "A vulnerability was detected in code-projects Inventory Management System 1.0. This affects an unknown function of the file /php_action/fetchSelectedUser.php. Performing a manipulation of the argument userid results in s",
+      "published": "2026-12-13T02:18:03.863"
     },
     {
-      "id": "CVE-2026-148824",
+      "id": "CVE-2026-150456",
       "severity": "HIGH",
-      "score": 8.1,
-      "description": "The AliNext – AliExpress Dropshipping Plugin for WooCommerce plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 3.7.6 via the 'controller' parameter parameter. This makes it ",
-      "published": "2026-12-12T04:17:29.680"
+      "score": 7.3,
+      "description": "A vulnerability was determined in Microweber up to 2.0.20. This vulnerability affects unknown code. Executing a manipulation can lead to missing authentication. The attack may be performed from remote. The exploit has be",
+      "published": "2026-12-13T02:18:03.100"
     },
     {
-      "id": "CVE-2026-150516",
+      "id": "CVE-2026-150440",
       "severity": "HIGH",
-      "score": 8.1,
-      "description": "Hacdias WebDAV 5.14.2 before 5.15.1 contains an incorrect authorization vulnerability in UserPermissions.allowedAt in lib/permissions.go that applies broader path rules to bare collection requests. Attackers can MOVE, CO",
-      "published": "2026-12-12T01:17:12.480"
+      "score": 7.3,
+      "description": "A flaw has been found in PromtEngineer localGPT-Vision up to f9fa76c55a8b512a2dd3e23e00bb864994acecbe. Affected by this vulnerability is the function chat of the file app.py. This manipulation of the argument session_id ",
+      "published": "2026-12-13T02:18:02.277"
     },
     {
-      "id": "CVE-2026-150515",
+      "id": "CVE-2026-150439",
       "severity": "HIGH",
-      "score": 8.1,
-      "description": "Hacdias WebDAV before 5.14.2 contains an authorization bypass vulnerability that allows users to evade path rules because newRequest and Rule.Matches evaluate unresolved request paths. Attackers can send dot-segment path",
-      "published": "2026-12-12T01:17:12.300"
+      "score": 7.3,
+      "description": "A vulnerability was detected in OutSystems Ultimate PDF up to 15.0.1. Affected is an unknown function of the file /UltimatePDF_Management/Home of the component UltimatePDF_Management. The manipulation results in missing ",
+      "published": "2026-12-13T02:18:02.017"
     },
     {
-      "id": "CVE-2026-150513",
+      "id": "CVE-2026-150765",
       "severity": "HIGH",
-      "score": 8.1,
-      "description": "Luzifer nginx-sso before 0.27.8 contains an incorrect authorization vulnerability that allows authenticated users to bypass ACL group deny rules depending on group ordering. Because checkAccess in acl.go returns on the f",
-      "published": "2026-12-12T01:17:11.923"
+      "score": 7.1,
+      "description": "changedetection.io before 0.71.3 contains a permissive cross-origin resource sharing vulnerability that allows malicious websites to read application pages through a visitor's browser due to CORS(app) sending wildcard or",
+      "published": "2026-12-13T02:18:09.300"
     },
     {
-      "id": "CVE-2026-150504",
+      "id": "CVE-2026-150763",
       "severity": "HIGH",
-      "score": 8.1,
-      "description": "Wizarr 2025.7.5 before 2026.12.0 contains an authentication bypass vulnerability that allows attackers knowing an admin password to skip the passkey second factor via /complete-2fa. Attackers can submit the password to /",
-      "published": "2026-12-12T01:17:10.210"
+      "score": 7.1,
+      "description": "ntfy before 2.38.2 contains an incorrect authorization vulnerability in otherAccessCount() that allows authenticated users to reserve topics covered by administrator-defined wildcard access entries containing underscores",
+      "published": "2026-12-13T02:18:08.933"
     },
     {
-      "id": "CVE-2026-150139",
+      "id": "CVE-2026-151025",
       "severity": "HIGH",
-      "score": 8.1,
-      "description": "An integer overflow flaw was found in GStreamer's IIR equalizer plugins (gst-plugins-good before 1.28.10). Processing audio with an extremely large number of channels leads to an out-of-bounds write that can crash an app",
-      "published": "2026-12-12T01:17:10.017"
+      "score": 7.0,
+      "description": "FFmpeg 3.0 through 9.1 contains a heap out-of-bounds access vulnerability in filter_frame() in libavfilter/vf_stereo3d.c that offsets the views taken from the previous frame using the current frame's linesize. Attackers ",
+      "published": "2026-12-13T02:18:11.237"
+    },
+    {
+      "id": "CVE-2026-151021",
+      "severity": "HIGH",
+      "score": 7.0,
+      "description": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability in the remap slice functions in libavfilter/vf_v360.c that round the second view's chroma offset and the per-view chroma size up separately for side-by",
+      "published": "2026-12-13T02:18:10.460"
     }
   ],
   "breaches": [
