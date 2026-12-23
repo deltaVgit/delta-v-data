@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:00:31Z",
+  "updated_at": "2026-12-23T01:15:31Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 759.39,
-        "change_24h": 24.68,
+        "price": 751.62,
+        "change_24h": 24.47,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.109396,
-        "change_24h": 13.71,
+        "price": 0.10923,
+        "change_24h": 13.81,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.055267,
+        "change_24h": 13.74,
         "asset": "crypto"
       },
       {
         "symbol": "ATOM",
         "name": "Cosmos Hub",
-        "price": 0.957511,
-        "change_24h": 6.96,
+        "price": 0.952752,
+        "change_24h": 6.63,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.083999,
-        "change_24h": 6.21,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "DOGE",
-        "name": "Dogecoin",
-        "price": 0.050171,
-        "change_24h": 5.55,
+        "price": 0.08378,
+        "change_24h": 5.9,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.5136,
-        "change_24h": -6.69,
+        "price": 0.515124,
+        "change_24h": -5.65,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 2.28,
-        "change_24h": -4.95,
+        "change_24h": -4.17,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.03788,
+        "change_24h": -3.66,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.53,
-        "change_24h": -3.25,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.038386,
-        "change_24h": -2.99,
+        "change_24h": -3.23,
         "asset": "crypto"
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 163.81,
-        "change_24h": -1.92,
+        "price": 162.86,
+        "change_24h": -2.2,
         "asset": "crypto"
       }
     ]
