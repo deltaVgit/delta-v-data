@@ -1,11 +1,59 @@
 [
   {
+    "title": "Financial services giant Voya discloses data breach affecting advisors",
+    "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+    "source": "BleepingComputer",
+    "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+    "added": "2026-12-23T10:40:05+00:00",
+    "expires": "2027-01-06T12:05:05Z"
+  },
+  {
+    "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+    "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+    "source": "The Hacker News",
+    "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the d",
+    "added": "2026-12-23T10:00:46+00:00",
+    "expires": "2027-01-06T12:05:06Z"
+  },
+  {
+    "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+    "source": "BleepingComputer",
+    "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+    "added": "2026-12-23T09:34:17+00:00",
+    "expires": "2027-01-06T12:05:05Z"
+  },
+  {
+    "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+    "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+    "source": "BleepingComputer",
+    "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+    "added": "2026-12-23T08:30:49+00:00",
+    "expires": "2027-01-06T12:05:05Z"
+  },
+  {
+    "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+    "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+    "source": "The Hacker News",
+    "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with ne",
+    "added": "2026-12-23T08:21:46+00:00",
+    "expires": "2027-01-06T12:05:06Z"
+  },
+  {
+    "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+    "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+    "source": "The Hacker News",
+    "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. T",
+    "added": "2026-12-23T08:06:55+00:00",
+    "expires": "2027-01-06T12:05:06Z"
+  },
+  {
     "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
     "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
     "source": "BleepingComputer",
     "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
     "added": "2026-12-22T22:32:06+00:00",
-    "expires": "2027-01-06T05:35:04Z"
+    "expires": "2027-01-06T12:05:05Z"
   },
   {
     "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
@@ -13,7 +61,7 @@
     "source": "Dark Reading",
     "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
     "added": "2026-12-22T22:27:55+00:00",
-    "expires": "2027-01-06T05:35:04Z"
+    "expires": "2027-01-06T12:05:05Z"
   },
   {
     "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
@@ -21,7 +69,7 @@
     "source": "BleepingComputer",
     "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
     "added": "2026-12-22T21:25:12+00:00",
-    "expires": "2027-01-06T05:35:04Z"
+    "expires": "2027-01-06T12:05:05Z"
   },
   {
     "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
@@ -29,15 +77,7 @@
     "source": "Dark Reading",
     "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
     "added": "2026-12-22T19:22:06+00:00",
-    "expires": "2027-01-06T05:35:04Z"
-  },
-  {
-    "title": "German police investigate teen behind AI-built Prime Market drug platform",
-    "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-    "source": "BleepingComputer",
-    "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
-    "added": "2026-12-22T18:50:58+00:00",
-    "expires": "2027-01-06T05:35:04Z"
+    "expires": "2027-01-06T12:05:05Z"
   },
   {
     "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
@@ -45,7 +85,7 @@
     "source": "The Hacker News",
     "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account pass",
     "added": "2026-12-22T17:42:41+00:00",
-    "expires": "2027-01-06T05:35:04Z"
+    "expires": "2027-01-06T12:05:06Z"
   },
   {
     "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
@@ -53,47 +93,7 @@
     "source": "The Hacker News",
     "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor au",
     "added": "2026-12-22T17:31:20+00:00",
-    "expires": "2027-01-06T05:35:04Z"
-  },
-  {
-    "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-    "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-    "source": "BleepingComputer",
-    "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions",
-    "added": "2026-12-22T16:32:08+00:00",
-    "expires": "2027-01-06T05:35:04Z"
-  },
-  {
-    "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-    "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-    "source": "BleepingComputer",
-    "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-    "added": "2026-12-22T15:36:47+00:00",
-    "expires": "2027-01-06T05:35:04Z"
-  },
-  {
-    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-    "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-    "source": "The Hacker News",
-    "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, Sa",
-    "added": "2026-12-22T14:53:38+00:00",
-    "expires": "2027-01-06T05:35:04Z"
-  },
-  {
-    "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-    "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-    "source": "The Hacker News",
-    "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Cl",
-    "added": "2026-12-22T12:01:04+00:00",
-    "expires": "2027-01-06T05:35:04Z"
-  },
-  {
-    "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-    "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-    "source": "The Hacker News",
-    "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its M",
-    "added": "2026-12-22T12:00:00+00:00",
-    "expires": "2027-01-06T05:35:04Z"
+    "expires": "2027-01-06T12:05:06Z"
   },
   {
     "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
@@ -101,7 +101,7 @@
     "source": "Dark Reading",
     "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
     "added": "2026-12-21T23:18:38+00:00",
-    "expires": "2027-01-06T05:35:04Z"
+    "expires": "2027-01-06T12:05:05Z"
   },
   {
     "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
@@ -109,7 +109,7 @@
     "source": "Krebs on Security",
     "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader o",
     "added": "2026-12-21T23:05:56+00:00",
-    "expires": "2027-01-06T05:35:04Z"
+    "expires": "2027-01-06T12:05:05Z"
   },
   {
     "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
@@ -117,7 +117,7 @@
     "source": "Dark Reading",
     "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
     "added": "2026-12-21T21:48:37+00:00",
-    "expires": "2027-01-06T05:35:04Z"
+    "expires": "2027-01-06T12:05:05Z"
   },
   {
     "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
@@ -125,6 +125,6 @@
     "source": "Dark Reading",
     "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
     "added": "2026-12-21T19:31:58+00:00",
-    "expires": "2027-01-06T05:35:04Z"
+    "expires": "2027-01-06T12:05:05Z"
   }
 ]
