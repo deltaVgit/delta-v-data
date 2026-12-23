@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T12:45:31Z",
+  "updated_at": "2026-12-23T13:00:34Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 727.8,
-        "change_24h": 18.33,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ATOM",
-        "name": "Cosmos Hub",
-        "price": 0.959891,
-        "change_24h": 7.79,
+        "price": 728.22,
+        "change_24h": 18.9,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.532402,
-        "change_24h": 7.61,
+        "price": 0.532532,
+        "change_24h": 7.82,
         "asset": "crypto"
       },
       {
-        "symbol": "XDC",
-        "name": "XDC Network",
-        "price": 0.025612,
-        "change_24h": 7.45,
+        "symbol": "ATOM",
+        "name": "Cosmos Hub",
+        "price": 0.958434,
+        "change_24h": 7.76,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.022603,
-        "change_24h": 6.83,
+        "price": 0.022566,
+        "change_24h": 7.43,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XDC",
+        "name": "XDC Network",
+        "price": 0.025607,
+        "change_24h": 7.43,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.485904,
-        "change_24h": -5.69,
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 354.21,
+        "change_24h": -5.64,
         "asset": "crypto"
       },
       {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 355.34,
-        "change_24h": -5.54,
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.489706,
+        "change_24h": -4.59,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NEXO",
+        "name": "NEXO",
+        "price": 0.516568,
+        "change_24h": -2.62,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.037487,
-        "change_24h": -3.11,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.080406,
-        "change_24h": -2.35,
+        "price": 0.037425,
+        "change_24h": -1.8,
         "asset": "crypto"
       },
       {
         "symbol": "LEO",
         "name": "LEO Token",
         "price": 8.89,
-        "change_24h": -1.77,
+        "change_24h": -1.74,
         "asset": "crypto"
       }
     ]
