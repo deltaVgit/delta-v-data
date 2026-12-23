@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-23T12:04:54Z",
+  "updated": "2026-12-23T18:34:50Z",
   "rank": "popularity (log downloads) \u00d7 recency (30d half-life); families deduped",
   "models": [
     {
       "id": "Comfy-Org/Wan-2.1",
       "name": "Wan-2.1",
       "author": "Comfy-Org",
-      "likes": 1063,
+      "likes": 1061,
       "downloads": 7609712,
       "url": "https://huggingface.co/Comfy-Org/Wan-2.1",
       "pipeline": "",
@@ -32,7 +32,7 @@
       "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
       "name": "Qwen4-35B-A3B-abliterated-UD-GGUF",
       "author": "SC117",
-      "likes": 1771,
+      "likes": 1778,
       "downloads": 10471830,
       "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
       "pipeline": "image-text-to-text",
@@ -90,11 +90,11 @@
         "region:us"
       ],
       "lastModified": "2026-12-22T15:35:23.000Z",
-      "daysAgo": 0,
+      "daysAgo": 1,
       "family": "wan2.1",
       "pop": 0.8839,
-      "rec": 1.0,
-      "combo": 0.9245,
+      "rec": 0.9677,
+      "combo": 0.9132,
       "uses": [
         "film",
         "local"
@@ -104,7 +104,7 @@
       "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
       "name": "Qwen-Image-2.1-Uncensored-Omni-Quantized",
       "author": "chatrlabs",
-      "likes": 2182,
+      "likes": 2189,
       "downloads": 1824724,
       "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
       "pipeline": "text-to-image",
@@ -140,10 +140,45 @@
       ]
     },
     {
+      "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "author": "AtomicChat",
+      "likes": 830,
+      "downloads": 785799,
+      "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "pipeline": "text-generation",
+      "tags": [
+        "gguf",
+        "atomic-chat",
+        "deepseek",
+        "deepseek41",
+        "gsq",
+        "rco",
+        "uncensored",
+        "abliteration",
+        "refusal-direction",
+        "text-generation",
+        "base_model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "license:mit",
+        "region:us"
+      ],
+      "lastModified": "2026-12-21T19:47:16.000Z",
+      "daysAgo": 1,
+      "family": "deepseek-v4.1-flash-1214",
+      "pop": 0.8398,
+      "rec": 0.9677,
+      "combo": 0.8846,
+      "uses": [
+        "cybersecurity",
+        "local"
+      ]
+    },
+    {
       "id": "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
       "name": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
       "author": "SC117",
-      "likes": 1136,
+      "likes": 1137,
       "downloads": 3415359,
       "url": "https://huggingface.co/SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
       "pipeline": "image-text-to-text",
@@ -177,46 +212,11 @@
         "conversational"
       ],
       "lastModified": "2026-12-14T13:05:51.000Z",
-      "daysAgo": 8,
+      "daysAgo": 9,
       "family": "qwen3.8-flash-next-gsq-rco",
       "pop": 0.9307,
-      "rec": 0.7895,
-      "combo": 0.8813,
-      "uses": [
-        "cybersecurity",
-        "local"
-      ]
-    },
-    {
-      "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-      "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-      "author": "AtomicChat",
-      "likes": 823,
-      "downloads": 705002,
-      "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-      "pipeline": "text-generation",
-      "tags": [
-        "gguf",
-        "atomic-chat",
-        "deepseek",
-        "deepseek41",
-        "gsq",
-        "rco",
-        "uncensored",
-        "abliteration",
-        "refusal-direction",
-        "text-generation",
-        "base_model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-        "base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-        "license:mit",
-        "region:us"
-      ],
-      "lastModified": "2026-12-21T19:47:16.000Z",
-      "daysAgo": 1,
-      "family": "deepseek-v4.1-flash-1214",
-      "pop": 0.8331,
-      "rec": 0.9677,
-      "combo": 0.8802,
+      "rec": 0.7692,
+      "combo": 0.8742,
       "uses": [
         "cybersecurity",
         "local"
@@ -227,7 +227,7 @@
       "name": "Huihui-Qwen4-35B-A3B-abliterated-GGUF",
       "author": "huihui-ai",
       "likes": 828,
-      "downloads": 3552004,
+      "downloads": 3787838,
       "url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
       "pipeline": "image-text-to-text",
       "tags": [
@@ -262,11 +262,11 @@
         "region:us"
       ],
       "lastModified": "2026-12-13T17:40:17.000Z",
-      "daysAgo": 9,
+      "daysAgo": 10,
       "family": "huihui-qwen4-35b-a3b",
-      "pop": 0.9331,
-      "rec": 0.7692,
-      "combo": 0.8758,
+      "pop": 0.9371,
+      "rec": 0.75,
+      "combo": 0.8716,
       "uses": [
         "cybersecurity",
         "local"
@@ -314,8 +314,8 @@
       "id": "Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF",
       "name": "Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF",
       "author": "Kujirachan",
-      "likes": 189,
-      "downloads": 239871,
+      "likes": 188,
+      "downloads": 328738,
       "url": "https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF",
       "pipeline": "text-generation",
       "tags": [
@@ -336,11 +336,11 @@
         "conversational"
       ],
       "lastModified": "2026-12-20T14:57:18.000Z",
-      "daysAgo": 2,
+      "daysAgo": 3,
       "family": "muse-glimmer-1.5-30b-chips",
-      "pop": 0.7664,
-      "rec": 0.9375,
-      "combo": 0.8263,
+      "pop": 0.7859,
+      "rec": 0.9091,
+      "combo": 0.829,
       "uses": [
         "film",
         "local"
@@ -387,7 +387,7 @@
       "id": "Comfy-Org/Wan-2.1",
       "name": "Wan-2.1",
       "author": "Comfy-Org",
-      "likes": 1063,
+      "likes": 1061,
       "downloads": 7609712,
       "url": "https://huggingface.co/Comfy-Org/Wan-2.1",
       "pipeline": "",
@@ -413,7 +413,7 @@
       "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
       "name": "Qwen4-35B-A3B-abliterated-UD-GGUF",
       "author": "SC117",
-      "likes": 1771,
+      "likes": 1778,
       "downloads": 10471830,
       "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
       "pipeline": "image-text-to-text",
@@ -471,11 +471,11 @@
         "region:us"
       ],
       "lastModified": "2026-12-22T15:35:23.000Z",
-      "daysAgo": 0,
+      "daysAgo": 1,
       "family": "wan2.1",
       "pop": 0.8839,
-      "rec": 1.0,
-      "combo": 0.9245,
+      "rec": 0.9677,
+      "combo": 0.9132,
       "uses": [
         "film",
         "local"
@@ -485,7 +485,7 @@
       "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
       "name": "Qwen-Image-2.1-Uncensored-Omni-Quantized",
       "author": "chatrlabs",
-      "likes": 2182,
+      "likes": 2189,
       "downloads": 1824724,
       "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
       "pipeline": "text-to-image",
@@ -521,10 +521,45 @@
       ]
     },
     {
+      "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "author": "AtomicChat",
+      "likes": 830,
+      "downloads": 785799,
+      "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "pipeline": "text-generation",
+      "tags": [
+        "gguf",
+        "atomic-chat",
+        "deepseek",
+        "deepseek41",
+        "gsq",
+        "rco",
+        "uncensored",
+        "abliteration",
+        "refusal-direction",
+        "text-generation",
+        "base_model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "license:mit",
+        "region:us"
+      ],
+      "lastModified": "2026-12-21T19:47:16.000Z",
+      "daysAgo": 1,
+      "family": "deepseek-v4.1-flash-1214",
+      "pop": 0.8398,
+      "rec": 0.9677,
+      "combo": 0.8846,
+      "uses": [
+        "cybersecurity",
+        "local"
+      ]
+    },
+    {
       "id": "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
       "name": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
       "author": "SC117",
-      "likes": 1136,
+      "likes": 1137,
       "downloads": 3415359,
       "url": "https://huggingface.co/SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
       "pipeline": "image-text-to-text",
@@ -558,46 +593,11 @@
         "conversational"
       ],
       "lastModified": "2026-12-14T13:05:51.000Z",
-      "daysAgo": 8,
+      "daysAgo": 9,
       "family": "qwen3.8-flash-next-gsq-rco",
       "pop": 0.9307,
-      "rec": 0.7895,
-      "combo": 0.8813,
-      "uses": [
-        "cybersecurity",
-        "local"
-      ]
-    },
-    {
-      "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-      "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-      "author": "AtomicChat",
-      "likes": 823,
-      "downloads": 705002,
-      "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-      "pipeline": "text-generation",
-      "tags": [
-        "gguf",
-        "atomic-chat",
-        "deepseek",
-        "deepseek41",
-        "gsq",
-        "rco",
-        "uncensored",
-        "abliteration",
-        "refusal-direction",
-        "text-generation",
-        "base_model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-        "base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-        "license:mit",
-        "region:us"
-      ],
-      "lastModified": "2026-12-21T19:47:16.000Z",
-      "daysAgo": 1,
-      "family": "deepseek-v4.1-flash-1214",
-      "pop": 0.8331,
-      "rec": 0.9677,
-      "combo": 0.8802,
+      "rec": 0.7692,
+      "combo": 0.8742,
       "uses": [
         "cybersecurity",
         "local"
@@ -608,7 +608,7 @@
       "name": "Huihui-Qwen4-35B-A3B-abliterated-GGUF",
       "author": "huihui-ai",
       "likes": 828,
-      "downloads": 3552004,
+      "downloads": 3787838,
       "url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
       "pipeline": "image-text-to-text",
       "tags": [
@@ -643,11 +643,11 @@
         "region:us"
       ],
       "lastModified": "2026-12-13T17:40:17.000Z",
-      "daysAgo": 9,
+      "daysAgo": 10,
       "family": "huihui-qwen4-35b-a3b",
-      "pop": 0.9331,
-      "rec": 0.7692,
-      "combo": 0.8758,
+      "pop": 0.9371,
+      "rec": 0.75,
+      "combo": 0.8716,
       "uses": [
         "cybersecurity",
         "local"
@@ -695,8 +695,8 @@
       "id": "Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF",
       "name": "Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF",
       "author": "Kujirachan",
-      "likes": 189,
-      "downloads": 239871,
+      "likes": 188,
+      "downloads": 328738,
       "url": "https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF",
       "pipeline": "text-generation",
       "tags": [
@@ -717,11 +717,11 @@
         "conversational"
       ],
       "lastModified": "2026-12-20T14:57:18.000Z",
-      "daysAgo": 2,
+      "daysAgo": 3,
       "family": "muse-glimmer-1.5-30b-chips",
-      "pop": 0.7664,
-      "rec": 0.9375,
-      "combo": 0.8263,
+      "pop": 0.7859,
+      "rec": 0.9091,
+      "combo": 0.829,
       "uses": [
         "film",
         "local"
@@ -769,7 +769,7 @@
         "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
         "name": "Huihui-Qwen3.8-27B-abliterated-GGUF",
         "author": "huihui-ai",
-        "likes": 2967,
+        "likes": 2960,
         "downloads": 5685563,
         "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
         "pipeline": "image-text-to-text",
@@ -808,7 +808,7 @@
         "id": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
         "name": "Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
         "author": "0bserverx",
-        "likes": 1065,
+        "likes": 1066,
         "downloads": 5797519,
         "url": "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
         "pipeline": "text-generation",
@@ -832,7 +832,7 @@
           "region:us"
         ],
         "lastModified": "2026-09-20T13:42:25.000Z",
-        "daysAgo": 93,
+        "daysAgo": 94,
         "family": "qwen3.8-27b",
         "why": "GGUF / workstation-sized uncensored checkpoint \u2014 llama.cpp, LM Studio, Ollama",
         "recommended": true
@@ -841,7 +841,7 @@
         "id": "huihui-ai/Huihui-DeepSeek-V4-Flash-0731-abliterated-GGUF",
         "name": "Huihui-DeepSeek-V4-Flash-0731-abliterated-GGUF",
         "author": "huihui-ai",
-        "likes": 255,
+        "likes": 254,
         "downloads": 418029,
         "url": "https://huggingface.co/huihui-ai/Huihui-DeepSeek-V4-Flash-0731-abliterated-GGUF",
         "pipeline": "text-generation",
@@ -876,7 +876,7 @@
           "conversational"
         ],
         "lastModified": "2026-08-03T14:05:07.000Z",
-        "daysAgo": 141,
+        "daysAgo": 142,
         "family": "huihui-deepseek-v4-flash-0731",
         "why": "GGUF / workstation-sized uncensored checkpoint \u2014 llama.cpp, LM Studio, Ollama",
         "recommended": true
@@ -943,7 +943,7 @@
           "conversational"
         ],
         "lastModified": "2026-12-11T14:39:59.000Z",
-        "daysAgo": 11,
+        "daysAgo": 12,
         "family": "ling-3.0-tiny",
         "why": "GGUF / workstation-sized uncensored checkpoint \u2014 llama.cpp, LM Studio, Ollama",
         "recommended": true
@@ -952,7 +952,7 @@
         "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
         "name": "Qwen4-35B-A3B-abliterated-UD-GGUF",
         "author": "SC117",
-        "likes": 1771,
+        "likes": 1778,
         "downloads": 10471830,
         "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
         "pipeline": "image-text-to-text",
@@ -1012,11 +1012,11 @@
           "region:us"
         ],
         "lastModified": "2026-12-22T15:35:23.000Z",
-        "daysAgo": 0,
+        "daysAgo": 1,
         "family": "wan2.1",
         "pop": 0.8839,
-        "rec": 1.0,
-        "combo": 0.9245,
+        "rec": 0.9677,
+        "combo": 0.9132,
         "uses": [
           "film",
           "local"
@@ -1028,7 +1028,7 @@
         "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
         "name": "Qwen-Image-2.1-Uncensored-Omni-Quantized",
         "author": "chatrlabs",
-        "likes": 2182,
+        "likes": 2189,
         "downloads": 1824724,
         "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
         "pipeline": "text-to-image",
@@ -1094,7 +1094,7 @@
           "region:us"
         ],
         "lastModified": "2026-12-14T18:07:46.000Z",
-        "daysAgo": 8,
+        "daysAgo": 9,
         "family": "kimi-k3.1-pro-obliterated",
         "why": "Refusal-removed / heretic \u2014 red-team, jailbreak eval, uncensored research",
         "recommended": true
@@ -1103,7 +1103,7 @@
         "id": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
         "name": "Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
         "author": "0bserverx",
-        "likes": 1065,
+        "likes": 1066,
         "downloads": 5797519,
         "url": "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
         "pipeline": "text-generation",
@@ -1127,7 +1127,7 @@
           "region:us"
         ],
         "lastModified": "2026-09-20T13:42:25.000Z",
-        "daysAgo": 93,
+        "daysAgo": 94,
         "family": "qwen3.8-27b",
         "why": "Refusal-removed / heretic \u2014 red-team, jailbreak eval, uncensored research",
         "recommended": true
@@ -1136,7 +1136,7 @@
         "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated",
         "name": "Huihui-Qwen3.8-27B-abliterated",
         "author": "huihui-ai",
-        "likes": 938,
+        "likes": 939,
         "downloads": 90641,
         "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated",
         "pipeline": "image-text-to-text",
@@ -1180,7 +1180,7 @@
           "region:us"
         ],
         "lastModified": "2024-01-12T13:35:06.000Z",
-        "daysAgo": 1075,
+        "daysAgo": 1076,
         "family": "whiterabbitneo-33b-v1",
         "why": "Refusal-removed / heretic \u2014 red-team, jailbreak eval, uncensored research",
         "recommended": true
@@ -1189,7 +1189,7 @@
         "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
         "name": "Qwen4-35B-A3B-abliterated-UD-GGUF",
         "author": "SC117",
-        "likes": 1771,
+        "likes": 1778,
         "downloads": 10471830,
         "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
         "pipeline": "image-text-to-text",
@@ -1231,10 +1231,47 @@
         "recommended": false
       },
       {
+        "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+        "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+        "author": "AtomicChat",
+        "likes": 830,
+        "downloads": 785799,
+        "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+        "pipeline": "text-generation",
+        "tags": [
+          "gguf",
+          "atomic-chat",
+          "deepseek",
+          "deepseek41",
+          "gsq",
+          "rco",
+          "uncensored",
+          "abliteration",
+          "refusal-direction",
+          "text-generation",
+          "base_model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "license:mit",
+          "region:us"
+        ],
+        "lastModified": "2026-12-21T19:47:16.000Z",
+        "daysAgo": 1,
+        "family": "deepseek-v4.1-flash-1214",
+        "pop": 0.8398,
+        "rec": 0.9677,
+        "combo": 0.8846,
+        "uses": [
+          "cybersecurity",
+          "local"
+        ],
+        "why": "Refusal-removed / heretic \u2014 red-team, jailbreak eval, uncensored research",
+        "recommended": false
+      },
+      {
         "id": "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
         "name": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
         "author": "SC117",
-        "likes": 1136,
+        "likes": 1137,
         "downloads": 3415359,
         "url": "https://huggingface.co/SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
         "pipeline": "image-text-to-text",
@@ -1268,48 +1305,11 @@
           "conversational"
         ],
         "lastModified": "2026-12-14T13:05:51.000Z",
-        "daysAgo": 8,
+        "daysAgo": 9,
         "family": "qwen3.8-flash-next-gsq-rco",
         "pop": 0.9307,
-        "rec": 0.7895,
-        "combo": 0.8813,
-        "uses": [
-          "cybersecurity",
-          "local"
-        ],
-        "why": "Refusal-removed / heretic \u2014 red-team, jailbreak eval, uncensored research",
-        "recommended": false
-      },
-      {
-        "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-        "name": "DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-        "author": "AtomicChat",
-        "likes": 823,
-        "downloads": 705002,
-        "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-        "pipeline": "text-generation",
-        "tags": [
-          "gguf",
-          "atomic-chat",
-          "deepseek",
-          "deepseek41",
-          "gsq",
-          "rco",
-          "uncensored",
-          "abliteration",
-          "refusal-direction",
-          "text-generation",
-          "base_model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-          "base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-          "license:mit",
-          "region:us"
-        ],
-        "lastModified": "2026-12-21T19:47:16.000Z",
-        "daysAgo": 1,
-        "family": "deepseek-v4.1-flash-1214",
-        "pop": 0.8331,
-        "rec": 0.9677,
-        "combo": 0.8802,
+        "rec": 0.7692,
+        "combo": 0.8742,
         "uses": [
           "cybersecurity",
           "local"
@@ -1322,7 +1322,7 @@
         "name": "Huihui-Qwen4-35B-A3B-abliterated-GGUF",
         "author": "huihui-ai",
         "likes": 828,
-        "downloads": 3552004,
+        "downloads": 3787838,
         "url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
         "pipeline": "image-text-to-text",
         "tags": [
@@ -1357,11 +1357,11 @@
           "region:us"
         ],
         "lastModified": "2026-12-13T17:40:17.000Z",
-        "daysAgo": 9,
+        "daysAgo": 10,
         "family": "huihui-qwen4-35b-a3b",
-        "pop": 0.9331,
-        "rec": 0.7692,
-        "combo": 0.8758,
+        "pop": 0.9371,
+        "rec": 0.75,
+        "combo": 0.8716,
         "uses": [
           "cybersecurity",
           "local"
@@ -1375,7 +1375,7 @@
         "id": "Blackfrost-AI/Muse-Glimmer-30B-Abliterated-GGUF",
         "name": "Muse-Glimmer-30B-Abliterated-GGUF",
         "author": "Blackfrost-AI",
-        "likes": 71,
+        "likes": 70,
         "downloads": 72073,
         "url": "https://huggingface.co/Blackfrost-AI/Muse-Glimmer-30B-Abliterated-GGUF",
         "pipeline": "image-text-to-text",
@@ -1396,7 +1396,7 @@
           "region:us"
         ],
         "lastModified": "2026-12-19T16:37:25.000Z",
-        "daysAgo": 3,
+        "daysAgo": 4,
         "family": "muse-glimmer-30b",
         "why": "Image / video / creative generation \u2014 local film & VFX pipelines",
         "recommended": true
@@ -1405,7 +1405,7 @@
         "id": "Lightricks/LTX-Video",
         "name": "LTX-Video",
         "author": "Lightricks",
-        "likes": 2460,
+        "likes": 2461,
         "downloads": 3865026,
         "url": "https://huggingface.co/Lightricks/LTX-Video",
         "pipeline": "image-to-video",
@@ -1420,7 +1420,7 @@
           "region:us"
         ],
         "lastModified": "2025-07-16T14:32:35.000Z",
-        "daysAgo": 524,
+        "daysAgo": 525,
         "family": "ltx-video",
         "why": "Image / video / creative generation \u2014 local film & VFX pipelines",
         "recommended": true
@@ -1454,7 +1454,7 @@
         "id": "Wan-AI/Wan2.2-I2V-A14B",
         "name": "Wan2.2-I2V-A14B",
         "author": "Wan-AI",
-        "likes": 1030,
+        "likes": 1032,
         "downloads": 10148,
         "url": "https://huggingface.co/Wan-AI/Wan2.2-I2V-A14B",
         "pipeline": "image-to-video",
@@ -1491,7 +1491,7 @@
           "region:us"
         ],
         "lastModified": "2025-03-06T15:39:29.000Z",
-        "daysAgo": 656,
+        "daysAgo": 657,
         "family": "hunyuanvideo",
         "why": "Image / video / creative generation \u2014 local film & VFX pipelines",
         "recommended": true
@@ -1500,7 +1500,7 @@
         "id": "black-forest-labs/FLUX.1-dev",
         "name": "FLUX.1-dev",
         "author": "black-forest-labs",
-        "likes": 16357,
+        "likes": 16354,
         "downloads": 277304,
         "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
         "pipeline": "text-to-image",
@@ -1517,7 +1517,7 @@
           "region:us"
         ],
         "lastModified": "2026-11-19T14:41:01.000Z",
-        "daysAgo": 33,
+        "daysAgo": 34,
         "family": "flux.1-dev",
         "why": "Image / video / creative generation \u2014 local film & VFX pipelines",
         "recommended": true
@@ -1526,7 +1526,7 @@
         "id": "Qwen/Qwen-Image",
         "name": "Qwen-Image",
         "author": "Qwen",
-        "likes": 2710,
+        "likes": 2707,
         "downloads": 390269,
         "url": "https://huggingface.co/Qwen/Qwen-Image",
         "pipeline": "text-to-image",
@@ -1551,7 +1551,7 @@
         "id": "Comfy-Org/Wan-2.1",
         "name": "Wan-2.1",
         "author": "Comfy-Org",
-        "likes": 1063,
+        "likes": 1061,
         "downloads": 7609712,
         "url": "https://huggingface.co/Comfy-Org/Wan-2.1",
         "pipeline": "",
