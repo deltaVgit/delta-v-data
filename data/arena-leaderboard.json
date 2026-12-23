@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "source": "lmarena-mirror+openrouter",
   "perf_meta": {
     "arena_pub": "2026-12-21",
@@ -96,42 +96,42 @@
       "rank": 1,
       "name": "DeepSeek V4.1 Flash 1214",
       "vendor": "deepseek",
-      "score": "121T",
+      "score": "131T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 2,
       "name": "DeepSeek V4.1 Flash 1017",
       "vendor": "deepseek",
-      "score": "44T",
+      "score": "39.5T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 3,
       "name": "DeepSeek V4.1 Flash",
       "vendor": "deepseek",
-      "score": "11.6T",
+      "score": "11.5T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 4,
-      "name": "Claude Opus 5.5",
-      "vendor": "anthropic",
-      "score": "8.57T",
+      "name": "GPT-6 Luna",
+      "vendor": "openai",
+      "score": "8.1T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 5,
-      "name": "GLM 5.3 Flash",
-      "vendor": "z-ai",
-      "score": "8.42T",
+      "name": "Claude Opus 5.5",
+      "vendor": "anthropic",
+      "score": "8.02T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 6,
-      "name": "GPT-6 Luna",
-      "vendor": "openai",
-      "score": "8.19T",
+      "name": "GLM 5.3 Flash",
+      "vendor": "z-ai",
+      "score": "7.73T",
       "metric": "usage_tokens_7d"
     },
     {
@@ -143,23 +143,23 @@
     },
     {
       "rank": 8,
-      "name": "Muse Ember 1.1 (free)",
+      "name": "Muse Ember 1.1",
       "vendor": "meta",
-      "score": "5.8T",
+      "score": "5.59T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 9,
       "name": "Kimi K3.1 Pro",
       "vendor": "moonshotai",
-      "score": "4.8T",
+      "score": "4.71T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 10,
-      "name": "Muse Ember 1.1",
-      "vendor": "meta",
-      "score": "4.61T",
+      "name": "Nemotron 3.5 Super VL (free)",
+      "vendor": "nvidia",
+      "score": "4.26T",
       "metric": "usage_tokens_7d"
     }
   ]
