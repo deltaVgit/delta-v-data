@@ -1,29 +1,101 @@
 {
-  "picks": [
-    {
-      "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
-      "source": "The Block",
-      "category": "market",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
-      "published_at": "Tue, 22 Dec 2026 04:45:00 +0000",
-      "score": 207.0
-    },
-    {
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "source": "BleepingComputer",
-      "category": "cyber",
-      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "published_at": "Wed, 23 Dec 2026 04:34:17 -0500",
-      "score": 180.0
-    },
-    {
-      "title": "EthBench: how well does AI understand Ethereum?",
-      "source": "Ethereum Foundation Blog",
-      "category": "market",
-      "url": "https://blog.ethereum.org/en/2026/12/23/ethbench",
-      "published_at": "Wed, 23 Dec 2026 00:00:00 GMT",
-      "score": 126.0
-    }
-  ],
-  "updatedAt": "2026-12-23T14:32:12.620252+00:00"
+ "picks": [
+  {
+   "title": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US — ARTEX pentesting tool exploits poor security policies to gain access at a range",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions",
+   "source": "Tom's Hardware",
+   "published_at": "Wed, 23 Dec 2026 13:30:00 +0000",
+   "summary": "Identity and access management firm Okta has detected a new pattern of agentic AI-driven attacks against semiconductor companies and U.S. government institutions from a group that it believes is aligned with Chinese state interests.",
+   "score": 74
+  },
+  {
+   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+   "source": "BleepingComputer",
+   "published_at": "Tue, 22 Dec 2026 16:25:12 -0500",
+   "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+   "score": 72
+  },
+  {
+   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+   "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+   "source": "BleepingComputer",
+   "published_at": "Tue, 22 Dec 2026 04:01:11 -0500",
+   "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+   "score": 72
+  },
+  {
+   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "published_at": "Wed, 23 Dec 2026 04:34:17 -0500",
+   "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+   "score": 40
+  },
+  {
+   "title": "New ‘GPUScope’ exploit uses GPU activity to spy across Chrome and Firefox tabs",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/new-gpuscope-exploit-uses-gpu-activity-to-spy-across-chrome-and-firefox-tabs-identifies-websites-and-exact-youtube-videos-with-up-to-90-percent-accuracy-using-javascript-and-machine-learning",
+   "source": "Tom's Hardware",
+   "published_at": "Tue, 22 Dec 2026 16:46:09 +0000",
+   "summary": "The browser attack uses JavaScript to observe and identify delay patterns in GPU task completion. A machine learning model then correlates these patterns with specific websites, or even specific YouTube videos, that are open in the victim s browser. GPUScope is incredibly accurate in controlled test",
+   "score": 40
+  },
+  {
+   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "published_at": "Tue, 22 Dec 2026 05:05:05 -0500",
+   "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in extremely sophisticated targeted attacks against iOS devices. [...]",
+   "score": 40
+  },
+  {
+   "title": "Game marketplace itch.io discloses data breach affecting early users",
+   "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+   "source": "BleepingComputer",
+   "published_at": "Wed, 23 Dec 2026 08:54:39 -0500",
+   "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+   "score": 38
+  },
+  {
+   "title": "Financial services giant Voya discloses data breach affecting advisors",
+   "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+   "source": "BleepingComputer",
+   "published_at": "Wed, 23 Dec 2026 05:40:05 -0500",
+   "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+   "score": 38
+  },
+  {
+   "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+   "source": "Dark Reading",
+   "published_at": "Tue, 22 Dec 2026 22:27:55 GMT",
+   "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters extortion schemes and running the BreachForums cybercrime marketplace.",
+   "score": 38
+  },
+  {
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "source": "BleepingComputer",
+   "published_at": "Tue, 22 Dec 2026 17:32:06 -0500",
+   "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+   "score": 38
+  },
+  {
+   "title": "Powerful Judges: Asymmetric Advantages for Detecting Reward Hacks",
+   "url": "https://www.lesswrong.com/posts/F6Z54L5QxSzbQSJjH/powerful-judges-asymmetric-advantages-for-detecting-reward",
+   "source": "LessWrong",
+   "published_at": "Tue, 22 Dec 2026 22:33:56 GMT",
+   "summary": "Abstract [1] Detecting misaligned behavior is becoming increasingly challenging as AI systems scale in volume and complexity of action. As the ability to manually oversee such systems declines, the need for automated methods becomes more pressing. We present AsymmetricJudge, a system equipped with a",
+   "score": 34
+  },
+  {
+   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+   "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+   "source": "BleepingComputer",
+   "published_at": "Wed, 23 Dec 2026 03:30:49 -0500",
+   "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+   "score": 30
+  }
+ ],
+ "updatedAt": "2026-12-23T14:46:39.074404+00:00"
 }
