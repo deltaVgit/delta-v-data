@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T21:30:25Z",
+  "updated_at": "2026-12-23T21:45:23Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 31.91,
+        "change_24h": 5.18,
+        "asset": "crypto"
+      },
+      {
         "symbol": "ONDO",
         "name": "Ondo",
-        "price": 0.161535,
-        "change_24h": 4.28,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001725,
-        "change_24h": 4.27,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.002703,
-        "change_24h": 4.18,
+        "price": 0.161834,
+        "change_24h": 4.08,
         "asset": "crypto"
       },
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.25627,
-        "change_24h": 3.98,
+        "price": 0.255215,
+        "change_24h": 4.03,
         "asset": "crypto"
       },
       {
         "symbol": "FIGR_HELOC",
         "name": "Figure Heloc",
         "price": 1.042,
-        "change_24h": 3.92,
+        "change_24h": 3.93,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 3.99,
+        "change_24h": 3.69,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 715.4,
+        "change_24h": -7.4,
+        "asset": "crypto"
+      },
+      {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.496167,
-        "change_24h": -6.23,
+        "price": 0.496738,
+        "change_24h": -5.44,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.07843,
-        "change_24h": -5.01,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 1.087,
-        "change_24h": -4.92,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 717.45,
-        "change_24h": -4.74,
+        "price": 0.078461,
+        "change_24h": -5.05,
         "asset": "crypto"
       },
       {
         "symbol": "ICP",
         "name": "Internet Computer",
-        "price": 1.41,
-        "change_24h": -4.42,
+        "price": 1.42,
+        "change_24h": -3.93,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "QNT",
+        "name": "Quant",
+        "price": 118.09,
+        "change_24h": -3.84,
         "asset": "crypto"
       }
     ]
