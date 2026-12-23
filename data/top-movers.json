@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-23T20:30:23Z",
+  "updated_at": "2026-12-23T20:45:23Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "USAR",
         "name": "USA Rare Earth, Inc.",
-        "price": 6.665,
-        "change_24h": 19.43,
+        "price": 6.65,
+        "change_24h": 19.18,
         "asset": "equity"
       },
       {
         "symbol": "SA",
         "name": "Seabridge Gold, Inc.",
-        "price": 24.81,
-        "change_24h": 15.29,
+        "price": 24.7,
+        "change_24h": 14.8,
         "asset": "equity"
       },
       {
         "symbol": "ALM",
         "name": "Almonty Industries Inc.",
-        "price": 9.475,
-        "change_24h": 13.47,
+        "price": 9.5,
+        "change_24h": 13.77,
         "asset": "equity"
       },
       {
         "symbol": "ANT",
         "name": "Anthropic, PBC",
-        "price": 152.9,
-        "change_24h": 10.92,
+        "price": 152.87,
+        "change_24h": 10.9,
         "asset": "equity"
       },
       {
         "symbol": "MP",
         "name": "MP Materials Corp.",
-        "price": 44.5,
-        "change_24h": 8.99,
+        "price": 43.66,
+        "change_24h": 6.93,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "AGLT",
         "name": "Agility Robotics, Inc.",
-        "price": 14.64,
-        "change_24h": -7.46,
+        "price": 14.52,
+        "change_24h": -8.22,
         "asset": "equity"
       },
       {
         "symbol": "BRVE",
         "name": "Braveheart Bio, Inc.",
-        "price": 32.74,
-        "change_24h": -7.34,
+        "price": 32.88,
+        "change_24h": -6.95,
         "asset": "equity"
       },
       {
-        "symbol": "YOU",
-        "name": "Clear Secure, Inc.",
-        "price": 52.87,
-        "change_24h": -6.06,
-        "asset": "equity"
-      },
-      {
-        "symbol": "RGTI",
-        "name": "Rigetti Computing, Inc.",
-        "price": 10.72,
-        "change_24h": -5.84,
+        "symbol": "LYCA",
+        "name": "Lycia Therapeutics, Inc.",
+        "price": 41.6,
+        "change_24h": -7.33,
         "asset": "equity"
       },
       {
         "symbol": "WIX",
         "name": "Wix.com Ltd.",
-        "price": 56.94,
-        "change_24h": -5.95,
+        "price": 56.6,
+        "change_24h": -6.51,
+        "asset": "equity"
+      },
+      {
+        "symbol": "YOU",
+        "name": "Clear Secure, Inc.",
+        "price": 52.73,
+        "change_24h": -6.31,
         "asset": "equity"
       }
     ]
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.00277,
-        "change_24h": 8.52,
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.056538,
+        "change_24h": 8.83,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.022755,
-        "change_24h": 8.1,
+        "price": 0.022811,
+        "change_24h": 7.75,
         "asset": "crypto"
       },
       {
-        "symbol": "ENA",
-        "name": "Ethena",
-        "price": 0.126497,
-        "change_24h": 7.8,
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "price": 0.002778,
+        "change_24h": 7.33,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.06,
-        "change_24h": 7.36,
+        "price": 4.05,
+        "change_24h": 7.08,
         "asset": "crypto"
       },
       {
-        "symbol": "SKY",
-        "name": "Sky",
-        "price": 0.044928,
-        "change_24h": 6.8,
+        "symbol": "ENA",
+        "name": "Ethena",
+        "price": 0.126954,
+        "change_24h": 6.95,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 1.086,
+        "change_24h": -8.06,
+        "asset": "crypto"
+      },
+      {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001553,
-        "change_24h": -5.78,
+        "price": 0.001554,
+        "change_24h": -5.93,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.497314,
-        "change_24h": -5.48,
+        "price": 0.49886,
+        "change_24h": -5.39,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.078501,
-        "change_24h": -4.49,
+        "price": 0.078821,
+        "change_24h": -4.9,
         "asset": "crypto"
       },
       {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 1.097,
-        "change_24h": -2.9,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.42,
-        "change_24h": -2.69,
+        "symbol": "PEPE",
+        "name": "Pepe",
+        "price": 4e-06,
+        "change_24h": -2.3,
         "asset": "crypto"
       }
     ]
