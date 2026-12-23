@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-23T12:05:06Z",
+  "updatedAt": "2026-12-23T18:35:01Z",
   "kev": [
+    {
+      "cve": "CVE-2026-156442",
+      "product": "CatDV",
+      "vendor": "Quantum",
+      "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "dateAdded": "2026-12-23",
+      "dueDate": "2026-12-26",
+      "knownRansomware": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-156441",
+      "product": "CatDV",
+      "vendor": "Quantum",
+      "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "dateAdded": "2026-12-23",
+      "dueDate": "2026-12-26",
+      "knownRansomware": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-125615",
+      "product": "Movable Type",
+      "vendor": "Six Apart",
+      "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-23",
+      "dueDate": "2026-12-26",
+      "knownRansomware": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-144980",
+      "product": "Movable Type",
+      "vendor": "Six Apart",
+      "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "dateAdded": "2026-12-23",
+      "dueDate": "2026-12-26",
+      "knownRansomware": "Unknown"
+    },
     {
       "cve": "CVE-2026-138442",
       "product": "ServiceNow AI Platform",
@@ -89,42 +125,6 @@
       "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
       "dateAdded": "2026-12-18",
       "dueDate": "2026-12-21",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-155111",
-      "product": "MiCollab",
-      "vendor": "Mitel",
-      "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-      "dateAdded": "2026-12-18",
-      "dueDate": "2026-12-21",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-155112",
-      "product": "MiCollab",
-      "vendor": "Mitel",
-      "name": "Mitel MiCollab OS Command Injection Vulnerability",
-      "dateAdded": "2026-12-18",
-      "dueDate": "2026-12-21",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-151754",
-      "product": "Email Security Gateway (ESG)",
-      "vendor": "Barracuda Networks",
-      "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-      "dateAdded": "2026-12-17",
-      "dueDate": "2026-12-20",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-154269",
-      "product": "Core",
-      "vendor": "Drupal",
-      "name": "Drupal Core Missing Authorization Vulnerability",
-      "dateAdded": "2026-12-17",
-      "dueDate": "2026-12-20",
       "knownRansomware": "Unknown"
     }
   ],
