@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T21:15:23Z",
+  "updated_at": "2026-12-23T21:30:25Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -11,17 +11,17 @@
         "asset": "equity"
       },
       {
-        "symbol": "ALM",
-        "name": "Almonty Industries Inc.",
-        "price": 9.21,
-        "change_24h": 10.3,
-        "asset": "equity"
-      },
-      {
         "symbol": "ANT",
         "name": "Anthropic, PBC",
         "price": 152.91,
         "change_24h": 10.92,
+        "asset": "equity"
+      },
+      {
+        "symbol": "ALM",
+        "name": "Almonty Industries Inc.",
+        "price": 9.21,
+        "change_24h": 10.3,
         "asset": "equity"
       },
       {
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "price": 0.161535,
+        "change_24h": 4.28,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001725,
+        "change_24h": 4.27,
+        "asset": "crypto"
+      },
+      {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.002724,
-        "change_24h": 5.11,
+        "price": 0.002703,
+        "change_24h": 4.18,
         "asset": "crypto"
       },
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.257838,
-        "change_24h": 4.85,
+        "price": 0.25627,
+        "change_24h": 3.98,
         "asset": "crypto"
       },
       {
         "symbol": "FIGR_HELOC",
         "name": "Figure Heloc",
         "price": 1.042,
-        "change_24h": 3.86,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ENA",
-        "name": "Ethena",
-        "price": 0.125529,
-        "change_24h": 3.6,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 31.58,
-        "change_24h": 3.51,
+        "change_24h": 3.92,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.495832,
-        "change_24h": -6.14,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001556,
-        "change_24h": -5.94,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 716.82,
-        "change_24h": -5.3,
+        "price": 0.496167,
+        "change_24h": -6.23,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.078515,
-        "change_24h": -4.9,
+        "price": 0.07843,
+        "change_24h": -5.01,
         "asset": "crypto"
       },
       {
-        "symbol": "PEPE",
-        "name": "Pepe",
-        "price": 4e-06,
-        "change_24h": -4.17,
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 1.087,
+        "change_24h": -4.92,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 717.45,
+        "change_24h": -4.74,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ICP",
+        "name": "Internet Computer",
+        "price": 1.41,
+        "change_24h": -4.42,
         "asset": "crypto"
       }
     ]
