@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T03:06:24Z",
+  "updated_at": "2026-12-24T04:06:23Z",
   "source": "https://api.llama.fi/overview/dexs",
   "weekly": [
     {
@@ -1258,9 +1258,9 @@
     },
     {
       "week": "2026-W52",
-      "curated": 21643342150.29001,
-      "filtered": 21643342150.29001,
-      "raw": 21643342150.29001
+      "curated": 21689308823.38001,
+      "filtered": 21689308823.38001,
+      "raw": 21689308823.38001
     }
   ],
   "chains": [
@@ -1271,13 +1271,13 @@
     },
     {
       "chain": "Raydium AMM",
-      "volume_24h": 135414144.0,
-      "delta_pct": -14.96
+      "volume_24h": 132479004.0,
+      "delta_pct": -16.8
     },
     {
       "chain": "Curve DEX",
-      "volume_24h": 71875695.0,
-      "delta_pct": 7.63
+      "volume_24h": 71696991.0,
+      "delta_pct": 7.36
     },
     {
       "chain": "PancakeSwap AMM",
@@ -1286,18 +1286,18 @@
     },
     {
       "chain": "DODO AMM",
-      "volume_24h": 1508587.0,
-      "delta_pct": -78.05
-    },
-    {
-      "chain": "Quickswap Dex",
-      "volume_24h": 1278804.0,
-      "delta_pct": 5.55
+      "volume_24h": 1633075.0,
+      "delta_pct": -76.24
     },
     {
       "chain": "SushiSwap",
-      "volume_24h": 1268612.0,
-      "delta_pct": 97.83
+      "volume_24h": 1306711.0,
+      "delta_pct": 103.78
+    },
+    {
+      "chain": "Quickswap Dex",
+      "volume_24h": 1282799.0,
+      "delta_pct": 5.88
     },
     {
       "chain": "Bancor V2.1",
@@ -1306,8 +1306,8 @@
     },
     {
       "chain": "Balancer V1",
-      "volume_24h": 43372.0,
-      "delta_pct": -40.41
+      "volume_24h": 43318.0,
+      "delta_pct": -40.48
     },
     {
       "chain": "Defi Swap",
@@ -1316,13 +1316,13 @@
     },
     {
       "chain": "Ellipsis Finance",
-      "volume_24h": 24625.0,
-      "delta_pct": -63.92
+      "volume_24h": 25012.0,
+      "delta_pct": -63.35
     },
     {
       "chain": "Pangolin V2",
-      "volume_24h": 22929.0,
-      "delta_pct": -21.84
+      "volume_24h": 22447.0,
+      "delta_pct": -23.48
     }
   ]
 }
