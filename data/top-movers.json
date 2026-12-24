@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T05:15:23Z",
+  "updated_at": "2026-12-24T05:30:24Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 32.2,
-        "change_24h": 9.04,
-        "asset": "crypto"
-      },
-      {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.002764,
-        "change_24h": 8.95,
+        "price": 0.002767,
+        "change_24h": 10.35,
         "asset": "crypto"
       },
       {
-        "symbol": "ONDO",
-        "name": "Ondo",
-        "price": 0.162802,
-        "change_24h": 5.69,
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 32.32,
+        "change_24h": 10.24,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.29,
-        "change_24h": 5.64,
+        "price": 2.32,
+        "change_24h": 6.87,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "price": 0.163841,
+        "change_24h": 6.36,
         "asset": "crypto"
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 170.08,
-        "change_24h": 5.6,
+        "price": 170.63,
+        "change_24h": 6.26,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 1.073,
-        "change_24h": -7.49,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.41,
-        "change_24h": -5.73,
+        "price": 1.064,
+        "change_24h": -10.52,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
         "price": 0.001588,
-        "change_24h": -5.64,
+        "change_24h": -5.62,
         "asset": "crypto"
       },
       {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.491156,
-        "change_24h": -3.39,
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "price": 1.42,
+        "change_24h": -4.84,
         "asset": "crypto"
       },
       {
         "symbol": "ATOM",
         "name": "Cosmos Hub",
-        "price": 0.936754,
-        "change_24h": -3.36,
+        "price": 0.942019,
+        "change_24h": -2.9,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.491669,
+        "change_24h": -2.56,
         "asset": "crypto"
       }
     ]
