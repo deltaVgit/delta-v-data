@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T02:30:23Z",
+  "updated_at": "2026-12-24T02:45:23Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,72 +82,72 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 32.51,
-        "change_24h": 13.34,
+        "price": 32.39,
+        "change_24h": 12.71,
         "asset": "crypto"
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.002761,
-        "change_24h": 11.78,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ENA",
-        "name": "Ethena",
-        "price": 0.125398,
-        "change_24h": 7.59,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 1.15,
-        "change_24h": 7.51,
+        "price": 0.002754,
+        "change_24h": 11.47,
         "asset": "crypto"
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 170.0,
-        "change_24h": 7.19,
+        "price": 170.28,
+        "change_24h": 7.46,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ENA",
+        "name": "Ethena",
+        "price": 0.12518,
+        "change_24h": 7.12,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "price": 0.162405,
+        "change_24h": 7.09,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.078829,
-        "change_24h": -5.66,
-        "asset": "crypto"
-      },
-      {
         "symbol": "RAIN",
         "name": "Rain",
         "price": 0.00159,
-        "change_24h": -5.49,
+        "change_24h": -5.51,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.078951,
+        "change_24h": -4.88,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.036594,
-        "change_24h": -3.27,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 708.25,
-        "change_24h": -3.13,
+        "price": 0.03659,
+        "change_24h": -3.85,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.491828,
+        "price": 0.489684,
+        "change_24h": -2.85,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 703.42,
         "change_24h": -2.82,
         "asset": "crypto"
       }
