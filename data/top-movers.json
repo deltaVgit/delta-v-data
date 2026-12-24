@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T19:45:59Z",
+  "updated_at": "2026-12-24T20:00:59Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.002996,
-        "change_24h": 10.93,
-        "asset": "crypto"
-      },
-      {
         "symbol": "VVV",
         "name": "Venice Token",
         "price": 33.12,
-        "change_24h": 7.06,
+        "change_24h": 6.73,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "price": 0.002991,
+        "change_24h": 5.7,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.44,
-        "change_24h": 5.53,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 754.82,
-        "change_24h": 4.93,
+        "price": 2.42,
+        "change_24h": 5.49,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.082333,
-        "change_24h": 4.34,
+        "price": 0.082327,
+        "change_24h": 4.62,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "INJ",
+        "name": "Injective",
+        "price": 5.13,
+        "change_24h": 4.33,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.042713,
-        "change_24h": -4.54,
+        "price": 0.042696,
+        "change_24h": -4.84,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.52,
-        "change_24h": -2.37,
+        "price": 1.51,
+        "change_24h": -2.74,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.036178,
-        "change_24h": -1.97,
+        "price": 0.036136,
+        "change_24h": -1.85,
         "asset": "crypto"
       },
       {
-        "symbol": "LTC",
-        "name": "Litecoin",
-        "price": 41.78,
-        "change_24h": -1.95,
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "price": 0.160492,
+        "change_24h": -1.67,
         "asset": "crypto"
       },
       {
-        "symbol": "FIGR_HELOC",
-        "name": "Figure Heloc",
-        "price": 1.026,
-        "change_24h": -1.59,
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.490464,
+        "change_24h": -1.64,
         "asset": "crypto"
       }
     ]
