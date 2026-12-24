@@ -1,78 +1,78 @@
 {
-  "updated_at": "2026-12-24T14:15:59Z",
+  "updated_at": "2026-12-24T14:31:00Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "SA",
         "name": "Seabridge Gold, Inc.",
-        "price": 24.65,
-        "change_24h": 14.54,
+        "price": 25.2,
+        "change_24h": 2.25,
         "asset": "equity"
       },
       {
-        "symbol": "ANT",
-        "name": "Anthropic, PBC",
-        "price": 152.91,
-        "change_24h": 10.92,
+        "symbol": "VERA",
+        "name": "Vera Therapeutics, Inc.",
+        "price": 30.38,
+        "change_24h": -0.26,
         "asset": "equity"
       },
       {
-        "symbol": "ALM",
-        "name": "Almonty Industries Inc.",
-        "price": 9.21,
-        "change_24h": 10.3,
+        "symbol": "POWI",
+        "name": "Power Integrations, Inc.",
+        "price": 46.23,
+        "change_24h": 0.0,
         "asset": "equity"
       },
       {
-        "symbol": "APLD",
-        "name": "Applied Digital Corporation",
-        "price": 11.58,
-        "change_24h": 8.43,
+        "symbol": "ACAD",
+        "name": "ACADIA Pharmaceuticals Inc.",
+        "price": 19.07,
+        "change_24h": 0.13,
         "asset": "equity"
       },
       {
-        "symbol": "ABVX",
-        "name": "Abivax SA",
-        "price": 81.85,
-        "change_24h": 7.75,
+        "symbol": "WULF",
+        "name": "TeraWulf Inc.",
+        "price": 10.41,
+        "change_24h": -0.62,
         "asset": "equity"
       }
     ],
     "losers": [
       {
-        "symbol": "AGLT",
-        "name": "Agility Robotics, Inc.",
-        "price": 14.54,
-        "change_24h": -8.09,
-        "asset": "equity"
-      },
-      {
         "symbol": "BRVE",
         "name": "Braveheart Bio, Inc.",
-        "price": 32.85,
-        "change_24h": -7.05,
-        "asset": "equity"
-      },
-      {
-        "symbol": "WIX",
-        "name": "Wix.com Ltd.",
-        "price": 56.46,
-        "change_24h": -6.74,
+        "price": 33.01,
+        "change_24h": 0.49,
         "asset": "equity"
       },
       {
         "symbol": "RGTI",
         "name": "Rigetti Computing, Inc.",
-        "price": 10.66,
-        "change_24h": -6.41,
+        "price": 10.57,
+        "change_24h": -0.84,
         "asset": "equity"
       },
       {
-        "symbol": "YOU",
-        "name": "Clear Secure, Inc.",
-        "price": 52.95,
-        "change_24h": -5.92,
+        "symbol": "MP",
+        "name": "MP Materials Corp.",
+        "price": 37.63,
+        "change_24h": -6.1,
+        "asset": "equity"
+      },
+      {
+        "symbol": "IONQ",
+        "name": "IonQ, Inc.",
+        "price": 31.09,
+        "change_24h": -0.37,
+        "asset": "equity"
+      },
+      {
+        "symbol": "QBTS",
+        "name": "D-Wave Quantum Inc.",
+        "price": 9.0,
+        "change_24h": 0.39,
         "asset": "equity"
       }
     ]
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "price": 0.061081,
-        "change_24h": 14.63,
-        "asset": "crypto"
-      },
-      {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 33.82,
-        "change_24h": 12.34,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ENA",
-        "name": "Ethena",
-        "price": 0.132404,
-        "change_24h": 10.32,
+        "price": 33.76,
+        "change_24h": 12.39,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 1.023,
-        "change_24h": 9.59,
+        "price": 1.007,
+        "change_24h": 10.67,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ENA",
+        "name": "Ethena",
+        "price": 0.131406,
+        "change_24h": 9.65,
         "asset": "crypto"
       },
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.265833,
-        "change_24h": 8.92,
+        "price": 0.265529,
+        "change_24h": 9.43,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 2.43,
+        "change_24h": 8.35,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.49,
-        "change_24h": -3.14,
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001579,
+        "change_24h": -2.81,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.024637,
-        "change_24h": -3.1,
+        "price": 0.024748,
+        "change_24h": -2.68,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.41,
-        "change_24h": -2.64,
+        "price": 1.42,
+        "change_24h": -2.31,
         "asset": "crypto"
       },
       {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.00159,
-        "change_24h": -2.38,
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.49,
+        "change_24h": -2.3,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.03616,
-        "change_24h": -1.94,
+        "price": 0.036238,
+        "change_24h": -1.81,
         "asset": "crypto"
       }
     ]
