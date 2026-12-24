@@ -1,28 +1,7 @@
 {
-  "updated": "2026-12-23T23:45:23.197627Z",
-  "period": "2026-12-23 \u2192 2027-02-06",
+  "updated": "2026-12-24T00:00:30.148808Z",
+  "period": "2026-12-24 \u2192 2027-02-07",
   "events": [
-    {
-      "date": "2026-12-23",
-      "label": "US Existing Home Sales",
-      "currency": "USD",
-      "impact": "low",
-      "country": "US"
-    },
-    {
-      "date": "2026-12-23",
-      "label": "US Treasury Auction",
-      "currency": "USD",
-      "impact": "low",
-      "country": "US"
-    },
-    {
-      "date": "2026-12-23",
-      "label": "EU Industrial Production",
-      "currency": "EUR",
-      "impact": "low",
-      "country": "EU"
-    },
     {
       "date": "2026-12-24",
       "label": "US New Home Sales",
@@ -280,6 +259,27 @@
       "label": "US ISM Manufacturing PMI",
       "currency": "USD",
       "impact": "medium",
+      "country": "US"
+    },
+    {
+      "date": "2027-01-26",
+      "label": "US Consumer Confidence",
+      "currency": "USD",
+      "impact": "medium",
+      "country": "US"
+    },
+    {
+      "date": "2027-01-26",
+      "label": "Swiss Trade Balance",
+      "currency": "CHF",
+      "impact": "low",
+      "country": "CH"
+    },
+    {
+      "date": "2027-01-27",
+      "label": "US Treasury Auction",
+      "currency": "USD",
+      "impact": "low",
       "country": "US"
     }
   ]
