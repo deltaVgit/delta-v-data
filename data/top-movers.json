@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:15:59Z",
+  "updated_at": "2026-12-24T18:30:59Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 1.023,
-        "change_24h": 13.17,
+        "price": 1.015,
+        "change_24h": 13.83,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "price": 0.003007,
+        "change_24h": 12.49,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 775.33,
-        "change_24h": 9.95,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 390.0,
-        "change_24h": 9.56,
+        "price": 767.52,
+        "change_24h": 8.85,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 33.51,
-        "change_24h": 8.69,
+        "price": 33.23,
+        "change_24h": 8.54,
         "asset": "crypto"
       },
       {
-        "symbol": "HBAR",
-        "name": "Hedera",
-        "price": 0.047756,
-        "change_24h": 6.43,
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 390.74,
+        "change_24h": 8.26,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
+        "symbol": "ENA",
+        "name": "Ethena",
+        "price": 0.128486,
+        "change_24h": -3.36,
+        "asset": "crypto"
+      },
+      {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.53,
-        "change_24h": -1.77,
+        "change_24h": -1.89,
         "asset": "crypto"
       },
       {
         "symbol": "FIGR_HELOC",
         "name": "Figure Heloc",
         "price": 1.026,
-        "change_24h": -1.59,
+        "change_24h": -1.6,
         "asset": "crypto"
       },
       {
-        "symbol": "JST",
-        "name": "JUST",
-        "price": 0.167859,
-        "change_24h": -0.7,
+        "symbol": "QNT",
+        "name": "Quant",
+        "price": 117.91,
+        "change_24h": -1.6,
         "asset": "crypto"
       },
       {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.500627,
-        "change_24h": -0.57,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "SKY",
-        "name": "Sky",
-        "price": 0.043814,
-        "change_24h": -0.57,
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "price": 0.260963,
+        "change_24h": -1.4,
         "asset": "crypto"
       }
     ]
