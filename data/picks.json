@@ -1,101 +1,29 @@
 {
- "picks": [
-  {
-   "title": "W3C resets all account passwords after hackers breach its systems",
-   "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-   "source": "BleepingComputer",
-   "published_at": "Wed, 23 Dec 2026 13:33:14 -0500",
-   "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-   "score": 72
-  },
-  {
-   "title": "[critical] Three critical Trellix HX zero-days actively exploited (CVE-2026-13403, CVSS 10.0)",
-   "url": "https://pwn.watch/i/trellix-hx-zero-day-cves-2026-13403-107105-107101",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Thu, 24 Dec 2026 10:17:00 GMT",
-   "summary": "Three critical unauthenticated flaws in Trellix Endpoint Security (HX) Console 10.0.5 and earlier have been actively exploited as zero-days against internet-facing appliances. CVE-2026-13403 (CVSS 4.0 10.0) enables unauthenticated remote command execution via SSRF in the PDF generation endpoint; CVE",
-   "score": 68
-  },
-  {
-   "title": "[critical] Ivanti shuts down cloud ITSM globally after AI-driven breach; stolen secrets hit Microsoft tenants (Storm-3429)",
-   "url": "https://pwn.watch/i/ivanti-cloud-itsm-ai-attack-shutdown-dec-2026",
-   "source": "pwn.watch · Breaches",
-   "published_at": "Thu, 24 Dec 2026 07:15:00 GMT",
-   "summary": "Ivanti suspended all commercial cloud ITSM and ITAM environments worldwide on Dec 21, 2026, after an automated, AI-assisted attack (attributed to ARTEX-style tooling) accessed a database holding customer integration secrets—including Microsoft Entra ID client secrets, Exchange OAuth tokens, SAML/ADF",
-   "score": 68
-  },
-  {
-   "title": "[critical] Quantum CatDV Server zero-days exploited to create admin accounts and write files (CVE-2026-156441, CVE-2026-156442)",
-   "url": "https://pwn.watch/i/quantum-catdv-server-zero-days-cve-2026-156441-156442",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Thu, 24 Dec 2026 07:15:00 GMT",
-   "summary": "Two vulnerabilities in Quantum CatDV Server (formerly Square Box CatDV) before 10.8.1 were exploited in the wild in December 2026 and added to CISA s KEV catalog on Dec 23. CVE-2026-156441 (CVSS 3.1 9.1) lets remote unauthenticated attackers create arbitrary user accounts including admins; CVE-2026-",
-   "score": 68
-  },
-  {
-   "title": "Evernode Plans Shutdown and Relaunch After Hack",
-   "url": "https://thedefiant.io/news/hacks/evernode-plans-shutdown-and-relaunch-after-hack",
-   "source": "The Defiant",
-   "published_at": "Thu, 24 Dec 2026 01:46:00 GMT",
-   "summary": "The hosting network warned against buying EVR and said it would base a replacement token on balances from before the attack.",
-   "score": 44
-  },
-  {
-   "title": "[critical] PaperCut NG/MF targeted in AI-assisted zero-day exploit chains; patches set for Dec 29",
-   "url": "https://pwn.watch/i/papercut-ng-mf-ai-assisted-zero-days-dec-2026",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Thu, 24 Dec 2026 14:18:00 GMT",
-   "summary": "On Dec 24, 2026, PaperCut issued an advance notice warning that threat actors are targeting internet-reachable PaperCut NG/MF servers with complex, AI-generated multi-step exploit chains. Anthropic s security research lab and external experts privately reported and reproduced the chained vulnerabili",
-   "score": 40
-  },
-  {
-   "title": "Blockaid Reports $2.8 Million Butter Network Exploit",
-   "url": "https://thedefiant.io/news/hacks/blockaid-reports-2-8-million-butter-network-exploit",
-   "source": "The Defiant",
-   "published_at": "Thu, 24 Dec 2026 10:49:23 GMT",
-   "summary": "The security firm urged users to revoke Router V3’s permission to spend their tokens on every chain where they granted it.",
-   "score": 40
-  },
-  {
-   "title": "[high] ScyllaDB Cloud breached via internal build-monitor zero-day; 11 customer clusters read",
-   "url": "https://pwn.watch/i/scylladb-cloud-ci-credential-breach-dec-2026",
-   "source": "pwn.watch · Breaches",
-   "published_at": "Thu, 24 Dec 2026 14:18:00 GMT",
-   "summary": "Between Dec 16 and Dec 19, 2026, an attacker exploited an SSRF zero-day in an internet-exposed internal ScyllaDB build-monitoring service to obtain a Jenkins administrator token, dump stored CI credentials, clone private GitHub repositories, read Terraform state files, and reach the Scylla Cloud pro",
-   "score": 38
-  },
-  {
-   "title": "[medium] Ledger notifies customers of data leak from third-party Yotpo breach",
-   "url": "https://pwn.watch/i/ledger-yotpo-vendor-breach-dec-2026",
-   "source": "pwn.watch · Breaches",
-   "published_at": "Thu, 24 Dec 2026 14:18:00 GMT",
-   "summary": "Hardware wallet maker Ledger notified customers that an unauthorized third party accessed internal systems at product-reviews vendor Yotpo and obtained customer records stored on Ledger s behalf. Exposed fields may include names, email addresses, and order details (order date, ID, and product purcha",
-   "score": 38
-  },
-  {
-   "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
-   "url": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
-   "source": "Dark Reading",
-   "published_at": "Thu, 24 Dec 2026 14:00:33 GMT",
-   "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
-   "score": 38
-  },
-  {
-   "title": "[critical] Frappe Cloud breached by suspected AI-agent attack stealing site secrets and API keys",
-   "url": "https://pwn.watch/i/frappe-cloud-ai-agent-secrets-breach-dec-2026",
-   "source": "pwn.watch · Breaches",
-   "published_at": "Thu, 24 Dec 2026 12:18:00 GMT",
-   "summary": "Frappe disclosed a security incident starting Dec 23, 2026 (~15:30 IST / ~10:00 UTC) in which an attacker exploited flaws in Frappe s software to reach internal systems, Frappe Cloud servers, and customer site databases across regions. Frappe assesses the highly automated activity was driven by AI a",
-   "score": 38
-  },
-  {
-   "title": "[high] Coinbase discloses AU10TIX vendor breach exposing customer KYC records",
-   "url": "https://pwn.watch/i/coinbase-au10tix-vendor-kyc-breach-dec-2026",
-   "source": "pwn.watch · Breaches",
-   "published_at": "Thu, 24 Dec 2026 10:17:00 GMT",
-   "summary": "Coinbase notified customers that attackers exploited a vulnerability at third-party identity verification provider AU10TIX (discovered Nov 25, 2026) to access Know Your Customer (KYC) verification records. Exposed data includes names, government-issued ID numbers, dates of birth, and links to ID ima",
-   "score": 38
-  }
- ],
- "updatedAt": "2026-12-24T15:06:28.737836+00:00"
+  "picks": [
+    {
+      "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+      "source": "The Block",
+      "category": "macro",
+      "url": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+      "published_at": "Wed, 23 Dec 2026 19:31:02 +0000",
+      "score": 300.0
+    },
+    {
+      "title": "The Year in Ethereum 2026: A Smaller Ship of Theseus Races Quantum and AI Threats",
+      "source": "Decrypt",
+      "category": "cyber",
+      "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+      "published_at": "Wed, 23 Dec 2026 21:01:03 +0000",
+      "score": 171.0
+    },
+    {
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "source": "BleepingComputer",
+      "category": "cyber",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "published_at": "Thu, 24 Dec 2026 08:02:50 -0500",
+      "score": 162.0
+    }
+  ],
+  "updatedAt": "2026-12-24T15:17:38.549926+00:00"
 }
