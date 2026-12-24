@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:35:01Z",
+  "updatedAt": "2026-12-24T01:04:56Z",
   "kev": [
     {
       "cve": "CVE-2026-156442",
@@ -130,91 +130,98 @@
   ],
   "cves": [
     {
-      "id": "CVE-2026-150458",
+      "id": "CVE-2026-151154",
       "severity": "CRITICAL",
-      "score": 10.0,
-      "description": "A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function main of the file /res/System/www/blackvue_gps.cgi. The manipulation of the argument del results in stack-based buffer overflow. I",
-      "published": "2026-12-13T02:18:03.613"
+      "score": 9.8,
+      "description": "FusionPBX through 5.6.5 contains an OS command injection vulnerability in the inbound fax hangup hook hangup_rx.lua that allows unauthenticated remote attackers to execute commands via a crafted caller ID name. Attackers",
+      "published": "2026-12-14T02:17:46.480"
     },
     {
-      "id": "CVE-2026-150454",
+      "id": "CVE-2026-149261",
       "severity": "CRITICAL",
-      "score": 10.0,
-      "description": "A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this issue is the function TO_LAB_ProcessGroundCommand of the file apps/to_lab/fsw/src/to_lab_dispatch.c. Such manipulation leads",
-      "published": "2026-12-13T02:18:02.543"
+      "score": 9.8,
+      "description": "ClearPress::authenticator::session versions before 2026.12.13 for Perl use a hard-coded default session key, allowing forged session cookies. ClearPress is a web application framework. Session tokens are encrypted with a",
+      "published": "2026-12-14T00:17:47.837"
     },
     {
-      "id": "CVE-2026-150457",
+      "id": "CVE-2026-151155",
       "severity": "HIGH",
-      "score": 8.8,
-      "description": "A vulnerability was identified in BlackVue DR590X-2CH 1.010. This issue affects some unknown processing of the file /mnt/nand/System/main_app. The manipulation of the argument sta_ssid leads to os command injection. An a",
-      "published": "2026-12-13T02:18:03.357"
+      "score": 8.1,
+      "description": "NASA SBN-Client through v1.0_cfe_6.7 contains a stack-based buffer overflow vulnerability in recv_msg() and ingest_app_message() caused by an unchecked MsgSz header field. Attackers controlling or injecting into the SBN ",
+      "published": "2026-12-14T02:17:46.680"
     },
     {
-      "id": "CVE-2026-150761",
+      "id": "CVE-2026-149263",
       "severity": "HIGH",
-      "score": 7.6,
-      "description": "SpeexDSP through 1.2.1 contains an integer overflow vulnerability in update_filter() in libspeexdsp/resample.c that allows attackers controlling resampler sample rates to write out of heap bounds. Attackers can supply cr",
-      "published": "2026-12-13T02:18:08.567"
+      "score": 8.1,
+      "description": "ClearPress::authenticator::session versions before 2026.12.13 for Perl do not authenticate session tokens, allowing a user to change the username in their own token. ClearPress is a web application framework. A session t",
+      "published": "2026-12-14T00:17:47.940"
     },
     {
-      "id": "CVE-2026-150462",
+      "id": "CVE-2026-151176",
       "severity": "HIGH",
-      "score": 7.3,
-      "description": "A vulnerability was detected in code-projects Inventory Management System 1.0. This affects an unknown function of the file /php_action/fetchSelectedUser.php. Performing a manipulation of the argument userid results in s",
-      "published": "2026-12-13T02:18:03.863"
+      "score": 7.5,
+      "description": "fontkit before 3.1.0 contains an uncontrolled recursion vulnerability in CFFGlyph._getPath() that allows attackers to hang the process by supplying crafted CFF or CFF2 fonts. Attackers can make subroutines call each othe",
+      "published": "2026-12-14T03:17:43.680"
     },
     {
-      "id": "CVE-2026-150456",
+      "id": "CVE-2026-151175",
       "severity": "HIGH",
-      "score": 7.3,
-      "description": "A vulnerability was determined in Microweber up to 2.0.20. This vulnerability affects unknown code. Executing a manipulation can lead to missing authentication. The attack may be performed from remote. The exploit has be",
-      "published": "2026-12-13T02:18:03.100"
+      "score": 7.5,
+      "description": "fontkit before 3.1.0 contains an uncontrolled recursion vulnerability in OTProcessor.applyLookupList() that allows attackers supplying a font file to exhaust CPU or the call stack. Attackers can craft a GSUB table whose ",
+      "published": "2026-12-14T03:17:43.503"
     },
     {
-      "id": "CVE-2026-150440",
+      "id": "CVE-2026-151174",
       "severity": "HIGH",
-      "score": 7.3,
-      "description": "A flaw has been found in PromtEngineer localGPT-Vision up to f9fa76c55a8b512a2dd3e23e00bb864994acecbe. Affected by this vulnerability is the function chat of the file app.py. This manipulation of the argument session_id ",
-      "published": "2026-12-13T02:18:02.277"
+      "score": 7.5,
+      "description": "Fontkit before 3.1.0 contains an uncontrolled resource allocation vulnerability that allows attackers supplying a font file to exhaust memory by triggering unbounded cmap range expansion. Attackers can craft a roughly 68",
+      "published": "2026-12-14T03:17:43.313"
     },
     {
-      "id": "CVE-2026-150439",
+      "id": "CVE-2026-151153",
       "severity": "HIGH",
-      "score": 7.3,
-      "description": "A vulnerability was detected in OutSystems Ultimate PDF up to 15.0.1. Affected is an unknown function of the file /UltimatePDF_Management/Home of the component UltimatePDF_Management. The manipulation results in missing ",
-      "published": "2026-12-13T02:18:02.017"
+      "score": 7.5,
+      "description": "ImageMagick before 6.9.13-63 and 7.x before 7.1.2-38 contains an infinite loop vulnerability in ReadFITSImage() in coders/fits.c that allows attackers to exhaust CPU via crafted FITS images. Attackers can supply a corrup",
+      "published": "2026-12-14T02:17:46.243"
     },
     {
-      "id": "CVE-2026-150765",
+      "id": "CVE-2026-151151",
       "severity": "HIGH",
-      "score": 7.1,
-      "description": "changedetection.io before 0.71.3 contains a permissive cross-origin resource sharing vulnerability that allows malicious websites to read application pages through a visitor's browser due to CORS(app) sending wildcard or",
-      "published": "2026-12-13T02:18:09.300"
+      "score": 7.5,
+      "description": "Dropbear 2026.90 before 2026.95 contains an incorrect permission assignment vulnerability in the scp client sink() function that allows malicious SCP servers to create setuid or setgid files on clients downloading as roo",
+      "published": "2026-12-14T02:17:45.670"
     },
     {
-      "id": "CVE-2026-150763",
+      "id": "CVE-2026-149266",
       "severity": "HIGH",
-      "score": 7.1,
-      "description": "ntfy before 2.38.2 contains an incorrect authorization vulnerability in otherAccessCount() that allows authenticated users to reserve topics covered by administrator-defined wildcard access entries containing underscores",
-      "published": "2026-12-13T02:18:08.933"
+      "score": 7.5,
+      "description": "ClearPress::controller versions before 2026.12.13 for Perl interpolate the first URL path segment into a regular expression unescaped, allowing denial of service in process_request. ClearPress is a web application framew",
+      "published": "2026-12-14T00:17:48.267"
     },
     {
-      "id": "CVE-2026-151025",
+      "id": "CVE-2026-149265",
       "severity": "HIGH",
-      "score": 7.0,
-      "description": "FFmpeg 3.0 through 9.1 contains a heap out-of-bounds access vulnerability in filter_frame() in libavfilter/vf_stereo3d.c that offsets the views taken from the previous frame using the current frame's linesize. Attackers ",
-      "published": "2026-12-13T02:18:11.237"
+      "score": 7.5,
+      "description": "ClearPress versions before 2026.12.13 for Perl generate a standalone server that allows path traversal by removing \"../\" from the request path in a single pass. ClearPress is a web application framework. The clearpress s",
+      "published": "2026-12-14T00:17:48.160"
     },
     {
-      "id": "CVE-2026-151021",
+      "id": "CVE-2026-149264",
       "severity": "HIGH",
-      "score": 7.0,
-      "description": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability in the remap slice functions in libavfilter/vf_v360.c that round the second view's chroma offset and the per-view chroma size up separately for side-by",
-      "published": "2026-12-13T02:18:10.460"
+      "score": 7.5,
+      "description": "ClearPress::controller versions before 2026.12.13 for Perl skip request cleanup when a request is rejected, leaking a database handle per request under mod_perl2. ClearPress is a web application framework. When process_r",
+      "published": "2026-12-14T00:17:48.057"
     }
   ],
   "breaches": [
+    {
+      "name": "StanleyBlackAndDecker",
+      "domain": "stanleyblackanddecker.com",
+      "date": "2026-12-17",
+      "count": 4571203,
+      "data": "Email addresses, Names, Phone numbers, Physical addresses, Support tickets"
+    },
     {
       "name": "Fnatic",
       "domain": "fnatic.com",
@@ -291,13 +298,6 @@
       "date": "2026-10-22",
       "count": 273905108,
       "data": "Email addresses, Names, Phone numbers, Physical addresses"
-    },
-    {
-      "name": "DoubleCounter",
-      "domain": "doublecounter.gg",
-      "date": "2026-10-04",
-      "count": 274922,
-      "data": "Email addresses, Geographic locations, Names, Usernames"
     }
   ]
 }
