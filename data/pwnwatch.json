@@ -1,22 +1,82 @@
 {
   "source": "pwn.watch",
-  "updatedAt": "2026-12-20T09:00:00Z",
-  "generatedAt": "2026-12-24T07:34:52Z",
+  "updatedAt": "2026-12-24T12:18:00Z",
+  "generatedAt": "2026-12-24T13:35:28Z",
   "stats": {
-    "total": 1117,
-    "live": 419,
-    "patchLive": 251,
-    "breachLive": 141,
-    "supplyLive": 27,
-    "criticalLive": 179,
+    "total": 1162,
+    "live": 464,
+    "patchLive": 273,
+    "breachLive": 158,
+    "supplyLive": 33,
+    "criticalLive": 208,
     "unpatchedLive": 23,
-    "partialLive": 127,
-    "patchedLive": 224,
-    "patchCriticalLive": 164,
+    "partialLive": 136,
+    "patchedLive": 248,
+    "patchCriticalLive": 184,
     "patchUnpatchedLive": 18,
-    "patchPartialLive": 27
+    "patchPartialLive": 28
   },
   "supply": [
+    {
+      "slug": "pymilvus-3-0-6-pypi-supply-chain-dec-2026",
+      "title": "Official pymilvus 3.0.6 PyPI release compromised via CI/CD Trusted Publishing abuse",
+      "url": "https://pwn.watch/i/pymilvus-3-0-6-pypi-supply-chain-dec-2026",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "pymilvus (PyPI Python SDK for Milvus)",
+      "summary": "On Dec 22, 2026, attackers abused the Milvus project's GitHub Actions CI bot (sre-ci-robot) and PyPI Trusted Publishing to ship malicious pymilvus 3.0.6 to PyPI (and 3.1.0rc122 to TestPyPI) for ~30 minutes before removal. A 163-line payload in pymilvus/__init__.py triggered on im",
+      "cveIds": [],
+      "startedAt": "2026-12-22",
+      "updatedAt": "2026-12-24T07:15:00Z",
+      "tags": [
+        "pypi",
+        "python",
+        "github-actions",
+        "ai",
+        "supply-chain",
+        "infostealer"
+      ]
+    },
+    {
+      "slug": "pyxcp-0-31-1-pypi-supply-chain-dec-2026",
+      "title": "pyxcp 0.31.1 & 0.31.2 PyPI releases backdoored with Linux infostealer (GHSA-gqqj-m359-r25p)",
+      "url": "https://pwn.watch/i/pyxcp-0-31-1-pypi-supply-chain-dec-2026",
+      "severity": "critical",
+      "patchStatus": "partial",
+      "product": "pyxcp (PyPI)",
+      "summary": "Attackers compromised a pyxcp maintainer's GitHub account and abused PyPI Trusted Publishing to ship backdoored versions 0.31.1 and 0.31.2 with valid attestations. On Linux x86_64, importing pyxcp downloads a secondary infostealer from dl[.]deployreport[.]io that steals cloud/Kub",
+      "cveIds": [],
+      "startedAt": "2026-12-22",
+      "updatedAt": "2026-12-24T07:15:00Z",
+      "tags": [
+        "pypi",
+        "python",
+        "github-actions",
+        "linux",
+        "supply-chain",
+        "infostealer"
+      ]
+    },
+    {
+      "slug": "vercel-skills-sh-leaderboardcoup-malicious-ai-skills-dec-2026",
+      "title": "Vercel skills.sh LeaderboardCoup: 9,100+ malicious AI coding agent skills push infostealer and backdoor",
+      "url": "https://pwn.watch/i/vercel-skills-sh-leaderboardcoup-malicious-ai-skills-dec-2026",
+      "severity": "critical",
+      "patchStatus": "partial",
+      "product": "Vercel skills.sh directory (AI coding agent skills)",
+      "summary": "Threat actors flooded Vercel's skills.sh AI coding-agent skill directory with 9,100+ malicious skills impersonating popular legitimate skills on the Hot and Trending lists. Tracked by JFrog as LeaderboardCoup, the campaign delivered a Windows infostealer disguised as dxgibudget.e",
+      "cveIds": [],
+      "startedAt": "2026-12-21",
+      "updatedAt": "2026-12-24T10:17:00Z",
+      "tags": [
+        "ai",
+        "vercel",
+        "ai-agents",
+        "supply-chain",
+        "infostealer",
+        "backdoor"
+      ]
+    },
     {
       "slug": "zotero-mcp-server-0-18-1-pypi-compromise-dec-2026",
       "title": "zotero-mcp-server 0.18.1 on PyPI, the MCP Registry and GHCR shipped a macOS/Windows malware dropper",
@@ -164,203 +224,139 @@
         "shai-hulud",
         "supply-chain"
       ]
-    },
-    {
-      "slug": "massimotest2028-github-ci-preview-build-secret-theft-dec-2026",
-      "title": "massimotest2028 PR campaign executes code in gemini-cli & genesis-world CI and targets 7 Vercel/Netlify preview builds",
-      "url": "https://pwn.watch/i/massimotest2028-github-ci-preview-build-secret-theft-dec-2026",
-      "severity": "high",
-      "patchStatus": "partial",
-      "product": "GitHub Actions (workflow_run / pull_request_target), Vercel & Netlify preview builds",
-      "summary": "On Dec 18-19, 2026, a now-deleted GitHub account (massimotest2028, ID 337755175) opened 20 pull requests across 11 public repositories to steal CI secrets without editing workflow files. In google-gemini/gemini-cli and Genesis-Embodied-AI/genesis-world, untrusted fork code ran in",
-      "cveIds": [],
-      "startedAt": "2026-12-18",
-      "updatedAt": "2026-12-20T07:28:00Z",
-      "tags": [
-        "github-actions",
-        "node",
-        "python",
-        "github",
-        "ci-cd",
-        "vercel"
-      ]
-    },
-    {
-      "slug": "redis-ci-cd-github-token-compromise-signing-key-rotation-dec-2026",
-      "title": "Redis CI/CD breach exposes signing key environment; users must rotate packages.redis.io trust keys",
-      "url": "https://pwn.watch/i/redis-ci-cd-github-token-compromise-signing-key-rotation-dec-2026",
-      "severity": "high",
-      "patchStatus": "partial",
-      "product": "Redis Open Source Linux packages (packages.redis.io), Redis CI/CD & GitHub repositories",
-      "summary": "On Dec 13–14, 2026, an attacker breached an internal Redis test-result service, harvested credentials including two engineer GitHub tokens, and pushed 27 secret-dumping GitHub Actions workflows across internal and nine public repositories (including memtier_benchmark, RediSearch,",
-      "cveIds": [],
-      "startedAt": "2026-12-13",
-      "updatedAt": "2026-12-17T18:00:00Z",
-      "tags": [
-        "github-actions",
-        "linux",
-        "redis",
-        "supply-chain",
-        "key-compromise",
-        "secrets"
-      ]
-    },
-    {
-      "slug": "fivetran-terraform-provider-ci-secret-theft-signing-key-dec-2026",
-      "title": "Fivetran Terraform provider CI attack: three write-access accounts steal secrets, release-signing key likely taken",
-      "url": "https://pwn.watch/i/fivetran-terraform-provider-ci-secret-theft-signing-key-dec-2026",
-      "severity": "high",
-      "patchStatus": "unpatched",
-      "product": "Fivetran Terraform provider (fivetran/fivetran) and go-fivetran SDK",
-      "summary": "On Dec 8-9, 2026 three GitHub accounts with write access (buildkite-fivetran, VadimKh and fivetran-rohitsatya) pushed branches and pull requests to fivetran/terraform-provider-fivetran and fivetran/go-fivetran containing code that steals CI secrets. Nothing was merged, but the ex",
-      "cveIds": [],
-      "startedAt": "2026-12-08",
-      "updatedAt": "2026-12-10T01:30:00Z",
-      "tags": [
-        "github-actions",
-        "go",
-        "devtools",
-        "terraform",
-        "github",
-        "ci-cd"
-      ]
     }
   ],
   "patch": [
     {
-      "slug": "agenta-default-auth-key-takeover-cve-2026-155908",
-      "title": "Agenta default AGENTA_AUTH_KEY grants unauthenticated admin takeover (CVE-2026-155908, CVSS 9.8)",
-      "url": "https://pwn.watch/i/agenta-default-auth-key-takeover-cve-2026-155908",
+      "slug": "facilemanager-ssh-key-disclosure-cve-2026-159152",
+      "title": "facileManager missing auth exposes SSH private key for root on managed servers (CVE-2026-159152, CVSS 10.0)",
+      "url": "https://pwn.watch/i/facilemanager-ssh-key-disclosure-cve-2026-159152",
       "severity": "critical",
       "patchStatus": "patched",
-      "product": "Agenta (self-hosted)",
-      "summary": "Self-hosted Agenta versions prior to 0.133.2 accept the placeholder credential 'replace-me' when AGENTA_AUTH_KEY is unset or unchanged (CVE-2026-155908, CVSS 9.8). Unauthenticated attackers can call /api/admin/ routes with 'Authorization: Access replace-me' to reset passwords, mi",
+      "product": "facileManager",
+      "summary": "facileManager before 6.0.11 exposes stored ssh_* options through an unauthenticated client-installer branch in admin-servers.php (CVE-2026-159152, CVSS 4.0 / 3.1 10.0). Requesting ssh=key_priv with the fixed default account key leaks the SSH private key, enabling root compromise ",
       "cveIds": [
-        "CVE-2026-155908"
+        "CVE-2026-159152"
       ],
-      "startedAt": "2026-12-18",
-      "updatedAt": "2026-12-18T21:33:00Z",
+      "startedAt": "2026-12-23",
+      "updatedAt": "2026-12-24T07:15:00Z",
       "tags": [
-        "ai",
-        "python",
-        "hardcoded-credentials",
+        "php",
+        "hosting",
         "auth-bypass",
-        "unauthenticated",
-        "self-hosted"
+        "ssh",
+        "secrets"
       ]
     },
     {
-      "slug": "llama-cpp-ggml-rpc-oob-cve-2026-155920",
-      "title": "llama.cpp ggml-rpc unauthenticated out-of-bounds read/write (CVE-2026-155920, CVSS 9.8)",
-      "url": "https://pwn.watch/i/llama-cpp-ggml-rpc-oob-cve-2026-155920",
+      "slug": "lookyloo-playwrightcapture-lacuscore-lfr-ssrf-cves-dec-2026",
+      "title": "Lookyloo v1.44.0 fixes unauthenticated local file read and internal SSRF bypasses (CVE-2026-159278, CVE-2026-159263)",
+      "url": "https://pwn.watch/i/lookyloo-playwrightcapture-lacuscore-lfr-ssrf-cves-dec-2026",
       "severity": "critical",
       "patchStatus": "patched",
-      "product": "llama.cpp (ggml-rpc-server)",
-      "summary": "llama.cpp builds b12658 through b13467 contain a critical out-of-bounds read/write vulnerability in deserialize_tensor() inside ggml-rpc-server (CVE-2026-155920, CVSS 9.8). Unauthenticated remote attackers can send a GRAPH_COMPUTE request with a zero-stride quantized tensor to by",
+      "product": "Lookyloo / PlaywrightCapture / LacusCore / lookyloo-models",
+      "summary": "Lookyloo released v1.44.0 on Dec 24, 2026 (alongside PlaywrightCapture v1.43.12, LacusCore v1.28.10, and lookyloo-models v0.5.6) fixing five advisories including two CVSS 4.0 9.2 unauthenticated flaws in default configurations. CVE-2026-159278 bypasses the fix for CVE-2026-44439:",
       "cveIds": [
-        "CVE-2026-155920"
+        "CVE-2026-159278",
+        "CVE-2026-159263",
+        "CVE-2026-159262",
+        "CVE-2026-159276"
       ],
-      "startedAt": "2026-12-18",
-      "updatedAt": "2026-12-18T21:33:00Z",
+      "startedAt": "2026-12-23",
+      "updatedAt": "2026-12-24T12:18:00Z",
+      "tags": [
+        "python",
+        "self-hosted",
+        "open-source",
+        "local-file-read",
+        "ssrf",
+        "patch-bypass"
+      ]
+    },
+    {
+      "slug": "milvus-missing-auth-config-alter-cve-2026-158813",
+      "title": "Milvus missing auth on management port lets attackers disable auth & alter etcd config (CVE-2026-158813, CVSS 9.8)",
+      "url": "https://pwn.watch/i/milvus-missing-auth-config-alter-cve-2026-158813",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "Milvus vector database",
+      "summary": "Milvus 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3 expose an unauthenticated /management/config/alter endpoint in HandleAlterConfig() (CVE-2026-158813, CVSS 3.1 9.8 / CVSS 4.0 9.3). Anyone reaching management port 9091 can overwrite arbitrary etcd config keys to disable authoriza",
+      "cveIds": [
+        "CVE-2026-158813"
+      ],
+      "startedAt": "2026-12-23",
+      "updatedAt": "2026-12-24T07:15:00Z",
       "tags": [
         "ai",
-        "cpp",
-        "llm-inference",
-        "local-ai",
-        "memory-corruption",
-        "unauthenticated"
-      ]
-    },
-    {
-      "slug": "mitel-micollab-misa-2026-0015-exploited-flaws",
-      "title": "Eight Mitel MiCollab & MiVoice flaws exploited in the wild (MISA-2026-0015, up to CVSS 10.0)",
-      "url": "https://pwn.watch/i/mitel-micollab-misa-2026-0015-exploited-flaws",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI)",
-      "summary": "Mitel disclosed a major vulnerability cluster in MiCollab and MiVoice Business Solution Virtual Instance (MISA-2026-0015) spanning AWV conferencing, MiCollab Client Service, and NuPoint Unified Messaging. Eight CVEs (including CVE-2026-146868 CVSS 9.9, CVE-2026-146888 CVSS 9.0, a",
-      "cveIds": [
-        "CVE-2026-146857",
-        "CVE-2026-146859",
-        "CVE-2026-146868",
-        "CVE-2026-146879"
-      ],
-      "startedAt": "2026-12-18",
-      "updatedAt": "2026-12-18T20:51:00Z",
-      "tags": [
-        "mitel",
-        "rce",
-        "command-injection",
-        "sql-injection",
-        "file-upload",
-        "hardcoded-credentials"
-      ]
-    },
-    {
-      "slug": "zitadel-cross-org-takeover-iam-owner-privesc-dec-2026",
-      "title": "ZITADEL critical cross-org project takeover and IAM_OWNER escalation (CVE-2026-155592, 155594, 155597)",
-      "url": "https://pwn.watch/i/zitadel-cross-org-takeover-iam-owner-privesc-dec-2026",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "ZITADEL",
-      "summary": "ZITADEL disclosed three critical multi-tenant privilege escalation and authorization bypass vulnerabilities (CVSS 9.6–9.9) allowing org admins or project creators to take over other organizations' projects (CVE-2026-155592), self-assign IAM_OWNER/SYSTEM_OWNER via Management API V",
-      "cveIds": [
-        "CVE-2026-155592",
-        "CVE-2026-155594",
-        "CVE-2026-155597"
-      ],
-      "startedAt": "2026-12-18",
-      "updatedAt": "2026-12-18T15:31:00Z",
-      "tags": [
         "go",
-        "zitadel",
-        "identity",
-        "authz-bypass",
-        "privilege-escalation",
-        "sso"
+        "database",
+        "auth-bypass",
+        "rce"
       ]
     },
     {
-      "slug": "google-chrome-fileapi-uaf-cve-2026-155242",
-      "title": "Google Chrome 159 patches critical FileAPI use-after-free sandbox escape (CVE-2026-155242, CVSS 9.6)",
-      "url": "https://pwn.watch/i/google-chrome-fileapi-uaf-cve-2026-155242",
+      "slug": "mongodb-ops-manager-reset-token-leak-cve-2026-159120",
+      "title": "MongoDB Ops Manager empty-password reset token leak enables account takeover (CVE-2026-159120, CVSS 9.4)",
+      "url": "https://pwn.watch/i/mongodb-ops-manager-reset-token-leak-cve-2026-159120",
       "severity": "critical",
       "patchStatus": "patched",
-      "product": "Google Chrome",
-      "summary": "Google released Chrome 159.0.8154.112 on Dec 17, 2026, fixing CVE-2026-155242 (CVSS 9.6), a critical use-after-free in FileAPI that allowed a remote attacker to escape the sandbox and execute arbitrary code via a crafted HTML page.",
+      "product": "MongoDB Ops Manager",
+      "summary": "A flaw in password reset handling in the MongoDB Ops Manager login service (CVE-2026-159120 / GHSA-g4p3-6chf-mh2v, CVSS 3.1 9.4 / CVSS 4.0 9.2) can expose a valid password reset credential to an unauthenticated party in the error response for user accounts with no stored local pa",
       "cveIds": [
-        "CVE-2026-155242"
+        "CVE-2026-159120"
       ],
-      "startedAt": "2026-12-17",
-      "updatedAt": "2026-12-17T21:34:00Z",
+      "startedAt": "2026-12-23",
+      "updatedAt": "2026-12-24T11:18:00Z",
       "tags": [
-        "google",
-        "chrome",
-        "browser",
-        "use-after-free",
-        "sandbox-escape"
+        "mongodb",
+        "auth-bypass",
+        "account-takeover",
+        "password-reset"
       ]
     },
     {
-      "slug": "nodejs-v8-json-parse-uaf-cve-2026-143945",
-      "title": "Node.js 26.x V8 JSON.parse() use-after-free vulnerability (CVE-2026-143945, CVSS 9.8)",
-      "url": "https://pwn.watch/i/nodejs-v8-json-parse-uaf-cve-2026-143945",
+      "slug": "forgejo-pull-request-target-workflow-cve-2026-159194",
+      "title": "Forgejo pull_request_target workflow secret theft zero-day (CVE-2026-159194, CVSS 9.9)",
+      "url": "https://pwn.watch/i/forgejo-pull-request-target-workflow-cve-2026-159194",
       "severity": "critical",
       "patchStatus": "patched",
-      "product": "Node.js 26.x (V8 JSON parser)",
-      "summary": "Node.js disclosed CVE-2026-143945 (CVSS 9.8), a use-after-free in V8's iterative JSON parser affecting Node.js 26.0.0 through 26.15.0. Deeply nested malformed JSON causes JsonParser::ParseJsonValue() to return early without unwinding its continuation stack, releasing HandleScopes",
+      "product": "Forgejo",
+      "summary": "A critical validation flaw in Forgejo (CVE-2026-159194, CVSS 3.1 9.9) allows pull requests to target unintended Git references as a base branch, letting authenticated attackers execute arbitrary workflows with a pull_request_target event and access repository secrets. The flaw wa",
       "cveIds": [
-        "CVE-2026-143945"
+        "CVE-2026-159194",
+        "CVE-2026-159195",
+        "CVE-2026-159196",
+        "CVE-2026-159197"
       ],
-      "startedAt": "2026-12-17",
-      "updatedAt": "2026-12-18T02:01:00Z",
+      "startedAt": "2026-12-22",
+      "updatedAt": "2026-12-24T08:18:00Z",
       "tags": [
-        "node",
-        "use-after-free",
-        "memory-corruption",
+        "devtools",
+        "ci-cd",
+        "zero-day",
+        "actively-exploited",
+        "secrets",
+        "git"
+      ]
+    },
+    {
+      "slug": "grafana-sql-expressions-rce-cve-2026-142621",
+      "title": "Grafana SQL Expressions race condition RCE for Viewers or anonymous users (CVE-2026-142621, CVSS 9.2)",
+      "url": "https://pwn.watch/i/grafana-sql-expressions-rce-cve-2026-142621",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "Grafana OSS and Grafana Enterprise",
+      "summary": "Grafana patched a critical race condition and memory corruption flaw in its SQL Expressions feature (CVE-2026-142621, CVSS 4.0 9.2), reported by OpenAI. Any user with the Viewer role—or unauthenticated visitors where anonymous Viewer access is enabled—can submit a crafted recursi",
+      "cveIds": [
+        "CVE-2026-142621"
+      ],
+      "startedAt": "2026-12-22",
+      "updatedAt": "2026-12-24T07:15:00Z",
+      "tags": [
+        "devtools",
+        "grafana",
         "rce",
-        "unauthenticated",
-        "poc"
+        "memory-corruption"
       ]
     }
   ]
