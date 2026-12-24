@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T07:15:23Z",
+  "updated_at": "2026-12-24T07:30:26Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.002866,
-        "change_24h": 13.26,
+        "price": 0.002856,
+        "change_24h": 11.82,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 32.91,
-        "change_24h": 10.64,
+        "price": 33.26,
+        "change_24h": 11.37,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.35,
-        "change_24h": 8.07,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ONDO",
-        "name": "Ondo",
-        "price": 0.164831,
-        "change_24h": 7.24,
+        "price": 2.38,
+        "change_24h": 8.08,
         "asset": "crypto"
       },
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.256813,
-        "change_24h": 6.27,
+        "price": 0.258921,
+        "change_24h": 6.83,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "price": 0.165824,
+        "change_24h": 5.74,
         "asset": "crypto"
       }
     ],
@@ -120,21 +120,28 @@
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.41,
-        "change_24h": -4.64,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 1.058,
-        "change_24h": -3.91,
+        "change_24h": -5.15,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
         "price": 0.001611,
-        "change_24h": -2.91,
+        "change_24h": -2.9,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 1.084,
+        "change_24h": -2.39,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.055158,
+        "change_24h": -1.2,
         "asset": "crypto"
       },
       {
@@ -142,13 +149,6 @@
         "name": "Figure Heloc",
         "price": 1.026,
         "change_24h": -1.07,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEXO",
-        "name": "NEXO",
-        "price": 0.516837,
-        "change_24h": -0.86,
         "asset": "crypto"
       }
     ]
