@@ -1,78 +1,78 @@
 {
-  "updated_at": "2026-12-24T15:30:59Z",
+  "updated_at": "2026-12-24T15:45:59Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "AGLT",
         "name": "Agility Robotics, Inc.",
-        "price": 17.46,
-        "change_24h": 20.08,
+        "price": 17.28,
+        "change_24h": 18.86,
+        "asset": "equity"
+      },
+      {
+        "symbol": "MAAS",
+        "name": "Maase Inc.",
+        "price": 22.49,
+        "change_24h": 10.08,
         "asset": "equity"
       },
       {
         "symbol": "XE",
         "name": "X-Energy, Inc.",
-        "price": 11.09,
-        "change_24h": 10.74,
-        "asset": "equity"
-      },
-      {
-        "symbol": "HSAI",
-        "name": "Hesai Group",
-        "price": 18.0,
-        "change_24h": 7.11,
+        "price": 10.98,
+        "change_24h": 9.74,
         "asset": "equity"
       },
       {
         "symbol": "IREN",
         "name": "IREN LIMITED",
-        "price": 13.55,
-        "change_24h": 7.15,
+        "price": 13.56,
+        "change_24h": 7.19,
         "asset": "equity"
       },
       {
-        "symbol": "GNRC",
-        "name": "Generac Holdlings Inc.",
-        "price": 239.76,
-        "change_24h": 6.5,
+        "symbol": "GLXY",
+        "name": "Galaxy Digital Inc.",
+        "price": 10.49,
+        "change_24h": 6.71,
         "asset": "equity"
       }
     ],
     "losers": [
       {
-        "symbol": "BEP",
-        "name": "Brookfield Renewable Partners L",
-        "price": 34.53,
-        "change_24h": -3.82,
-        "asset": "equity"
-      },
-      {
         "symbol": "VSAT",
         "name": "ViaSat, Inc.",
-        "price": 61.56,
-        "change_24h": -3.69,
+        "price": 61.43,
+        "change_24h": -3.9,
         "asset": "equity"
       },
       {
         "symbol": "FIVE",
         "name": "Five Below, Inc.",
-        "price": 170.56,
-        "change_24h": -3.18,
+        "price": 170.34,
+        "change_24h": -3.3,
         "asset": "equity"
       },
       {
-        "symbol": "KSS",
-        "name": "Kohl's Corporation",
-        "price": 22.02,
-        "change_24h": -3.0,
+        "symbol": "BEP",
+        "name": "Brookfield Renewable Partners L",
+        "price": 34.78,
+        "change_24h": -3.11,
         "asset": "equity"
       },
       {
-        "symbol": "AVRX",
-        "name": "Avere Therapeutics, Inc.",
-        "price": 25.39,
-        "change_24h": -2.72,
+        "symbol": "BOOT",
+        "name": "Boot Barn Holdings, Inc.",
+        "price": 126.36,
+        "change_24h": -3.09,
+        "asset": "equity"
+      },
+      {
+        "symbol": "FLY",
+        "name": "Firefly Aerospace Inc.",
+        "price": 19.84,
+        "change_24h": -3.03,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 33.59,
-        "change_24h": 12.6,
+        "price": 33.54,
+        "change_24h": 12.27,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 775.33,
-        "change_24h": 12.37,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 2.49,
-        "change_24h": 10.75,
+        "price": 768.15,
+        "change_24h": 11.42,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.132218,
-        "change_24h": 9.58,
+        "price": 0.131094,
+        "change_24h": 8.75,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 2.45,
+        "change_24h": 8.32,
         "asset": "crypto"
       },
       {
         "symbol": "HBAR",
         "name": "Hedera",
-        "price": 0.048315,
-        "change_24h": 8.8,
+        "price": 0.048085,
+        "change_24h": 8.16,
         "asset": "crypto"
       }
     ],
@@ -120,35 +120,35 @@
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.4,
-        "change_24h": -4.03,
+        "change_24h": -3.89,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.535751,
-        "change_24h": -1.77,
+        "price": 0.53831,
+        "change_24h": -1.49,
         "asset": "crypto"
       },
       {
-        "symbol": "XDC",
-        "name": "XDC Network",
-        "price": 0.024923,
-        "change_24h": -1.63,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001606,
-        "change_24h": -1.24,
+        "symbol": "FIGR_HELOC",
+        "name": "Figure Heloc",
+        "price": 1.026,
+        "change_24h": -1.02,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.51,
-        "change_24h": -1.12,
+        "change_24h": -0.93,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XDC",
+        "name": "XDC Network",
+        "price": 0.024898,
+        "change_24h": -0.58,
         "asset": "crypto"
       }
     ]
