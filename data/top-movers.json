@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T12:30:59Z",
+  "updated_at": "2026-12-24T12:45:58Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.002989,
-        "change_24h": 14.87,
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 33.93,
+        "change_24h": 12.67,
         "asset": "crypto"
       },
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 34.29,
-        "change_24h": 13.52,
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.060124,
+        "change_24h": 11.51,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 2.52,
-        "change_24h": 12.78,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "price": 0.060342,
-        "change_24h": 11.1,
+        "change_24h": 11.16,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.133906,
-        "change_24h": 10.96,
+        "price": 0.133324,
+        "change_24h": 9.86,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "price": 0.268094,
+        "change_24h": 6.95,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001583,
-        "change_24h": -3.94,
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.49,
+        "change_24h": -4.14,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.024646,
-        "change_24h": -3.69,
+        "price": 0.024632,
+        "change_24h": -3.79,
         "asset": "crypto"
       },
       {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.49,
-        "change_24h": -3.61,
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001593,
+        "change_24h": -3.4,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.41,
-        "change_24h": -3.58,
+        "change_24h": -2.42,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.03678,
-        "change_24h": -2.01,
+        "price": 0.036646,
+        "change_24h": -2.17,
         "asset": "crypto"
       }
     ]
