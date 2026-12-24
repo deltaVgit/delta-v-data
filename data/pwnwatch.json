@@ -1,22 +1,42 @@
 {
   "source": "pwn.watch",
-  "updatedAt": "2026-12-24T12:18:00Z",
-  "generatedAt": "2026-12-24T13:35:28Z",
+  "updatedAt": "2026-12-24T19:20:00Z",
+  "generatedAt": "2026-12-24T20:05:29Z",
   "stats": {
-    "total": 1162,
-    "live": 464,
-    "patchLive": 273,
-    "breachLive": 158,
-    "supplyLive": 33,
-    "criticalLive": 208,
-    "unpatchedLive": 23,
-    "partialLive": 136,
-    "patchedLive": 248,
-    "patchCriticalLive": 184,
-    "patchUnpatchedLive": 18,
+    "total": 1177,
+    "live": 479,
+    "patchLive": 281,
+    "breachLive": 162,
+    "supplyLive": 36,
+    "criticalLive": 216,
+    "unpatchedLive": 26,
+    "partialLive": 137,
+    "patchedLive": 255,
+    "patchCriticalLive": 189,
+    "patchUnpatchedLive": 19,
     "patchPartialLive": 28
   },
   "supply": [
+    {
+      "slug": "eclipse-adoptium-temurin-bot-compromise-ci-secrets-dec-2026",
+      "title": "Compromised Eclipse Adoptium bot accounts leak Temurin metadata signing key and CI secrets",
+      "url": "https://pwn.watch/i/eclipse-adoptium-temurin-bot-compromise-ci-secrets-dec-2026",
+      "severity": "critical",
+      "patchStatus": "unpatched",
+      "product": "Eclipse Temurin / Adoptium CI infrastructure (GitHub Actions, packages.adoptium.net, marketplace-data, Azure, Jenkins pipelines)",
+      "summary": "On Dec 24, 2026, two real Eclipse Adoptium GitHub bot accounts (eclipse-temurin-bot and adoptium-bot) pushed 61 commits (including reverts) across 11 adoptium repositories between 12:49 and 16:03 UTC, adding workflows that printed CI/CD secrets as decimal byte arrays to bypass Gi",
+      "cveIds": [],
+      "startedAt": "2026-12-24",
+      "updatedAt": "2026-12-24T18:20:00Z",
+      "tags": [
+        "java",
+        "github-actions",
+        "devtools",
+        "supply-chain",
+        "github",
+        "ci-cd"
+      ]
+    },
     {
       "slug": "pymilvus-3-0-6-pypi-supply-chain-dec-2026",
       "title": "Official pymilvus 3.0.6 PyPI release compromised via CI/CD Trusted Publishing abuse",
@@ -27,7 +47,7 @@
       "summary": "On Dec 22, 2026, attackers abused the Milvus project's GitHub Actions CI bot (sre-ci-robot) and PyPI Trusted Publishing to ship malicious pymilvus 3.0.6 to PyPI (and 3.1.0rc122 to TestPyPI) for ~30 minutes before removal. A 163-line payload in pymilvus/__init__.py triggered on im",
       "cveIds": [],
       "startedAt": "2026-12-22",
-      "updatedAt": "2026-12-24T07:15:00Z",
+      "updatedAt": "2026-12-24T16:18:03Z",
       "tags": [
         "pypi",
         "python",
@@ -118,6 +138,26 @@
       ]
     },
     {
+      "slug": "partyline-webrtc-card-skimmer-300-payment-pages-dec-2026",
+      "title": "PartyLine WebRTC card-skimming loaders hit 300+ payment pages, including tax and social security portals",
+      "url": "https://pwn.watch/i/partyline-webrtc-card-skimmer-300-payment-pages-dec-2026",
+      "severity": "critical",
+      "patchStatus": "partial",
+      "product": "PartyLine / PaperCut WebRTC card-skimming campaign (300+ payment pages)",
+      "summary": "Guardio Labs disclosed 'PartyLine', linking the November PaperCut skimmer (80 US newspaper checkouts) to a much larger card-skimming operation hitting 300+ payment pages across eight countries—including parking fines (paymycite[.]com), tolls/parking (dspayments[.]com), local gove",
+      "cveIds": [],
+      "startedAt": "2026-11-10",
+      "updatedAt": "2026-12-24T15:20:00Z",
+      "tags": [
+        "magecart",
+        "skimmer",
+        "card-skimming",
+        "payment-cards",
+        "supply-chain",
+        "third-party-vendor"
+      ]
+    },
+    {
       "slug": "cpguard-opsshield-update-channel-compromise-nov-2026",
       "title": "Attackers hijacked cPGuard's update channel and backdoored about 2,950 Linux hosting servers",
       "url": "https://pwn.watch/i/cpguard-opsshield-update-channel-compromise-nov-2026",
@@ -178,55 +218,54 @@
         "github-actions",
         "litellm"
       ]
-    },
-    {
-      "slug": "emudhra-intermediate-ca-compromise",
-      "title": "eMudhra intermediate CA private keys compromised",
-      "url": "https://pwn.watch/i/emudhra-intermediate-ca-compromise",
-      "severity": "critical",
-      "patchStatus": "partial",
-      "product": "eMudhra / emSign Global TLS intermediates; any client shipping Mozilla-style CA stores",
-      "summary": "Eight eMudhra Global TLS intermediate CA private keys were found to be cryptographically weak / recoverable (researcher report Oct 18). Mozilla, Chrome, Apple and Microsoft blocked the intermediates; eMudhra revoked them Oct 19 and the ECC root was distrusted as a precaution. Dow",
-      "cveIds": [
-        "CVE-2026-111943",
-        "CVE-2026-91403",
-        "CVE-2026-115557",
-        "CVE-2026-114820"
-      ],
-      "startedAt": "2026-10-18",
-      "updatedAt": "2026-11-07T02:30:25Z",
-      "tags": [
-        "python",
-        "pypi",
-        "go",
-        "node",
-        "java",
-        "rust"
-      ]
-    },
-    {
-      "slug": "tensorlake-npm-shai-hulud-worm",
-      "title": "tensorlake@0.5.144 npm Shai-Hulud worm with hostage GitHub token",
-      "url": "https://pwn.watch/i/tensorlake-npm-shai-hulud-worm",
-      "severity": "critical",
-      "patchStatus": "partial",
-      "product": "tensorlake (npm)",
-      "summary": "On Oct 8 2026, tensorlake@0.5.144 was published from the real GitHub repo (with npm provenance) carrying a preinstall hook that installs a Shai-Hulud-style credential-stealing worm. It harvests npm/GitHub/cloud/SSH/AI-tool secrets, spreads to other packages, and installs a “gh-to",
-      "cveIds": [
-        "GHSA-8g63-53c9-65j2"
-      ],
-      "startedAt": "2026-10-07",
-      "updatedAt": "2026-11-07T09:45:35Z",
-      "tags": [
-        "node",
-        "npm",
-        "github",
-        "shai-hulud",
-        "supply-chain"
-      ]
     }
   ],
   "patch": [
+    {
+      "slug": "dell-system-update-dsu-dsa-2026-553-dec-2026",
+      "title": "Dell System Update (DSU) critical pre-auth RCE & path traversal (DSA-2026-553)",
+      "url": "https://pwn.watch/i/dell-system-update-dsu-dsa-2026-553-dec-2026",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "Dell System Update (DSU)",
+      "summary": "On Dec 24, 2026, Dell published advisory DSA-2026-553 fixing nine vulnerabilities in Dell System Update (DSU) versions prior to 2.3.0.2. The most severe are CVE-2026-128955 (CVSS 9.8), an unauthenticated remote stack-based buffer overflow enabling arbitrary code execution, and CV",
+      "cveIds": [
+        "CVE-2026-128955",
+        "CVE-2026-128953",
+        "CVE-2026-128949",
+        "CVE-2026-128940"
+      ],
+      "startedAt": "2026-12-24",
+      "updatedAt": "2026-12-24T16:18:03Z",
+      "tags": [
+        "linux",
+        "windows",
+        "buffer-overflow",
+        "path-traversal",
+        "command-injection",
+        "rce"
+      ]
+    },
+    {
+      "slug": "papercut-ng-mf-ai-assisted-zero-days-dec-2026",
+      "title": "PaperCut NG/MF targeted in AI-assisted zero-day exploit chains; patches set for Dec 29",
+      "url": "https://pwn.watch/i/papercut-ng-mf-ai-assisted-zero-days-dec-2026",
+      "severity": "critical",
+      "patchStatus": "unpatched",
+      "product": "PaperCut NG and PaperCut MF",
+      "summary": "On Dec 24, 2026, PaperCut issued an advance notice warning that threat actors are targeting internet-reachable PaperCut NG/MF servers with complex, AI-generated multi-step exploit chains. Anthropic's security research lab and external experts privately reported and reproduced the",
+      "cveIds": [],
+      "startedAt": "2026-12-24",
+      "updatedAt": "2026-12-24T17:17:00Z",
+      "tags": [
+        "papercut",
+        "zero-day",
+        "exploited",
+        "unpatched",
+        "self-hosted",
+        "anthropic"
+      ]
+    },
     {
       "slug": "facilemanager-ssh-key-disclosure-cve-2026-159152",
       "title": "facileManager missing auth exposes SSH private key for root on managed servers (CVE-2026-159152, CVSS 10.0)",
@@ -312,51 +351,6 @@
         "auth-bypass",
         "account-takeover",
         "password-reset"
-      ]
-    },
-    {
-      "slug": "forgejo-pull-request-target-workflow-cve-2026-159194",
-      "title": "Forgejo pull_request_target workflow secret theft zero-day (CVE-2026-159194, CVSS 9.9)",
-      "url": "https://pwn.watch/i/forgejo-pull-request-target-workflow-cve-2026-159194",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "Forgejo",
-      "summary": "A critical validation flaw in Forgejo (CVE-2026-159194, CVSS 3.1 9.9) allows pull requests to target unintended Git references as a base branch, letting authenticated attackers execute arbitrary workflows with a pull_request_target event and access repository secrets. The flaw wa",
-      "cveIds": [
-        "CVE-2026-159194",
-        "CVE-2026-159195",
-        "CVE-2026-159196",
-        "CVE-2026-159197"
-      ],
-      "startedAt": "2026-12-22",
-      "updatedAt": "2026-12-24T08:18:00Z",
-      "tags": [
-        "devtools",
-        "ci-cd",
-        "zero-day",
-        "actively-exploited",
-        "secrets",
-        "git"
-      ]
-    },
-    {
-      "slug": "grafana-sql-expressions-rce-cve-2026-142621",
-      "title": "Grafana SQL Expressions race condition RCE for Viewers or anonymous users (CVE-2026-142621, CVSS 9.2)",
-      "url": "https://pwn.watch/i/grafana-sql-expressions-rce-cve-2026-142621",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "Grafana OSS and Grafana Enterprise",
-      "summary": "Grafana patched a critical race condition and memory corruption flaw in its SQL Expressions feature (CVE-2026-142621, CVSS 4.0 9.2), reported by OpenAI. Any user with the Viewer role—or unauthenticated visitors where anonymous Viewer access is enabled—can submit a crafted recursi",
-      "cveIds": [
-        "CVE-2026-142621"
-      ],
-      "startedAt": "2026-12-22",
-      "updatedAt": "2026-12-24T07:15:00Z",
-      "tags": [
-        "devtools",
-        "grafana",
-        "rce",
-        "memory-corruption"
       ]
     }
   ]
