@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T22:15:59Z",
+  "updated_at": "2026-12-24T22:30:59Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.003042,
-        "change_24h": 10.38,
+        "price": 0.003115,
+        "change_24h": 11.72,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.46,
-        "change_24h": 7.27,
+        "price": 2.53,
+        "change_24h": 10.87,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 770.33,
-        "change_24h": 6.06,
+        "price": 801.09,
+        "change_24h": 10.21,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.023909,
-        "change_24h": 5.05,
+        "price": 0.024108,
+        "change_24h": 6.02,
         "asset": "crypto"
       },
       {
         "symbol": "HBAR",
         "name": "Hedera",
-        "price": 0.04712,
-        "change_24h": 4.11,
+        "price": 0.047668,
+        "change_24h": 4.83,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 1.002,
+        "change_24h": -9.94,
+        "asset": "crypto"
+      },
+      {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 3.81,
-        "change_24h": -5.48,
+        "price": 3.84,
+        "change_24h": -6.31,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.042816,
-        "change_24h": -4.74,
+        "price": 0.043115,
+        "change_24h": -4.3,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.52,
-        "change_24h": -3.55,
+        "price": 1.54,
+        "change_24h": -2.92,
         "asset": "crypto"
       },
       {
-        "symbol": "FIGR_HELOC",
-        "name": "Figure Heloc",
-        "price": 1.023,
-        "change_24h": -1.95,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.036219,
-        "change_24h": -1.71,
+        "symbol": "XDC",
+        "name": "XDC Network",
+        "price": 0.024802,
+        "change_24h": -0.93,
         "asset": "crypto"
       }
     ]
