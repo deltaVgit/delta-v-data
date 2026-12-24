@@ -4,8 +4,24 @@
     "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
     "source": "Dark Reading",
     "summary": "",
-    "added": "2026-12-24T01:04:56Z",
-    "expires": "2027-01-07T01:04:56Z"
+    "added": "2026-12-24T07:34:52Z",
+    "expires": "2027-01-07T07:34:52Z"
+  },
+  {
+    "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+    "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+    "source": "The Hacker News",
+    "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a ses",
+    "added": "2026-12-24T06:32:03+00:00",
+    "expires": "2027-01-07T07:34:52Z"
+  },
+  {
+    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "source": "The Hacker News",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, cit",
+    "added": "2026-12-24T05:48:28+00:00",
+    "expires": "2027-01-07T07:34:52Z"
   },
   {
     "title": "Casio says Yotpo breach exposed 1.35 million customer records",
@@ -13,7 +29,7 @@
     "source": "BleepingComputer",
     "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
     "added": "2026-12-23T20:56:29+00:00",
-    "expires": "2027-01-07T01:04:55Z"
+    "expires": "2027-01-07T07:34:51Z"
   },
   {
     "title": "Australian agencies pause online services over holidays to thwart hackers",
@@ -21,7 +37,7 @@
     "source": "BleepingComputer",
     "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
     "added": "2026-12-23T20:19:22+00:00",
-    "expires": "2027-01-07T01:04:55Z"
+    "expires": "2027-01-07T07:34:51Z"
   },
   {
     "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
@@ -29,7 +45,7 @@
     "source": "Dark Reading",
     "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
     "added": "2026-12-23T20:00:16+00:00",
-    "expires": "2027-01-07T01:04:56Z"
+    "expires": "2027-01-07T07:34:52Z"
   },
   {
     "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
@@ -37,7 +53,7 @@
     "source": "The Hacker News",
     "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026",
     "added": "2026-12-23T19:36:16+00:00",
-    "expires": "2027-01-07T01:04:56Z"
+    "expires": "2027-01-07T07:34:52Z"
   },
   {
     "title": "W3C resets all account passwords after hackers breach its systems",
@@ -45,7 +61,7 @@
     "source": "BleepingComputer",
     "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
     "added": "2026-12-23T18:33:14+00:00",
-    "expires": "2027-01-07T01:04:55Z"
+    "expires": "2027-01-07T07:34:51Z"
   },
   {
     "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
@@ -53,7 +69,7 @@
     "source": "BleepingComputer",
     "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
     "added": "2026-12-23T17:40:49+00:00",
-    "expires": "2027-01-07T01:04:55Z"
+    "expires": "2027-01-07T07:34:51Z"
   },
   {
     "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
@@ -61,7 +77,7 @@
     "source": "Dark Reading",
     "summary": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
     "added": "2026-12-23T17:05:31+00:00",
-    "expires": "2027-01-07T01:04:56Z"
+    "expires": "2027-01-07T07:34:52Z"
   },
   {
     "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
@@ -69,7 +85,7 @@
     "source": "The Hacker News",
     "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent",
     "added": "2026-12-23T16:50:51+00:00",
-    "expires": "2027-01-07T01:04:56Z"
+    "expires": "2027-01-07T07:34:52Z"
   },
   {
     "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
@@ -77,23 +93,7 @@
     "source": "The Hacker News",
     "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the ",
     "added": "2026-12-23T16:09:00+00:00",
-    "expires": "2027-01-07T01:04:56Z"
-  },
-  {
-    "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-    "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-    "source": "The Hacker News",
-    "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an ",
-    "added": "2026-12-23T15:43:25+00:00",
-    "expires": "2027-01-07T01:04:56Z"
-  },
-  {
-    "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-    "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-    "source": "The Hacker News",
-    "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download we",
-    "added": "2026-12-23T15:29:06+00:00",
-    "expires": "2027-01-07T01:04:56Z"
+    "expires": "2027-01-07T07:34:52Z"
   },
   {
     "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
@@ -101,7 +101,7 @@
     "source": "BleepingComputer",
     "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
     "added": "2026-12-23T15:00:10+00:00",
-    "expires": "2027-01-07T01:04:55Z"
+    "expires": "2027-01-07T07:34:51Z"
   },
   {
     "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
@@ -109,7 +109,7 @@
     "source": "Dark Reading",
     "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
     "added": "2026-12-22T22:27:55+00:00",
-    "expires": "2027-01-07T01:04:56Z"
+    "expires": "2027-01-07T07:34:52Z"
   },
   {
     "title": "Identity Security 2027: Four Predictions and Recommendations",
@@ -117,7 +117,7 @@
     "source": "Dark Reading",
     "summary": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
     "added": "2026-12-22T21:30:16+00:00",
-    "expires": "2027-01-07T01:04:56Z"
+    "expires": "2027-01-07T07:34:52Z"
   },
   {
     "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
@@ -125,6 +125,6 @@
     "source": "Krebs on Security",
     "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader o",
     "added": "2026-12-21T23:05:56+00:00",
-    "expires": "2027-01-07T01:04:55Z"
+    "expires": "2027-01-07T07:34:51Z"
   }
 ]
