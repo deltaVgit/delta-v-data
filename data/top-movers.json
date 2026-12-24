@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-24T17:45:59Z",
+  "updated_at": "2026-12-24T18:00:59Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
-        "symbol": "MAAS",
-        "name": "Maase Inc.",
-        "price": 25.21,
-        "change_24h": 23.4,
-        "asset": "equity"
-      },
-      {
         "symbol": "AGLT",
         "name": "Agility Robotics, Inc.",
-        "price": 17.69,
-        "change_24h": 21.69,
+        "price": 17.86,
+        "change_24h": 22.83,
         "asset": "equity"
       },
       {
-        "symbol": "ONDS",
-        "name": "Ondas Inc",
-        "price": 5.195,
-        "change_24h": 10.53,
+        "symbol": "MAAS",
+        "name": "Maase Inc.",
+        "price": 24.3,
+        "change_24h": 18.94,
         "asset": "equity"
       },
       {
         "symbol": "LYCA",
         "name": "Lycia Therapeutics, Inc.",
-        "price": 46.74,
-        "change_24h": 10.03,
+        "price": 46.81,
+        "change_24h": 10.19,
         "asset": "equity"
       },
       {
-        "symbol": "XE",
-        "name": "X-Energy, Inc.",
-        "price": 10.91,
-        "change_24h": 9.04,
+        "symbol": "ONDS",
+        "name": "Ondas Inc",
+        "price": 5.17,
+        "change_24h": 10.0,
+        "asset": "equity"
+      },
+      {
+        "symbol": "GLXY",
+        "name": "Galaxy Digital Inc.",
+        "price": 10.7,
+        "change_24h": 8.85,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "ATEX",
         "name": "Anterix Inc.",
-        "price": 106.48,
-        "change_24h": -4.71,
+        "price": 105.66,
+        "change_24h": -5.45,
         "asset": "equity"
       },
       {
         "symbol": "VSAT",
         "name": "ViaSat, Inc.",
-        "price": 61.31,
-        "change_24h": -4.08,
+        "price": 60.96,
+        "change_24h": -4.63,
+        "asset": "equity"
+      },
+      {
+        "symbol": "MXL",
+        "name": "MaxLinear, Inc",
+        "price": 47.25,
+        "change_24h": -4.39,
         "asset": "equity"
       },
       {
         "symbol": "CXW",
         "name": "CoreCivic, Inc.",
-        "price": 31.42,
-        "change_24h": -3.86,
+        "price": 31.31,
+        "change_24h": -4.19,
         "asset": "equity"
       },
       {
         "symbol": "GEO",
         "name": "Geo Group Inc (The) REIT",
-        "price": 33.1,
-        "change_24h": -3.61,
-        "asset": "equity"
-      },
-      {
-        "symbol": "FIVE",
-        "name": "Five Below, Inc.",
-        "price": 169.72,
-        "change_24h": -3.66,
+        "price": 32.93,
+        "change_24h": -4.11,
         "asset": "equity"
       }
     ]
@@ -82,73 +82,73 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 794.03,
-        "change_24h": 12.5,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 33.51,
-        "change_24h": 10.52,
+        "price": 781.87,
+        "change_24h": 11.61,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 383.28,
-        "change_24h": 7.71,
+        "price": 388.79,
+        "change_24h": 10.01,
         "asset": "crypto"
       },
       {
-        "symbol": "HBAR",
-        "name": "Hedera",
-        "price": 0.048263,
-        "change_24h": 7.61,
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 33.34,
+        "change_24h": 9.71,
         "asset": "crypto"
       },
       {
         "symbol": "INJ",
         "name": "Injective",
-        "price": 5.26,
-        "change_24h": 7.34,
+        "price": 5.25,
+        "change_24h": 6.76,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "HBAR",
+        "name": "Hedera",
+        "price": 0.047892,
+        "change_24h": 6.57,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "price": 1.42,
+        "change_24h": -1.77,
+        "asset": "crypto"
+      },
+      {
         "symbol": "FIGR_HELOC",
         "name": "Figure Heloc",
         "price": 1.026,
-        "change_24h": -1.61,
+        "change_24h": -1.6,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.499181,
-        "change_24h": -1.43,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.42,
-        "change_24h": -0.84,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "JST",
-        "name": "JUST",
-        "price": 0.168249,
-        "change_24h": -0.74,
+        "price": 0.499145,
+        "change_24h": -1.58,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.54,
-        "change_24h": -0.55,
+        "price": 1.53,
+        "change_24h": -0.97,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "JST",
+        "name": "JUST",
+        "price": 0.168324,
+        "change_24h": -0.52,
         "asset": "crypto"
       }
     ]
