@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T20:30:59Z",
+  "updated_at": "2026-12-24T20:45:59Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.003011,
-        "change_24h": 8.78,
+        "price": 0.003018,
+        "change_24h": 8.84,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 33.32,
-        "change_24h": 6.1,
+        "price": 33.52,
+        "change_24h": 5.12,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.42,
-        "change_24h": 5.93,
+        "price": 2.41,
+        "change_24h": 5.07,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.055265,
-        "change_24h": 4.77,
+        "price": 0.05521,
+        "change_24h": 4.41,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.082085,
-        "change_24h": 4.6,
+        "price": 0.082155,
+        "change_24h": 4.15,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "SKY",
-        "name": "Sky",
-        "price": 0.042632,
-        "change_24h": -5.16,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 3.83,
+        "change_24h": -5.55,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 1.043,
-        "change_24h": -4.45,
+        "price": 1.031,
+        "change_24h": -5.09,
         "asset": "crypto"
       },
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 3.88,
-        "change_24h": -4.2,
+        "symbol": "SKY",
+        "name": "Sky",
+        "price": 0.042777,
+        "change_24h": -4.77,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.52,
-        "change_24h": -3.29,
+        "change_24h": -4.64,
         "asset": "crypto"
       },
       {
-        "symbol": "PEPE",
-        "name": "Pepe",
-        "price": 4e-06,
-        "change_24h": -1.72,
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.03609,
+        "change_24h": -2.25,
         "asset": "crypto"
       }
     ]
