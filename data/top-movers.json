@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T09:15:32Z",
+  "updated_at": "2026-12-25T09:30:32Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 817.97,
-        "change_24h": 12.38,
+        "price": 820.09,
+        "change_24h": 12.44,
         "asset": "crypto"
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.063137,
-        "change_24h": 10.3,
+        "price": 0.063446,
+        "change_24h": 11.08,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.025312,
-        "change_24h": 9.08,
+        "price": 0.025308,
+        "change_24h": 8.88,
         "asset": "crypto"
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.003116,
-        "change_24h": 5.83,
+        "price": 0.003125,
+        "change_24h": 5.75,
         "asset": "crypto"
       },
       {
-        "symbol": "PI",
-        "name": "Pi Network",
-        "price": 0.056593,
-        "change_24h": 4.55,
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 2.52,
+        "change_24h": 4.94,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001605,
-        "change_24h": -3.69,
+        "price": 0.0016,
+        "change_24h": -3.11,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 32.86,
-        "change_24h": -3.1,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ARB",
-        "name": "Arbitrum",
-        "price": 0.109456,
-        "change_24h": -2.63,
+        "price": 32.88,
+        "change_24h": -2.6,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.108156,
-        "change_24h": -2.07,
+        "price": 0.10817,
+        "change_24h": -2.22,
         "asset": "crypto"
       },
       {
-        "symbol": "SKY",
-        "name": "Sky",
-        "price": 0.044317,
-        "change_24h": -1.48,
+        "symbol": "ARB",
+        "name": "Arbitrum",
+        "price": 0.109465,
+        "change_24h": -1.67,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "price": 0.163645,
+        "change_24h": -1.3,
         "asset": "crypto"
       }
     ]
