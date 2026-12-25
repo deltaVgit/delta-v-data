@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T10:30:32Z",
+  "updated_at": "2026-12-25T10:45:32Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 824.55,
-        "change_24h": 9.74,
+        "price": 822.45,
+        "change_24h": 8.91,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.025365,
-        "change_24h": 8.51,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.6,
-        "change_24h": 6.56,
+        "price": 0.025382,
+        "change_24h": 8.26,
         "asset": "crypto"
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.062791,
-        "change_24h": 6.45,
+        "price": 0.062991,
+        "change_24h": 8.23,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.61,
+        "change_24h": 7.82,
         "asset": "crypto"
       },
       {
         "symbol": "XRP",
         "name": "XRP",
-        "price": 0.826298,
-        "change_24h": 4.84,
+        "price": 0.829847,
+        "change_24h": 5.11,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 0.967533,
-        "change_24h": -4.26,
+        "price": 0.954251,
+        "change_24h": -7.52,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 32.8,
-        "change_24h": -3.17,
+        "price": 32.72,
+        "change_24h": -3.82,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.108047,
-        "change_24h": -2.18,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ARB",
-        "name": "Arbitrum",
-        "price": 0.110731,
-        "change_24h": -2.07,
+        "price": 0.108184,
+        "change_24h": -2.03,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 3.99,
-        "change_24h": -1.62,
+        "price": 4.0,
+        "change_24h": -1.76,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "INJ",
+        "name": "Injective",
+        "price": 5.28,
+        "change_24h": -0.96,
         "asset": "crypto"
       }
     ]
