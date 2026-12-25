@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T18:30:34Z",
+  "updated_at": "2026-12-25T18:45:32Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.037886,
-        "change_24h": 4.93,
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.087399,
+        "change_24h": 6.75,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 803.98,
-        "change_24h": 4.75,
+        "price": 805.01,
+        "change_24h": 6.31,
         "asset": "crypto"
       },
       {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.085963,
-        "change_24h": 4.6,
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.037995,
+        "change_24h": 5.48,
         "asset": "crypto"
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.003109,
-        "change_24h": 3.39,
+        "price": 0.003115,
+        "change_24h": 3.95,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
         "price": 4.07,
-        "change_24h": 3.35,
+        "change_24h": 3.64,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 0.931665,
-        "change_24h": -8.23,
+        "price": 0.931949,
+        "change_24h": -8.46,
         "asset": "crypto"
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.06085,
-        "change_24h": -6.27,
+        "price": 0.060467,
+        "change_24h": -6.98,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.106234,
-        "change_24h": -4.85,
+        "price": 0.106291,
+        "change_24h": -4.51,
         "asset": "crypto"
       },
       {
         "symbol": "ONDO",
         "name": "Ondo",
-        "price": 0.157425,
-        "change_24h": -3.73,
+        "price": 0.15691,
+        "change_24h": -3.65,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 32.35,
-        "change_24h": -2.64,
+        "price": 32.56,
+        "change_24h": -2.19,
         "asset": "crypto"
       }
     ]
