@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T05:00:33Z",
+  "updated_at": "2026-12-25T05:15:31Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 807.43,
-        "change_24h": 13.03,
+        "price": 811.94,
+        "change_24h": 13.37,
         "asset": "crypto"
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.003128,
-        "change_24h": 12.49,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 2.53,
-        "change_24h": 10.31,
+        "price": 0.003131,
+        "change_24h": 13.01,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.02492,
-        "change_24h": 10.17,
+        "price": 0.025088,
+        "change_24h": 11.21,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 2.52,
+        "change_24h": 9.99,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.058556,
-        "change_24h": 7.86,
+        "price": 0.059265,
+        "change_24h": 8.63,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 0.951462,
-        "change_24h": -10.25,
+        "price": 0.940614,
+        "change_24h": -11.6,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 3.87,
-        "change_24h": -5.1,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "TAO",
-        "name": "Bittensor",
-        "price": 168.05,
-        "change_24h": -1.73,
+        "price": 3.85,
+        "change_24h": -4.95,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.529654,
-        "change_24h": -1.43,
+        "price": 0.528122,
+        "change_24h": -1.54,
         "asset": "crypto"
       },
       {
         "symbol": "JST",
         "name": "JUST",
-        "price": 0.168676,
-        "change_24h": -1.22,
+        "price": 0.168775,
+        "change_24h": -1.08,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "price": 168.71,
+        "change_24h": -0.82,
         "asset": "crypto"
       }
     ]
