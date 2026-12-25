@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T00:00:59Z",
+  "updated_at": "2026-12-25T00:16:00Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.003187,
-        "change_24h": 14.18,
-        "asset": "crypto"
-      },
-      {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 807.96,
-        "change_24h": 13.55,
+        "price": 809.27,
+        "change_24h": 14.17,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.58,
-        "change_24h": 11.87,
+        "price": 2.59,
+        "change_24h": 12.63,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.02435,
-        "change_24h": 7.06,
+        "price": 0.024457,
+        "change_24h": 7.6,
         "asset": "crypto"
       },
       {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.202697,
-        "change_24h": 5.44,
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.082424,
+        "change_24h": 5.74,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PI",
+        "name": "Pi Network",
+        "price": 0.056323,
+        "change_24h": 5.47,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 1.026,
-        "change_24h": -11.76,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "SKY",
-        "name": "Sky",
-        "price": 0.043773,
-        "change_24h": -2.33,
+        "price": 1.008,
+        "change_24h": -10.48,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.0,
-        "change_24h": -1.43,
+        "price": 3.95,
+        "change_24h": -2.65,
         "asset": "crypto"
       },
       {
-        "symbol": "XDC",
-        "name": "XDC Network",
-        "price": 0.024802,
-        "change_24h": -0.95,
+        "symbol": "SKY",
+        "name": "Sky",
+        "price": 0.043831,
+        "change_24h": -1.91,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.54,
-        "change_24h": -0.54,
+        "change_24h": -1.19,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XDC",
+        "name": "XDC Network",
+        "price": 0.024793,
+        "change_24h": -0.93,
         "asset": "crypto"
       }
     ]
