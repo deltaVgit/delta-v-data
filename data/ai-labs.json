@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-24T20:05:24Z",
+  "updated": "2026-12-25T02:34:53Z",
   "items": [
+    {
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "source": "Simon Willison",
+      "published_at": "2026-12-24T22:58:15+00:00",
+      "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with",
+      "tag": "ai"
+    },
     {
       "title": "Decision Assistants",
       "url": "https://arxiv.org/abs/2612.37771",
@@ -66,27 +74,11 @@
       "tag": "ai"
     },
     {
-      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
-      "source": "Simon Willison",
-      "published_at": "2026-12-22T23:58:27+00:00",
-      "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fi",
-      "tag": "ai"
-    },
-    {
       "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models [METR; Oct-early Nov]",
       "url": "https://www.alignmentforum.org/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment",
       "source": "Alignment Forum",
       "published_at": "2026-12-22T23:39:44+00:00",
       "summary": "Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4) Scope: Anthropic agreed to a scope broader than the full scope of our alignment assessment proposal ; for this report, we elected to focus on the scope of our proposal ( details ). Access: Anthropi",
-      "tag": "ai"
-    },
-    {
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "Google DeepMind",
-      "published_at": "2026-12-22T14:02:46+00:00",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
       "tag": "ai"
     },
     {
@@ -183,30 +175,6 @@
       "source": "Meta Engineering",
       "published_at": "2026-12-17T00:30:37+00:00",
       "summary": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an external intruder or",
-      "tag": "ai"
-    },
-    {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "Google DeepMind",
-      "published_at": "2026-12-16T20:03:38+00:00",
-      "summary": "",
-      "tag": "ai"
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "source": "Google DeepMind",
-      "published_at": "2026-12-16T16:00:35+00:00",
-      "summary": "",
-      "tag": "ai"
-    },
-    {
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "source": "Google DeepMind",
-      "published_at": "2026-12-15T18:01:30+00:00",
-      "summary": "",
       "tag": "ai"
     },
     {
@@ -319,6 +287,14 @@
       "source": "Qwen (Alibaba)",
       "published_at": "2025-08-04T14:08:30+00:00",
       "summary": "GITHUB HUGGING FACE MODELSCOPE DEMO DISCORD We are thrilled to release Qwen-Image, a 20B MMDiT image foundation model that achieves significant advances in complex text rendering and precise image editing. To try the latest model, feel free to visit Qwen Chat and choose “Image Ge",
+      "tag": "ai"
+    },
+    {
+      "title": "GSPO: Towards Scalable Reinforcement Learning for Language Models",
+      "url": "https://qwenlm.github.io/blog/gspo/",
+      "source": "Qwen (Alibaba)",
+      "published_at": "2025-07-27T07:00:00+00:00",
+      "summary": "PAPER DISCORD Introduction Reinforcement Learning (RL) has emerged as a pivotal paradigm for scaling language models and enhancing their deep reasoning and problem-solving capabilities. To scale RL, the foremost prerequisite is maintaining stable and robust training dynamics. How",
       "tag": "ai"
     }
   ],
