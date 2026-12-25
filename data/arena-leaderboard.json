@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "source": "lmarena-mirror+openrouter",
   "perf_meta": {
     "arena_pub": "2026-12-23",
@@ -96,70 +96,70 @@
       "rank": 1,
       "name": "DeepSeek V4.1 Flash 1214",
       "vendor": "deepseek",
-      "score": "124T",
+      "score": "110T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 2,
       "name": "DeepSeek V4.1 Flash 1017",
       "vendor": "deepseek",
-      "score": "37.1T",
+      "score": "33.8T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 3,
       "name": "DeepSeek V4.1 Flash",
       "vendor": "deepseek",
-      "score": "11.4T",
+      "score": "11.2T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 4,
       "name": "GPT-6 Luna",
       "vendor": "openai",
-      "score": "7.87T",
+      "score": "7.61T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 5,
-      "name": "Claude Opus 5.5",
-      "vendor": "anthropic",
-      "score": "7.51T",
+      "name": "GLM 5.3 Flash",
+      "vendor": "z-ai",
+      "score": "6.85T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 6,
-      "name": "GLM 5.3 Flash",
-      "vendor": "z-ai",
-      "score": "7.37T",
+      "name": "Claude Opus 5.5",
+      "vendor": "anthropic",
+      "score": "6.76T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 7,
-      "name": "Hy4 flash",
-      "vendor": "tencent",
-      "score": "6.52T",
+      "name": "Muse Ember 1.1",
+      "vendor": "meta",
+      "score": "6.31T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 8,
-      "name": "Muse Ember 1.1",
-      "vendor": "meta",
-      "score": "6.14T",
+      "name": "Hy4 flash",
+      "vendor": "tencent",
+      "score": "5.84T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 9,
       "name": "Kimi K3.1 Pro",
       "vendor": "moonshotai",
-      "score": "4.84T",
+      "score": "5.03T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 10,
       "name": "Nemotron 3.5 Super VL (free)",
       "vendor": "nvidia",
-      "score": "4.1T",
+      "score": "3.99T",
       "metric": "usage_tokens_7d"
     }
   ]
