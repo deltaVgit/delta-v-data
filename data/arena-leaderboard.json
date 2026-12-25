@@ -2,93 +2,93 @@
   "updated": "2026-12-25",
   "source": "lmarena-mirror+openrouter",
   "perf_meta": {
-    "arena_pub": "2026-12-23",
-    "generated": "2026-12-24"
+    "arena_pub": "2026-12-24",
+    "generated": "2026-12-25"
   },
   "perf": [
     {
       "rank": 1,
       "name": "GPT 6.3 Astra",
       "vendor": "openai",
-      "elo": 1548.3,
-      "votes": 5305
+      "elo": 1547.5,
+      "votes": 5330
     },
     {
       "rank": 2,
       "name": "Gemini 4 Carbon",
       "vendor": "google",
-      "elo": 1538.7,
-      "votes": 13775
+      "elo": 1539.1,
+      "votes": 14039
     },
     {
       "rank": 3,
       "name": "Gemini 4 Argon",
       "vendor": "google",
       "elo": 1531.5,
-      "votes": 44301
+      "votes": 44244
     },
     {
       "rank": 4,
       "name": "Gemini 4 Neon",
       "vendor": "google",
-      "elo": 1526.8,
-      "votes": 15732
+      "elo": 1527.9,
+      "votes": 16030
     },
     {
       "rank": 5,
       "name": "Claude Fable 5.1",
       "vendor": "anthropic",
-      "elo": 1510.9,
-      "votes": 27750
+      "elo": 1511.1,
+      "votes": 27829
     },
     {
       "rank": 6,
       "name": "Claude Opus 5.5",
       "vendor": "anthropic",
       "elo": 1509.9,
-      "votes": 24972
+      "votes": 25067
     },
     {
       "rank": 7,
-      "name": "Gemini 4 Hydrogen",
-      "vendor": "google",
-      "elo": 1506.2,
-      "votes": 14901
+      "name": "Muse Wonder",
+      "vendor": "meta",
+      "elo": 1506.7,
+      "votes": 26825
     },
     {
       "rank": 8,
-      "name": "Claude Opus 5",
-      "vendor": "anthropic",
-      "elo": 1506.1,
-      "votes": 35262
+      "name": "Gemini 4 Hydrogen",
+      "vendor": "google",
+      "elo": 1506.3,
+      "votes": 15203
     },
     {
       "rank": 9,
-      "name": "Muse Wonder",
-      "vendor": "meta",
-      "elo": 1505.1,
-      "votes": 26526
+      "name": "Claude Opus 5",
+      "vendor": "anthropic",
+      "elo": 1506.1,
+      "votes": 35251
     },
     {
       "rank": 10,
       "name": "Gemini Helium",
       "vendor": "google",
-      "elo": 1503.8,
-      "votes": 5525
+      "elo": 1503.9,
+      "votes": 5512
     },
     {
       "rank": 11,
       "name": "Claude Opus 4.6",
       "vendor": "anthropic",
       "elo": 1501.5,
-      "votes": 83645
+      "votes": 83631
     },
     {
       "rank": 12,
       "name": "Gemini 3.8 Flash",
       "vendor": "google",
       "elo": 1501.0,
-      "votes": 124009
+      "votes": 126343
     }
   ],
   "models": [
