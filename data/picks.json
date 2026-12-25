@@ -1,29 +1,101 @@
 {
-  "picks": [
-    {
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "source": "BleepingComputer",
-      "category": "macro",
-      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "published_at": "Fri, 25 Dec 2026 10:21:32 -0500",
-      "score": 186.0
-    },
-    {
-      "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
-      "source": "The Block",
-      "category": "macro",
-      "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
-      "published_at": "Thu, 24 Dec 2026 14:01:02 +0000",
-      "score": 165.0
-    },
-    {
-      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-      "source": "LessWrong",
-      "category": "macro",
-      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-      "published_at": "Fri, 25 Dec 2026 12:50:16 GMT",
-      "score": 141.0
-    }
-  ],
-  "updatedAt": "2026-12-25T22:02:07.553982+00:00"
+ "picks": [
+  {
+   "title": "[high] Yodeck cloud digital signage platform breached to push cryptominer malware to customer screens",
+   "url": "https://pwn.watch/i/yodeck-cloud-breach-player-cryptominer-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Fri, 25 Dec 2026 14:20:00 GMT",
+   "summary": "On Dec 19, 2026, an attacker breached the cloud infrastructure of digital signage provider Yodeck (approximately 350,000 active licenses) via a crafted file upload targeting a file conversion component. The attacker abused cloud access to push an unauthorized app to customer Yodeck Players — reporte",
+   "score": 64
+  },
+  {
+   "title": "[critical] Sumitomo Mitsui Trust Bank discloses LIFE GUIDE breach impacting ~3.77M customer records, including 850 cash card PINs",
+   "url": "https://pwn.watch/i/sumitomo-mitsui-trust-bank-life-guide-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Fri, 25 Dec 2026 13:18:00 GMT",
+   "summary": "Sumitomo Mitsui Trust Bank (SMTB) disclosed unauthorized third-party access to its Sumitomo Mitsui Trust LIFE GUIDE customer portal and related systems, potentially exposing roughly 3.77 million customer records. Affected datasets cover approximately 3.6 million defined-contribution (DC) pension rec",
+   "score": 54
+  },
+  {
+   "title": "[high] Coinbase confirms deposit bug exploited to steal corporate funds amid $80M–$86M on-chain outflows",
+   "url": "https://pwn.watch/i/coinbase-deposit-bug-corporate-funds-theft-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Fri, 25 Dec 2026 15:18:00 GMT",
+   "summary": "On Dec 25, 2026, Coinbase confirmed that attackers exploited a deposit processing bug on its platform to steal what the company described as a small amount of Coinbase corporate cash. Coinbase Support and CISO Jeff Lunglhofer said the bug was detected that morning and patched, with no access to Coin",
+   "score": 40
+  },
+  {
+   "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
+   "url": "https://github.com/Ionavel/WPSplinter-askey",
+   "source": "Y Combinator News",
+   "published_at": "Fri, 25 Dec 2026 03:09:24 +0000",
+   "summary": "Comments",
+   "score": 40
+  },
+  {
+   "title": "Onyx Halts Bridge After Exploit Involving Over 6B XCN",
+   "url": "https://thedefiant.io/news/hacks/onyx-halts-bridge-after-exploit-involving-over-6b-xcn",
+   "source": "The Defiant",
+   "published_at": "Thu, 24 Dec 2026 15:50:09 GMT",
+   "summary": "Onyx says it kept about 99.85% of the affected XCN from leaving and will reimburse confirmed losses tied to the assets that reached Ethereum.",
+   "score": 40
+  },
+  {
+   "title": "[medium] KLM and Transavia uniform supplier Schijvens breached; ~30,000 employees told to reset Aravel passwords",
+   "url": "https://pwn.watch/i/klm-transavia-schijvens-uniform-supplier-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Fri, 25 Dec 2026 17:20:00 GMT",
+   "summary": "A cyberattack on the online uniform ordering portal run by corporate clothing supplier Schijvens exposed personal data of roughly 30,000 KLM and Transavia employees, including names, home addresses, job titles, order histories, and clothing sizes. KLM confirmed the supplier breach and said its own i",
+   "score": 38
+  },
+  {
+   "title": "[high] Korea Customs Service discloses suspected AI-powered breach exposing ~860,000 travelers data",
+   "url": "https://pwn.watch/i/korea-customs-service-traveler-declaration-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Fri, 25 Dec 2026 13:18:00 GMT",
+   "summary": "On Dec 25, 2026, South Korea s Korea Customs Service (KCS) disclosed that a suspected AI-powered cyberattack breached its online traveler customs declaration system, potentially exposing personal details for an estimated 860,000 people. Abnormal access to the database was detected on Dec 22 and bloc",
+   "score": 38
+  },
+  {
+   "title": "[high] Endesa and Energía XXI disclose customer data breach via third-party e-signature supplier",
+   "url": "https://pwn.watch/i/endesa-energia-xxi-supplier-data-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Fri, 25 Dec 2026 12:25:00 GMT",
+   "summary": "Spanish energy utility Endesa disclosed a cybersecurity incident affecting customers of Endesa Energía and its regulated-market supplier Energía XXI after an external attack hit a third-party technology provider that manages electronic contract signing via email and SMS. Exposed personal data includ",
+   "score": 38
+  },
+  {
+   "title": "KFC Japan breach exposes up to 17.45M app accounts",
+   "url": "https://japan.kfc.co.jp/news_release/8208",
+   "source": "Y Combinator News",
+   "published_at": "Fri, 25 Dec 2026 11:12:12 +0000",
+   "summary": "Comments",
+   "score": 38
+  },
+  {
+   "title": "[medium] HelloFresh Group discloses customer data breach using AI-powered methods",
+   "url": "https://pwn.watch/i/hellofresh-group-ai-cyberattack-customer-data-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Fri, 25 Dec 2026 06:25:00 GMT",
+   "summary": "HelloFresh Group disclosed on December 24, 2026 that unauthorized actors used AI-powered methods to access customer information across all of its brands. HelloFresh said it discovered the incident on December 21, 2026, took steps to secure its systems, and launched an ongoing investigation with exte",
+   "score": 38
+  },
+  {
+   "title": "[medium] IKEA confirms customer review data exposed in third-party Yotpo breach",
+   "url": "https://pwn.watch/i/ikea-yotpo-vendor-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Fri, 25 Dec 2026 05:20:00 GMT",
+   "summary": "Ingka Group, IKEA s largest franchisee, confirmed that customer data from IKEA.com product reviews was exposed in the December 2026 breach at third-party ratings and reviews provider Yotpo. Yotpo notified customers on Dec 10, 2026 after third-party claims of unauthorized access to its data. For IKEA",
+   "score": 38
+  },
+  {
+   "title": "[medium] SBB subsidiary RailAway webshop breach exposes data of ~31,000 customers",
+   "url": "https://pwn.watch/i/sbb-railaway-third-party-data-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Fri, 25 Dec 2026 02:18:00 GMT",
+   "summary": "Swiss Federal Railways (SBB) disclosed on Dec 24, 2026 that unknown attackers exploited a security vulnerability at an external technology partner to download personal data of approximately 31,000 customers from the online store of its leisure subsidiary RailAway. Exposed records include postal addr",
+   "score": 38
+  }
+ ],
+ "updatedAt": "2026-12-25T22:09:53.061536+00:00"
 }
