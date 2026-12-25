@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:30:32Z",
+  "updated_at": "2026-12-25T12:45:31Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 822.84,
-        "change_24h": 9.27,
+        "price": 822.5,
+        "change_24h": 9.55,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "price": 0.025174,
+        "change_24h": 7.13,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.6,
-        "change_24h": 7.29,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.025093,
-        "change_24h": 6.77,
+        "change_24h": 7.03,
         "asset": "crypto"
       },
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.204793,
-        "change_24h": 6.55,
+        "price": 0.204871,
+        "change_24h": 6.98,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.039135,
-        "change_24h": 6.42,
+        "price": 0.039018,
+        "change_24h": 6.47,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 32.69,
-        "change_24h": -4.69,
-        "asset": "crypto"
-      },
-      {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 0.946997,
-        "change_24h": -4.14,
+        "price": 0.938994,
+        "change_24h": -5.04,
         "asset": "crypto"
       },
       {
-        "symbol": "ARB",
-        "name": "Arbitrum",
-        "price": 0.110305,
-        "change_24h": -1.59,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 2.48,
-        "change_24h": -1.5,
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 32.58,
+        "change_24h": -3.98,
         "asset": "crypto"
       },
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.263495,
-        "change_24h": -1.43,
+        "price": 0.262758,
+        "change_24h": -1.99,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ARB",
+        "name": "Arbitrum",
+        "price": 0.110069,
+        "change_24h": -1.48,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.108019,
+        "change_24h": -1.34,
         "asset": "crypto"
       }
     ]
