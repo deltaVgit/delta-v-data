@@ -1,11 +1,19 @@
 [
   {
+    "title": "Singapore healthcare data breach impacts 1.1 million people",
+    "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "source": "BleepingComputer",
+    "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+    "added": "2026-12-24T20:35:45+00:00",
+    "expires": "2027-01-08T02:34:56Z"
+  },
+  {
     "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
     "source": "The Hacker News",
     "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (A",
     "added": "2026-12-24T16:02:30+00:00",
-    "expires": "2027-01-07T20:05:28Z"
+    "expires": "2027-01-08T02:34:57Z"
   },
   {
     "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
@@ -13,7 +21,7 @@
     "source": "Dark Reading",
     "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
     "added": "2026-12-24T14:30:00+00:00",
-    "expires": "2027-01-07T20:05:28Z"
+    "expires": "2027-01-08T02:34:57Z"
   },
   {
     "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
@@ -21,7 +29,7 @@
     "source": "The Hacker News",
     "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eigh",
     "added": "2026-12-24T14:09:37+00:00",
-    "expires": "2027-01-07T20:05:28Z"
+    "expires": "2027-01-08T02:34:57Z"
   },
   {
     "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
@@ -29,7 +37,7 @@
     "source": "The Hacker News",
     "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office h",
     "added": "2026-12-24T14:06:20+00:00",
-    "expires": "2027-01-07T20:05:28Z"
+    "expires": "2027-01-08T02:34:57Z"
   },
   {
     "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
@@ -37,7 +45,7 @@
     "source": "BleepingComputer",
     "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
     "added": "2026-12-24T14:00:43+00:00",
-    "expires": "2027-01-07T20:05:27Z"
+    "expires": "2027-01-08T02:34:56Z"
   },
   {
     "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
@@ -45,7 +53,7 @@
     "source": "Dark Reading",
     "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
     "added": "2026-12-24T14:00:33+00:00",
-    "expires": "2027-01-07T20:05:28Z"
+    "expires": "2027-01-08T02:34:57Z"
   },
   {
     "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
@@ -53,7 +61,7 @@
     "source": "BleepingComputer",
     "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
     "added": "2026-12-24T13:02:50+00:00",
-    "expires": "2027-01-07T20:05:27Z"
+    "expires": "2027-01-08T02:34:56Z"
   },
   {
     "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
@@ -61,7 +69,7 @@
     "source": "BleepingComputer",
     "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
     "added": "2026-12-24T10:50:25+00:00",
-    "expires": "2027-01-07T20:05:27Z"
+    "expires": "2027-01-08T02:34:56Z"
   },
   {
     "title": "MongoDB warns of critical flaw enabling admin password resets",
@@ -69,7 +77,7 @@
     "source": "BleepingComputer",
     "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
     "added": "2026-12-24T09:49:51+00:00",
-    "expires": "2027-01-07T20:05:27Z"
+    "expires": "2027-01-08T02:34:56Z"
   },
   {
     "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
@@ -77,7 +85,7 @@
     "source": "The Hacker News",
     "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, ",
     "added": "2026-12-24T09:24:19+00:00",
-    "expires": "2027-01-07T20:05:28Z"
+    "expires": "2027-01-08T02:34:57Z"
   },
   {
     "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
@@ -85,7 +93,7 @@
     "source": "The Hacker News",
     "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-1",
     "added": "2026-12-24T09:24:16+00:00",
-    "expires": "2027-01-07T20:05:28Z"
+    "expires": "2027-01-08T02:34:57Z"
   },
   {
     "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
@@ -93,15 +101,7 @@
     "source": "Dark Reading",
     "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
     "added": "2026-12-23T22:51:14+00:00",
-    "expires": "2027-01-07T20:05:28Z"
-  },
-  {
-    "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-    "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-    "source": "BleepingComputer",
-    "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-    "added": "2026-12-23T20:56:29+00:00",
-    "expires": "2027-01-07T20:05:27Z"
+    "expires": "2027-01-08T02:34:57Z"
   },
   {
     "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
@@ -109,7 +109,7 @@
     "source": "Dark Reading",
     "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
     "added": "2026-12-23T20:00:16+00:00",
-    "expires": "2027-01-07T20:05:28Z"
+    "expires": "2027-01-08T02:34:57Z"
   },
   {
     "title": "Healthcare Gets New AI-Focused Playbooks",
@@ -117,7 +117,7 @@
     "source": "Dark Reading",
     "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
     "added": "2026-12-23T18:49:38+00:00",
-    "expires": "2027-01-07T20:05:28Z"
+    "expires": "2027-01-08T02:34:57Z"
   },
   {
     "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
@@ -125,6 +125,6 @@
     "source": "Krebs on Security",
     "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader o",
     "added": "2026-12-21T23:05:56+00:00",
-    "expires": "2027-01-07T20:05:27Z"
+    "expires": "2027-01-08T02:34:56Z"
   }
 ]

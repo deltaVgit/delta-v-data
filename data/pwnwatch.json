@@ -1,22 +1,62 @@
 {
   "source": "pwn.watch",
-  "updatedAt": "2026-12-24T19:20:00Z",
-  "generatedAt": "2026-12-24T20:05:29Z",
+  "updatedAt": "2026-12-25T01:15:00Z",
+  "generatedAt": "2026-12-25T02:34:57Z",
   "stats": {
-    "total": 1177,
-    "live": 479,
-    "patchLive": 281,
-    "breachLive": 162,
-    "supplyLive": 36,
-    "criticalLive": 216,
-    "unpatchedLive": 26,
-    "partialLive": 137,
-    "patchedLive": 255,
-    "patchCriticalLive": 189,
-    "patchUnpatchedLive": 19,
+    "total": 1188,
+    "live": 490,
+    "patchLive": 284,
+    "breachLive": 167,
+    "supplyLive": 39,
+    "criticalLive": 220,
+    "unpatchedLive": 30,
+    "partialLive": 140,
+    "patchedLive": 257,
+    "patchCriticalLive": 190,
+    "patchUnpatchedLive": 20,
     "patchPartialLive": 28
   },
   "supply": [
+    {
+      "slug": "adalflow-pypi-supply-chain-dec-2026",
+      "title": "AdalFlow 1.1.5–1.1.13 PyPI releases backdoored with credential stealer and RCE payload",
+      "url": "https://pwn.watch/i/adalflow-pypi-supply-chain-dec-2026",
+      "severity": "critical",
+      "patchStatus": "unpatched",
+      "product": "adalflow / adalflow-runtime / adalflow-common (PyPI)",
+      "summary": "Attackers pushed nine compromised releases of AdalFlow (Python LLM framework, ~7.7k downloads/month) to PyPI—1.1.5 through 1.1.13—starting at 21:48 UTC on Dec 24, 2026; none are tagged on GitHub (where v1.1.4 remains the latest release). Versions 1.1.5–1.1.9 add adalflow/utils/_b",
+      "cveIds": [],
+      "startedAt": "2026-12-24",
+      "updatedAt": "2026-12-25T01:15:00Z",
+      "tags": [
+        "pypi",
+        "python",
+        "ai",
+        "supply-chain",
+        "backdoor",
+        "credential-theft"
+      ]
+    },
+    {
+      "slug": "debian-anacron-backdoor-2-3-46-53-dec-2026",
+      "title": "Intentional root backdoor found in Debian and Ubuntu anacron packages (2.3-46 through 2.3-53)",
+      "url": "https://pwn.watch/i/debian-anacron-backdoor-2-3-46-53-dec-2026",
+      "severity": "critical",
+      "patchStatus": "partial",
+      "product": "anacron (Debian / Ubuntu package)",
+      "summary": "Google Security disclosed on Dec 24, 2026 (sent Dec 23 PST to oss-security) an intentional backdoor hidden in Debian's anacron package versions 2.3-46 through 2.3-53 since December 2025. Introduced in Salsa commit 2ae4c0027845700e4ac8a9031c1804a0b318c8eb (ostensibly fixing Debian",
+      "cveIds": [],
+      "startedAt": "2026-12-24",
+      "updatedAt": "2026-12-24T20:16:00Z",
+      "tags": [
+        "linux",
+        "debian",
+        "ubuntu",
+        "backdoor",
+        "supply-chain",
+        "privilege-escalation"
+      ]
+    },
     {
       "slug": "eclipse-adoptium-temurin-bot-compromise-ci-secrets-dec-2026",
       "title": "Compromised Eclipse Adoptium bot accounts leak Temurin metadata signing key and CI secrets",
@@ -175,48 +215,6 @@
         "opsshield",
         "supply-chain",
         "update-channel"
-      ]
-    },
-    {
-      "slug": "claude-code-vscode-extension-ssh-backdoor-oct-2026",
-      "title": "Trojanized Claude Code VS Code extension (Anthropic.claude-code 2.1.312 and 2.1.313) in Cursor's extension marketplace planted an SSH backdoor on up to 5,000 machines",
-      "url": "https://pwn.watch/i/claude-code-vscode-extension-ssh-backdoor-oct-2026",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "Claude Code for VS Code (Anthropic.claude-code) 2.1.312 and 2.1.313 served by the Cursor IDE extension marketplace",
-      "summary": "Cursor says a maliciously modified build of Anthropic's Claude Code VS Code extension, Anthropic.claude-code 2.1.312 and 2.1.313 for macOS and Windows, was available in the Cursor IDE extension marketplace between about 2:27am and 1:35pm PT on Oct 29 2026, and that at most 5,000 ",
-      "cveIds": [],
-      "startedAt": "2026-10-30",
-      "updatedAt": "2026-11-07T02:30:25Z",
-      "tags": [
-        "cursor",
-        "anthropic",
-        "claude-code",
-        "openvsx",
-        "vscode",
-        "ssh"
-      ]
-    },
-    {
-      "slug": "litellm-1-107-0-pypi-compromise",
-      "title": "LiteLLM 1.107.0 PyPI/Docker supply-chain compromise",
-      "url": "https://pwn.watch/i/litellm-1-107-0-pypi-compromise",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "LiteLLM (PyPI + official Docker/GHCR images)",
-      "summary": "On Oct 21 2026 attackers compromised LiteLLM’s release pipeline and published malicious litellm==1.107.0 to PyPI (live ~2 hours) plus compromised Docker Hub/GHCR tags (v1.107.0, latest, main-latest, main-stable). The wheels install cook.pth / cook.py / sitecustomize.py that steal",
-      "cveIds": [
-        "MAL-2026-2144"
-      ],
-      "startedAt": "2026-10-21",
-      "updatedAt": "2026-11-07T02:30:25Z",
-      "tags": [
-        "python",
-        "pypi",
-        "docker",
-        "ai",
-        "github-actions",
-        "litellm"
       ]
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T20:05:29Z",
+  "updatedAt": "2026-12-25T02:34:57Z",
   "kev": [
     {
       "cve": "CVE-2026-156442",
@@ -130,88 +130,81 @@
   ],
   "cves": [
     {
-      "id": "CVE-2026-151154",
-      "severity": "CRITICAL",
-      "score": 9.8,
-      "description": "FusionPBX through 5.6.5 contains an OS command injection vulnerability in the inbound fax hangup hook hangup_rx.lua that allows unauthenticated remote attackers to execute commands via a crafted caller ID name. Attackers",
-      "published": "2026-12-14T02:17:46.480"
+      "id": "CVE-2026-127229",
+      "severity": "HIGH",
+      "score": 8.8,
+      "description": "The firmware update mechanism uses the standard WCH ISP protocol, which has no field for a signature or digest; its verify step only reads back data supplied by the host. The firmware images contain no signature or crypt",
+      "published": "2026-12-15T03:17:51.707"
     },
     {
-      "id": "CVE-2026-149261",
-      "severity": "CRITICAL",
-      "score": 9.8,
-      "description": "ClearPress::authenticator::session versions before 2026.12.13 for Perl use a hard-coded default session key, allowing forged session cookies. ClearPress is a web application framework. Session tokens are encrypted with a",
-      "published": "2026-12-14T00:17:47.837"
+      "id": "CVE-2026-124634",
+      "severity": "HIGH",
+      "score": 8.8,
+      "description": "A buffer overflow vulnerability in the ZDP attribute processing function of Zyxel GS1900-8 switch firmware versions through 2.90(AAHH.3)C0 could allow an adjacent, LAN-based attacker to escalate privileges and potentiall",
+      "published": "2026-12-15T03:17:50.743"
     },
     {
-      "id": "CVE-2026-151155",
+      "id": "CVE-2026-138572",
+      "severity": "HIGH",
+      "score": 8.7,
+      "description": "Cybozu Remote Service 4.1.0 through 4.1.5 contains a vulnerability where authentication is missing for critical functionality, which allows an attacker who can send crafted packets to the server running the affected prod",
+      "published": "2026-12-15T00:18:11.407"
+    },
+    {
+      "id": "CVE-2026-127228",
+      "severity": "HIGH",
+      "score": 8.3,
+      "description": "The control interface of the device requires no pairing, bonding, or encryption when receiving commands. Any BLE central device in RF range can read/write and control commands.",
+      "published": "2026-12-15T03:17:51.497"
+    },
+    {
+      "id": "CVE-2026-111423",
+      "severity": "HIGH",
+      "score": 8.2,
+      "description": "MIT krb5 (aka Kerberos 5) 1.21 through 1.22.x before 1.22.3 can improperly treat PACs as verified due to a logic error when validating their cryptographic checksums.",
+      "published": "2026-12-15T06:20:16.483"
+    },
+    {
+      "id": "CVE-2026-152067",
+      "severity": "HIGH",
+      "score": 8.2,
+      "description": "Axoflow AxoSyslog 4.7.1 through 4.30.x before 4.31.0 has an out-of-bounds read in the opentelemetry() destination. In modules/grpc/otel/otel-protobuf-formatter.cpp, _get_string() returns an empty string when a field that",
+      "published": "2026-12-15T02:19:49.217"
+    },
+    {
+      "id": "CVE-2026-127230",
       "severity": "HIGH",
       "score": 8.1,
-      "description": "NASA SBN-Client through v1.0_cfe_6.7 contains a stack-based buffer overflow vulnerability in recv_msg() and ingest_app_message() caused by an unchecked MsgSz header field. Attackers controlling or injecting into the SBN ",
-      "published": "2026-12-14T02:17:46.680"
+      "description": "The device accepts control commands without any authentication or integrity protection. An attacker can craft arbitrary commands and control the device.",
+      "published": "2026-12-15T03:17:51.883"
     },
     {
-      "id": "CVE-2026-149263",
+      "id": "CVE-2026-151470",
       "severity": "HIGH",
-      "score": 8.1,
-      "description": "ClearPress::authenticator::session versions before 2026.12.13 for Perl do not authenticate session tokens, allowing a user to change the username in their own token. ClearPress is a web application framework. A session t",
-      "published": "2026-12-14T00:17:47.940"
+      "score": 7.3,
+      "description": "A vulnerability has been found in oretnom23 php-travel-agency-system up to 4e28b8f84d72420373dd15c3ae32900beb7e0635. This affects an unknown part of the file admin/passwordchange.php. The manipulation of the argument new",
+      "published": "2026-12-15T03:17:53.447"
     },
     {
-      "id": "CVE-2026-151176",
+      "id": "CVE-2026-151463",
       "severity": "HIGH",
-      "score": 7.5,
-      "description": "fontkit before 3.1.0 contains an uncontrolled recursion vulnerability in CFFGlyph._getPath() that allows attackers to hang the process by supplying crafted CFF or CFF2 fonts. Attackers can make subroutines call each othe",
-      "published": "2026-12-14T03:17:43.680"
+      "score": 7.3,
+      "description": "A vulnerability was detected in rhysmorgan134 react-carplay up to 4.0.5. Affected by this vulnerability is the function saveSettings of the file src/main/Socket.ts of the component Main Process Socket.IO Service. Perform",
+      "published": "2026-12-15T03:17:52.770"
     },
     {
-      "id": "CVE-2026-151175",
+      "id": "CVE-2026-151457",
       "severity": "HIGH",
-      "score": 7.5,
-      "description": "fontkit before 3.1.0 contains an uncontrolled recursion vulnerability in OTProcessor.applyLookupList() that allows attackers supplying a font file to exhaust CPU or the call stack. Attackers can craft a GSUB table whose ",
-      "published": "2026-12-14T03:17:43.503"
+      "score": 7.3,
+      "description": "A security vulnerability has been detected in Venipa ytmdesktop2 up to 1.9.1. Affected is the function startApiServer of the file apps/ytmdesktop2/src/main/api/server.ts of the component Local API Server. Such manipulati",
+      "published": "2026-12-15T03:17:52.513"
     },
     {
-      "id": "CVE-2026-151174",
+      "id": "CVE-2026-131910",
       "severity": "HIGH",
-      "score": 7.5,
-      "description": "Fontkit before 3.1.0 contains an uncontrolled resource allocation vulnerability that allows attackers supplying a font file to exhaust memory by triggering unbounded cmap range expansion. Attackers can craft a roughly 68",
-      "published": "2026-12-14T03:17:43.313"
-    },
-    {
-      "id": "CVE-2026-151153",
-      "severity": "HIGH",
-      "score": 7.5,
-      "description": "ImageMagick before 6.9.13-63 and 7.x before 7.1.2-38 contains an infinite loop vulnerability in ReadFITSImage() in coders/fits.c that allows attackers to exhaust CPU via crafted FITS images. Attackers can supply a corrup",
-      "published": "2026-12-14T02:17:46.243"
-    },
-    {
-      "id": "CVE-2026-151151",
-      "severity": "HIGH",
-      "score": 7.5,
-      "description": "Dropbear 2026.90 before 2026.95 contains an incorrect permission assignment vulnerability in the scp client sink() function that allows malicious SCP servers to create setuid or setgid files on clients downloading as roo",
-      "published": "2026-12-14T02:17:45.670"
-    },
-    {
-      "id": "CVE-2026-149266",
-      "severity": "HIGH",
-      "score": 7.5,
-      "description": "ClearPress::controller versions before 2026.12.13 for Perl interpolate the first URL path segment into a regular expression unescaped, allowing denial of service in process_request. ClearPress is a web application framew",
-      "published": "2026-12-14T00:17:48.267"
-    },
-    {
-      "id": "CVE-2026-149265",
-      "severity": "HIGH",
-      "score": 7.5,
-      "description": "ClearPress versions before 2026.12.13 for Perl generate a standalone server that allows path traversal by removing \"../\" from the request path in a single pass. ClearPress is a web application framework. The clearpress s",
-      "published": "2026-12-14T00:17:48.160"
-    },
-    {
-      "id": "CVE-2026-149264",
-      "severity": "HIGH",
-      "score": 7.5,
-      "description": "ClearPress::controller versions before 2026.12.13 for Perl skip request cleanup when a request is rejected, leaking a database handle per request under mod_perl2. ClearPress is a web application framework. When process_r",
-      "published": "2026-12-14T00:17:48.057"
+      "score": 7.1,
+      "description": "Improper Neutralization of Directives in Dynamically Evaluated Code (Eval Injection) vulnerability in ktn_code in inaka katana_code allows an attacker who controls text passed to ktn_code:consult/1 to run arbitrary code ",
+      "published": "2026-12-15T06:20:19.260"
     }
   ],
   "breaches": [
