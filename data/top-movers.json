@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T14:30:32Z",
+  "updated_at": "2026-12-25T14:45:32Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 809.34,
-        "change_24h": 7.24,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.201269,
-        "change_24h": 5.94,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.038303,
-        "change_24h": 5.57,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.58,
-        "change_24h": 5.56,
+        "price": 799.14,
+        "change_24h": 5.96,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.024731,
-        "change_24h": 5.25,
+        "price": 0.024695,
+        "change_24h": 5.48,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.038205,
+        "change_24h": 5.34,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PI",
+        "name": "Pi Network",
+        "price": 0.05736,
+        "change_24h": 4.45,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.199317,
+        "change_24h": 4.44,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 0.934351,
-        "change_24h": -7.18,
-        "asset": "crypto"
-      },
-      {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 32.37,
-        "change_24h": -4.14,
+        "price": 32.16,
+        "change_24h": -5.33,
         "asset": "crypto"
       },
       {
-        "symbol": "SKY",
-        "name": "Sky",
-        "price": 0.043851,
-        "change_24h": -2.56,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "WLD",
-        "name": "Worldcoin",
-        "price": 0.259324,
-        "change_24h": -2.4,
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 0.928219,
+        "change_24h": -5.31,
         "asset": "crypto"
       },
       {
         "symbol": "ONDO",
         "name": "Ondo",
-        "price": 0.160474,
-        "change_24h": -2.16,
+        "price": 0.159383,
+        "change_24h": -3.1,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ARB",
+        "name": "Arbitrum",
+        "price": 0.106768,
+        "change_24h": -2.88,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.106519,
+        "change_24h": -2.8,
         "asset": "crypto"
       }
     ]
