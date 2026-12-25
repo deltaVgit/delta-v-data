@@ -1,20 +1,20 @@
 {
   "source": "pwn.watch",
-  "updatedAt": "2026-12-25T08:15:00Z",
-  "generatedAt": "2026-12-25T09:04:56Z",
+  "updatedAt": "2026-12-25T15:18:00Z",
+  "generatedAt": "2026-12-25T15:34:57Z",
   "stats": {
-    "total": 1202,
-    "live": 504,
-    "patchLive": 291,
-    "breachLive": 173,
+    "total": 1219,
+    "live": 521,
+    "patchLive": 301,
+    "breachLive": 180,
     "supplyLive": 40,
-    "criticalLive": 224,
-    "unpatchedLive": 32,
-    "partialLive": 142,
-    "patchedLive": 262,
-    "patchCriticalLive": 193,
-    "patchUnpatchedLive": 22,
-    "patchPartialLive": 28
+    "criticalLive": 231,
+    "unpatchedLive": 33,
+    "partialLive": 143,
+    "patchedLive": 271,
+    "patchCriticalLive": 199,
+    "patchUnpatchedLive": 23,
+    "patchPartialLive": 29
   },
   "supply": [
     {
@@ -243,6 +243,48 @@
       ]
     },
     {
+      "slug": "vestel-smart-life-api-home-takeover-cve-2026-143802",
+      "title": "Vestel Smart Life cloud API home takeover via user-writable Cognito attribute (CVE-2026-143802, CVSS 9.3)",
+      "url": "https://pwn.watch/i/vestel-smart-life-api-home-takeover-cve-2026-143802",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "Vestel Smart Life API (hosted cloud backend)",
+      "summary": "On Dec 25, 2026, Vestel (as CNA) and TAJ APPS disclosed CVE-2026-143802 (CVSS 4.0 9.3 Critical, CWE-639), an authorization bypass in the vendor-hosted Vestel Smart Life cloud backend (Smart Life API 0.3.19.0 through 0.3.49.0). The API trusted the custom:record_id claim in a calle",
+      "cveIds": [
+        "CVE-2026-143802"
+      ],
+      "startedAt": "2026-12-25",
+      "updatedAt": "2026-12-25T11:15:00Z",
+      "tags": [
+        "iot",
+        "idor",
+        "auth-bypass",
+        "api",
+        "aws",
+        "saas"
+      ]
+    },
+    {
+      "slug": "wolfssl-mtls-client-cert-bypasses-dec-2026",
+      "title": "wolfSSL fixes three mTLS client-certificate bypasses and two OOB writes without CVEs; two OpenSSL-compat flaws remain unpatched",
+      "url": "https://pwn.watch/i/wolfssl-mtls-client-cert-bypasses-dec-2026",
+      "severity": "critical",
+      "patchStatus": "partial",
+      "product": "wolfSSL / wolfCrypt",
+      "summary": "On Dec 25, 2026 (sent Dec 24 PST to oss-security), researcher Abhinav Agarwal disclosed three client-certificate (mTLS) authentication bypasses in wolfSSL that were patched without CVE identifiers in v5.9.4-stable and v5.9.6-stable, plus two wolfCrypt out-of-bounds writes fixed w",
+      "cveIds": [],
+      "startedAt": "2026-12-25",
+      "updatedAt": "2026-12-25T11:15:00Z",
+      "tags": [
+        "linux",
+        "tls",
+        "mtls",
+        "nginx",
+        "auth-bypass",
+        "c"
+      ]
+    },
+    {
       "slug": "dell-system-update-dsu-dsa-2026-553-dec-2026",
       "title": "Dell System Update (DSU) critical pre-auth RCE & path traversal (DSA-2026-553)",
       "url": "https://pwn.watch/i/dell-system-update-dsu-dsa-2026-553-dec-2026",
@@ -307,52 +349,6 @@
         "unpatched",
         "self-hosted",
         "anthropic"
-      ]
-    },
-    {
-      "slug": "facilemanager-ssh-key-disclosure-cve-2026-159152",
-      "title": "facileManager missing auth exposes SSH private key for root on managed servers (CVE-2026-159152, CVSS 10.0)",
-      "url": "https://pwn.watch/i/facilemanager-ssh-key-disclosure-cve-2026-159152",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "facileManager",
-      "summary": "facileManager before 6.0.11 exposes stored ssh_* options through an unauthenticated client-installer branch in admin-servers.php (CVE-2026-159152, CVSS 4.0 / 3.1 10.0). Requesting ssh=key_priv with the fixed default account key leaks the SSH private key, enabling root compromise ",
-      "cveIds": [
-        "CVE-2026-159152"
-      ],
-      "startedAt": "2026-12-23",
-      "updatedAt": "2026-12-24T07:15:00Z",
-      "tags": [
-        "php",
-        "hosting",
-        "auth-bypass",
-        "ssh",
-        "secrets"
-      ]
-    },
-    {
-      "slug": "lookyloo-playwrightcapture-lacuscore-lfr-ssrf-cves-dec-2026",
-      "title": "Lookyloo v1.44.0 fixes unauthenticated local file read and internal SSRF bypasses (CVE-2026-159278, CVE-2026-159263)",
-      "url": "https://pwn.watch/i/lookyloo-playwrightcapture-lacuscore-lfr-ssrf-cves-dec-2026",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "Lookyloo / PlaywrightCapture / LacusCore / lookyloo-models",
-      "summary": "Lookyloo released v1.44.0 on Dec 24, 2026 (alongside PlaywrightCapture v1.43.12, LacusCore v1.28.10, and lookyloo-models v0.5.6) fixing five advisories including two CVSS 4.0 9.2 unauthenticated flaws in default configurations. CVE-2026-159278 bypasses the fix for CVE-2026-44439:",
-      "cveIds": [
-        "CVE-2026-159278",
-        "CVE-2026-159263",
-        "CVE-2026-159262",
-        "CVE-2026-159276"
-      ],
-      "startedAt": "2026-12-23",
-      "updatedAt": "2026-12-24T12:18:00Z",
-      "tags": [
-        "python",
-        "self-hosted",
-        "open-source",
-        "local-file-read",
-        "ssrf",
-        "patch-bypass"
       ]
     }
   ]
