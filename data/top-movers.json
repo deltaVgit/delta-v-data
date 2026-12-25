@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T16:45:32Z",
+  "updated_at": "2026-12-25T17:00:32Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.085835,
-        "change_24h": 4.92,
+        "price": 0.086015,
+        "change_24h": 5.34,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 394.49,
-        "change_24h": 3.95,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.44,
-        "change_24h": 3.24,
+        "price": 396.83,
+        "change_24h": 4.59,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 796.9,
-        "change_24h": 3.02,
+        "price": 802.4,
+        "change_24h": 4.08,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "price": 1.56,
-        "change_24h": 2.82,
+        "price": 1.55,
+        "change_24h": 3.08,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "price": 1.45,
+        "change_24h": 2.83,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 0.946874,
+        "change_24h": -8.69,
+        "asset": "crypto"
+      },
+      {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.061496,
-        "change_24h": -9.01,
+        "price": 0.061745,
+        "change_24h": -8.05,
         "asset": "crypto"
       },
       {
         "symbol": "ONDO",
         "name": "Ondo",
-        "price": 0.15714,
-        "change_24h": -6.38,
+        "price": 0.157438,
+        "change_24h": -5.93,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.106768,
-        "change_24h": -5.68,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 0.978399,
-        "change_24h": -4.93,
+        "price": 0.107305,
+        "change_24h": -5.01,
         "asset": "crypto"
       },
       {
         "symbol": "ARB",
         "name": "Arbitrum",
-        "price": 0.10631,
-        "change_24h": -4.17,
+        "price": 0.106058,
+        "change_24h": -4.12,
         "asset": "crypto"
       }
     ]
