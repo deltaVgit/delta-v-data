@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T17:15:31Z",
+  "updated_at": "2026-12-25T17:30:32Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.086318,
-        "change_24h": 5.07,
-        "asset": "crypto"
-      },
-      {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 396.51,
-        "change_24h": 4.16,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 800.93,
-        "change_24h": 3.56,
+        "price": 398.92,
+        "change_24h": 4.77,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.038057,
-        "change_24h": 3.06,
+        "price": 0.037876,
+        "change_24h": 3.82,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.085861,
+        "change_24h": 3.75,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.056273,
-        "change_24h": 2.67,
+        "price": 0.056585,
+        "change_24h": 2.71,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 799.46,
+        "change_24h": 2.47,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.0614,
-        "change_24h": -8.68,
+        "price": 0.061179,
+        "change_24h": -8.85,
         "asset": "crypto"
       },
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 0.942346,
-        "change_24h": -6.96,
+        "price": 0.949979,
+        "change_24h": -5.84,
         "asset": "crypto"
       },
       {
         "symbol": "ONDO",
         "name": "Ondo",
-        "price": 0.15718,
-        "change_24h": -5.96,
+        "price": 0.157625,
+        "change_24h": -5.7,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "price": 0.254155,
+        "change_24h": -4.49,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.106863,
-        "change_24h": -5.15,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ARB",
-        "name": "Arbitrum",
-        "price": 0.10602,
-        "change_24h": -4.06,
+        "price": 0.107099,
+        "change_24h": -4.46,
         "asset": "crypto"
       }
     ]
