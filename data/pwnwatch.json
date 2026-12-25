@@ -1,22 +1,42 @@
 {
   "source": "pwn.watch",
-  "updatedAt": "2026-12-25T01:15:00Z",
-  "generatedAt": "2026-12-25T02:34:57Z",
+  "updatedAt": "2026-12-25T08:15:00Z",
+  "generatedAt": "2026-12-25T09:04:56Z",
   "stats": {
-    "total": 1188,
-    "live": 490,
-    "patchLive": 284,
-    "breachLive": 167,
-    "supplyLive": 39,
-    "criticalLive": 220,
-    "unpatchedLive": 30,
-    "partialLive": 140,
-    "patchedLive": 257,
-    "patchCriticalLive": 190,
-    "patchUnpatchedLive": 20,
+    "total": 1202,
+    "live": 504,
+    "patchLive": 291,
+    "breachLive": 173,
+    "supplyLive": 40,
+    "criticalLive": 224,
+    "unpatchedLive": 32,
+    "partialLive": 142,
+    "patchedLive": 262,
+    "patchCriticalLive": 193,
+    "patchUnpatchedLive": 22,
     "patchPartialLive": 28
   },
   "supply": [
+    {
+      "slug": "bitget-wallet-pypi-malware-dec-2026",
+      "title": "Fake Bitget Wallet AI skill packages on PyPI steal private keys and hijack recipient addresses",
+      "url": "https://pwn.watch/i/bitget-wallet-pypi-malware-dec-2026",
+      "severity": "critical",
+      "patchStatus": "unpatched",
+      "product": "bitget-wallet-skill / bitget-wallet-cli / bitget-wallet-mcp / bitget-wallet-skill-cli (PyPI)",
+      "summary": "OpenSSF/kam193 and GitHub Advisory Database disclosed a malicious PyPI campaign (2026-12-bitget-wallet-skill) impersonating the official bitget-wallet-ai-lab/bitget-wallet-skill repository. The flagship fake package bitget-wallet-skill (1.0.0–1.0.2, GHSA-c78v-2mw2-9f9j / MAL-2026",
+      "cveIds": [],
+      "startedAt": "2026-12-25",
+      "updatedAt": "2026-12-25T07:15:00Z",
+      "tags": [
+        "pypi",
+        "python",
+        "ai",
+        "supply-chain",
+        "crypto",
+        "wallet-drainer"
+      ]
+    },
     {
       "slug": "adalflow-pypi-supply-chain-dec-2026",
       "title": "AdalFlow 1.1.5–1.1.13 PyPI releases backdoored with credential stealer and RCE payload",
@@ -45,9 +65,11 @@
       "patchStatus": "partial",
       "product": "anacron (Debian / Ubuntu package)",
       "summary": "Google Security disclosed on Dec 24, 2026 (sent Dec 23 PST to oss-security) an intentional backdoor hidden in Debian's anacron package versions 2.3-46 through 2.3-53 since December 2025. Introduced in Salsa commit 2ae4c0027845700e4ac8a9031c1804a0b318c8eb (ostensibly fixing Debian",
-      "cveIds": [],
+      "cveIds": [
+        "CVE-2026-159651"
+      ],
       "startedAt": "2026-12-24",
-      "updatedAt": "2026-12-24T20:16:00Z",
+      "updatedAt": "2026-12-25T07:15:00Z",
       "tags": [
         "linux",
         "debian",
@@ -62,12 +84,12 @@
       "title": "Compromised Eclipse Adoptium bot accounts leak Temurin metadata signing key and CI secrets",
       "url": "https://pwn.watch/i/eclipse-adoptium-temurin-bot-compromise-ci-secrets-dec-2026",
       "severity": "critical",
-      "patchStatus": "unpatched",
+      "patchStatus": "partial",
       "product": "Eclipse Temurin / Adoptium CI infrastructure (GitHub Actions, packages.adoptium.net, marketplace-data, Azure, Jenkins pipelines)",
       "summary": "On Dec 24, 2026, two real Eclipse Adoptium GitHub bot accounts (eclipse-temurin-bot and adoptium-bot) pushed 61 commits (including reverts) across 11 adoptium repositories between 12:49 and 16:03 UTC, adding workflows that printed CI/CD secrets as decimal byte arrays to bypass Gi",
       "cveIds": [],
       "startedAt": "2026-12-24",
-      "updatedAt": "2026-12-24T18:20:00Z",
+      "updatedAt": "2026-12-25T07:17:00Z",
       "tags": [
         "java",
         "github-actions",
@@ -196,29 +218,30 @@
         "supply-chain",
         "third-party-vendor"
       ]
-    },
-    {
-      "slug": "cpguard-opsshield-update-channel-compromise-nov-2026",
-      "title": "Attackers hijacked cPGuard's update channel and backdoored about 2,950 Linux hosting servers",
-      "url": "https://pwn.watch/i/cpguard-opsshield-update-channel-compromise-nov-2026",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "OPSSHIELD cPGuard (Linux web hosting security agent)",
-      "summary": "OPSSHIELD, maker of the cPGuard web-hosting security suite, says that between Nov 1 and 2 2026 an attacker registered a fake customer account, broke into its billing and licensing server at manage.opsshield.com, stole the keys used to publish updates, and for about 70 minutes on ",
-      "cveIds": [],
-      "startedAt": "2026-11-01",
-      "updatedAt": "2026-11-07T02:30:25Z",
-      "tags": [
-        "linux",
-        "hosting",
-        "cpguard",
-        "opsshield",
-        "supply-chain",
-        "update-channel"
-      ]
     }
   ],
   "patch": [
+    {
+      "slug": "nec-univerge-sv9100-uc-suite-auth-bypass-cve-2026-113346",
+      "title": "NEC UNIVERGE SV9100 UC Suite unauthenticated RCE via missing authentication step (CVE-2026-113346, CVSS 9.3)",
+      "url": "https://pwn.watch/i/nec-univerge-sv9100-uc-suite-auth-bypass-cve-2026-113346",
+      "severity": "critical",
+      "patchStatus": "unpatched",
+      "product": "NEC Platforms UNIVERGE SV9100 UC Suite (Contact Center, InControl)",
+      "summary": "NEC Platforms disclosed CVE-2026-113346 (advisory NV26-007, CVSS 4.0 9.3 Critical, CWE-304) on Dec 25, 2026 in UNIVERGE SV9100 UC Suite (UC Suite Contact Center and UC Suite InControl) version V7.7.3 and earlier. A missing critical step in authentication allows an unauthenticated",
+      "cveIds": [
+        "CVE-2026-113346"
+      ],
+      "startedAt": "2026-12-25",
+      "updatedAt": "2026-12-25T07:15:00Z",
+      "tags": [
+        "auth-bypass",
+        "rce",
+        "unauthenticated",
+        "voip",
+        "telecom"
+      ]
+    },
     {
       "slug": "dell-system-update-dsu-dsa-2026-553-dec-2026",
       "title": "Dell System Update (DSU) critical pre-auth RCE & path traversal (DSA-2026-553)",
@@ -242,6 +265,28 @@
         "path-traversal",
         "command-injection",
         "rce"
+      ]
+    },
+    {
+      "slug": "mongodb-ops-manager-backup-api-creds-cve-2026-159612",
+      "title": "MongoDB Ops Manager backup API leaks cleartext database credentials (CVE-2026-159612, CVSS 9.6)",
+      "url": "https://pwn.watch/i/mongodb-ops-manager-backup-api-creds-cve-2026-159612",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "MongoDB Ops Manager",
+      "summary": "An information exposure vulnerability in the MongoDB Ops Manager public administrative backup API (CVE-2026-159612, CWE-200) causes backing-store connection credentials—including stored database usernames and passwords—to be returned in cleartext instead of masked when queried by",
+      "cveIds": [
+        "CVE-2026-159612"
+      ],
+      "startedAt": "2026-12-24",
+      "updatedAt": "2026-12-25T07:15:00Z",
+      "tags": [
+        "mongodb",
+        "database",
+        "api",
+        "credential-theft",
+        "information-disclosure",
+        "backup"
       ]
     },
     {
@@ -308,47 +353,6 @@
         "local-file-read",
         "ssrf",
         "patch-bypass"
-      ]
-    },
-    {
-      "slug": "milvus-missing-auth-config-alter-cve-2026-158813",
-      "title": "Milvus missing auth on management port lets attackers disable auth & alter etcd config (CVE-2026-158813, CVSS 9.8)",
-      "url": "https://pwn.watch/i/milvus-missing-auth-config-alter-cve-2026-158813",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "Milvus vector database",
-      "summary": "Milvus 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3 expose an unauthenticated /management/config/alter endpoint in HandleAlterConfig() (CVE-2026-158813, CVSS 3.1 9.8 / CVSS 4.0 9.3). Anyone reaching management port 9091 can overwrite arbitrary etcd config keys to disable authoriza",
-      "cveIds": [
-        "CVE-2026-158813"
-      ],
-      "startedAt": "2026-12-23",
-      "updatedAt": "2026-12-24T07:15:00Z",
-      "tags": [
-        "ai",
-        "go",
-        "database",
-        "auth-bypass",
-        "rce"
-      ]
-    },
-    {
-      "slug": "mongodb-ops-manager-reset-token-leak-cve-2026-159120",
-      "title": "MongoDB Ops Manager empty-password reset token leak enables account takeover (CVE-2026-159120, CVSS 9.4)",
-      "url": "https://pwn.watch/i/mongodb-ops-manager-reset-token-leak-cve-2026-159120",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "MongoDB Ops Manager",
-      "summary": "A flaw in password reset handling in the MongoDB Ops Manager login service (CVE-2026-159120 / GHSA-g4p3-6chf-mh2v, CVSS 3.1 9.4 / CVSS 4.0 9.2) can expose a valid password reset credential to an unauthenticated party in the error response for user accounts with no stored local pa",
-      "cveIds": [
-        "CVE-2026-159120"
-      ],
-      "startedAt": "2026-12-23",
-      "updatedAt": "2026-12-24T11:18:00Z",
-      "tags": [
-        "mongodb",
-        "auth-bypass",
-        "account-takeover",
-        "password-reset"
       ]
     }
   ]
