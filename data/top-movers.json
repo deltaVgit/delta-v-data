@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T20:15:32Z",
+  "updated_at": "2026-12-25T20:30:32Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 800.98,
-        "change_24h": 7.35,
+        "price": 804.46,
+        "change_24h": 7.61,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.037708,
-        "change_24h": 5.09,
+        "price": 0.037701,
+        "change_24h": 4.86,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 400.31,
-        "change_24h": 4.77,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.085769,
-        "change_24h": 4.51,
+        "price": 400.18,
+        "change_24h": 4.72,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.04,
-        "change_24h": 4.46,
+        "price": 4.05,
+        "change_24h": 4.7,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.085877,
+        "change_24h": 4.53,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 0.901697,
-        "change_24h": -12.36,
+        "price": 0.906386,
+        "change_24h": -12.83,
         "asset": "crypto"
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.061432,
-        "change_24h": -4.41,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.107366,
-        "change_24h": -3.59,
+        "price": 0.061556,
+        "change_24h": -4.53,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 32.25,
-        "change_24h": -2.62,
+        "price": 32.26,
+        "change_24h": -3.24,
         "asset": "crypto"
       },
       {
-        "symbol": "OKB",
-        "name": "OKB",
-        "price": 81.88,
-        "change_24h": -1.43,
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.107474,
+        "change_24h": -2.89,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "price": 0.156699,
+        "change_24h": -2.16,
         "asset": "crypto"
       }
     ]
