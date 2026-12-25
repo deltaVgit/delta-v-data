@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T06:00:36Z",
+  "updated_at": "2026-12-25T06:15:31Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 811.91,
-        "change_24h": 12.18,
+        "price": 815.81,
+        "change_24h": 12.66,
         "asset": "crypto"
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.003116,
-        "change_24h": 10.81,
+        "price": 0.00312,
+        "change_24h": 10.7,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.025224,
-        "change_24h": 10.44,
+        "price": 0.025278,
+        "change_24h": 10.57,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.53,
-        "change_24h": 9.04,
+        "price": 2.54,
+        "change_24h": 8.67,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.05868,
-        "change_24h": 7.54,
+        "price": 0.058725,
+        "change_24h": 7.9,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 0.932874,
-        "change_24h": -10.96,
+        "price": 0.921709,
+        "change_24h": -12.54,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
         "price": 3.85,
-        "change_24h": -4.9,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "JST",
-        "name": "JUST",
-        "price": 0.168318,
-        "change_24h": -1.64,
+        "change_24h": -4.98,
         "asset": "crypto"
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 168.43,
-        "change_24h": -1.63,
+        "price": 168.49,
+        "change_24h": -1.61,
         "asset": "crypto"
       },
       {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.524689,
-        "change_24h": -1.52,
+        "symbol": "JST",
+        "name": "JUST",
+        "price": 0.168343,
+        "change_24h": -1.36,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PAXG",
+        "name": "PAX Gold",
+        "price": 3610.57,
+        "change_24h": -0.46,
         "asset": "crypto"
       }
     ]
