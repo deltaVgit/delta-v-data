@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T03:00:34Z",
+  "updated_at": "2026-12-26T03:15:32Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.090608,
-        "change_24h": 8.63,
+        "price": 0.090213,
+        "change_24h": 7.69,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 411.89,
-        "change_24h": 5.66,
+        "price": 409.54,
+        "change_24h": 4.95,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.46,
-        "change_24h": 4.64,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.03,
-        "change_24h": 3.98,
+        "change_24h": 4.45,
         "asset": "crypto"
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 174.81,
-        "change_24h": 3.93,
+        "price": 174.91,
+        "change_24h": 4.04,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.02,
+        "change_24h": 2.2,
         "asset": "crypto"
       }
     ],
@@ -119,35 +119,35 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 0.899668,
-        "change_24h": -8.39,
+        "price": 0.899893,
+        "change_24h": -7.17,
         "asset": "crypto"
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.061727,
-        "change_24h": -6.37,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BDX",
-        "name": "Beldex",
-        "price": 0.067464,
-        "change_24h": -4.87,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ONDO",
-        "name": "Ondo",
-        "price": 0.157558,
-        "change_24h": -3.34,
+        "price": 0.06204,
+        "change_24h": -5.04,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.492168,
+        "price": 0.488467,
+        "change_24h": -4.64,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.068241,
+        "change_24h": -3.55,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "price": 0.157117,
         "change_24h": -3.2,
         "asset": "crypto"
       }
