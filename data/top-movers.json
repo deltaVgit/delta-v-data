@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:30:33Z",
+  "updated_at": "2026-12-26T12:45:33Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.091131,
-        "change_24h": 9.9,
+        "price": 0.090753,
+        "change_24h": 9.07,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 2.58,
-        "change_24h": 4.01,
+        "change_24h": 4.24,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.15,
+        "change_24h": 3.13,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.47,
-        "change_24h": 2.92,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.14,
-        "change_24h": 2.69,
+        "change_24h": 2.84,
         "asset": "crypto"
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 175.9,
-        "change_24h": 2.44,
+        "price": 176.16,
+        "change_24h": 2.64,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 0.85101,
-        "change_24h": -10.21,
+        "price": 0.848383,
+        "change_24h": -9.19,
         "asset": "crypto"
       },
       {
         "symbol": "DOT",
         "name": "Polkadot",
-        "price": 0.537794,
-        "change_24h": -6.82,
+        "price": 0.537765,
+        "change_24h": -7.21,
         "asset": "crypto"
       },
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.19226,
-        "change_24h": -6.16,
+        "price": 0.1925,
+        "change_24h": -6.13,
         "asset": "crypto"
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.059947,
-        "change_24h": -5.61,
+        "price": 0.059975,
+        "change_24h": -5.88,
         "asset": "crypto"
       },
       {
         "symbol": "ONDO",
         "name": "Ondo",
-        "price": 0.15457,
-        "change_24h": -5.23,
+        "price": 0.153616,
+        "change_24h": -5.65,
         "asset": "crypto"
       }
     ]
