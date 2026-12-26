@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T20:15:34Z",
+  "updated_at": "2026-12-26T20:30:33Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "TAO",
-        "name": "Bittensor",
-        "price": 187.15,
-        "change_24h": 10.56,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.47,
+        "change_24h": 10.22,
         "asset": "crypto"
       },
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.46,
-        "change_24h": 10.29,
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "price": 185.91,
+        "change_24h": 9.97,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.090664,
-        "change_24h": 5.71,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 2.56,
-        "change_24h": 3.55,
+        "price": 0.089833,
+        "change_24h": 4.6,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 33.37,
-        "change_24h": 3.49,
+        "price": 33.51,
+        "change_24h": 3.9,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 2.57,
+        "change_24h": 2.53,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 0.808175,
-        "change_24h": -10.57,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "DOT",
-        "name": "Polkadot",
-        "price": 0.540778,
-        "change_24h": -2.57,
+        "price": 0.81252,
+        "change_24h": -9.82,
         "asset": "crypto"
       },
       {
         "symbol": "AVAX",
         "name": "Avalanche",
         "price": 5.74,
-        "change_24h": -2.55,
+        "change_24h": -2.61,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "DOT",
+        "name": "Polkadot",
+        "price": 0.540929,
+        "change_24h": -2.49,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XDC",
+        "name": "XDC Network",
+        "price": 0.024402,
+        "change_24h": -2.34,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
         "price": 0.001568,
-        "change_24h": -2.44,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XDC",
-        "name": "XDC Network",
-        "price": 0.024481,
-        "change_24h": -2.07,
+        "change_24h": -2.13,
         "asset": "crypto"
       }
     ]
