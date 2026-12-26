@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T07:45:33Z",
+  "updated_at": "2026-12-26T08:00:32Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.090427,
-        "change_24h": 8.06,
+        "price": 0.090681,
+        "change_24h": 8.08,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.1,
+        "change_24h": 4.11,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 2.61,
-        "change_24h": 4.6,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.07,
-        "change_24h": 3.04,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 401.24,
-        "change_24h": 2.91,
+        "change_24h": 3.25,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.46,
-        "change_24h": 2.69,
+        "change_24h": 2.99,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "FIGR_HELOC",
+        "name": "Figure Heloc",
+        "price": 1.063,
+        "change_24h": 2.01,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 0.873476,
-        "change_24h": -10.66,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.489798,
-        "change_24h": -5.43,
+        "price": 0.884634,
+        "change_24h": -8.3,
         "asset": "crypto"
       },
       {
         "symbol": "ONDO",
         "name": "Ondo",
-        "price": 0.155054,
-        "change_24h": -4.84,
+        "price": 0.155048,
+        "change_24h": -5.56,
         "asset": "crypto"
       },
       {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.037089,
-        "change_24h": -4.68,
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.494809,
+        "change_24h": -5.49,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "DOT",
+        "name": "Polkadot",
+        "price": 0.539531,
+        "change_24h": -5.2,
         "asset": "crypto"
       },
       {
         "symbol": "XLM",
         "name": "Stellar",
-        "price": 0.115122,
-        "change_24h": -4.42,
+        "price": 0.115008,
+        "change_24h": -5.13,
         "asset": "crypto"
       }
     ]
