@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T23:00:33Z",
+  "updated_at": "2026-12-26T23:15:33Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.46,
-        "change_24h": 10.81,
+        "price": 4.41,
+        "change_24h": 9.94,
         "asset": "crypto"
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 185.84,
-        "change_24h": 9.02,
+        "price": 186.17,
+        "change_24h": 7.41,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.089964,
-        "change_24h": 1.87,
+        "price": 0.090589,
+        "change_24h": 2.28,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "OKB",
+        "name": "OKB",
+        "price": 83.71,
+        "change_24h": 1.67,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 33.05,
-        "change_24h": 1.84,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "UNI",
-        "name": "Uniswap",
-        "price": 4.53,
-        "change_24h": 1.64,
+        "price": 32.98,
+        "change_24h": 1.45,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 0.782476,
-        "change_24h": -14.24,
-        "asset": "crypto"
-      },
-      {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 390.32,
-        "change_24h": -6.42,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEXO",
-        "name": "NEXO",
-        "price": 0.515588,
-        "change_24h": -4.34,
+        "price": 389.58,
+        "change_24h": -6.67,
         "asset": "crypto"
       },
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.067918,
-        "change_24h": -4.06,
+        "price": 0.067949,
+        "change_24h": -4.34,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.06061,
+        "change_24h": -3.64,
         "asset": "crypto"
       },
       {
         "symbol": "ONDO",
         "name": "Ondo",
-        "price": 0.153451,
-        "change_24h": -3.05,
+        "price": 0.153664,
+        "change_24h": -3.48,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ICP",
+        "name": "Internet Computer",
+        "price": 1.43,
+        "change_24h": -3.22,
         "asset": "crypto"
       }
     ]
