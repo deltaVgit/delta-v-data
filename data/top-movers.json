@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:45:33Z",
+  "updated_at": "2026-12-26T06:00:39Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.089619,
-        "change_24h": 6.21,
+        "price": 0.089897,
+        "change_24h": 6.08,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
         "price": 4.05,
-        "change_24h": 5.16,
+        "change_24h": 4.98,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 407.57,
-        "change_24h": 4.56,
+        "price": 409.33,
+        "change_24h": 4.5,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.544776,
+        "change_24h": 3.83,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 2.62,
-        "change_24h": 3.71,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.544628,
-        "change_24h": 3.67,
+        "change_24h": 3.47,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 0.879319,
-        "change_24h": -6.38,
-        "asset": "crypto"
-      },
-      {
         "symbol": "ONDO",
         "name": "Ondo",
-        "price": 0.154933,
-        "change_24h": -6.03,
+        "price": 0.154974,
+        "change_24h": -6.05,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.486854,
-        "change_24h": -5.85,
+        "price": 0.486188,
+        "change_24h": -6.04,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.12756,
-        "change_24h": -5.79,
+        "price": 0.127921,
+        "change_24h": -5.38,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PI",
+        "name": "Pi Network",
+        "price": 0.055574,
+        "change_24h": -5.12,
         "asset": "crypto"
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.062502,
-        "change_24h": -5.15,
+        "price": 0.062372,
+        "change_24h": -5.11,
         "asset": "crypto"
       }
     ]
