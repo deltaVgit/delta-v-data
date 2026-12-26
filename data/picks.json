@@ -1,29 +1,101 @@
 {
-  "picks": [
-    {
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "source": "BleepingComputer",
-      "category": "macro",
-      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "published_at": "Fri, 25 Dec 2026 10:21:32 -0500",
-      "score": 186.0
-    },
-    {
-      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-      "source": "LessWrong",
-      "category": "macro",
-      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-      "published_at": "Fri, 25 Dec 2026 12:50:16 GMT",
-      "score": 141.0
-    },
-    {
-      "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
-      "source": "The Block",
-      "category": "market",
-      "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
-      "published_at": "Fri, 25 Dec 2026 19:01:02 +0000",
-      "score": 90.0
-    }
-  ],
-  "updatedAt": "2026-12-26T14:02:01.861420+00:00"
+ "picks": [
+  {
+   "title": "[high] Yodeck cloud digital signage platform breached to push cryptominer malware to customer screens",
+   "url": "https://pwn.watch/i/yodeck-cloud-breach-player-cryptominer-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Fri, 25 Dec 2026 14:20:00 GMT",
+   "summary": "On Dec 19, 2026, an attacker breached the cloud infrastructure of digital signage provider Yodeck (approximately 350,000 active licenses) via a crafted file upload targeting a file conversion component. The attacker abused cloud access to push an unauthorized app to customer Yodeck Players — reporte",
+   "score": 64
+  },
+  {
+   "title": "[critical] Sumitomo Mitsui Trust Bank discloses LIFE GUIDE breach impacting ~3.77M customer records, including 850 cash card PINs",
+   "url": "https://pwn.watch/i/sumitomo-mitsui-trust-bank-life-guide-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Fri, 25 Dec 2026 13:18:00 GMT",
+   "summary": "Sumitomo Mitsui Trust Bank (SMTB) disclosed unauthorized third-party access to its Sumitomo Mitsui Trust LIFE GUIDE customer portal and related systems, potentially exposing roughly 3.77 million customer records. Affected datasets cover approximately 3.6 million defined-contribution (DC) pension rec",
+   "score": 54
+  },
+  {
+   "title": "KEY FACTS: LIDO DAO VALIDATORS EXIT AFTER BREACH; DAO SEEKS LAUNCHNODES REIMBURSEMENT",
+   "url": "https://www.tradingview.com/news/tradingview:1b2b068ef65fe:0-key-facts-lido-dao-validators-exit-after-breach-dao-seeks-launchnodes-reimbursement/",
+   "source": "MarketNewsFeed [CRYPTO]",
+   "published_at": "2026-12-26T12:19:33Z",
+   "summary": "",
+   "score": 48
+  },
+  {
+   "title": "[high] Node-Media-Server 4.4.8: two unauthenticated remote DoS crashes in RTMP and WebSocket-FLV (CVE-2026-160094, CVE-2026-160095)",
+   "url": "https://pwn.watch/i/node-media-server-rtmp-ws-flv-dos-cve-2026-160094-160095",
+   "source": "pwn.watch · Patch now",
+   "published_at": "Sat, 26 Dec 2026 10:18:00 GMT",
+   "summary": "Node-Media-Server (node-media-server) before 4.4.8 contains two unauthenticated remote denial-of-service vulnerabilities that terminate the server process. In CVE-2026-160095, a crafted RTMP command ending with an AMF0 string type byte triggers an uncaught RangeError in amf0decString(). In CVE-2026-",
+   "score": 42
+  },
+  {
+   "title": "[high] Coinbase confirms deposit bug exploited to steal corporate funds amid $80M–$86M on-chain outflows",
+   "url": "https://pwn.watch/i/coinbase-deposit-bug-corporate-funds-theft-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Fri, 25 Dec 2026 15:18:00 GMT",
+   "summary": "On Dec 25, 2026, Coinbase confirmed that attackers exploited a deposit processing bug on its platform to steal what the company described as a small amount of Coinbase corporate cash. Coinbase Support and CISO Jeff Lunglhofer said the bug was detected that morning and patched, with no access to Coin",
+   "score": 40
+  },
+  {
+   "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
+   "url": "https://github.com/Ionavel/WPSplinter-askey",
+   "source": "Y Combinator News",
+   "published_at": "Fri, 25 Dec 2026 03:09:24 +0000",
+   "summary": "Comments",
+   "score": 40
+  },
+  {
+   "title": "[medium] Seoul National University Hospital patient data exposed in payment contractor breach",
+   "url": "https://pwn.watch/i/seoul-national-university-hospital-payment-vendor-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Sat, 26 Dec 2026 11:18:00 GMT",
+   "summary": "Seoul National University Hospital (SNUH) disclosed on Dec 24, 2026 that an unauthorized external party breached the merchant services system of Korea Payment Networks, its contracted card payment processor. The intrusion occurred on Dec 12, 2026 and exposed patient numbers and partially masked, enc",
+   "score": 38
+  },
+  {
+   "title": "[high] Nexi Group confirms payment card breach affecting ~42,000 transactions, including some CVVs",
+   "url": "https://pwn.watch/i/nexi-group-payment-card-data-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Fri, 25 Dec 2026 22:18:00 GMT",
+   "summary": "Italian digital payments group Nexi confirmed unauthorized access to one of its systems detected on Dec 10, 2026, resulting in the theft of payment transaction data including card details. In a limited number of cases, card security codes (CVVs) were also compromised, and contact details were expose",
+   "score": 38
+  },
+  {
+   "title": "[high] Guitar Center Black Friday breach exposes payment cards of 4.37 million customers",
+   "url": "https://pwn.watch/i/guitar-center-black-friday-data-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Fri, 25 Dec 2026 22:18:00 GMT",
+   "summary": "Guitar Center disclosed a Black Friday (Nov 27, 2026) cyberattack on its e-commerce environment that affected 4,372,397 individuals (per Oregon regulators cited by The Record; 27,980 Iowa residents per its Iowa AG filing). Attackers used an API key embedded in a legacy cloud application to reach an ",
+   "score": 38
+  },
+  {
+   "title": "[medium] KLM and Transavia uniform supplier Schijvens breached; ~30,000 employees told to reset Aravel passwords",
+   "url": "https://pwn.watch/i/klm-transavia-schijvens-uniform-supplier-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Fri, 25 Dec 2026 17:20:00 GMT",
+   "summary": "A cyberattack on the online uniform ordering portal run by corporate clothing supplier Schijvens exposed personal data of roughly 30,000 KLM and Transavia employees, including names, home addresses, job titles, order histories, and clothing sizes. KLM confirmed the supplier breach and said its own i",
+   "score": 38
+  },
+  {
+   "title": "KFC Japan breach exposes up to 17.45M app accounts",
+   "url": "https://japan.kfc.co.jp/news_release/8208",
+   "source": "Y Combinator News",
+   "published_at": "Fri, 25 Dec 2026 11:12:12 +0000",
+   "summary": "Comments",
+   "score": 38
+  },
+  {
+   "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+   "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+   "source": "The Block",
+   "published_at": "Fri, 25 Dec 2026 19:01:02 +0000",
+   "summary": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin s downturn to record hacks.",
+   "score": 34
+  }
+ ],
+ "updatedAt": "2026-12-26T14:17:03.442394+00:00"
 }
