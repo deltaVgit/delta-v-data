@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T17:30:33Z",
+  "updated_at": "2026-12-26T17:45:32Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -83,72 +83,72 @@
         "symbol": "PIEVERSE",
         "name": "Pieverse",
         "price": 4.55,
-        "change_24h": 13.07,
+        "change_24h": 12.93,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.58,
-        "change_24h": 6.07,
+        "price": 2.57,
+        "change_24h": 5.83,
         "asset": "crypto"
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 177.63,
-        "change_24h": 5.2,
+        "price": 177.53,
+        "change_24h": 5.41,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.089561,
-        "change_24h": 4.32,
+        "price": 0.089731,
+        "change_24h": 4.76,
         "asset": "crypto"
       },
       {
-        "symbol": "FIGR_HELOC",
-        "name": "Figure Heloc",
-        "price": 1.076,
-        "change_24h": 3.21,
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 33.35,
+        "change_24h": 3.16,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "price": 0.803961,
+        "change_24h": -14.02,
+        "asset": "crypto"
+      },
+      {
         "symbol": "DOT",
         "name": "Polkadot",
-        "price": 0.54095,
-        "change_24h": -3.5,
+        "price": 0.537343,
+        "change_24h": -3.76,
         "asset": "crypto"
       },
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.194423,
-        "change_24h": -2.9,
+        "price": 0.193809,
+        "change_24h": -3.29,
         "asset": "crypto"
       },
       {
         "symbol": "AVAX",
         "name": "Avalanche",
-        "price": 5.73,
-        "change_24h": -2.83,
+        "price": 5.72,
+        "change_24h": -2.76,
         "asset": "crypto"
       },
       {
-        "symbol": "XDC",
-        "name": "XDC Network",
-        "price": 0.024394,
-        "change_24h": -2.37,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ICP",
-        "name": "Internet Computer",
-        "price": 1.42,
-        "change_24h": -2.29,
+        "symbol": "RENDER",
+        "name": "Render",
+        "price": 1.014,
+        "change_24h": -2.7,
         "asset": "crypto"
       }
     ]
