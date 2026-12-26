@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T19:15:33Z",
+  "updated_at": "2026-12-26T19:30:33Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,29 +82,29 @@
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 181.79,
-        "change_24h": 9.06,
+        "price": 187.83,
+        "change_24h": 11.55,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
         "price": 4.34,
-        "change_24h": 7.83,
+        "change_24h": 7.66,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.54,
-        "change_24h": 4.23,
+        "price": 2.55,
+        "change_24h": 4.3,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.089124,
-        "change_24h": 3.51,
+        "price": 0.089751,
+        "change_24h": 4.27,
         "asset": "crypto"
       },
       {
@@ -119,36 +119,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 0.814157,
-        "change_24h": -11.63,
+        "price": 0.809997,
+        "change_24h": -11.9,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 388.34,
-        "change_24h": -3.07,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001563,
-        "change_24h": -2.79,
+        "price": 389.22,
+        "change_24h": -2.76,
         "asset": "crypto"
       },
       {
         "symbol": "DOT",
         "name": "Polkadot",
-        "price": 0.539771,
-        "change_24h": -2.62,
+        "price": 0.540556,
+        "change_24h": -2.54,
         "asset": "crypto"
       },
       {
         "symbol": "AVAX",
         "name": "Avalanche",
-        "price": 5.74,
-        "change_24h": -2.53,
+        "price": 5.75,
+        "change_24h": -2.45,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001568,
+        "change_24h": -2.13,
         "asset": "crypto"
       }
     ]
