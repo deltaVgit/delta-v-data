@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T21:30:33Z",
+  "updated_at": "2026-12-26T21:45:32Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "TAO",
-        "name": "Bittensor",
-        "price": 186.57,
-        "change_24h": 9.63,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.43,
+        "change_24h": 9.12,
         "asset": "crypto"
       },
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.41,
-        "change_24h": 8.83,
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "price": 185.01,
+        "change_24h": 8.37,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.090519,
-        "change_24h": 4.78,
+        "price": 0.090944,
+        "change_24h": 4.95,
         "asset": "crypto"
       },
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 84.44,
-        "change_24h": 2.69,
+        "price": 83.61,
+        "change_24h": 1.84,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.057116,
-        "change_24h": 1.9,
+        "price": 0.05714,
+        "change_24h": 1.69,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 0.796106,
-        "change_24h": -12.09,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "price": 0.060308,
-        "change_24h": -4.17,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ONDO",
-        "name": "Ondo",
-        "price": 0.152478,
-        "change_24h": -4.07,
+        "price": 0.789348,
+        "change_24h": -12.71,
         "asset": "crypto"
       },
       {
         "symbol": "DOT",
         "name": "Polkadot",
-        "price": 0.535344,
-        "change_24h": -4.03,
+        "price": 0.534863,
+        "change_24h": -4.65,
         "asset": "crypto"
       },
       {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 392.84,
-        "change_24h": -3.26,
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "price": 0.15276,
+        "change_24h": -4.39,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.060302,
+        "change_24h": -4.37,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NEXO",
+        "name": "NEXO",
+        "price": 0.513284,
+        "change_24h": -4.28,
         "asset": "crypto"
       }
     ]
