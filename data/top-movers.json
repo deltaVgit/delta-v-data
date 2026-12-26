@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T16:15:33Z",
+  "updated_at": "2026-12-26T16:30:33Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,31 +80,24 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.52,
-        "change_24h": 12.3,
-        "asset": "crypto"
-      },
-      {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.089969,
-        "change_24h": 6.34,
+        "price": 0.090268,
+        "change_24h": 5.91,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.58,
-        "change_24h": 5.78,
+        "price": 2.57,
+        "change_24h": 5.53,
         "asset": "crypto"
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 178.01,
-        "change_24h": 5.44,
+        "price": 177.85,
+        "change_24h": 4.98,
         "asset": "crypto"
       },
       {
@@ -113,42 +106,49 @@
         "price": 1.076,
         "change_24h": 3.17,
         "asset": "crypto"
+      },
+      {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 32.98,
+        "change_24h": 1.74,
+        "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "price": 0.807552,
-        "change_24h": -14.93,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "price": 0.060035,
-        "change_24h": -4.02,
-        "asset": "crypto"
-      },
-      {
         "symbol": "DOT",
         "name": "Polkadot",
-        "price": 0.54091,
-        "change_24h": -3.62,
+        "price": 0.541887,
+        "change_24h": -3.36,
         "asset": "crypto"
       },
       {
         "symbol": "AVAX",
         "name": "Avalanche",
         "price": 5.71,
-        "change_24h": -3.1,
+        "change_24h": -3.32,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001564,
+        "change_24h": -2.87,
         "asset": "crypto"
       },
       {
         "symbol": "ICP",
         "name": "Internet Computer",
         "price": 1.41,
-        "change_24h": -2.87,
+        "change_24h": -2.86,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.060057,
+        "change_24h": -2.81,
         "asset": "crypto"
       }
     ]
