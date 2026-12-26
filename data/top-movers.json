@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:00:33Z",
+  "updated_at": "2026-12-26T11:15:32Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.092293,
-        "change_24h": 10.13,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.2,
-        "change_24h": 5.65,
+        "price": 0.091793,
+        "change_24h": 9.53,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 2.59,
-        "change_24h": 4.48,
+        "change_24h": 5.02,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.16,
+        "change_24h": 3.71,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 402.15,
-        "change_24h": 3.04,
+        "price": 403.26,
+        "change_24h": 3.11,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.46,
-        "change_24h": 2.04,
+        "price": 1.47,
+        "change_24h": 2.89,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 0.86983,
-        "change_24h": -8.69,
+        "price": 0.850141,
+        "change_24h": -10.82,
         "asset": "crypto"
       },
       {
         "symbol": "DOT",
         "name": "Polkadot",
-        "price": 0.538561,
-        "change_24h": -6.37,
+        "price": 0.539409,
+        "change_24h": -6.06,
         "asset": "crypto"
       },
       {
         "symbol": "NEXO",
         "name": "NEXO",
-        "price": 0.511472,
-        "change_24h": -5.7,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.037304,
-        "change_24h": -5.39,
+        "price": 0.512842,
+        "change_24h": -5.25,
         "asset": "crypto"
       },
       {
         "symbol": "AVAX",
         "name": "Avalanche",
-        "price": 5.73,
-        "change_24h": -5.05,
+        "price": 5.74,
+        "change_24h": -4.45,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.060751,
+        "change_24h": -4.29,
         "asset": "crypto"
       }
     ]
