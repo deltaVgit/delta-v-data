@@ -1,21 +1,7 @@
 {
-  "updated": "2026-12-25T23:45:32.861866Z",
-  "period": "2026-12-25 \u2192 2027-02-08",
+  "updated": "2026-12-26T00:00:38.689557Z",
+  "period": "2026-12-26 \u2192 2027-02-09",
   "events": [
-    {
-      "date": "2026-12-25",
-      "label": "US GDP (QoQ advance)",
-      "currency": "USD",
-      "impact": "high",
-      "country": "US"
-    },
-    {
-      "date": "2026-12-25",
-      "label": "German Ifo Business Climate",
-      "currency": "EUR",
-      "impact": "medium",
-      "country": "DE"
-    },
     {
       "date": "2026-12-29",
       "label": "US Consumer Confidence",
@@ -281,6 +267,20 @@
       "currency": "EUR",
       "impact": "low",
       "country": "EU"
+    },
+    {
+      "date": "2027-01-28",
+      "label": "US Initial Jobless Claims",
+      "currency": "USD",
+      "impact": "medium",
+      "country": "US"
+    },
+    {
+      "date": "2027-01-28",
+      "label": "US New Home Sales",
+      "currency": "USD",
+      "impact": "low",
+      "country": "US"
     }
   ]
 }
