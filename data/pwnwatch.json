@@ -1,18 +1,18 @@
 {
   "source": "pwn.watch",
-  "updatedAt": "2026-12-25T21:25:00Z",
-  "generatedAt": "2026-12-25T22:04:56Z",
+  "updatedAt": "2026-12-26T04:20:00Z",
+  "generatedAt": "2026-12-26T04:34:57Z",
   "stats": {
-    "total": 1231,
-    "live": 533,
-    "patchLive": 311,
-    "breachLive": 182,
+    "total": 1249,
+    "live": 551,
+    "patchLive": 326,
+    "breachLive": 185,
     "supplyLive": 40,
-    "criticalLive": 234,
+    "criticalLive": 244,
     "unpatchedLive": 33,
-    "partialLive": 143,
-    "patchedLive": 281,
-    "patchCriticalLive": 202,
+    "partialLive": 144,
+    "patchedLive": 296,
+    "patchCriticalLive": 212,
     "patchUnpatchedLive": 23,
     "patchPartialLive": 30
   },
@@ -242,6 +242,90 @@
       ]
     },
     {
+      "slug": "docusnap-server-deserialization-rce-cve-2026-108172",
+      "title": "Docusnap Server unauthenticated RCE via JSON deserialization in discovery snapshot upload (CVE-2026-108172)",
+      "url": "https://pwn.watch/i/docusnap-server-deserialization-rce-cve-2026-108172",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "Docusnap Server (14.x and 15.x discovery HTTPS API)",
+      "summary": "On Dec 25, 2026, CVE.org and NVD published CVE-2026-108172 (CVSS 3.1 9.6 Critical, CWE-502), a critical vulnerability in Docusnap Server's HTTPS discovery API. Docusnap used Newtonsoft.Json with TypeNameHandling.Objects and a bypassable SnapshotSerializationBinder (allowing enclo",
+      "cveIds": [
+        "CVE-2026-108172"
+      ],
+      "startedAt": "2026-12-25",
+      "updatedAt": "2026-12-26T01:20:00Z",
+      "tags": [
+        "dotnet",
+        "deserialization",
+        "rce",
+        "unauthenticated",
+        "hardcoded-credentials"
+      ]
+    },
+    {
+      "slug": "haivision-streamhub-jwt-bypass-cmd-injection-cve-2026-150062-150061",
+      "title": "Haivision (Aviwest) Streamhub critical hardcoded JWT auth bypass and OS command injection (CVE-2026-150062, CVE-2026-150061)",
+      "url": "https://pwn.watch/i/haivision-streamhub-jwt-bypass-cmd-injection-cve-2026-150062-150061",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "Haivision (Aviwest) Streamhub",
+      "summary": "On Dec 25–26, 2026, CVE.org and NVD published two critical vulnerabilities in Haivision (Aviwest) Streamhub broadcast receiver/decoder appliances. CVE-2026-150062 (CVSS 3.1 9.8 Critical, CWE-798) affects versions before 4.0.0 and uses a hardcoded value to sign JWTs, letting unaut",
+      "cveIds": [
+        "CVE-2026-150062",
+        "CVE-2026-150061"
+      ],
+      "startedAt": "2026-12-25",
+      "updatedAt": "2026-12-26T01:20:00Z",
+      "tags": [
+        "linux",
+        "auth-bypass",
+        "hardcoded-credentials",
+        "token-forgery",
+        "command-injection",
+        "rce"
+      ]
+    },
+    {
+      "slug": "imperia-cms-siteactive-ssti-rce-cve-2026-110355",
+      "title": "imperia CMS unauthenticated SSTI to RCE via site_active.pl with public PoC (CVE-2026-110355)",
+      "url": "https://pwn.watch/i/imperia-cms-siteactive-ssti-rce-cve-2026-110355",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "pirobase imperia CMS (cgi-bin/site_active.pl)",
+      "summary": "On Dec 25–26, 2026, CVE.org and NVD published CVE-2026-110355 (CVSS 4.0 9.2 Critical in NVD/CVE.org; 10.0 in RCE Security's advisory), an unauthenticated server-side template injection (CWE-1336) in imperia CMS before 11.8.0. The unauthenticated cgi-bin/site_active.pl endpoint pa",
+      "cveIds": [
+        "CVE-2026-110355"
+      ],
+      "startedAt": "2026-12-25",
+      "updatedAt": "2026-12-26T01:20:00Z",
+      "tags": [
+        "cms",
+        "perl",
+        "rce",
+        "unauthenticated",
+        "poc"
+      ]
+    },
+    {
+      "slug": "infoscale-lms-os-command-injection-cve-2026-112890",
+      "title": "InfoScale License Management Service (LMS) critical unauthenticated OS command injection (CVE-2026-112890)",
+      "url": "https://pwn.watch/i/infoscale-lms-os-command-injection-cve-2026-112890",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "InfoScale License Management Service (LMS)",
+      "summary": "On Dec 25–26, 2026, CVE.org and NVD published CVE-2026-112890 (CVSS 4.0 9.3 Critical, CWE-78), an unauthenticated network-exploitable OS command injection vulnerability in InfoScale License Management Service (LMS) 9 before 9.2.0. The advisory description is brief and does not di",
+      "cveIds": [
+        "CVE-2026-112890"
+      ],
+      "startedAt": "2026-12-25",
+      "updatedAt": "2026-12-26T01:20:00Z",
+      "tags": [
+        "command-injection",
+        "rce",
+        "unauthenticated"
+      ]
+    },
+    {
       "slug": "nec-univerge-sv9100-uc-suite-auth-bypass-cve-2026-113346",
       "title": "NEC UNIVERGE SV9100 UC Suite unauthenticated RCE via missing authentication step (CVE-2026-113346, CVSS 9.3)",
       "url": "https://pwn.watch/i/nec-univerge-sv9100-uc-suite-auth-bypass-cve-2026-113346",
@@ -260,96 +344,6 @@
         "unauthenticated",
         "voip",
         "telecom"
-      ]
-    },
-    {
-      "slug": "taskosaur-v0-1-4-auth-takeover-s3-cross-tenant-cves",
-      "title": "Taskosaur v0.1.4 fixes critical admin takeover, hardcoded seed password, S3 read/write, and cross-tenant flaws (CVE-2026-160021, CVE-2026-160022)",
-      "url": "https://pwn.watch/i/taskosaur-v0-1-4-auth-takeover-s3-cross-tenant-cves",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "Taskosaur",
-      "summary": "Taskosaur v0.1.4 (released Dec 25, 2026) patches a cluster of critical and high-severity vulnerabilities affecting all self-hosted deployments up to v0.1.3. Critical issues include bootstrap login promoting the first signing-in user to SUPER_ADMIN (GHSA-cv8c-px3g-h3x7, CVSS 10.0)",
-      "cveIds": [
-        "CVE-2026-160021",
-        "CVE-2026-160022"
-      ],
-      "startedAt": "2026-12-25",
-      "updatedAt": "2026-12-25T19:20:00Z",
-      "tags": [
-        "ai",
-        "node",
-        "devtools",
-        "self-hosted",
-        "auth-bypass",
-        "hardcoded-credentials"
-      ]
-    },
-    {
-      "slug": "vestel-smart-life-api-home-takeover-cve-2026-143802",
-      "title": "Vestel Smart Life cloud API home takeover via user-writable Cognito attribute (CVE-2026-143802, CVSS 9.3)",
-      "url": "https://pwn.watch/i/vestel-smart-life-api-home-takeover-cve-2026-143802",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "Vestel Smart Life API (hosted cloud backend)",
-      "summary": "On Dec 25, 2026, Vestel (as CNA) and TAJ APPS disclosed CVE-2026-143802 (CVSS 4.0 9.3 Critical, CWE-639), an authorization bypass in the vendor-hosted Vestel Smart Life cloud backend (Smart Life API 0.3.19.0 through 0.3.49.0). The API trusted the custom:record_id claim in a calle",
-      "cveIds": [
-        "CVE-2026-143802"
-      ],
-      "startedAt": "2026-12-25",
-      "updatedAt": "2026-12-25T11:15:00Z",
-      "tags": [
-        "iot",
-        "idor",
-        "auth-bypass",
-        "api",
-        "aws",
-        "saas"
-      ]
-    },
-    {
-      "slug": "wolfssl-mtls-client-cert-bypasses-dec-2026",
-      "title": "wolfSSL fixes three mTLS client-certificate bypasses and two OOB writes without CVEs; two OpenSSL-compat flaws remain unpatched",
-      "url": "https://pwn.watch/i/wolfssl-mtls-client-cert-bypasses-dec-2026",
-      "severity": "critical",
-      "patchStatus": "partial",
-      "product": "wolfSSL / wolfCrypt",
-      "summary": "On Dec 25, 2026 (sent Dec 24 PST to oss-security), researcher Abhinav Agarwal disclosed three client-certificate (mTLS) authentication bypasses in wolfSSL that were patched without CVE identifiers in v5.9.4-stable and v5.9.6-stable, plus two wolfCrypt out-of-bounds writes fixed w",
-      "cveIds": [],
-      "startedAt": "2026-12-25",
-      "updatedAt": "2026-12-25T11:15:00Z",
-      "tags": [
-        "linux",
-        "tls",
-        "mtls",
-        "nginx",
-        "auth-bypass",
-        "c"
-      ]
-    },
-    {
-      "slug": "dell-system-update-dsu-dsa-2026-553-dec-2026",
-      "title": "Dell System Update (DSU) critical pre-auth RCE & path traversal (DSA-2026-553)",
-      "url": "https://pwn.watch/i/dell-system-update-dsu-dsa-2026-553-dec-2026",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "Dell System Update (DSU)",
-      "summary": "On Dec 24, 2026, Dell published advisory DSA-2026-553 fixing nine vulnerabilities in Dell System Update (DSU) versions prior to 2.3.0.2. The most severe are CVE-2026-128955 (CVSS 9.8), an unauthenticated remote stack-based buffer overflow enabling arbitrary code execution, and CV",
-      "cveIds": [
-        "CVE-2026-128955",
-        "CVE-2026-128953",
-        "CVE-2026-128949",
-        "CVE-2026-128940"
-      ],
-      "startedAt": "2026-12-24",
-      "updatedAt": "2026-12-24T16:18:03Z",
-      "tags": [
-        "linux",
-        "windows",
-        "buffer-overflow",
-        "path-traversal",
-        "command-injection",
-        "rce"
       ]
     }
   ]

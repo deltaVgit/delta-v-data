@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:04:56Z",
+  "updatedAt": "2026-12-26T04:34:57Z",
   "kev": [
     {
       "cve": "CVE-2026-156442",
@@ -130,81 +130,88 @@
   ],
   "cves": [
     {
-      "id": "CVE-2026-127229",
+      "id": "CVE-2026-153128",
+      "severity": "CRITICAL",
+      "score": 9.6,
+      "description": "Use after free in SidePanel in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security sever",
+      "published": "2026-12-16T00:23:36.073"
+    },
+    {
+      "id": "CVE-2026-153126",
+      "severity": "CRITICAL",
+      "score": 9.6,
+      "description": "Use after free in Downloads in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium se",
+      "published": "2026-12-16T00:23:35.840"
+    },
+    {
+      "id": "CVE-2026-153119",
+      "severity": "CRITICAL",
+      "score": 9.6,
+      "description": "Use after free in Navigation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+      "published": "2026-12-16T00:23:35.043"
+    },
+    {
+      "id": "CVE-2026-153117",
+      "severity": "CRITICAL",
+      "score": 9.6,
+      "description": "Use after free in WebAppInstalls in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+      "published": "2026-12-16T00:23:34.817"
+    },
+    {
+      "id": "CVE-2026-153115",
+      "severity": "CRITICAL",
+      "score": 9.6,
+      "description": "Use after free in Views in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+      "published": "2026-12-16T00:23:34.593"
+    },
+    {
+      "id": "CVE-2026-153107",
+      "severity": "CRITICAL",
+      "score": 9.6,
+      "description": "Use after free in ServiceWorker in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted Chrome extension. (Chromium sec",
+      "published": "2026-12-16T00:23:33.627"
+    },
+    {
+      "id": "CVE-2026-153102",
+      "severity": "CRITICAL",
+      "score": 9.6,
+      "description": "Use after free in Contextual Tasks in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critic",
+      "published": "2026-12-16T00:23:33.023"
+    },
+    {
+      "id": "CVE-2026-153100",
+      "severity": "CRITICAL",
+      "score": 9.6,
+      "description": "Use after free in BFCache in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+      "published": "2026-12-16T00:23:32.767"
+    },
+    {
+      "id": "CVE-2026-153130",
       "severity": "HIGH",
       "score": 8.8,
-      "description": "The firmware update mechanism uses the standard WCH ISP protocol, which has no field for a signature or digest; its verify step only reads back data supplied by the host. The firmware images contain no signature or crypt",
-      "published": "2026-12-15T03:17:51.707"
+      "description": "Use after free in Paint in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "published": "2026-12-16T00:23:36.293"
     },
     {
-      "id": "CVE-2026-124634",
+      "id": "CVE-2026-153129",
       "severity": "HIGH",
       "score": 8.8,
-      "description": "A buffer overflow vulnerability in the ZDP attribute processing function of Zyxel GS1900-8 switch firmware versions through 2.90(AAHH.3)C0 could allow an adjacent, LAN-based attacker to escalate privileges and potentiall",
-      "published": "2026-12-15T03:17:50.743"
+      "description": "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "published": "2026-12-16T00:23:36.180"
     },
     {
-      "id": "CVE-2026-138572",
+      "id": "CVE-2026-153124",
       "severity": "HIGH",
-      "score": 8.7,
-      "description": "Cybozu Remote Service 4.1.0 through 4.1.5 contains a vulnerability where authentication is missing for critical functionality, which allows an attacker who can send crafted packets to the server running the affected prod",
-      "published": "2026-12-15T00:18:11.407"
+      "score": 8.8,
+      "description": "Use after free in Layout in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+      "published": "2026-12-16T00:23:35.620"
     },
     {
-      "id": "CVE-2026-127228",
+      "id": "CVE-2026-153122",
       "severity": "HIGH",
-      "score": 8.3,
-      "description": "The control interface of the device requires no pairing, bonding, or encryption when receiving commands. Any BLE central device in RF range can read/write and control commands.",
-      "published": "2026-12-15T03:17:51.497"
-    },
-    {
-      "id": "CVE-2026-111423",
-      "severity": "HIGH",
-      "score": 8.2,
-      "description": "MIT krb5 (aka Kerberos 5) 1.21 through 1.22.x before 1.22.3 can improperly treat PACs as verified due to a logic error when validating their cryptographic checksums.",
-      "published": "2026-12-15T06:20:16.483"
-    },
-    {
-      "id": "CVE-2026-152067",
-      "severity": "HIGH",
-      "score": 8.2,
-      "description": "Axoflow AxoSyslog 4.7.1 through 4.30.x before 4.31.0 has an out-of-bounds read in the opentelemetry() destination. In modules/grpc/otel/otel-protobuf-formatter.cpp, _get_string() returns an empty string when a field that",
-      "published": "2026-12-15T02:19:49.217"
-    },
-    {
-      "id": "CVE-2026-127230",
-      "severity": "HIGH",
-      "score": 8.1,
-      "description": "The device accepts control commands without any authentication or integrity protection. An attacker can craft arbitrary commands and control the device.",
-      "published": "2026-12-15T03:17:51.883"
-    },
-    {
-      "id": "CVE-2026-151470",
-      "severity": "HIGH",
-      "score": 7.3,
-      "description": "A vulnerability has been found in oretnom23 php-travel-agency-system up to 4e28b8f84d72420373dd15c3ae32900beb7e0635. This affects an unknown part of the file admin/passwordchange.php. The manipulation of the argument new",
-      "published": "2026-12-15T03:17:53.447"
-    },
-    {
-      "id": "CVE-2026-151463",
-      "severity": "HIGH",
-      "score": 7.3,
-      "description": "A vulnerability was detected in rhysmorgan134 react-carplay up to 4.0.5. Affected by this vulnerability is the function saveSettings of the file src/main/Socket.ts of the component Main Process Socket.IO Service. Perform",
-      "published": "2026-12-15T03:17:52.770"
-    },
-    {
-      "id": "CVE-2026-151457",
-      "severity": "HIGH",
-      "score": 7.3,
-      "description": "A security vulnerability has been detected in Venipa ytmdesktop2 up to 1.9.1. Affected is the function startApiServer of the file apps/ytmdesktop2/src/main/api/server.ts of the component Local API Server. Such manipulati",
-      "published": "2026-12-15T03:17:52.513"
-    },
-    {
-      "id": "CVE-2026-131910",
-      "severity": "HIGH",
-      "score": 7.1,
-      "description": "Improper Neutralization of Directives in Dynamically Evaluated Code (Eval Injection) vulnerability in ktn_code in inaka katana_code allows an attacker who controls text passed to ktn_code:consult/1 to run arbitrary code ",
-      "published": "2026-12-15T06:20:19.260"
+      "score": 8.8,
+      "description": "Use after free in Scroll in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "published": "2026-12-16T00:23:35.390"
     }
   ],
   "breaches": [
