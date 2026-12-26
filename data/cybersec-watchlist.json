@@ -1,11 +1,27 @@
 [
   {
+    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+    "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "source": "The Hacker News",
+    "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, whic",
+    "added": "2026-12-26T08:47:44+00:00",
+    "expires": "2027-01-09T11:04:59Z"
+  },
+  {
+    "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+    "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+    "source": "The Hacker News",
+    "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to AB",
+    "added": "2026-12-26T06:46:11+00:00",
+    "expires": "2027-01-09T11:04:59Z"
+  },
+  {
     "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
     "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
     "source": "The Hacker News",
     "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long e",
     "added": "2026-12-25T22:10:54+00:00",
-    "expires": "2027-01-09T04:34:57Z"
+    "expires": "2027-01-09T11:04:59Z"
   },
   {
     "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
@@ -13,7 +29,7 @@
     "source": "The Hacker News",
     "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"T",
     "added": "2026-12-25T18:28:52+00:00",
-    "expires": "2027-01-09T04:34:57Z"
+    "expires": "2027-01-09T11:04:59Z"
   },
   {
     "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
@@ -21,15 +37,7 @@
     "source": "The Hacker News",
     "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched",
     "added": "2026-12-25T17:19:21+00:00",
-    "expires": "2027-01-09T04:34:57Z"
-  },
-  {
-    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-    "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-    "source": "The Hacker News",
-    "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL co",
-    "added": "2026-12-25T15:53:47+00:00",
-    "expires": "2027-01-09T04:34:57Z"
+    "expires": "2027-01-09T11:04:59Z"
   },
   {
     "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
@@ -37,15 +45,7 @@
     "source": "BleepingComputer",
     "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
     "added": "2026-12-25T15:21:32+00:00",
-    "expires": "2027-01-09T04:34:56Z"
-  },
-  {
-    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-    "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-    "source": "The Hacker News",
-    "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 20",
-    "added": "2026-12-25T10:01:01+00:00",
-    "expires": "2027-01-09T04:34:57Z"
+    "expires": "2027-01-09T11:04:57Z"
   },
   {
     "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -53,7 +53,7 @@
     "source": "BleepingComputer",
     "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
     "added": "2026-12-24T20:35:45+00:00",
-    "expires": "2027-01-09T04:34:56Z"
+    "expires": "2027-01-09T11:04:57Z"
   },
   {
     "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
@@ -61,7 +61,7 @@
     "source": "Dark Reading",
     "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
     "added": "2026-12-24T14:30:00+00:00",
-    "expires": "2027-01-09T04:34:57Z"
+    "expires": "2027-01-09T11:04:59Z"
   },
   {
     "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
@@ -69,7 +69,7 @@
     "source": "BleepingComputer",
     "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
     "added": "2026-12-24T14:00:43+00:00",
-    "expires": "2027-01-09T04:34:56Z"
+    "expires": "2027-01-09T11:04:57Z"
   },
   {
     "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
@@ -77,7 +77,7 @@
     "source": "Dark Reading",
     "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
     "added": "2026-12-24T14:00:33+00:00",
-    "expires": "2027-01-09T04:34:57Z"
+    "expires": "2027-01-09T11:04:59Z"
   },
   {
     "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
@@ -85,7 +85,7 @@
     "source": "BleepingComputer",
     "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
     "added": "2026-12-24T13:02:50+00:00",
-    "expires": "2027-01-09T04:34:56Z"
+    "expires": "2027-01-09T11:04:57Z"
   },
   {
     "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
@@ -93,7 +93,7 @@
     "source": "BleepingComputer",
     "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
     "added": "2026-12-24T10:50:25+00:00",
-    "expires": "2027-01-09T04:34:56Z"
+    "expires": "2027-01-09T11:04:57Z"
   },
   {
     "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
@@ -101,7 +101,7 @@
     "source": "Dark Reading",
     "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
     "added": "2026-12-23T22:51:14+00:00",
-    "expires": "2027-01-09T04:34:57Z"
+    "expires": "2027-01-09T11:04:59Z"
   },
   {
     "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
@@ -109,7 +109,7 @@
     "source": "Dark Reading",
     "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
     "added": "2026-12-23T20:00:16+00:00",
-    "expires": "2027-01-09T04:34:57Z"
+    "expires": "2027-01-09T11:04:59Z"
   },
   {
     "title": "Healthcare Gets New AI-Focused Playbooks",
@@ -117,7 +117,7 @@
     "source": "Dark Reading",
     "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
     "added": "2026-12-23T18:49:38+00:00",
-    "expires": "2027-01-09T04:34:57Z"
+    "expires": "2027-01-09T11:04:59Z"
   },
   {
     "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
@@ -125,6 +125,6 @@
     "source": "Krebs on Security",
     "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader o",
     "added": "2026-12-21T23:05:56+00:00",
-    "expires": "2027-01-09T04:34:56Z"
+    "expires": "2027-01-09T11:04:57Z"
   }
 ]
