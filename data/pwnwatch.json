@@ -1,20 +1,20 @@
 {
   "source": "pwn.watch",
-  "updatedAt": "2026-12-26T10:18:00Z",
-  "generatedAt": "2026-12-26T11:04:59Z",
+  "updatedAt": "2026-12-26T15:20:00Z",
+  "generatedAt": "2026-12-26T17:34:59Z",
   "stats": {
-    "total": 1269,
-    "live": 571,
-    "patchLive": 343,
-    "breachLive": 188,
+    "total": 1292,
+    "live": 592,
+    "patchLive": 358,
+    "breachLive": 194,
     "supplyLive": 40,
-    "criticalLive": 244,
-    "unpatchedLive": 36,
-    "partialLive": 148,
-    "patchedLive": 308,
-    "patchCriticalLive": 212,
-    "patchUnpatchedLive": 26,
-    "patchPartialLive": 32
+    "criticalLive": 249,
+    "unpatchedLive": 37,
+    "partialLive": 151,
+    "patchedLive": 319,
+    "patchCriticalLive": 217,
+    "patchUnpatchedLive": 27,
+    "patchPartialLive": 35
   },
   "supply": [
     {
@@ -222,6 +222,48 @@
   ],
   "patch": [
     {
+      "slug": "kotori-http-export-eval-rce-cve-2026-160222",
+      "title": "Kotori: unauthenticated Python RCE via eval injection in HTTP export API (CVE-2026-160222)",
+      "url": "https://pwn.watch/i/kotori-http-export-eval-rce-cve-2026-160222",
+      "severity": "critical",
+      "patchStatus": "partial",
+      "product": "Kotori (daq-tools/kotori)",
+      "summary": "Kotori (daq-tools/kotori) through 0.29.1 contains an unauthenticated eval injection vulnerability (CVE-2026-160222, CWE-95) in get_timedelta(). Supplying crafted non-date values in the from or to query parameters of the HTTP export data endpoint—or via the PNG plot theme paramete",
+      "cveIds": [
+        "CVE-2026-160222"
+      ],
+      "startedAt": "2026-12-26",
+      "updatedAt": "2026-12-26T15:20:00Z",
+      "tags": [
+        "python",
+        "rce",
+        "unauthenticated",
+        "iot"
+      ]
+    },
+    {
+      "slug": "pruvasoft-apinizer-api-gw-auth-bypass-cve-2026-160189-160191",
+      "title": "PruvaSoft Apinizer API Gateway: three critical authentication bypass flaws (CVE-2026-160189–160191)",
+      "url": "https://pwn.watch/i/pruvasoft-apinizer-api-gw-auth-bypass-cve-2026-160189-160191",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "PruvaSoft Apinizer API Gateway",
+      "summary": "Turkey's national CERT (TR-CERT / USOM, advisory TR-26-1820) published three critical authentication bypass vulnerabilities affecting PruvaSoft Apinizer API Gateway versions before 2027.01.02: a hard-coded cryptographic key in the Manager (CVE-2026-160191, CVSS 9.8), missing auth",
+      "cveIds": [
+        "CVE-2026-160189",
+        "CVE-2026-160190",
+        "CVE-2026-160191"
+      ],
+      "startedAt": "2026-12-26",
+      "updatedAt": "2026-12-26T14:20:00Z",
+      "tags": [
+        "api",
+        "auth-bypass",
+        "hardcoded-credentials",
+        "unauthenticated"
+      ]
+    },
+    {
       "slug": "adminer-pdo-pgsql-pre-auth-rce-ghsa-ppcf-545x-q33p",
       "title": "Adminer pre-auth RCE via PostgreSQL PDO NUL byte injection (GHSA-ppcf-545x-q33p); official Docker images still vulnerable",
       "url": "https://pwn.watch/i/adminer-pdo-pgsql-pre-auth-rce-ghsa-ppcf-545x-q33p",
@@ -304,46 +346,6 @@
         "rce",
         "unauthenticated",
         "poc"
-      ]
-    },
-    {
-      "slug": "infoscale-lms-os-command-injection-cve-2026-112890",
-      "title": "InfoScale License Management Service (LMS) critical unauthenticated OS command injection (CVE-2026-112890)",
-      "url": "https://pwn.watch/i/infoscale-lms-os-command-injection-cve-2026-112890",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "InfoScale License Management Service (LMS)",
-      "summary": "On Dec 25–26, 2026, CVE.org and NVD published CVE-2026-112890 (CVSS 4.0 9.3 Critical, CWE-78), an unauthenticated network-exploitable OS command injection vulnerability in InfoScale License Management Service (LMS) 9 before 9.2.0. The advisory description is brief and does not di",
-      "cveIds": [
-        "CVE-2026-112890"
-      ],
-      "startedAt": "2026-12-25",
-      "updatedAt": "2026-12-26T01:20:00Z",
-      "tags": [
-        "command-injection",
-        "rce",
-        "unauthenticated"
-      ]
-    },
-    {
-      "slug": "nec-univerge-sv9100-uc-suite-auth-bypass-cve-2026-113346",
-      "title": "NEC UNIVERGE SV9100 UC Suite unauthenticated RCE via missing authentication step (CVE-2026-113346, CVSS 9.3)",
-      "url": "https://pwn.watch/i/nec-univerge-sv9100-uc-suite-auth-bypass-cve-2026-113346",
-      "severity": "critical",
-      "patchStatus": "unpatched",
-      "product": "NEC Platforms UNIVERGE SV9100 UC Suite (Contact Center, InControl)",
-      "summary": "NEC Platforms disclosed CVE-2026-113346 (advisory NV26-007, CVSS 4.0 9.3 Critical, CWE-304) on Dec 25, 2026 in UNIVERGE SV9100 UC Suite (UC Suite Contact Center and UC Suite InControl) version V7.7.3 and earlier. A missing critical step in authentication allows an unauthenticated",
-      "cveIds": [
-        "CVE-2026-113346"
-      ],
-      "startedAt": "2026-12-25",
-      "updatedAt": "2026-12-25T07:15:00Z",
-      "tags": [
-        "auth-bypass",
-        "rce",
-        "unauthenticated",
-        "voip",
-        "telecom"
       ]
     }
   ]
