@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T21:00:34Z",
+  "updated_at": "2026-12-26T21:15:36Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 186.49,
-        "change_24h": 10.19,
+        "price": 186.86,
+        "change_24h": 10.31,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.45,
-        "change_24h": 8.96,
+        "price": 4.4,
+        "change_24h": 8.22,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.090172,
-        "change_24h": 5.0,
+        "price": 0.089949,
+        "change_24h": 4.56,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "OKB",
+        "name": "OKB",
+        "price": 84.06,
+        "change_24h": 2.57,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 33.43,
-        "change_24h": 3.23,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PI",
-        "name": "Pi Network",
-        "price": 0.057179,
-        "change_24h": 2.86,
+        "price": 33.33,
+        "change_24h": 2.49,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 0.804563,
-        "change_24h": -10.27,
+        "price": 0.794211,
+        "change_24h": -12.94,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "price": 0.153326,
+        "change_24h": -3.48,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.060145,
+        "change_24h": -3.48,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "DOT",
+        "name": "Polkadot",
+        "price": 0.539051,
+        "change_24h": -2.9,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.44,
-        "change_24h": -2.7,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ONDO",
-        "name": "Ondo",
-        "price": 0.153499,
-        "change_24h": -2.57,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "DOT",
-        "name": "Polkadot",
-        "price": 0.540091,
-        "change_24h": -2.53,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "AVAX",
-        "name": "Avalanche",
-        "price": 5.74,
-        "change_24h": -2.52,
+        "change_24h": -2.77,
         "asset": "crypto"
       }
     ]
