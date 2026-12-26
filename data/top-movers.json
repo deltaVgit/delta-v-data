@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:30:33Z",
+  "updated_at": "2026-12-26T14:45:32Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.36,
-        "change_24h": 9.06,
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.090463,
+        "change_24h": 6.85,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.62,
-        "change_24h": 6.64,
+        "price": 2.6,
+        "change_24h": 6.82,
         "asset": "crypto"
       },
       {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.090514,
-        "change_24h": 6.64,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.29,
+        "change_24h": 6.46,
         "asset": "crypto"
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 178.42,
-        "change_24h": 5.04,
+        "price": 177.6,
+        "change_24h": 5.49,
         "asset": "crypto"
       },
       {
-        "symbol": "FIGR_HELOC",
-        "name": "Figure Heloc",
-        "price": 1.076,
-        "change_24h": 3.07,
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 395.2,
+        "change_24h": 3.44,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "BTW",
         "name": "Bitway",
-        "price": 0.826892,
-        "change_24h": -12.47,
+        "price": 0.834742,
+        "change_24h": -9.93,
         "asset": "crypto"
       },
       {
         "symbol": "DOT",
         "name": "Polkadot",
-        "price": 0.538875,
-        "change_24h": -6.08,
+        "price": 0.540886,
+        "change_24h": -5.01,
         "asset": "crypto"
       },
       {
         "symbol": "AVAX",
         "name": "Avalanche",
         "price": 5.71,
-        "change_24h": -4.14,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "SUI",
-        "name": "Sui",
-        "price": 0.570107,
         "change_24h": -3.66,
         "asset": "crypto"
       },
       {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.193971,
-        "change_24h": -3.57,
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.06027,
+        "change_24h": -3.07,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.037051,
+        "change_24h": -2.92,
         "asset": "crypto"
       }
     ]
