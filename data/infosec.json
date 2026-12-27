@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T17:34:59Z",
+  "updatedAt": "2026-12-27T00:05:05Z",
   "kev": [
     {
       "cve": "CVE-2026-156442",
@@ -130,88 +130,88 @@
   ],
   "cves": [
     {
-      "id": "CVE-2026-153128",
+      "id": "CVE-2026-110683",
       "severity": "CRITICAL",
-      "score": 9.6,
-      "description": "Use after free in SidePanel in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security sever",
-      "published": "2026-12-16T00:23:36.073"
+      "score": 9.8,
+      "description": "The RSVPMaker plugin for WordPress is vulnerable to unauthorized modification of data that can lead to privilege escalation due to a missing capability check in all versions up to, and including, 12.3.7 This makes it pos",
+      "published": "2026-12-17T15:21:18.517"
     },
     {
-      "id": "CVE-2026-153126",
+      "id": "CVE-2026-149334",
       "severity": "CRITICAL",
-      "score": 9.6,
-      "description": "Use after free in Downloads in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium se",
-      "published": "2026-12-16T00:23:35.840"
+      "score": 9.2,
+      "description": "Joomla Extension - joomboost.com - SQL injection in lead notifier in JoomCRM extension 1.0.0-6.4.9 - The lead notifier used form field values in SQL statements.",
+      "published": "2026-12-17T00:18:41.343"
     },
     {
-      "id": "CVE-2026-153119",
-      "severity": "CRITICAL",
-      "score": 9.6,
-      "description": "Use after free in Navigation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
-      "published": "2026-12-16T00:23:35.043"
-    },
-    {
-      "id": "CVE-2026-153117",
-      "severity": "CRITICAL",
-      "score": 9.6,
-      "description": "Use after free in WebAppInstalls in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
-      "published": "2026-12-16T00:23:34.817"
-    },
-    {
-      "id": "CVE-2026-153115",
-      "severity": "CRITICAL",
-      "score": 9.6,
-      "description": "Use after free in Views in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
-      "published": "2026-12-16T00:23:34.593"
-    },
-    {
-      "id": "CVE-2026-153107",
-      "severity": "CRITICAL",
-      "score": 9.6,
-      "description": "Use after free in ServiceWorker in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted Chrome extension. (Chromium sec",
-      "published": "2026-12-16T00:23:33.627"
-    },
-    {
-      "id": "CVE-2026-153102",
-      "severity": "CRITICAL",
-      "score": 9.6,
-      "description": "Use after free in Contextual Tasks in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critic",
-      "published": "2026-12-16T00:23:33.023"
-    },
-    {
-      "id": "CVE-2026-153100",
-      "severity": "CRITICAL",
-      "score": 9.6,
-      "description": "Use after free in BFCache in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
-      "published": "2026-12-16T00:23:32.767"
-    },
-    {
-      "id": "CVE-2026-153130",
+      "id": "CVE-2026-114738",
       "severity": "HIGH",
       "score": 8.8,
-      "description": "Use after free in Paint in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-      "published": "2026-12-16T00:23:36.293"
+      "description": "A flaw was found in the tackle2-hub component of the Migration Toolkit for Applications. The bucket content API does not validate that user-supplied paths remain inside the bucket directory. An authenticated user with lo",
+      "published": "2026-12-17T15:21:21.283"
     },
     {
-      "id": "CVE-2026-153129",
+      "id": "CVE-2024-8928",
       "severity": "HIGH",
-      "score": 8.8,
-      "description": "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-      "published": "2026-12-16T00:23:36.180"
+      "score": 8.7,
+      "description": "Temporary files left behind by aborted requests can fill the disk. PHP stores uploaded files and buffered request bodies in temporary files before the script starts. The CGI, FPM and LiteSpeed SAPIs skip request shutdown",
+      "published": "2026-12-17T15:21:11.203"
     },
     {
-      "id": "CVE-2026-153124",
+      "id": "CVE-2026-149339",
       "severity": "HIGH",
-      "score": 8.8,
-      "description": "Use after free in Layout in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
-      "published": "2026-12-16T00:23:35.620"
+      "score": 8.6,
+      "description": "Joomla Extension - joomboost.com - Stored XSS in names, descriptions, social links and custom fields in JoomCRM extension 1.0.0-6.4.9 - Names, descriptions and social links in item headers, lists, print views and reports",
+      "published": "2026-12-17T00:18:41.583"
     },
     {
-      "id": "CVE-2026-153122",
+      "id": "CVE-2025-71501",
       "severity": "HIGH",
-      "score": 8.8,
-      "description": "Use after free in Scroll in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-      "published": "2026-12-16T00:23:35.390"
+      "score": 7.8,
+      "description": "Graphviz through 16.1.3 contains a heap-based buffer overflow vulnerability in the ortho edge router that allows attackers to write out of bounds via invalid trapezoids. Attackers can supply a crafted DOT file with splin",
+      "published": "2026-12-17T15:21:16.430"
+    },
+    {
+      "id": "CVE-2025-71500",
+      "severity": "HIGH",
+      "score": 7.8,
+      "description": "Graphviz before 16.1.1 contains a heap-based buffer overflow in the ortho edge router, where make_new_monotone_poly writes past fixed four-element vnext and vpos arrays. Attackers can supply a crafted DOT graph with spli",
+      "published": "2026-12-17T15:21:16.227"
+    },
+    {
+      "id": "CVE-2025-71499",
+      "severity": "HIGH",
+      "score": 7.8,
+      "description": "Graphviz before 16.1.1 contains a heap-based buffer overflow vulnerability in the dot layout engine because make_aux_edge in lib/dotgen/position.c clamps overlong auxiliary edge lengths instead of failing. Attackers can ",
+      "published": "2026-12-17T15:21:16.027"
+    },
+    {
+      "id": "CVE-2025-71496",
+      "severity": "HIGH",
+      "score": 7.8,
+      "description": "Graphviz before 16.1.1 contains a heap buffer overflow vulnerability in deriveClusters in lib/pack/ccomps.c that reuses an ordinary node when a cluster shares its name. Attackers can supply a crafted DOT graph with packm",
+      "published": "2026-12-17T15:21:15.430"
+    },
+    {
+      "id": "CVE-2025-71493",
+      "severity": "HIGH",
+      "score": 7.8,
+      "description": "Graphviz through 16.1.3 contains a use-after-free vulnerability in the collapse_sets function in lib/dotgen/rank.c that mishandles ordering of clusters and rank sets sharing a node. Attackers can supply a crafted DOT gra",
+      "published": "2026-12-17T15:21:14.840"
+    },
+    {
+      "id": "CVE-2025-71490",
+      "severity": "HIGH",
+      "score": 7.8,
+      "description": "Graphviz before 14.1.4 contains a use-after-free vulnerability in dot_position in lib/dotgen/position.c that ignores dot_concentrate failures and continues positioning with inconsistent rank lists. Attackers can supply a",
+      "published": "2026-12-17T15:21:14.223"
+    },
+    {
+      "id": "CVE-2025-71488",
+      "severity": "HIGH",
+      "score": 7.8,
+      "description": "Graphviz before 16.1.1 contains a use-after-free vulnerability in the flat_edges function of lib/dotgen/flat.c that allows attackers to access freed heap memory through inconsistent rank creation. Attackers can supply a ",
+      "published": "2026-12-17T15:21:13.827"
     }
   ],
   "breaches": [

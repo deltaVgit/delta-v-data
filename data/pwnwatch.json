@@ -1,22 +1,42 @@
 {
   "source": "pwn.watch",
-  "updatedAt": "2026-12-26T15:20:00Z",
-  "generatedAt": "2026-12-26T17:34:59Z",
+  "updatedAt": "2026-12-26T23:20:00Z",
+  "generatedAt": "2026-12-27T00:05:05Z",
   "stats": {
-    "total": 1292,
-    "live": 592,
-    "patchLive": 358,
-    "breachLive": 194,
-    "supplyLive": 40,
-    "criticalLive": 249,
-    "unpatchedLive": 37,
-    "partialLive": 151,
-    "patchedLive": 319,
-    "patchCriticalLive": 217,
-    "patchUnpatchedLive": 27,
-    "patchPartialLive": 35
+    "total": 1320,
+    "live": 620,
+    "patchLive": 375,
+    "breachLive": 202,
+    "supplyLive": 43,
+    "criticalLive": 258,
+    "unpatchedLive": 42,
+    "partialLive": 154,
+    "patchedLive": 333,
+    "patchCriticalLive": 223,
+    "patchUnpatchedLive": 29,
+    "patchPartialLive": 36
   },
   "supply": [
+    {
+      "slug": "httpfetch-pypi-quasarrat-malware-dec-2026",
+      "title": "Malicious PyPI package httpfetch hides native Donut loader deploying QuasarRAT and infostealer",
+      "url": "https://pwn.watch/i/httpfetch-pypi-quasarrat-malware-dec-2026",
+      "severity": "critical",
+      "patchStatus": "unpatched",
+      "product": "httpfetch (PyPI)",
+      "summary": "OpenSSF/kam193 and GitHub Advisory Database published critical malware advisory GHSA-v5mq-w32q-3jmg (MAL-2026-22358) for the PyPI package httpfetch (versions 1.0.0, 1.1.0, 2.0.0, and 2.1.0). The package clones a legitimate library and embeds a loader inside a native extension mod",
+      "cveIds": [],
+      "startedAt": "2026-12-26",
+      "updatedAt": "2026-12-26T18:20:00Z",
+      "tags": [
+        "pypi",
+        "python",
+        "supply-chain",
+        "malware",
+        "infostealer",
+        "credential-theft"
+      ]
+    },
     {
       "slug": "bitget-wallet-pypi-malware-dec-2026",
       "title": "Fake Bitget Wallet AI skill packages on PyPI steal private keys and hijack recipient addresses",
@@ -100,6 +120,24 @@
       ]
     },
     {
+      "slug": "epismo-npm-malware-ghsa-h7vp-6jqg-xxgm",
+      "title": "Malware advisory GHSA-h7vp-6jqg-xxgm flags npm package epismo version 1.42.0",
+      "url": "https://pwn.watch/i/epismo-npm-malware-ghsa-h7vp-6jqg-xxgm",
+      "severity": "critical",
+      "patchStatus": "unpatched",
+      "product": "epismo (npm)",
+      "summary": "GitHub Advisory Database published critical malware advisory GHSA-h7vp-6jqg-xxgm (CWE-506 Embedded Malicious Code) on Dec 26, 2026 targeting version 1.42.0 of the npm package epismo (native CLI for Epismo, ~1,566 weekly downloads). npm has removed the 1.42.0 tarball (registry ret",
+      "cveIds": [],
+      "startedAt": "2026-12-22",
+      "updatedAt": "2026-12-26T19:20:00Z",
+      "tags": [
+        "npm",
+        "node",
+        "supply-chain",
+        "malware"
+      ]
+    },
+    {
       "slug": "pymilvus-3-0-6-pypi-supply-chain-dec-2026",
       "title": "Official pymilvus 3.0.6 PyPI release compromised via CI/CD Trusted Publishing abuse",
       "url": "https://pwn.watch/i/pymilvus-3-0-6-pypi-supply-chain-dec-2026",
@@ -178,49 +216,57 @@
         "mcp",
         "malware"
       ]
-    },
-    {
-      "slug": "optimizely-web-experimentation-malicious-javascript-nov-2026",
-      "title": "Optimizely Web snippets on 178 sites (BBC, CNN, Zoom, Salesforce, GitLab) served a card skimmer, crypto clipper and iPhone exploit kits",
-      "url": "https://pwn.watch/i/optimizely-web-experimentation-malicious-javascript-nov-2026",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "Optimizely Web Experimentation (customer snippets on cdn.optimizely.com)",
-      "summary": "On Nov 16 2026 an attacker exploited a flaw in a legacy Optimizely Web Experimentation free-trial signup flow to impersonate users of customer accounts. They wrote a loader into each project's Project JavaScript, which Optimizely's own CDN then served to every visitor. Report URI",
-      "cveIds": [],
-      "startedAt": "2026-11-16",
-      "updatedAt": "2026-12-12T01:05:00Z",
-      "tags": [
-        "javascript",
-        "cdn",
-        "magecart",
-        "card-skimming",
-        "crypto",
-        "ios"
-      ]
-    },
-    {
-      "slug": "partyline-webrtc-card-skimmer-300-payment-pages-dec-2026",
-      "title": "PartyLine WebRTC card-skimming loaders hit 300+ payment pages, including tax and social security portals",
-      "url": "https://pwn.watch/i/partyline-webrtc-card-skimmer-300-payment-pages-dec-2026",
-      "severity": "critical",
-      "patchStatus": "partial",
-      "product": "PartyLine / PaperCut WebRTC card-skimming campaign (300+ payment pages)",
-      "summary": "Guardio Labs disclosed 'PartyLine', linking the November PaperCut skimmer (80 US newspaper checkouts) to a much larger card-skimming operation hitting 300+ payment pages across eight countries—including parking fines (paymycite[.]com), tolls/parking (dspayments[.]com), local gove",
-      "cveIds": [],
-      "startedAt": "2026-11-10",
-      "updatedAt": "2026-12-24T15:20:00Z",
-      "tags": [
-        "magecart",
-        "skimmer",
-        "card-skimming",
-        "payment-cards",
-        "supply-chain",
-        "third-party-vendor"
-      ]
     }
   ],
   "patch": [
+    {
+      "slug": "easydiscuss-joomla-sqli-admin-bypass-cve-2026-156692-155584",
+      "title": "EasyDiscuss (Joomla): unauthenticated SQL injection and admin controller access (CVE-2026-156692, CVE-2026-155584)",
+      "url": "https://pwn.watch/i/easydiscuss-joomla-sqli-admin-bypass-cve-2026-156692-155584",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "EasyDiscuss Joomla extension (StackIdeas)",
+      "summary": "NVD published three vulnerabilities in StackIdeas' EasyDiscuss Joomla extension versions 1.0.0 through 5.0.20: unauthenticated SQL injection in comment loading (CVE-2026-156692, CVSS 4.0 9.3 Critical), unauthenticated access to administrator controllers via the site AJAX endpoint",
+      "cveIds": [
+        "CVE-2026-156692",
+        "CVE-2026-155584",
+        "CVE-2026-155702"
+      ],
+      "startedAt": "2026-12-26",
+      "updatedAt": "2026-12-26T19:20:00Z",
+      "tags": [
+        "php",
+        "joomla",
+        "sql-injection",
+        "auth-bypass",
+        "unauthenticated",
+        "incomplete-fix"
+      ]
+    },
+    {
+      "slug": "js-jobs-joomla-sqli-resume-takeover-cve-2026-156691-156686",
+      "title": "JS Jobs (Joomla): unauthenticated SQL injection and resume takeover (CVE-2026-156691, CVE-2026-156687, CVE-2026-156686, CVE-2026-156685)",
+      "url": "https://pwn.watch/i/js-jobs-joomla-sqli-resume-takeover-cve-2026-156691-156686",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "JS Jobs Joomla extension (Joomsky)",
+      "summary": "NVD published four high- and critical-severity vulnerabilities in Joomsky's JS Jobs Joomla extension versions 1.0.0 through 1.5.9 (137,666 downloads listed on the vendor page): unauthenticated SQL injection in checkbox and multi-select custom job field filters on PHP below 8.1 (C",
+      "cveIds": [
+        "CVE-2026-156691",
+        "CVE-2026-156687",
+        "CVE-2026-156685",
+        "CVE-2026-156686"
+      ],
+      "startedAt": "2026-12-26",
+      "updatedAt": "2026-12-26T20:18:00Z",
+      "tags": [
+        "php",
+        "joomla",
+        "sql-injection",
+        "unauthenticated",
+        "idor"
+      ]
+    },
     {
       "slug": "kotori-http-export-eval-rce-cve-2026-160222",
       "title": "Kotori: unauthenticated Python RCE via eval injection in HTTP export API (CVE-2026-160222)",
@@ -239,6 +285,27 @@
         "rce",
         "unauthenticated",
         "iot"
+      ]
+    },
+    {
+      "slug": "opensign-email-default-password-ato-cve-2026-160414",
+      "title": "OpenSign through 3.3.3 allows unauthenticated contact account takeover using email as default password (CVE-2026-160414)",
+      "url": "https://pwn.watch/i/opensign-email-default-password-ato-cve-2026-160414",
+      "severity": "critical",
+      "patchStatus": "unpatched",
+      "product": "OpenSign (contact login / loginuser)",
+      "summary": "On Dec 26, 2026, VulnCheck and NVD published CVE-2026-160414 (CVSS 4.0 9.3 / 3.1 9.1 Critical) affecting OpenSign through 3.3.3. Contact-creation and editing handlers set a contact's default password to their own email address, allowing unauthenticated attackers to sign in via /a",
+      "cveIds": [
+        "CVE-2026-160414"
+      ],
+      "startedAt": "2026-12-26",
+      "updatedAt": "2026-12-26T23:20:00Z",
+      "tags": [
+        "node",
+        "auth-bypass",
+        "account-takeover",
+        "unauthenticated",
+        "hardcoded-credentials"
       ]
     },
     {
@@ -264,88 +331,23 @@
       ]
     },
     {
-      "slug": "adminer-pdo-pgsql-pre-auth-rce-ghsa-ppcf-545x-q33p",
-      "title": "Adminer pre-auth RCE via PostgreSQL PDO NUL byte injection (GHSA-ppcf-545x-q33p); official Docker images still vulnerable",
-      "url": "https://pwn.watch/i/adminer-pdo-pgsql-pre-auth-rce-ghsa-ppcf-545x-q33p",
+      "slug": "xmlseclibs-empty-hmac-signature-forgery-cve-2026-160417",
+      "title": "xmlseclibs accepts empty HMAC-SHA1 keys allowing forged XML signatures (CVE-2026-160417)",
+      "url": "https://pwn.watch/i/xmlseclibs-empty-hmac-signature-forgery-cve-2026-160417",
       "severity": "critical",
-      "patchStatus": "partial",
-      "product": "Adminer",
-      "summary": "Adminer 6.3.4 fixes a critical unauthenticated remote code execution vulnerability (GHSA-ppcf-545x-q33p, CVSS 9.8) in its PDO PostgreSQL driver, alongside a high-severity SQL dump import injection flaw in MySQL/MariaDB (GHSA-g58q-jvwr-x3pg, CVSS 8.0). Because Adminer connects to ",
-      "cveIds": [],
-      "startedAt": "2026-12-25",
-      "updatedAt": "2026-12-25T17:20:00Z",
+      "patchStatus": "patched",
+      "product": "robrichards/xmlseclibs (Composer PHP XML security library)",
+      "summary": "On Dec 26, 2026, robrichards/xmlseclibs published GHSA-mwcm-wf7h-hmgq and releases 3.2.1 and 5.0.3, alongside NVD/VulnCheck CVE-2026-160417 (CVSS 4.0 9.1 Critical / 3.1 7.4 High; GHSA High). XMLSecurityKey::verifySignature() accepted empty or unset HMAC-SHA1 keys, enabling unauth",
+      "cveIds": [
+        "CVE-2026-160417"
+      ],
+      "startedAt": "2026-12-26",
+      "updatedAt": "2026-12-26T23:20:00Z",
       "tags": [
         "php",
-        "docker",
-        "adminer",
-        "postgresql",
-        "database",
-        "rce"
-      ]
-    },
-    {
-      "slug": "docusnap-server-deserialization-rce-cve-2026-108172",
-      "title": "Docusnap Server unauthenticated RCE via JSON deserialization in discovery snapshot upload (CVE-2026-108172)",
-      "url": "https://pwn.watch/i/docusnap-server-deserialization-rce-cve-2026-108172",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "Docusnap Server (14.x and 15.x discovery HTTPS API)",
-      "summary": "On Dec 25, 2026, CVE.org and NVD published CVE-2026-108172 (CVSS 3.1 9.6 Critical, CWE-502), a critical vulnerability in Docusnap Server's HTTPS discovery API. Docusnap used Newtonsoft.Json with TypeNameHandling.Objects and a bypassable SnapshotSerializationBinder (allowing enclo",
-      "cveIds": [
-        "CVE-2026-108172"
-      ],
-      "startedAt": "2026-12-25",
-      "updatedAt": "2026-12-26T01:20:00Z",
-      "tags": [
-        "dotnet",
-        "deserialization",
-        "rce",
-        "unauthenticated",
-        "hardcoded-credentials"
-      ]
-    },
-    {
-      "slug": "haivision-streamhub-jwt-bypass-cmd-injection-cve-2026-150062-150061",
-      "title": "Haivision (Aviwest) Streamhub critical hardcoded JWT auth bypass and OS command injection (CVE-2026-150062, CVE-2026-150061)",
-      "url": "https://pwn.watch/i/haivision-streamhub-jwt-bypass-cmd-injection-cve-2026-150062-150061",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "Haivision (Aviwest) Streamhub",
-      "summary": "On Dec 25–26, 2026, CVE.org and NVD published two critical vulnerabilities in Haivision (Aviwest) Streamhub broadcast receiver/decoder appliances. CVE-2026-150062 (CVSS 3.1 9.8 Critical, CWE-798) affects versions before 4.0.0 and uses a hardcoded value to sign JWTs, letting unaut",
-      "cveIds": [
-        "CVE-2026-150062",
-        "CVE-2026-150061"
-      ],
-      "startedAt": "2026-12-25",
-      "updatedAt": "2026-12-26T01:20:00Z",
-      "tags": [
-        "linux",
         "auth-bypass",
-        "hardcoded-credentials",
-        "token-forgery",
-        "command-injection",
-        "rce"
-      ]
-    },
-    {
-      "slug": "imperia-cms-siteactive-ssti-rce-cve-2026-110355",
-      "title": "imperia CMS unauthenticated SSTI to RCE via site_active.pl with public PoC (CVE-2026-110355)",
-      "url": "https://pwn.watch/i/imperia-cms-siteactive-ssti-rce-cve-2026-110355",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "pirobase imperia CMS (cgi-bin/site_active.pl)",
-      "summary": "On Dec 25–26, 2026, CVE.org and NVD published CVE-2026-110355 (CVSS 4.0 9.2 Critical in NVD/CVE.org; 10.0 in RCE Security's advisory), an unauthenticated server-side template injection (CWE-1336) in imperia CMS before 11.8.0. The unauthenticated cgi-bin/site_active.pl endpoint pa",
-      "cveIds": [
-        "CVE-2026-110355"
-      ],
-      "startedAt": "2026-12-25",
-      "updatedAt": "2026-12-26T01:20:00Z",
-      "tags": [
-        "cms",
-        "perl",
-        "rce",
-        "unauthenticated",
-        "poc"
+        "saml",
+        "unauthenticated"
       ]
     }
   ]
