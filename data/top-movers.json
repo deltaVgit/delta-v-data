@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:15:36Z",
+  "updated_at": "2026-12-27T18:30:36Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.003488,
-        "change_24h": 14.17,
+        "price": 0.003476,
+        "change_24h": 13.87,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.040083,
-        "change_24h": 6.69,
+        "price": 0.039987,
+        "change_24h": 5.83,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.7,
-        "change_24h": 5.29,
+        "price": 2.71,
+        "change_24h": 5.65,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.64,
-        "change_24h": 5.22,
+        "price": 4.6,
+        "change_24h": 4.75,
         "asset": "crypto"
       },
       {
-        "symbol": "TAO",
-        "name": "Bittensor",
-        "price": 185.31,
-        "change_24h": 4.12,
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.061946,
+        "change_24h": 3.69,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.36,
-        "change_24h": -6.56,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 32.82,
-        "change_24h": -2.75,
+        "price": 1.35,
+        "change_24h": -7.21,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.105952,
-        "change_24h": -1.84,
+        "price": 0.10501,
+        "change_24h": -3.01,
         "asset": "crypto"
       },
       {
-        "symbol": "BDX",
-        "name": "Beldex",
-        "price": 0.067291,
-        "change_24h": -1.49,
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 32.67,
+        "change_24h": -2.5,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.024052,
-        "change_24h": -1.43,
+        "price": 0.023985,
+        "change_24h": -1.9,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.067444,
+        "change_24h": -1.61,
         "asset": "crypto"
       }
     ]
