@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T02:15:33Z",
+  "updated_at": "2026-12-27T02:30:33Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,22 +82,22 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.42,
-        "change_24h": 9.44,
+        "price": 4.43,
+        "change_24h": 9.65,
         "asset": "crypto"
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 181.78,
-        "change_24h": 3.43,
+        "price": 181.94,
+        "change_24h": 3.38,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.038513,
-        "change_24h": 2.21,
+        "price": 0.038468,
+        "change_24h": 2.08,
         "asset": "crypto"
       },
       {
@@ -110,8 +110,8 @@
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.04393,
-        "change_24h": 1.18,
+        "price": 0.043969,
+        "change_24h": 1.21,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 385.52,
-        "change_24h": -7.23,
+        "price": 385.62,
+        "change_24h": -7.3,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": -5.12,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BDX",
-        "name": "Beldex",
-        "price": 0.067831,
-        "change_24h": -4.68,
+        "change_24h": -5.01,
         "asset": "crypto"
       },
       {
         "symbol": "ICP",
         "name": "Internet Computer",
         "price": 1.4,
-        "change_24h": -4.55,
+        "change_24h": -4.73,
         "asset": "crypto"
       },
       {
-        "symbol": "SUI",
-        "name": "Sui",
-        "price": 0.562823,
-        "change_24h": -4.11,
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.067796,
+        "change_24h": -4.49,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "DOT",
+        "name": "Polkadot",
+        "price": 0.534386,
+        "change_24h": -4.22,
         "asset": "crypto"
       }
     ]
