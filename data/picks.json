@@ -1,29 +1,101 @@
 {
-  "picks": [
-    {
-      "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
-      "source": "The Block",
-      "category": "macro",
-      "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
-      "published_at": "Sat, 26 Dec 2026 19:09:56 +0000",
-      "score": 150.0
-    },
-    {
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "source": "BleepingComputer",
-      "category": "cyber",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "published_at": "Sat, 26 Dec 2026 10:32:34 -0500",
-      "score": 135.0
-    },
-    {
-      "title": "SOLANA CO-FOUNDER SHARES 2027 PREDICTIONS: NO FED RATE CUTS AND $1 TRILLION FOR STABLECOINS",
-      "source": "MarketNewsFeed [CRYPTO]",
-      "category": "macro",
-      "url": "https://www.tradingview.com/news/u_today:3962506cf094b:0-solana-co-founder-shares-2027-predictions-no-fed-rate-cuts-and-1-trillion-for-stablecoins/",
-      "published_at": "2026-12-27T12:00:10Z",
-      "score": 70.0
-    }
-  ],
-  "updatedAt": "2026-12-27T15:32:21.132833+00:00"
+ "picks": [
+  {
+   "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+   "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+   "source": "The Block",
+   "published_at": "Sat, 26 Dec 2026 19:09:56 +0000",
+   "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
+   "score": 72
+  },
+  {
+   "title": "[high] EZTV hacked: nearly all TV torrent listings swapped for Windows malware ZIPs",
+   "url": "https://pwn.watch/i/eztv-torrent-site-hacked-windows-malware-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Sun, 27 Dec 2026 09:15:00 GMT",
+   "summary": "Long-running TV torrent site EZTV was compromised around Dec 25, 2026, with magnet links and .torrent files replaced by malicious .zip archives disguised as requested TV episodes. TorrentFreak tested 500 listings via EZTV s public API on Dec 26 and found 498 pointed to a .zip containing a digitally ",
+   "score": 60
+  },
+  {
+   "title": "[high] Bank of Maharashtra: Rs 92.54 crore siphoned via breached MahaPay maker-checker & OTP controls",
+   "url": "https://pwn.watch/i/bank-of-maharashtra-mahapay-maker-checker-cyber-heist-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Sun, 27 Dec 2026 12:18:00 GMT",
+   "summary": "Between Dec 14 and Dec 17, 2026, attackers gained unauthorized access to Pune-headquartered Bank of Maharashtra s server database and manipulated user permissions, role mapping, and the maker-checker dual-authorization mechanism on its corporate payment portal—reportedly creating a suspicious user I",
+   "score": 54
+  },
+  {
+   "title": "[high] Japan Post Bank suspends online international remittance after breach exposing up to 45,000 registered users",
+   "url": "https://pwn.watch/i/japan-post-bank-yucho-international-remittance-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Sun, 27 Dec 2026 11:20:00 GMT",
+   "summary": "On Dec 25, 2026, Japan Post Bank (Yucho Bank) disclosed that a third party gained unauthorized access to its web-based Yucho International Remittance application system on Dec 20–21, 2026. The bank detected the intrusion on Dec 24, cut external communications, and temporarily suspended the online se",
+   "score": 54
+  },
+  {
+   "title": "FT Links AI Tools to South Korean Bank Breaches",
+   "url": "https://thedefiant.io/frontier/ai/ft-links-ai-tools-to-south-korean-bank-breaches",
+   "source": "The Defiant",
+   "published_at": "Sun, 27 Dec 2026 06:20:31 GMT",
+   "summary": "The newspaper reported that one person breached up to nine banks. South Korea’s financial regulator said on Oct. 14 that no breaches involving credit card numbers had been reported.",
+   "score": 54
+  },
+  {
+   "title": "[high] DBMail 3.5.7 fixes IMAP CRAM-MD5 auth bypass and integer overflow crash (CVE-2026-159221, CVE-2026-159222)",
+   "url": "https://pwn.watch/i/dbmail-cram-md5-auth-bypass-cve-2026-159221",
+   "source": "pwn.watch · Patch now",
+   "published_at": "Sun, 27 Dec 2026 05:15:00 GMT",
+   "summary": "DBMail 3.5.7 fixes two vulnerabilities in dbmail-imapd. CVE-2026-159221 (CVSS 4.0 8.4 High) lets an unauthenticated IMAP client send an empty CRAM-MD5 response to log into any active account on deployments allowing AUTH=CRAM-MD5 with auth=sql and cleartext passwords. CVE-2026-159222 (CVSS 4.0 6.9 Me",
+   "score": 42
+  },
+  {
+   "title": "[high] SoapyRemote before 0.5.5: unauthenticated remote heap overflow and SIGFPE crash in SoapySDRServer (CVE-2026-160420, CVE-2026-160421)",
+   "url": "https://pwn.watch/i/soapyremote-stream-setup-dos-cve-2026-160420-160421",
+   "source": "pwn.watch · Patch now",
+   "published_at": "Sun, 27 Dec 2026 01:18:00 GMT",
+   "summary": "VulnCheck and NVD published two CVSS 4.0 8.7 High vulnerabilities in pothosware/SoapyRemote before 0.5.5. In SoapyStreamEndpoint, unchecked remote:mtu values wrap buffer-size calculations (CVE-2026-160420), causing heap-based buffer overflows (RX) or out-of-bounds reads (TX) that crash SoapySDRServe",
+   "score": 42
+  },
+  {
+   "title": "[medium] Wego hotel booking system flaw exploited to expose guest and reservation records",
+   "url": "https://pwn.watch/i/wego-hotel-booking-data-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Sun, 27 Dec 2026 06:20:00 GMT",
+   "summary": "Travel booking platform Wego notified customers (reported Dec 27, 2026 by AsiaOne) that an unauthorized party exploited a flaw in its hotel booking system on Dec 22, 2026 to view customer booking records. Exposed fields included contact and guest names, email addresses, phone numbers, nationality, h",
+   "score": 40
+  },
+  {
+   "title": "Early Repayments Traced After Butter Network Exploit",
+   "url": "https://thedefiant.io/news/hacks/early-repayments-traced-after-butter-network-exploit",
+   "source": "The Defiant",
+   "published_at": "Sun, 27 Dec 2026 06:15:17 GMT",
+   "summary": "TraceFast counted about $9,100 in early refunds. The bot operators say they’ll revisit rejected claims only for tokens their bot moved through Butter’s router, and only with timely filing and a valid signature from the affected wallet.",
+   "score": 40
+  },
+  {
+   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "source": "BleepingComputer",
+   "published_at": "Sat, 26 Dec 2026 10:32:34 -0500",
+   "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+   "score": 40
+  },
+  {
+   "title": "[high] Singapore Police and CSA confirm recent data-breach wave used AI agentic offensive frameworks including ARTEX",
+   "url": "https://pwn.watch/i/singapore-spf-csa-artex-aof-breach-wave-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Sun, 27 Dec 2026 07:18:00 GMT",
+   "summary": "In a joint statement on Dec 27, 2026, the Singapore Police Force (SPF) and the Cyber Security Agency of Singapore (CSA) said a recent spate of data breaches affecting Singapore organizations involved AI-enabled agentic offensive frameworks (AOFs)—specifically ARTEX, alongside examples such as CyberS",
+   "score": 38
+  },
+  {
+   "title": "[high] Naver Cloud public-sector Kubernetes (NKS) breach affects ~200 client organizations",
+   "url": "https://pwn.watch/i/naver-cloud-nks-public-sector-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Sun, 27 Dec 2026 06:20:00 GMT",
+   "summary": "Naver Cloud suffered an unauthorized external intrusion into its managed Kubernetes service (NKS) for South Korean public institutions. The company said impact was limited to administrator accounts across approximately 200 public-sector client organizations, exposing email addresses and phone number",
+   "score": 38
+  }
+ ],
+ "updatedAt": "2026-12-27T15:37:56.642723+00:00"
 }
