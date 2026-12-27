@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T03:30:33Z",
+  "updated_at": "2026-12-27T03:45:33Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.45,
-        "change_24h": 10.51,
+        "price": 4.49,
+        "change_24h": 12.2,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.039042,
-        "change_24h": 4.6,
+        "price": 0.039232,
+        "change_24h": 4.37,
         "asset": "crypto"
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 181.41,
-        "change_24h": 3.38,
+        "price": 181.07,
+        "change_24h": 3.18,
         "asset": "crypto"
       },
       {
         "symbol": "UNI",
         "name": "Uniswap",
-        "price": 4.51,
-        "change_24h": 1.94,
+        "price": 4.52,
+        "change_24h": 1.84,
         "asset": "crypto"
       },
       {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.090897,
-        "change_24h": 1.6,
+        "symbol": "SKY",
+        "name": "Sky",
+        "price": 0.043867,
+        "change_24h": 1.53,
         "asset": "crypto"
       }
     ],
@@ -120,35 +120,35 @@
         "symbol": "XMR",
         "name": "Monero",
         "price": 387.71,
-        "change_24h": -5.36,
+        "change_24h": -5.1,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ARB",
+        "name": "Arbitrum",
+        "price": 0.104023,
+        "change_24h": -4.02,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": -3.6,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ARB",
-        "name": "Arbitrum",
-        "price": 0.103924,
-        "change_24h": -3.41,
+        "change_24h": -4.01,
         "asset": "crypto"
       },
       {
         "symbol": "DOT",
         "name": "Polkadot",
-        "price": 0.535265,
-        "change_24h": -3.28,
+        "price": 0.536199,
+        "change_24h": -3.61,
         "asset": "crypto"
       },
       {
-        "symbol": "ONDO",
-        "name": "Ondo",
-        "price": 0.152578,
-        "change_24h": -3.24,
+        "symbol": "SUI",
+        "name": "Sui",
+        "price": 0.564036,
+        "change_24h": -3.4,
         "asset": "crypto"
       }
     ]
