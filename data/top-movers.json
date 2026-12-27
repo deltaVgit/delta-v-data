@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:15:35Z",
+  "updated_at": "2026-12-27T19:30:35Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.00343,
-        "change_24h": 11.09,
+        "price": 0.003403,
+        "change_24h": 10.24,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.040614,
+        "change_24h": 7.13,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 2.72,
-        "change_24h": 7.12,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.040473,
-        "change_24h": 6.78,
+        "change_24h": 6.72,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.56,
-        "change_24h": 5.25,
+        "price": 4.57,
+        "change_24h": 5.42,
         "asset": "crypto"
       },
       {
         "symbol": "UNI",
         "name": "Uniswap",
-        "price": 4.62,
-        "change_24h": 3.26,
+        "price": 4.65,
+        "change_24h": 3.64,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "price": 1.36,
-        "change_24h": -6.9,
+        "price": 1.37,
+        "change_24h": -6.25,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.023973,
-        "change_24h": -1.99,
+        "price": 0.023938,
+        "change_24h": -2.03,
         "asset": "crypto"
       },
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.067121,
-        "change_24h": -1.83,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.106141,
-        "change_24h": -1.52,
+        "price": 0.067003,
+        "change_24h": -1.59,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.486763,
-        "change_24h": -1.49,
+        "price": 0.488129,
+        "change_24h": -1.33,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PEPE",
+        "name": "Pepe",
+        "price": 4e-06,
+        "change_24h": -1.06,
         "asset": "crypto"
       }
     ]
