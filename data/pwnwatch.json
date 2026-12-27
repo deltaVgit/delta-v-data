@@ -1,20 +1,20 @@
 {
   "source": "pwn.watch",
-  "updatedAt": "2026-12-26T23:20:00Z",
-  "generatedAt": "2026-12-27T00:05:05Z",
+  "updatedAt": "2026-12-27T05:15:00Z",
+  "generatedAt": "2026-12-27T06:34:59Z",
   "stats": {
-    "total": 1320,
-    "live": 620,
-    "patchLive": 375,
-    "breachLive": 202,
-    "supplyLive": 43,
-    "criticalLive": 258,
-    "unpatchedLive": 42,
-    "partialLive": 154,
-    "patchedLive": 333,
-    "patchCriticalLive": 223,
-    "patchUnpatchedLive": 29,
-    "patchPartialLive": 36
+    "total": 1344,
+    "live": 644,
+    "patchLive": 389,
+    "breachLive": 209,
+    "supplyLive": 46,
+    "criticalLive": 261,
+    "unpatchedLive": 46,
+    "partialLive": 155,
+    "patchedLive": 345,
+    "patchCriticalLive": 225,
+    "patchUnpatchedLive": 30,
+    "patchPartialLive": 37
   },
   "supply": [
     {
@@ -55,6 +55,25 @@
         "supply-chain",
         "crypto",
         "wallet-drainer"
+      ]
+    },
+    {
+      "slug": "swiftfetch-pypi-shellcode-c2-malware-dec-2026",
+      "title": "Malicious PyPI package swiftfetch injects Windows shellcode and C2 on import (same C2 IP as httpfetch)",
+      "url": "https://pwn.watch/i/swiftfetch-pypi-shellcode-c2-malware-dec-2026",
+      "severity": "critical",
+      "patchStatus": "unpatched",
+      "product": "swiftfetch (PyPI)",
+      "summary": "OpenSSF/Amazon Inspector and GitHub Advisory Database published malware advisory GHSA-wxf5-8phr-vj53 (MAL-2026-22355) for PyPI package swiftfetch (2.34.2, 2.34.3). On `import swiftfetch`, Windows hosts launch a daemon thread that decodes an embedded ~626 KB payload (`_blob.py`), ",
+      "cveIds": [],
+      "startedAt": "2026-12-25",
+      "updatedAt": "2026-12-27T00:18:00Z",
+      "tags": [
+        "pypi",
+        "python",
+        "supply-chain",
+        "malware",
+        "windows"
       ]
     },
     {
@@ -196,26 +215,6 @@
         "infostealer",
         "backdoor"
       ]
-    },
-    {
-      "slug": "zotero-mcp-server-0-18-1-pypi-compromise-dec-2026",
-      "title": "zotero-mcp-server 0.18.1 on PyPI, the MCP Registry and GHCR shipped a macOS/Windows malware dropper",
-      "url": "https://pwn.watch/i/zotero-mcp-server-0-18-1-pypi-compromise-dec-2026",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "zotero-mcp-server (PyPI), ghcr.io/54yyyu/zotero-mcp images, MCP Registry io.github.54yyyu/zotero-mcp",
-      "summary": "On Dec 10 2026 someone used the maintainer's GitHub account to push two commits and a v0.18.1 tag to 54yyyu/zotero-mcp, a popular Zotero MCP server (about 10k PyPI downloads a week). The project's own release workflow then published zotero-mcp-server 0.18.1 to PyPI and the MCP Re",
-      "cveIds": [],
-      "startedAt": "2026-12-10",
-      "updatedAt": "2026-12-12T01:05:00Z",
-      "tags": [
-        "python",
-        "pypi",
-        "ai",
-        "docker",
-        "mcp",
-        "malware"
-      ]
     }
   ],
   "patch": [
@@ -309,6 +308,28 @@
       ]
     },
     {
+      "slug": "portabase-legacy-backup-master-key-cve-2026-160449",
+      "title": "Portabase 1.38.0–1.39.2 exposes instance master key via legacy backup restore (CVE-2026-160449)",
+      "url": "https://pwn.watch/i/portabase-legacy-backup-master-key-cve-2026-160449",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "Portabase (Portabase/portabase)",
+      "summary": "Portabase 1.38.0 before 1.39.3 sends the instance master key to backup agents (encrypted with the agent's own key) when restoring backups encrypted before 1.38.0. Because an organization manager can view their own agent key, a manager in one tenant can recover the shared instance",
+      "cveIds": [
+        "CVE-2026-160449"
+      ],
+      "startedAt": "2026-12-26",
+      "updatedAt": "2026-12-27T05:15:00Z",
+      "tags": [
+        "node",
+        "docker",
+        "hosting",
+        "database",
+        "backup",
+        "self-hosted"
+      ]
+    },
+    {
       "slug": "pruvasoft-apinizer-api-gw-auth-bypass-cve-2026-160189-160191",
       "title": "PruvaSoft Apinizer API Gateway: three critical authentication bypass flaws (CVE-2026-160189–160191)",
       "url": "https://pwn.watch/i/pruvasoft-apinizer-api-gw-auth-bypass-cve-2026-160189-160191",
@@ -327,26 +348,6 @@
         "api",
         "auth-bypass",
         "hardcoded-credentials",
-        "unauthenticated"
-      ]
-    },
-    {
-      "slug": "xmlseclibs-empty-hmac-signature-forgery-cve-2026-160417",
-      "title": "xmlseclibs accepts empty HMAC-SHA1 keys allowing forged XML signatures (CVE-2026-160417)",
-      "url": "https://pwn.watch/i/xmlseclibs-empty-hmac-signature-forgery-cve-2026-160417",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "robrichards/xmlseclibs (Composer PHP XML security library)",
-      "summary": "On Dec 26, 2026, robrichards/xmlseclibs published GHSA-mwcm-wf7h-hmgq and releases 3.2.1 and 5.0.3, alongside NVD/VulnCheck CVE-2026-160417 (CVSS 4.0 9.1 Critical / 3.1 7.4 High; GHSA High). XMLSecurityKey::verifySignature() accepted empty or unset HMAC-SHA1 keys, enabling unauth",
-      "cveIds": [
-        "CVE-2026-160417"
-      ],
-      "startedAt": "2026-12-26",
-      "updatedAt": "2026-12-26T23:20:00Z",
-      "tags": [
-        "php",
-        "auth-bypass",
-        "saml",
         "unauthenticated"
       ]
     }
