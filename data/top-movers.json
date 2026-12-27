@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T21:30:34Z",
+  "updated_at": "2026-12-27T21:45:34Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,72 +82,72 @@
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.003391,
-        "change_24h": 9.51,
+        "price": 0.003385,
+        "change_24h": 8.96,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.039384,
+        "change_24h": 4.26,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
         "price": 4.61,
-        "change_24h": 4.41,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.039303,
-        "change_24h": 4.2,
+        "change_24h": 3.48,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
         "price": 0.001608,
-        "change_24h": 2.54,
+        "change_24h": 2.48,
         "asset": "crypto"
       },
       {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 401.82,
-        "change_24h": 2.38,
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.556785,
+        "change_24h": 2.07,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "BDX",
-        "name": "Beldex",
-        "price": 0.063588,
-        "change_24h": -6.06,
-        "asset": "crypto"
-      },
-      {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.37,
-        "change_24h": -5.36,
+        "change_24h": -5.04,
         "asset": "crypto"
       },
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 32.39,
-        "change_24h": -2.37,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.104749,
-        "change_24h": -2.25,
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.06474,
+        "change_24h": -4.85,
         "asset": "crypto"
       },
       {
         "symbol": "ARB",
         "name": "Arbitrum",
-        "price": 0.102028,
+        "price": 0.101858,
+        "change_24h": -2.48,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.104012,
+        "change_24h": -2.47,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PEPE",
+        "name": "Pepe",
+        "price": 4e-06,
         "change_24h": -2.19,
         "asset": "crypto"
       }
