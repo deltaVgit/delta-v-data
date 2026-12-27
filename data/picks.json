@@ -1,29 +1,101 @@
 {
-  "picks": [
-    {
-      "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
-      "source": "The Block",
-      "category": "market",
-      "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
-      "published_at": "Sun, 27 Dec 2026 18:59:19 +0000",
-      "score": 225.0
-    },
-    {
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "source": "BleepingComputer",
-      "category": "cyber",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "published_at": "Sat, 26 Dec 2026 10:32:34 -0500",
-      "score": 135.0
-    },
-    {
-      "title": "[high] GoDoxy 0.30.1–0.36.0 middleware authentication bypass via non-canonical paths (CVE-2026-160570)",
-      "source": "pwn.watch · Patch now",
-      "category": "macro",
-      "url": "https://pwn.watch/i/godoxy-non-canonical-path-auth-bypass-cve-2026-160570",
-      "published_at": "Sun, 27 Dec 2026 15:20:00 GMT",
-      "score": 62.0
-    }
-  ],
-  "updatedAt": "2026-12-27T23:17:11.293237+00:00"
+ "picks": [
+  {
+   "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+   "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+   "source": "The Block",
+   "published_at": "Sat, 26 Dec 2026 19:09:56 +0000",
+   "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
+   "score": 72
+  },
+  {
+   "title": "WalletConnect Warns of Phishing After Data Breach",
+   "url": "https://thedefiant.io/news/security/walletconnect-warns-of-phishing-after-data-breach",
+   "source": "The Defiant",
+   "published_at": "Sun, 27 Dec 2026 20:47:06 GMT",
+   "summary": "The breach exposed personal details of some Pay users and records tied to two dashboards. WalletConnect said it found no evidence that any wallet connection or transaction was compromised.",
+   "score": 62
+  },
+  {
+   "title": "[high] EZTV hacked: nearly all TV torrent listings swapped for Windows malware ZIPs",
+   "url": "https://pwn.watch/i/eztv-torrent-site-hacked-windows-malware-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Sun, 27 Dec 2026 09:15:00 GMT",
+   "summary": "Long-running TV torrent site EZTV was compromised around Dec 25, 2026, with magnet links and .torrent files replaced by malicious .zip archives disguised as requested TV episodes. TorrentFreak tested 500 listings via EZTV s public API on Dec 26 and found 498 pointed to a .zip containing a digitally ",
+   "score": 60
+  },
+  {
+   "title": "[medium] Vodafone UK discloses data breach exposing banking details of fewer than 25,000 customers",
+   "url": "https://pwn.watch/i/vodafone-uk-customer-data-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Sun, 27 Dec 2026 17:15:00 GMT",
+   "summary": "Vodafone confirmed on Dec 27, 2026 that an unauthorized third party accessed limited parts of its digital environment on Dec 22, 2026, affecting fewer than 25,000 UK customers (out of roughly 28 million served by Vodafone UK following its merger with Three). Exposed data varied by customer and may i",
+   "score": 54
+  },
+  {
+   "title": "[high] Maybank Singapore hit by cyber breach; 138 customers lose S$227,000 in unauthorized transfers",
+   "url": "https://pwn.watch/i/maybank-singapore-cyber-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Sun, 27 Dec 2026 17:15:00 GMT",
+   "summary": "Maybank Singapore disclosed on Dec 27, 2026 that a cybersecurity incident targeting its Maybank2u SG web banking platform affected approximately 1,160 customers with unauthorized activities, including 138 customers who experienced unauthorized fund transfers totaling S$227,000. Maybank detected unus",
+   "score": 54
+  },
+  {
+   "title": "[high] Bank of Maharashtra: Rs 92.54 crore siphoned via breached MahaPay maker-checker & OTP controls",
+   "url": "https://pwn.watch/i/bank-of-maharashtra-mahapay-maker-checker-cyber-heist-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Sun, 27 Dec 2026 12:18:00 GMT",
+   "summary": "Between Dec 14 and Dec 17, 2026, attackers gained unauthorized access to Pune-headquartered Bank of Maharashtra s server database and manipulated user permissions, role mapping, and the maker-checker dual-authorization mechanism on its corporate payment portal—reportedly creating a suspicious user I",
+   "score": 54
+  },
+  {
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "source": "BleepingComputer",
+   "published_at": "Sun, 27 Dec 2026 11:40:59 -0500",
+   "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+   "score": 54
+  },
+  {
+   "title": "[high] Japan Post Bank suspends online international remittance after breach exposing up to 45,000 registered users",
+   "url": "https://pwn.watch/i/japan-post-bank-yucho-international-remittance-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Sun, 27 Dec 2026 11:20:00 GMT",
+   "summary": "On Dec 25, 2026, Japan Post Bank (Yucho Bank) disclosed that a third party gained unauthorized access to its web-based Yucho International Remittance application system on Dec 20–21, 2026. The bank detected the intrusion on Dec 24, cut external communications, and temporarily suspended the online se",
+   "score": 54
+  },
+  {
+   "title": "FT Links AI Tools to South Korean Bank Breaches",
+   "url": "https://thedefiant.io/frontier/ai/ft-links-ai-tools-to-south-korean-bank-breaches",
+   "source": "The Defiant",
+   "published_at": "Sun, 27 Dec 2026 06:20:31 GMT",
+   "summary": "The newspaper reported that one person breached up to nine banks. South Korea’s financial regulator said on Oct. 14 that no breaches involving credit card numbers had been reported.",
+   "score": 54
+  },
+  {
+   "title": "[high] West African Development Bank (BOAD) confirms ransomware and data leak after LockBit 5 claim",
+   "url": "https://pwn.watch/i/boad-lockbit-5-ransomware-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Sun, 27 Dec 2026 18:18:00 GMT",
+   "summary": "The West African Development Bank (BOAD / Banque Ouest-Africaine de Développement), headquartered in Lomé, Togo, confirmed on Dec 26, 2026 that it suffered a ransomware attack involving unauthorized data disclosure on external sources. Two days earlier, on Dec 24, 2026, the LockBit 5.0 ransomware gr",
+   "score": 48
+  },
+  {
+   "title": "[medium] Wego hotel booking system flaw exploited to expose guest and reservation records",
+   "url": "https://pwn.watch/i/wego-hotel-booking-data-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Sun, 27 Dec 2026 06:20:00 GMT",
+   "summary": "Travel booking platform Wego notified customers (reported Dec 27, 2026 by AsiaOne) that an unauthorized party exploited a flaw in its hotel booking system on Dec 22, 2026 to view customer booking records. Exposed fields included contact and guest names, email addresses, phone numbers, nationality, h",
+   "score": 40
+  },
+  {
+   "title": "Early Repayments Traced After Butter Network Exploit",
+   "url": "https://thedefiant.io/news/hacks/early-repayments-traced-after-butter-network-exploit",
+   "source": "The Defiant",
+   "published_at": "Sun, 27 Dec 2026 06:15:17 GMT",
+   "summary": "TraceFast counted about $9,100 in early refunds. The bot operators say they’ll revisit rejected claims only for tokens their bot moved through Butter’s router, and only with timely filing and a valid signature from the affected wallet.",
+   "score": 40
+  }
+ ],
+ "updatedAt": "2026-12-27T23:29:08.078432+00:00"
 }
