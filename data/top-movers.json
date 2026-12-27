@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T06:15:33Z",
+  "updated_at": "2026-12-27T06:30:33Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.55,
-        "change_24h": 12.7,
+        "price": 4.6,
+        "change_24h": 13.58,
         "asset": "crypto"
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 180.49,
-        "change_24h": 4.9,
+        "price": 180.36,
+        "change_24h": 4.69,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.038777,
-        "change_24h": 4.11,
+        "price": 0.038971,
+        "change_24h": 4.04,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.568473,
-        "change_24h": 3.95,
+        "price": 0.566715,
+        "change_24h": 3.65,
         "asset": "crypto"
       },
       {
-        "symbol": "UNI",
-        "name": "Uniswap",
-        "price": 4.55,
-        "change_24h": 3.65,
+        "symbol": "OKB",
+        "name": "OKB",
+        "price": 84.17,
+        "change_24h": 3.48,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 389.6,
-        "change_24h": -4.97,
+        "price": 390.54,
+        "change_24h": -3.93,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "price": 0.253273,
+        "change_24h": -3.4,
         "asset": "crypto"
       },
       {
         "symbol": "ARB",
         "name": "Arbitrum",
-        "price": 0.103409,
-        "change_24h": -3.44,
+        "price": 0.103942,
+        "change_24h": -3.07,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": -3.02,
+        "change_24h": -2.67,
         "asset": "crypto"
       },
       {
-        "symbol": "WLD",
-        "name": "Worldcoin",
-        "price": 0.251951,
-        "change_24h": -2.4,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.22,
-        "change_24h": -2.25,
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "price": 0.152333,
+        "change_24h": -1.64,
         "asset": "crypto"
       }
     ]
