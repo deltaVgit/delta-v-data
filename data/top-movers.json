@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T01:00:33Z",
+  "updated_at": "2026-12-27T01:15:33Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -83,35 +83,35 @@
         "symbol": "PIEVERSE",
         "name": "Pieverse",
         "price": 4.38,
-        "change_24h": 8.71,
+        "change_24h": 9.21,
         "asset": "crypto"
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 184.36,
-        "change_24h": 5.43,
+        "price": 183.79,
+        "change_24h": 4.71,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 33.09,
+        "change_24h": 1.36,
         "asset": "crypto"
       },
       {
         "symbol": "FIGR_HELOC",
         "name": "Figure Heloc",
         "price": 1.076,
-        "change_24h": 1.23,
+        "change_24h": 1.22,
         "asset": "crypto"
       },
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 33.02,
-        "change_24h": 1.18,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "SKY",
-        "name": "Sky",
-        "price": 0.043924,
-        "change_24h": 0.94,
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.090282,
+        "change_24h": 0.93,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 385.87,
-        "change_24h": -6.53,
+        "price": 385.24,
+        "change_24h": -6.87,
         "asset": "crypto"
       },
       {
         "symbol": "ICP",
         "name": "Internet Computer",
-        "price": 1.41,
-        "change_24h": -4.56,
+        "price": 1.4,
+        "change_24h": -5.15,
         "asset": "crypto"
       },
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.06781,
-        "change_24h": -4.13,
+        "price": 0.06772,
+        "change_24h": -4.65,
         "asset": "crypto"
       },
       {
-        "symbol": "RENDER",
-        "name": "Render",
-        "price": 1.011,
-        "change_24h": -4.07,
+        "symbol": "ARB",
+        "name": "Arbitrum",
+        "price": 0.104022,
+        "change_24h": -4.28,
         "asset": "crypto"
       },
       {
-        "symbol": "WLD",
-        "name": "Worldcoin",
-        "price": 0.253288,
-        "change_24h": -3.97,
+        "symbol": "DOT",
+        "name": "Polkadot",
+        "price": 0.53518,
+        "change_24h": -4.18,
         "asset": "crypto"
       }
     ]
