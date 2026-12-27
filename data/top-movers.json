@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T02:00:34Z",
+  "updated_at": "2026-12-27T02:15:33Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -83,21 +83,21 @@
         "symbol": "PIEVERSE",
         "name": "Pieverse",
         "price": 4.42,
-        "change_24h": 10.07,
+        "change_24h": 9.44,
         "asset": "crypto"
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 182.74,
-        "change_24h": 3.48,
+        "price": 181.78,
+        "change_24h": 3.43,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.038662,
-        "change_24h": 2.57,
+        "price": 0.038513,
+        "change_24h": 2.21,
         "asset": "crypto"
       },
       {
@@ -110,7 +110,7 @@
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.044015,
+        "price": 0.04393,
         "change_24h": 1.18,
         "asset": "crypto"
       }
@@ -119,36 +119,36 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 386.07,
-        "change_24h": -7.22,
+        "price": 385.52,
+        "change_24h": -7.23,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PEPE",
+        "name": "Pepe",
+        "price": 4e-06,
+        "change_24h": -5.12,
         "asset": "crypto"
       },
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.067711,
-        "change_24h": -4.83,
+        "price": 0.067831,
+        "change_24h": -4.68,
         "asset": "crypto"
       },
       {
         "symbol": "ICP",
         "name": "Internet Computer",
-        "price": 1.41,
-        "change_24h": -4.38,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ARB",
-        "name": "Arbitrum",
-        "price": 0.104489,
-        "change_24h": -3.91,
+        "price": 1.4,
+        "change_24h": -4.55,
         "asset": "crypto"
       },
       {
         "symbol": "SUI",
         "name": "Sui",
-        "price": 0.565849,
-        "change_24h": -3.85,
+        "price": 0.562823,
+        "change_24h": -4.11,
         "asset": "crypto"
       }
     ]
