@@ -1,29 +1,101 @@
 {
-  "picks": [
-    {
-      "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
-      "source": "The Block",
-      "category": "macro",
-      "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
-      "published_at": "Sat, 26 Dec 2026 19:09:56 +0000",
-      "score": 150.0
-    },
-    {
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "source": "BleepingComputer",
-      "category": "cyber",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "published_at": "Sat, 26 Dec 2026 10:32:34 -0500",
-      "score": 135.0
-    },
-    {
-      "title": "Trying to recreate OpenAI s EIM-1 incident with GPT-6.3 Astra and Claude Opus 5.6",
-      "source": "LessWrong",
-      "category": "invent",
-      "url": "https://www.lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3",
-      "published_at": "Fri, 25 Dec 2026 19:09:03 GMT",
-      "score": 108.0
-    }
-  ],
-  "updatedAt": "2026-12-27T02:02:10.231009+00:00"
+ "picks": [
+  {
+   "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+   "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+   "source": "The Block",
+   "published_at": "Sat, 26 Dec 2026 19:09:56 +0000",
+   "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
+   "score": 72
+  },
+  {
+   "title": "[high] SoapyRemote before 0.5.5: unauthenticated remote heap overflow and SIGFPE crash in SoapySDRServer (CVE-2026-160420, CVE-2026-160421)",
+   "url": "https://pwn.watch/i/soapyremote-stream-setup-dos-cve-2026-160420-160421",
+   "source": "pwn.watch · Patch now",
+   "published_at": "Sun, 27 Dec 2026 01:18:00 GMT",
+   "summary": "VulnCheck and NVD published two CVSS 4.0 8.7 High vulnerabilities in pothosware/SoapyRemote before 0.5.5. In SoapyStreamEndpoint, unchecked remote:mtu values wrap buffer-size calculations (CVE-2026-160420), causing heap-based buffer overflows (RX) or out-of-bounds reads (TX) that crash SoapySDRServe",
+   "score": 42
+  },
+  {
+   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "source": "BleepingComputer",
+   "published_at": "Sat, 26 Dec 2026 10:32:34 -0500",
+   "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+   "score": 40
+  },
+  {
+   "title": "[high] Fujicco discloses breach of 2.43M mail-order/phone customer records plus separate 91,611-person website exposure",
+   "url": "https://pwn.watch/i/fujicco-mail-order-database-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Sun, 27 Dec 2026 00:18:00 GMT",
+   "summary": "Japanese food maker Fujicco Co., Ltd. published two security notices on Dec 25, 2026. In the primary incident, unauthorized database manipulation via a malicious file on Dec 20 leaked 2,434,597 customer records (including duplicates and gift recipients) shared between its online mail-order store and",
+   "score": 38
+  },
+  {
+   "title": "[high] Nestlé confirms data breach after Entra ID directory exposing 1M+ email addresses leaks online",
+   "url": "https://pwn.watch/i/nestle-entra-id-data-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Sat, 26 Dec 2026 22:15:00 GMT",
+   "summary": "Swiss food and beverage giant Nestlé confirmed on Dec 10, 2026 that an unauthorized third party accessed employee, consumer, and partner data, while reporting its business operations were unaffected. Two extortion groups claimed responsibility earlier that week: Emperador demanded an $80 million ran",
+   "score": 38
+  },
+  {
+   "title": "[high] Coupler.io breached via suspected autonomous AI agents, exposing stored connection credentials",
+   "url": "https://pwn.watch/i/coupler-io-ai-agent-credentials-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Sat, 26 Dec 2026 22:15:00 GMT",
+   "summary": "Data integration platform Coupler.io disclosed that an attacker—believed by the company to be operating autonomous AI agents—registered a normal user account on Dec 20, 2026, exploited input-handling flaws in its data transformation pipeline to execute internal commands, and exfiltrated stored conne",
+   "score": 38
+  },
+  {
+   "title": "[medium] Rogers Communications discloses third-party breach of internal customer support system",
+   "url": "https://pwn.watch/i/rogers-communications-internal-system-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Sat, 26 Dec 2026 14:20:00 GMT",
+   "summary": "Rogers Communications disclosed on Dec 26, 2026 that an unauthorized third party gained access to an internal system used by employees serving internet and television customers in Ontario, New Brunswick, and Newfoundland and Labrador. Rogers identified the incident on Dec 20, 2026 and engaged law en",
+   "score": 38
+  },
+  {
+   "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
+   "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+   "source": "The Block",
+   "published_at": "Sat, 26 Dec 2026 18:12:39 +0000",
+   "summary": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft.",
+   "score": 34
+  },
+  {
+   "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+   "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+   "source": "The Block",
+   "published_at": "Fri, 25 Dec 2026 19:01:02 +0000",
+   "summary": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin s downturn to record hacks.",
+   "score": 34
+  },
+  {
+   "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+   "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+   "source": "Decrypt",
+   "published_at": "Fri, 25 Dec 2026 16:01:04 +0000",
+   "summary": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
+   "score": 34
+  },
+  {
+   "title": "[medium] Christmas Eve ransomware hits dozens of Polish Catholic parish websites, demanding 0.5 BTC",
+   "url": "https://pwn.watch/i/poland-parish-websites-eparafia-ransomware-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Sun, 27 Dec 2026 00:18:00 GMT",
+   "summary": "On Christmas Eve (Dec 24, 2026), attackers encrypted and defaced at least 27 Polish Catholic parish and church websites—including 16 on wiara.org.pl subdomains sharing hosting infrastructure—replacing them with an English ransom note demanding 0.5 BTC (~100,000 PLN) by Dec 27, 2026 at 10:00. The att",
+   "score": 32
+  },
+  {
+   "title": "[high] m3u-editor before 0.14.13: WebDAV auth bypass, missing playlist auth, SSRF, and SVG XSS (CVE-2026-160400–160403)",
+   "url": "https://pwn.watch/i/m3u-editor-auth-bypass-ssrf-xss-cve-2026-160400-160403",
+   "source": "pwn.watch · Patch now",
+   "published_at": "Sun, 27 Dec 2026 01:18:00 GMT",
+   "summary": "VulnCheck and NVD published four CVEs affecting self-hosted IPTV playlist manager m3u-editor (m3ue/m3u-editor). CVE-2026-160401 (CVSS 4.0 7.0 High) lets authenticated users with use_proxy read files from other users WebDAV shares via /webdav-media/ /stream/ URLs. CVE-2026-160403 (CVSS 4.0 6.9 Medium",
+   "score": 28
+  }
+ ],
+ "updatedAt": "2026-12-27T02:03:17.351159+00:00"
 }
