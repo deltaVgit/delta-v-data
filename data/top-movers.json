@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T20:30:35Z",
+  "updated_at": "2026-12-27T20:45:34Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.00336,
-        "change_24h": 9.18,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 2.69,
-        "change_24h": 5.28,
+        "price": 0.00341,
+        "change_24h": 10.58,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.040043,
-        "change_24h": 4.96,
+        "price": 0.039969,
+        "change_24h": 4.75,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 2.68,
+        "change_24h": 4.32,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.59,
+        "change_24h": 3.49,
         "asset": "crypto"
       },
       {
         "symbol": "UNI",
         "name": "Uniswap",
-        "price": 4.65,
-        "change_24h": 3.24,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 403.0,
-        "change_24h": 2.79,
+        "price": 4.63,
+        "change_24h": 2.82,
         "asset": "crypto"
       }
     ],
@@ -120,35 +120,35 @@
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.38,
-        "change_24h": -4.34,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XDC",
-        "name": "XDC Network",
-        "price": 0.023919,
-        "change_24h": -1.99,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 32.83,
-        "change_24h": -1.9,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BDX",
-        "name": "Beldex",
-        "price": 0.066704,
-        "change_24h": -1.47,
+        "change_24h": -4.2,
         "asset": "crypto"
       },
       {
         "symbol": "ARB",
         "name": "Arbitrum",
-        "price": 0.103769,
-        "change_24h": -1.46,
+        "price": 0.103123,
+        "change_24h": -2.06,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 32.73,
+        "change_24h": -1.92,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XDC",
+        "name": "XDC Network",
+        "price": 0.023962,
+        "change_24h": -1.85,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.192011,
+        "change_24h": -1.8,
         "asset": "crypto"
       }
     ]
