@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:30:33Z",
+  "updated_at": "2026-12-27T05:45:34Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.56,
-        "change_24h": 12.81,
+        "price": 4.55,
+        "change_24h": 12.55,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.039256,
-        "change_24h": 5.6,
+        "price": 0.039187,
+        "change_24h": 5.27,
         "asset": "crypto"
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 180.45,
-        "change_24h": 4.37,
+        "price": 180.84,
+        "change_24h": 4.51,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.564579,
-        "change_24h": 3.79,
+        "price": 0.567238,
+        "change_24h": 4.14,
         "asset": "crypto"
       },
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 83.91,
-        "change_24h": 3.2,
+        "price": 84.02,
+        "change_24h": 3.32,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 390.18,
-        "change_24h": -3.83,
+        "price": 390.35,
+        "change_24h": -4.23,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ARB",
+        "name": "Arbitrum",
+        "price": 0.103362,
+        "change_24h": -3.13,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": -3.24,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ARB",
-        "name": "Arbitrum",
-        "price": 0.103328,
-        "change_24h": -2.9,
+        "change_24h": -3.05,
         "asset": "crypto"
       },
       {
         "symbol": "RENDER",
         "name": "Render",
         "price": 1.01,
-        "change_24h": -2.05,
+        "change_24h": -2.09,
         "asset": "crypto"
       },
       {
-        "symbol": "SUI",
-        "name": "Sui",
-        "price": 0.565877,
-        "change_24h": -1.9,
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "price": 0.252567,
+        "change_24h": -2.01,
         "asset": "crypto"
       }
     ]
