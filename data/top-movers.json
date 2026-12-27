@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T07:30:34Z",
+  "updated_at": "2026-12-27T07:45:33Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.59,
-        "change_24h": 12.53,
+        "price": 4.58,
+        "change_24h": 12.91,
         "asset": "crypto"
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 182.28,
-        "change_24h": 6.45,
+        "price": 182.24,
+        "change_24h": 6.51,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.039029,
-        "change_24h": 4.73,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.56497,
-        "change_24h": 4.01,
+        "price": 0.039259,
+        "change_24h": 5.96,
         "asset": "crypto"
       },
       {
         "symbol": "UNI",
         "name": "Uniswap",
-        "price": 4.57,
-        "change_24h": 3.86,
+        "price": 4.59,
+        "change_24h": 4.5,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.064687,
+        "change_24h": 4.48,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 391.44,
-        "change_24h": -2.82,
+        "price": 389.63,
+        "change_24h": -2.76,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": -2.41,
+        "change_24h": -2.06,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.195545,
+        "change_24h": -2.0,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.43,
-        "change_24h": -1.86,
+        "change_24h": -1.93,
         "asset": "crypto"
       },
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.253821,
-        "change_24h": -1.83,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ARB",
-        "name": "Arbitrum",
-        "price": 0.104097,
-        "change_24h": -1.66,
+        "price": 0.254092,
+        "change_24h": -1.47,
         "asset": "crypto"
       }
     ]
