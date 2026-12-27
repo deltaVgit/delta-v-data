@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T14:06:33Z",
+  "updated_at": "2026-12-27T15:06:32Z",
   "source": "https://api.llama.fi/overview/dexs",
   "weekly": [
     {
@@ -1258,16 +1258,16 @@
     },
     {
       "week": "2026-W52",
-      "curated": 38786918751.98,
-      "filtered": 38786918751.98,
-      "raw": 38786918751.98
+      "curated": 40420136145.71001,
+      "filtered": 40420136145.71001,
+      "raw": 40420136145.71001
     }
   ],
   "chains": [
     {
       "chain": "Raydium AMM",
-      "volume_24h": 83247843.0,
-      "delta_pct": -37.44
+      "volume_24h": 78185168.0,
+      "delta_pct": -41.25
     },
     {
       "chain": "Orca DEX",
@@ -1281,48 +1281,48 @@
     },
     {
       "chain": "Curve DEX",
-      "volume_24h": 23453242.0,
-      "delta_pct": -37.19
+      "volume_24h": 23287007.0,
+      "delta_pct": -37.64
     },
     {
       "chain": "Quickswap Dex",
-      "volume_24h": 1391693.0,
-      "delta_pct": -61.26
+      "volume_24h": 1403070.0,
+      "delta_pct": -60.94
     },
     {
       "chain": "DODO AMM",
-      "volume_24h": 1002891.0,
-      "delta_pct": -38.71
+      "volume_24h": 1140781.0,
+      "delta_pct": -30.28
     },
     {
       "chain": "SushiSwap",
-      "volume_24h": 294761.0,
-      "delta_pct": -30.75
+      "volume_24h": 277998.0,
+      "delta_pct": -34.69
     },
     {
       "chain": "Bancor V2.1",
-      "volume_24h": 35859.0,
-      "delta_pct": -54.12
+      "volume_24h": 38633.0,
+      "delta_pct": -50.57
     },
     {
       "chain": "Ellipsis Finance",
-      "volume_24h": 19979.0,
-      "delta_pct": -75.74
+      "volume_24h": 17081.0,
+      "delta_pct": -79.26
     },
     {
       "chain": "Pangolin V2",
-      "volume_24h": 17312.0,
-      "delta_pct": -25.43
+      "volume_24h": 16400.0,
+      "delta_pct": -29.36
     },
     {
       "chain": "Balancer V1",
-      "volume_24h": 17260.0,
-      "delta_pct": -43.89
+      "volume_24h": 16327.0,
+      "delta_pct": -46.92
     },
     {
       "chain": "Defi Swap",
-      "volume_24h": 15502.0,
-      "delta_pct": -33.88
+      "volume_24h": 15832.0,
+      "delta_pct": -32.47
     }
   ]
 }
