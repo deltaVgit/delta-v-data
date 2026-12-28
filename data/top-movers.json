@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-28T19:30:32Z",
+  "updated_at": "2026-12-28T19:45:32Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "USAR",
         "name": "USA Rare Earth, Inc.",
-        "price": 7.085,
-        "change_24h": 16.24,
+        "price": 6.985,
+        "change_24h": 14.6,
         "asset": "equity"
       },
       {
@@ -20,22 +20,22 @@
       {
         "symbol": "PLBL",
         "name": "Polibeli Group Ltd",
-        "price": 7.815,
-        "change_24h": 7.64,
+        "price": 8.0,
+        "change_24h": 10.19,
         "asset": "equity"
       },
       {
         "symbol": "BOOT",
         "name": "Boot Barn Holdings, Inc.",
-        "price": 135.33,
-        "change_24h": 6.84,
+        "price": 134.26,
+        "change_24h": 6.0,
         "asset": "equity"
       },
       {
-        "symbol": "ANF",
-        "name": "Abercrombie & Fitch Company",
-        "price": 194.97,
-        "change_24h": 4.6,
+        "symbol": "YOU",
+        "name": "Clear Secure, Inc.",
+        "price": 57.26,
+        "change_24h": 4.97,
         "asset": "equity"
       }
     ],
@@ -43,29 +43,29 @@
       {
         "symbol": "MAAS",
         "name": "Maase Inc.",
-        "price": 21.04,
-        "change_24h": -13.44,
+        "price": 20.96,
+        "change_24h": -13.74,
         "asset": "equity"
       },
       {
         "symbol": "AGLT",
         "name": "Agility Robotics, Inc.",
-        "price": 16.01,
-        "change_24h": -10.36,
+        "price": 16.06,
+        "change_24h": -10.08,
         "asset": "equity"
       },
       {
         "symbol": "BILI",
         "name": "Bilibili Inc.",
-        "price": 12.3,
-        "change_24h": -8.1,
+        "price": 12.31,
+        "change_24h": -8.07,
         "asset": "equity"
       },
       {
         "symbol": "MRNA",
         "name": "Moderna, Inc.",
-        "price": 231.3,
-        "change_24h": -7.8,
+        "price": 231.94,
+        "change_24h": -7.54,
         "asset": "equity"
       },
       {
@@ -82,36 +82,36 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 35.89,
-        "change_24h": 9.32,
+        "price": 36.33,
+        "change_24h": 10.65,
         "asset": "crypto"
       },
       {
         "symbol": "HASH",
         "name": "Provenance Blockchain",
-        "price": 0.006254,
-        "change_24h": 5.62,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.61,
-        "change_24h": 1.52,
+        "price": 0.00625,
+        "change_24h": 5.91,
         "asset": "crypto"
       },
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 85.72,
-        "change_24h": 1.52,
+        "price": 86.04,
+        "change_24h": 1.86,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.6,
+        "change_24h": 1.13,
         "asset": "crypto"
       },
       {
         "symbol": "JST",
         "name": "JUST",
-        "price": 0.170911,
-        "change_24h": 0.83,
+        "price": 0.171307,
+        "change_24h": 0.89,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.053749,
-        "change_24h": -12.59,
+        "price": 0.054001,
+        "change_24h": -12.25,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "price": 0.143275,
+        "change_24h": -7.95,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ENA",
+        "name": "Ethena",
+        "price": 0.121138,
+        "change_24h": -7.81,
         "asset": "crypto"
       },
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 39.3,
-        "change_24h": -7.79,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ARB",
-        "name": "Arbitrum",
-        "price": 0.096441,
+        "price": 39.29,
         "change_24h": -7.74,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.084363,
-        "change_24h": -7.73,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ONDO",
-        "name": "Ondo",
-        "price": 0.144315,
-        "change_24h": -7.57,
+        "price": 0.084455,
+        "change_24h": -7.63,
         "asset": "crypto"
       }
     ]
