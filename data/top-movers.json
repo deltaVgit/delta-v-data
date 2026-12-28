@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T11:45:34Z",
+  "updated_at": "2026-12-28T12:00:34Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,15 +82,15 @@
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.045065,
-        "change_24h": 1.86,
+        "price": 0.04505,
+        "change_24h": 1.5,
         "asset": "crypto"
       },
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 85.5,
-        "change_24h": 1.4,
+        "price": 85.27,
+        "change_24h": 1.31,
         "asset": "crypto"
       },
       {
@@ -103,15 +103,15 @@
       {
         "symbol": "USD0",
         "name": "Usual USD",
-        "price": 0.998375,
-        "change_24h": 0.03,
+        "price": 0.998405,
+        "change_24h": 0.04,
         "asset": "crypto"
       },
       {
-        "symbol": "USDY",
-        "name": "Ondo US Dollar Yield",
-        "price": 1.16,
-        "change_24h": 0.02,
+        "symbol": "USDGO",
+        "name": "USDGO",
+        "price": 1.0,
+        "change_24h": 0.01,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.056118,
-        "change_24h": -11.51,
+        "price": 0.055879,
+        "change_24h": -11.49,
         "asset": "crypto"
       },
       {
         "symbol": "ARB",
         "name": "Arbitrum",
-        "price": 0.095673,
-        "change_24h": -8.87,
+        "price": 0.09537,
+        "change_24h": -9.17,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.022505,
-        "change_24h": -8.14,
+        "price": 0.022399,
+        "change_24h": -8.93,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.179953,
+        "change_24h": -8.01,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.32,
-        "change_24h": -7.46,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ONDO",
-        "name": "Ondo",
-        "price": 0.144783,
-        "change_24h": -6.34,
+        "change_24h": -7.31,
         "asset": "crypto"
       }
     ]
