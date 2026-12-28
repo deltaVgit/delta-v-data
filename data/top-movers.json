@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T12:45:34Z",
+  "updated_at": "2026-12-28T13:00:36Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,22 +82,22 @@
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 86.05,
-        "change_24h": 2.44,
+        "price": 85.68,
+        "change_24h": 1.81,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.045095,
-        "change_24h": 1.42,
+        "price": 0.045163,
+        "change_24h": 1.7,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 32.72,
-        "change_24h": 0.83,
+        "price": 32.5,
+        "change_24h": 0.84,
         "asset": "crypto"
       },
       {
@@ -108,10 +108,10 @@
         "asset": "crypto"
       },
       {
-        "symbol": "USDY",
-        "name": "Ondo US Dollar Yield",
-        "price": 1.16,
-        "change_24h": 0.05,
+        "symbol": "USD0",
+        "name": "Usual USD",
+        "price": 0.998363,
+        "change_24h": 0.03,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.055585,
-        "change_24h": -11.18,
+        "price": 0.055235,
+        "change_24h": -11.22,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.022327,
-        "change_24h": -9.12,
+        "price": 0.022293,
+        "change_24h": -9.29,
         "asset": "crypto"
       },
       {
         "symbol": "ARB",
         "name": "Arbitrum",
-        "price": 0.095967,
-        "change_24h": -8.2,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MNT",
-        "name": "Mantle",
-        "price": 0.179627,
-        "change_24h": -7.89,
+        "price": 0.095748,
+        "change_24h": -8.39,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.46,
-        "change_24h": -6.92,
+        "change_24h": -7.19,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.18005,
+        "change_24h": -7.12,
         "asset": "crypto"
       }
     ]
