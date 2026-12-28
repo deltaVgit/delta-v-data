@@ -1,101 +1,29 @@
 {
- "picks": [
-  {
-   "title": "[high] Rocket Terminal Emulator Web Edition (RTE Web) unauthenticated WebSocket proxy exploited (CVE-2026-155261)",
-   "url": "https://pwn.watch/i/rocket-terminal-emulator-web-websocket-proxy-cve-2026-155261",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Mon, 28 Dec 2026 19:15:00 GMT",
-   "summary": "CISA added CVE-2026-155261 to its Known Exploited Vulnerabilities (KEV) catalog on Dec 28, 2026 (due Dec 31). Rocket Software Rocket Terminal Emulator Web Edition (RTE Web, all 10.x versions before 10.3.1.5) contains a missing authentication vulnerability (CWE-306, CWE-441) that allows a remote, una",
-   "score": 68
-  },
-  {
-   "title": "[critical] Systancia CyberElements Gate and Cleanroom actively exploited pre-auth RCE-to-root chain (CVE-2026-145722, CVE-2026-145723)",
-   "url": "https://pwn.watch/i/systancia-cyberelements-gate-cleanroom-rce-chain-cve-2026-145722",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Mon, 28 Dec 2026 17:15:00 GMT",
-   "summary": "Systancia disclosed an actively exploited vulnerability chain affecting CyberElements Gate (formerly IPdiva) through 8.9.1 and CyberElements Cleanroom through 4.6.1. A pre-authentication local file inclusion (LFI) flaw in the mediation server (CVE-2026-145722, CWE-829, NVD CVSS 4.0: 10.0) lets remot",
-   "score": 68
-  },
-  {
-   "title": "[medium] Belgian political party Mouvement Réformateur (MR) breached; 57,678 emails and member bank details leaked online",
-   "url": "https://pwn.watch/i/mouvement-reformateur-mr-data-breach-dec-2026",
-   "source": "pwn.watch · Breaches",
-   "published_at": "Mon, 28 Dec 2026 13:15:00 GMT",
-   "summary": "On Christmas Day (December 25, 2026), Belgian political party Mouvement Réformateur (MR) suffered a cyberattack and data breach. Attackers calling themselves GoonSec sent taunting emails directly from an official MR mail server address and launched a website publishing internal documents and persona",
-   "score": 54
-  },
-  {
-   "title": "[medium] Vodafone UK discloses data breach exposing banking details of fewer than 25,000 customers",
-   "url": "https://pwn.watch/i/vodafone-uk-customer-data-breach-dec-2026",
-   "source": "pwn.watch · Breaches",
-   "published_at": "Sun, 27 Dec 2026 17:15:00 GMT",
-   "summary": "Vodafone confirmed on Dec 27, 2026 that an unauthorized third party accessed limited parts of its digital environment on Dec 22, 2026, affecting fewer than 25,000 UK customers (out of roughly 28 million served by Vodafone UK following its merger with Three). Exposed data varied by customer and may i",
-   "score": 54
-  },
-  {
-   "title": "[high] Maybank Singapore hit by cyber breach; 138 customers lose S$227,000 in unauthorized transfers",
-   "url": "https://pwn.watch/i/maybank-singapore-cyber-breach-dec-2026",
-   "source": "pwn.watch · Breaches",
-   "published_at": "Sun, 27 Dec 2026 17:15:00 GMT",
-   "summary": "Maybank Singapore disclosed on Dec 27, 2026 that a cybersecurity incident targeting its Maybank2u SG web banking platform affected approximately 1,160 customers with unauthorized activities, including 138 customers who experienced unauthorized fund transfers totaling S$227,000. Maybank detected unus",
-   "score": 54
-  },
-  {
-   "title": "[high] West African Development Bank (BOAD) confirms ransomware and data leak after LockBit 5 claim",
-   "url": "https://pwn.watch/i/boad-lockbit-5-ransomware-dec-2026",
-   "source": "pwn.watch · Breaches",
-   "published_at": "Sun, 27 Dec 2026 18:18:00 GMT",
-   "summary": "The West African Development Bank (BOAD / Banque Ouest-Africaine de Développement), headquartered in Lomé, Togo, confirmed on Dec 26, 2026 that it suffered a ransomware attack involving unauthorized data disclosure on external sources. Two days earlier, on Dec 24, 2026, the LockBit 5.0 ransomware gr",
-   "score": 48
-  },
-  {
-   "title": "Major Breach of Ansible s Official Registry",
-   "url": "https://lava.security/blog/ansible-galaxy-compromise",
-   "source": "Y Combinator News",
-   "published_at": "Mon, 28 Dec 2026 17:00:54 +0000",
-   "summary": "Comments",
-   "score": 38
-  },
-  {
-   "title": "[medium] Leaked.cx forum shuts down permanently after full database breach exposes 327,296 accounts and private messages",
-   "url": "https://pwn.watch/i/leaked-cx-forum-database-breach-dec-2026",
-   "source": "pwn.watch · Breaches",
-   "published_at": "Mon, 28 Dec 2026 16:18:00 GMT",
-   "summary": "On the night of December 26–27, 2026, attackers breached the unreleased-music forum Leaked.cx and copied its entire database, which was subsequently circulated online. Have I Been Pwned verified the breach on December 28, cataloging 327,296 unique email addresses along with usernames, IP addresses, ",
-   "score": 38
-  },
-  {
-   "title": "[high] BGF Retail (CU) suffers second December breach: 48,469 store owners and workers exposed via CU School app",
-   "url": "https://pwn.watch/i/bgf-retail-cu-school-app-data-breach-dec-2026",
-   "source": "pwn.watch · Breaches",
-   "published_at": "Mon, 28 Dec 2026 15:18:00 GMT",
-   "summary": "On December 28, 2026, BGF Retail—operator of South Korea s CU convenience store chain—disclosed an external intrusion into the server of CU School, a third-party-operated store management app used to track employee attendance and calculate wages. The breach exposed or allowed viewing of personal dat",
-   "score": 38
-  },
-  {
-   "title": "eCash Warns of Possible Seed Phrase Leak in Cashtab Breach",
-   "url": "https://thedefiant.io/news/hacks/ecash-warns-of-possible-seed-phrase-leak-in-cashtab-breach",
-   "source": "The Defiant",
-   "published_at": "Mon, 28 Dec 2026 12:33:09 GMT",
-   "summary": "eCash said the web wallet was taken offline and told anyone who opened the website during a nearly five-hour window Sunday to move remaining funds to a new wallet.",
-   "score": 38
-  },
-  {
-   "title": "Mistral AI discloses breach, asks users to rotate credentials",
-   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-   "source": "BleepingComputer",
-   "published_at": "Mon, 28 Dec 2026 10:45:22 -0500",
-   "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
-   "score": 38
-  },
-  {
-   "title": "[high] LG CNS HR support breach exposes national IDs, payroll, and family data across multiple clients including A Twosome Place",
-   "url": "https://pwn.watch/i/lg-cns-gcss-twosome-place-employee-breach-dec-2026",
-   "source": "pwn.watch · Breaches",
-   "published_at": "Mon, 28 Dec 2026 05:15:00 GMT",
-   "summary": "On December 27, 2026, South Korean coffee chain A Twosome Place disclosed that unauthorized external access hit G-CSS, a support service operated by LG CNS, the outsourced vendor managing its NextHR human resources platform. LG CNS first detected the intrusion on December 19 (~19:14 KST) and reporte",
-   "score": 38
-  }
- ],
- "updatedAt": "2026-12-28T19:53:19.692956+00:00"
+  "picks": [
+    {
+      "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+      "source": "The Block",
+      "category": "market",
+      "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+      "published_at": "Sun, 27 Dec 2026 18:59:19 +0000",
+      "score": 225.0
+    },
+    {
+      "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+      "source": "Decrypt",
+      "category": "macro",
+      "url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+      "published_at": "Mon, 28 Dec 2026 17:50:47 +0000",
+      "score": 141.0
+    },
+    {
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "source": "BleepingComputer",
+      "category": "cyber",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "published_at": "Mon, 28 Dec 2026 14:59:35 -0500",
+      "score": 135.0
+    }
+  ],
+  "updatedAt": "2026-12-28T20:02:09.695511+00:00"
 }
