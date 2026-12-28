@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T05:00:34Z",
+  "updated_at": "2026-12-28T05:15:34Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,29 +82,15 @@
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.003219,
-        "change_24h": 3.63,
+        "price": 0.003215,
+        "change_24h": 4.06,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.044713,
-        "change_24h": 1.56,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.55,
-        "change_24h": 1.45,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "UNI",
-        "name": "Uniswap",
-        "price": 4.54,
-        "change_24h": 1.14,
+        "price": 0.044568,
+        "change_24h": 1.33,
         "asset": "crypto"
       },
       {
@@ -113,6 +99,20 @@
         "price": 8.99,
         "change_24h": 1.06,
         "asset": "crypto"
+      },
+      {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001591,
+        "change_24h": 0.97,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 32.79,
+        "change_24h": 0.74,
+        "asset": "crypto"
       }
     ],
     "losers": [
@@ -120,35 +120,35 @@
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.31,
-        "change_24h": -8.58,
+        "change_24h": -8.31,
         "asset": "crypto"
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.057273,
-        "change_24h": -6.68,
+        "price": 0.057137,
+        "change_24h": -7.66,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.463744,
-        "change_24h": -5.42,
+        "price": 0.46203,
+        "change_24h": -5.83,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.022933,
-        "change_24h": -5.03,
+        "price": 0.022965,
+        "change_24h": -4.83,
         "asset": "crypto"
       },
       {
         "symbol": "ARB",
         "name": "Arbitrum",
-        "price": 0.09858,
-        "change_24h": -4.75,
+        "price": 0.098804,
+        "change_24h": -4.31,
         "asset": "crypto"
       }
     ]
