@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-28T17:45:32Z",
+  "updated_at": "2026-12-28T18:00:34Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "NLST",
         "name": "Netlist, Inc.",
-        "price": 6.07,
-        "change_24h": 13.67,
+        "price": 6.1095,
+        "change_24h": 14.41,
         "asset": "equity"
       },
       {
         "symbol": "USAR",
         "name": "USA Rare Earth, Inc.",
-        "price": 6.9085,
-        "change_24h": 13.35,
+        "price": 6.7883,
+        "change_24h": 11.37,
         "asset": "equity"
       },
       {
         "symbol": "BOOT",
         "name": "Boot Barn Holdings, Inc.",
-        "price": 134.81,
-        "change_24h": 6.42,
+        "price": 135.42,
+        "change_24h": 6.91,
         "asset": "equity"
       },
       {
         "symbol": "ANF",
         "name": "Abercrombie & Fitch Company",
-        "price": 195.71,
-        "change_24h": 5.0,
+        "price": 194.71,
+        "change_24h": 4.46,
         "asset": "equity"
       },
       {
-        "symbol": "CDLR",
-        "name": "Cadeler plc",
-        "price": 5.645,
-        "change_24h": 3.96,
+        "symbol": "KSS",
+        "name": "Kohl's Corporation",
+        "price": 22.89,
+        "change_24h": 4.14,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "MAAS",
         "name": "Maase Inc.",
-        "price": 20.1,
-        "change_24h": -17.29,
+        "price": 20.5,
+        "change_24h": -15.67,
         "asset": "equity"
       },
       {
         "symbol": "AGLT",
         "name": "Agility Robotics, Inc.",
-        "price": 16.34,
-        "change_24h": -8.51,
+        "price": 16.07,
+        "change_24h": -10.05,
         "asset": "equity"
       },
       {
         "symbol": "MRNA",
         "name": "Moderna, Inc.",
-        "price": 229.82,
-        "change_24h": -8.39,
+        "price": 229.41,
+        "change_24h": -8.55,
         "asset": "equity"
       },
       {
         "symbol": "WRBY",
         "name": "Warby Parker Inc.",
-        "price": 17.77,
-        "change_24h": -7.67,
+        "price": 17.66,
+        "change_24h": -8.21,
         "asset": "equity"
       },
       {
         "symbol": "CBRS",
         "name": "Cerebras Systems Inc.",
-        "price": 121.16,
-        "change_24h": -7.73,
+        "price": 121.44,
+        "change_24h": -7.52,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 34.78,
-        "change_24h": 8.48,
+        "price": 35.18,
+        "change_24h": 8.36,
         "asset": "crypto"
       },
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 85.69,
-        "change_24h": 1.73,
+        "price": 85.77,
+        "change_24h": 1.82,
         "asset": "crypto"
       },
       {
         "symbol": "LEO",
         "name": "LEO Token",
-        "price": 8.97,
-        "change_24h": 0.74,
+        "price": 8.99,
+        "change_24h": 0.91,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "JST",
+        "name": "JUST",
+        "price": 0.17038,
+        "change_24h": 0.63,
         "asset": "crypto"
       },
       {
         "symbol": "KCS",
         "name": "KuCoin",
         "price": 2.74,
-        "change_24h": 0.58,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "JST",
-        "name": "JUST",
-        "price": 0.169964,
-        "change_24h": 0.4,
+        "change_24h": 0.54,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.054508,
-        "change_24h": -10.83,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.083104,
-        "change_24h": -8.85,
+        "price": 0.054658,
+        "change_24h": -11.22,
         "asset": "crypto"
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.003143,
-        "change_24h": -8.03,
+        "price": 0.003161,
+        "change_24h": -8.53,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.022667,
-        "change_24h": -7.97,
+        "price": 0.022644,
+        "change_24h": -8.09,
         "asset": "crypto"
       },
       {
         "symbol": "ARB",
         "name": "Arbitrum",
-        "price": 0.095685,
-        "change_24h": -7.55,
+        "price": 0.095848,
+        "change_24h": -7.97,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ENA",
+        "name": "Ethena",
+        "price": 0.121623,
+        "change_24h": -7.83,
         "asset": "crypto"
       }
     ]
