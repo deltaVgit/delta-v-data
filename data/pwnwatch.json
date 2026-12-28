@@ -1,19 +1,19 @@
 {
   "source": "pwn.watch",
-  "updatedAt": "2026-12-28T08:20:00Z",
-  "generatedAt": "2026-12-28T08:34:59Z",
+  "updatedAt": "2026-12-28T14:20:00Z",
+  "generatedAt": "2026-12-28T15:05:02Z",
   "stats": {
-    "total": 1426,
-    "live": 726,
-    "patchLive": 450,
-    "breachLive": 227,
+    "total": 1442,
+    "live": 742,
+    "patchLive": 463,
+    "breachLive": 230,
     "supplyLive": 49,
-    "criticalLive": 280,
-    "unpatchedLive": 58,
+    "criticalLive": 284,
+    "unpatchedLive": 60,
     "partialLive": 166,
-    "patchedLive": 393,
-    "patchCriticalLive": 244,
-    "patchUnpatchedLive": 38,
+    "patchedLive": 404,
+    "patchCriticalLive": 248,
+    "patchUnpatchedLive": 40,
     "patchPartialLive": 43
   },
   "supply": [
@@ -219,6 +219,51 @@
   ],
   "patch": [
     {
+      "slug": "mercury-max1500g-dms-unauth-cmdi-cve-2026-160603",
+      "title": "Mercury MAX1500G router unauthenticated root OS command injection in /bin/dms (CVE-2026-160603)",
+      "url": "https://pwn.watch/i/mercury-max1500g-dms-unauth-cmdi-cve-2026-160603",
+      "severity": "critical",
+      "patchStatus": "unpatched",
+      "product": "Mercury MAX1500G",
+      "summary": "CVE-2026-160603 (CWE-78) discloses an unauthenticated OS command injection vulnerability in the `/bin/dms` device-management service of the Mercury MAX1500G AX1500 router (tested firmware V1.0_1.0.3_Build_20240624_Rel.41062). According to researchers at Northwestern Polytechnical",
+      "cveIds": [
+        "CVE-2026-160603"
+      ],
+      "startedAt": "2026-12-28",
+      "updatedAt": "2026-12-28T11:18:00Z",
+      "tags": [
+        "router",
+        "firmware",
+        "embedded",
+        "iot",
+        "command-injection",
+        "unauthenticated"
+      ]
+    },
+    {
+      "slug": "nokia-cmm-key-mgmt-lpe-creds-cve-2026-61395-61393-61394",
+      "title": "Nokia Cloud Mobility Manager key management flaw enables unauthenticated session compromise (CVE-2026-61395, CVSS 9.8)",
+      "url": "https://pwn.watch/i/nokia-cmm-key-mgmt-lpe-creds-cve-2026-61395-61393-61394",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "Nokia Cloud Mobility Manager (CMM)",
+      "summary": "Nokia published three security advisories for Cloud Mobility Manager (CMM) on Dec 28, 2026, headlined by CVE-2026-61395 (CVSS 3.1 9.8 Critical, unauthenticated network), a key management weakness that can disclose or modify administrative session content in versions before CMM25.",
+      "cveIds": [
+        "CVE-2026-61395",
+        "CVE-2026-61393",
+        "CVE-2026-61394"
+      ],
+      "startedAt": "2026-12-28",
+      "updatedAt": "2026-12-28T11:18:00Z",
+      "tags": [
+        "telecom",
+        "auth",
+        "privilege-escalation",
+        "credential-theft",
+        "information-disclosure"
+      ]
+    },
+    {
       "slug": "thinkm-miaps-hybrid-path-traversal-sqli-cve-2026-157206-157205",
       "title": "thinkm MiAPS Hybrid unauthenticated path traversal, SQL injection, and directory listing (CVE-2026-157206, CVE-2026-157205)",
       "url": "https://pwn.watch/i/thinkm-miaps-hybrid-path-traversal-sqli-cve-2026-157206-157205",
@@ -238,6 +283,26 @@
         "unauthenticated",
         "information-disclosure",
         "south-korea"
+      ]
+    },
+    {
+      "slug": "wing-ftp-server-lua-session-privesc-cve-2026-149663",
+      "title": "Wing FTP Server Lua session file injection allows root privilege escalation (CVE-2026-149663, CVSS 9.4)",
+      "url": "https://pwn.watch/i/wing-ftp-server-lua-session-privesc-cve-2026-149663",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "Wing FTP Server",
+      "summary": "CERT Polska disclosed CVE-2026-149663 (CVSS 4.0 9.4 Critical) in Wing FTP Server versions before 8.2.7. The web panel stores session files in Lua format and loads them with loadfile() without escaping their contents, executing any data written into a session file as code. Because",
+      "cveIds": [
+        "CVE-2026-149663"
+      ],
+      "startedAt": "2026-12-28",
+      "updatedAt": "2026-12-28T11:18:00Z",
+      "tags": [
+        "wing-ftp",
+        "file-transfer",
+        "privilege-escalation",
+        "rce"
       ]
     },
     {
@@ -280,72 +345,6 @@
         "command-injection",
         "rce",
         "poc"
-      ]
-    },
-    {
-      "slug": "halopsa-halo2shell-unauth-rce-zero-day-dec-2026",
-      "title": "HaloPSA 'Halo2Shell' unauthenticated RCE zero-day chain hits MSP platform (no CVE yet)",
-      "url": "https://pwn.watch/i/halopsa-halo2shell-unauth-rce-zero-day-dec-2026",
-      "severity": "critical",
-      "patchStatus": "partial",
-      "product": "HaloPSA",
-      "summary": "On December 27, 2026 (~20:35 UTC), an independent researcher published a working unauthenticated exploit chain dubbed 'Halo2Shell' targeting HaloPSA (tested against 2.250.112; no CVE assigned yet). An anonymous POST to /api/tickets with Slack-import flags (_importtype=slack) bypa",
-      "cveIds": [],
-      "startedAt": "2026-12-27",
-      "updatedAt": "2026-12-28T08:20:00Z",
-      "tags": [
-        "hosting",
-        "dotnet",
-        "msp",
-        "zero-day",
-        "rce",
-        "sql-injection"
-      ]
-    },
-    {
-      "slug": "magic-change-password-root-ato-cve-2026-160675",
-      "title": "Magic before 24.5.19 allows unauthenticated root account takeover via change-password endpoint (CVE-2026-160675)",
-      "url": "https://pwn.watch/i/magic-change-password-root-ato-cve-2026-160675",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "Magic (`polterguy/magic`)",
-      "summary": "In Magic (`polterguy/magic`) before 24.5.19, the `magic.auth.change-password` slot resets passwords without verifying the current password or role. Attackers can self-register as `root` to obtain a server-signed token and call `PUT /magic/system/auth/change-password` to take over",
-      "cveIds": [
-        "CVE-2026-160675"
-      ],
-      "startedAt": "2026-12-27",
-      "updatedAt": "2026-12-28T03:18:00Z",
-      "tags": [
-        "dotnet",
-        "ai",
-        "account-takeover",
-        "auth-bypass",
-        "password-reset",
-        "unauthenticated"
-      ]
-    },
-    {
-      "slug": "easydiscuss-joomla-sqli-admin-bypass-cve-2026-156692-155584",
-      "title": "EasyDiscuss (Joomla): unauthenticated SQL injection and admin controller access (CVE-2026-156692, CVE-2026-155584)",
-      "url": "https://pwn.watch/i/easydiscuss-joomla-sqli-admin-bypass-cve-2026-156692-155584",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "EasyDiscuss Joomla extension (StackIdeas)",
-      "summary": "NVD published three vulnerabilities in StackIdeas' EasyDiscuss Joomla extension versions 1.0.0 through 5.0.20: unauthenticated SQL injection in comment loading (CVE-2026-156692, CVSS 4.0 9.3 Critical), unauthenticated access to administrator controllers via the site AJAX endpoint",
-      "cveIds": [
-        "CVE-2026-156692",
-        "CVE-2026-155584",
-        "CVE-2026-155702"
-      ],
-      "startedAt": "2026-12-26",
-      "updatedAt": "2026-12-26T19:20:00Z",
-      "tags": [
-        "php",
-        "joomla",
-        "sql-injection",
-        "auth-bypass",
-        "unauthenticated",
-        "incomplete-fix"
       ]
     }
   ]
