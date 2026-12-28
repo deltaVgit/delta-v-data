@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T21:00:33Z",
+  "updated_at": "2026-12-28T21:15:33Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -34,8 +34,8 @@
       {
         "symbol": "BOOT",
         "name": "Boot Barn Holdings, Inc.",
-        "price": 133.78,
-        "change_24h": 5.61,
+        "price": 133.79,
+        "change_24h": 5.62,
         "asset": "equity"
       }
     ],
@@ -82,36 +82,36 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 35.88,
-        "change_24h": 10.21,
+        "price": 36.32,
+        "change_24h": 11.44,
         "asset": "crypto"
       },
       {
         "symbol": "HASH",
         "name": "Provenance Blockchain",
-        "price": 0.006235,
-        "change_24h": 3.47,
+        "price": 0.006219,
+        "change_24h": 3.33,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.72,
+        "change_24h": 2.63,
         "asset": "crypto"
       },
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 86.41,
-        "change_24h": 2.82,
+        "price": 86.31,
+        "change_24h": 2.3,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001628,
-        "change_24h": 1.17,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LEO",
-        "name": "LEO Token",
-        "price": 8.99,
-        "change_24h": 1.09,
+        "price": 0.001632,
+        "change_24h": 1.48,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.052812,
-        "change_24h": -11.28,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.452423,
-        "change_24h": -7.22,
+        "price": 0.052907,
+        "change_24h": -12.04,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.084345,
-        "change_24h": -6.96,
+        "price": 0.084803,
+        "change_24h": -6.8,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.452865,
+        "change_24h": -6.8,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.022635,
-        "change_24h": -6.42,
+        "price": 0.022686,
+        "change_24h": -6.54,
         "asset": "crypto"
       },
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 39.54,
-        "change_24h": -6.23,
+        "price": 39.55,
+        "change_24h": -6.47,
         "asset": "crypto"
       }
     ]
