@@ -1,20 +1,20 @@
 {
   "source": "pwn.watch",
-  "updatedAt": "2026-12-28T14:20:00Z",
-  "generatedAt": "2026-12-28T15:05:02Z",
+  "updatedAt": "2026-12-28T21:15:00Z",
+  "generatedAt": "2026-12-28T21:34:59Z",
   "stats": {
-    "total": 1442,
-    "live": 742,
-    "patchLive": 463,
-    "breachLive": 230,
-    "supplyLive": 49,
-    "criticalLive": 284,
-    "unpatchedLive": 60,
-    "partialLive": 166,
-    "patchedLive": 404,
-    "patchCriticalLive": 248,
-    "patchUnpatchedLive": 40,
-    "patchPartialLive": 43
+    "total": 1477,
+    "live": 777,
+    "patchLive": 490,
+    "breachLive": 236,
+    "supplyLive": 51,
+    "criticalLive": 297,
+    "unpatchedLive": 64,
+    "partialLive": 169,
+    "patchedLive": 428,
+    "patchCriticalLive": 261,
+    "patchUnpatchedLive": 42,
+    "patchPartialLive": 45
   },
   "supply": [
     {
@@ -47,7 +47,7 @@
       "summary": "OpenSSF/kam193 and GitHub Advisory Database disclosed a malicious PyPI campaign (2026-12-bitget-wallet-skill) impersonating the official bitget-wallet-ai-lab/bitget-wallet-skill repository. The flagship fake package bitget-wallet-skill (1.0.0–1.0.2, GHSA-c78v-2mw2-9f9j / MAL-2026",
       "cveIds": [],
       "startedAt": "2026-12-25",
-      "updatedAt": "2026-12-25T07:15:00Z",
+      "updatedAt": "2026-12-28T17:15:00Z",
       "tags": [
         "pypi",
         "python",
@@ -219,6 +219,28 @@
   ],
   "patch": [
     {
+      "slug": "hitachi-content-platform-mqe-search-rce-cve-2026-160357",
+      "title": "Hitachi Content Platform (HCP) unauthenticated RCE via MQE Search and Apache Solr (CVE-2026-160357)",
+      "url": "https://pwn.watch/i/hitachi-content-platform-mqe-search-rce-cve-2026-160357",
+      "severity": "critical",
+      "patchStatus": "unpatched",
+      "product": "Hitachi Content Platform (HCP) MQE Search",
+      "summary": "Hitachi Vantara disclosed an unauthenticated remote code execution vulnerability (CVSS 4.0 9.3) in Hitachi Content Platform (HCP) versions 9.7.x through 10.1.1.14. Combining an authentication bypass in the metadata query (MQE Search) interface with Apache Solr CoreAdmin functiona",
+      "cveIds": [
+        "CVE-2026-160357"
+      ],
+      "startedAt": "2026-12-28",
+      "updatedAt": "2026-12-28T21:15:00Z",
+      "tags": [
+        "java",
+        "rce",
+        "unauthenticated",
+        "auth-bypass",
+        "unpatched",
+        "apache"
+      ]
+    },
+    {
       "slug": "mercury-max1500g-dms-unauth-cmdi-cve-2026-160603",
       "title": "Mercury MAX1500G router unauthenticated root OS command injection in /bin/dms (CVE-2026-160603)",
       "url": "https://pwn.watch/i/mercury-max1500g-dms-unauth-cmdi-cve-2026-160603",
@@ -264,6 +286,29 @@
       ]
     },
     {
+      "slug": "systancia-cyberelements-gate-cleanroom-rce-chain-cve-2026-145722",
+      "title": "Systancia CyberElements Gate and Cleanroom actively exploited pre-auth RCE-to-root chain (CVE-2026-145722, CVE-2026-145723)",
+      "url": "https://pwn.watch/i/systancia-cyberelements-gate-cleanroom-rce-chain-cve-2026-145722",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "Systancia CyberElements Gate (IPdiva) & Cleanroom",
+      "summary": "Systancia disclosed an actively exploited vulnerability chain affecting CyberElements Gate (formerly IPdiva) through 8.9.1 and CyberElements Cleanroom through 4.6.1. A pre-authentication local file inclusion (LFI) flaw in the mediation server (CVE-2026-145722, CWE-829, NVD CVSS 4",
+      "cveIds": [
+        "CVE-2026-145722",
+        "CVE-2026-145723"
+      ],
+      "startedAt": "2026-12-28",
+      "updatedAt": "2026-12-28T17:15:00Z",
+      "tags": [
+        "linux",
+        "actively-exploited",
+        "rce",
+        "unauthenticated",
+        "pre-auth",
+        "privilege-escalation"
+      ]
+    },
+    {
       "slug": "thinkm-miaps-hybrid-path-traversal-sqli-cve-2026-157206-157205",
       "title": "thinkm MiAPS Hybrid unauthenticated path traversal, SQL injection, and directory listing (CVE-2026-157206, CVE-2026-157205)",
       "url": "https://pwn.watch/i/thinkm-miaps-hybrid-path-traversal-sqli-cve-2026-157206-157205",
@@ -286,65 +331,27 @@
       ]
     },
     {
-      "slug": "wing-ftp-server-lua-session-privesc-cve-2026-149663",
-      "title": "Wing FTP Server Lua session file injection allows root privilege escalation (CVE-2026-149663, CVSS 9.4)",
-      "url": "https://pwn.watch/i/wing-ftp-server-lua-session-privesc-cve-2026-149663",
+      "slug": "tz-portfolio-joomla-unauth-sqli-cve-2026-157923-157948",
+      "title": "TZ Portfolio / TZ Portfolio+ (Joomla): critical unauthenticated SQL injection and backend code execution (CVE-2026-157923, CVE-2026-157948, CVE-2026-157926)",
+      "url": "https://pwn.watch/i/tz-portfolio-joomla-unauth-sqli-cve-2026-157923-157948",
       "severity": "critical",
       "patchStatus": "patched",
-      "product": "Wing FTP Server",
-      "summary": "CERT Polska disclosed CVE-2026-149663 (CVSS 4.0 9.4 Critical) in Wing FTP Server versions before 8.2.7. The web panel stores session files in Lua format and loads them with loadfile() without escaping their contents, executing any data written into a session file as code. Because",
+      "product": "TZ Portfolio+ and TZ Portfolio Joomla extensions (TemPlaza)",
+      "summary": "On December 28, 2026, Joomla's security team published advisories for TemPlaza's TZ Portfolio+ (1.0.0–2.7.5) and TZ Portfolio (4.0.0–5.0.1) extensions. CVE-2026-157923 (CVSS 4.0 9.3 Critical, TZ Portfolio+) and CVE-2026-157948 (CVSS 4.0 9.3 Critical, TZ Portfolio) are unauthentic",
       "cveIds": [
-        "CVE-2026-149663"
+        "CVE-2026-157923",
+        "CVE-2026-157948",
+        "CVE-2026-157926"
       ],
       "startedAt": "2026-12-28",
-      "updatedAt": "2026-12-28T11:18:00Z",
-      "tags": [
-        "wing-ftp",
-        "file-transfer",
-        "privilege-escalation",
-        "rce"
-      ]
-    },
-    {
-      "slug": "cacti-nginx-auth-bypass-admin-account-ghsa-qpc4-4j9q-wc9g",
-      "title": "Cacti 1.2.0–1.2.31 unauthenticated auth bypass lets attackers create admin accounts on nginx + PHP-FPM",
-      "url": "https://pwn.watch/i/cacti-nginx-auth-bypass-admin-account-ghsa-qpc4-4j9q-wc9g",
-      "severity": "critical",
-      "patchStatus": "unpatched",
-      "product": "Cacti (with nginx + PHP-FPM without file existence check)",
-      "summary": "A critical authentication bypass (GHSA-qpc4-4j9q-wc9g, CVSS 3.1: 9.8) in Cacti 1.2.0 through 1.2.31 (and develop) allows an unauthenticated remote attacker to create a permanent administrator account and read monitored devices' SNMP community strings when Cacti runs behind nginx ",
-      "cveIds": [],
-      "startedAt": "2026-12-27",
-      "updatedAt": "2026-12-28T06:20:00Z",
+      "updatedAt": "2026-12-28T15:18:00Z",
       "tags": [
         "php",
-        "linux",
-        "cacti",
-        "nginx",
-        "auth-bypass",
-        "snmp"
-      ]
-    },
-    {
-      "slug": "easypanel-wordpress-trpc-cmdi-cve-2026-160325",
-      "title": "Easypanel WordPress tRPC OS command injection with public exploit, fixed in 2.32.2 (CVE-2026-160325)",
-      "url": "https://pwn.watch/i/easypanel-wordpress-trpc-cmdi-cve-2026-160325",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "Easypanel",
-      "summary": "CVE-2026-160325 is a critical OS command injection vulnerability in Easypanel 2.0 through 2.32.0 affecting the WordPress tRPC procedures (`services.wordpress.activatePlugin`, `createUser`, `optionAdd`, and `installPlugin`) via the `name`, `roles`, `display_name`, and `value` para",
-      "cveIds": [
-        "CVE-2026-160325"
-      ],
-      "startedAt": "2026-12-27",
-      "updatedAt": "2026-12-28T00:18:00Z",
-      "tags": [
-        "docker",
-        "hosting",
-        "wordpress",
-        "command-injection",
-        "rce",
-        "poc"
+        "joomla",
+        "sql-injection",
+        "unauthenticated",
+        "authz-bypass",
+        "rce"
       ]
     }
   ]

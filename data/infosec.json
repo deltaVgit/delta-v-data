@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-28T15:05:02Z",
+  "updatedAt": "2026-12-28T21:34:59Z",
   "kev": [
+    {
+      "cve": "CVE-2026-152654",
+      "product": "SMA1000 Appliances",
+      "vendor": "SonicWall",
+      "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "dateAdded": "2026-12-28",
+      "dueDate": "2026-12-31",
+      "knownRansomware": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-139968",
+      "product": "Movable Type",
+      "vendor": "Six Apart",
+      "name": "Six Apart Movable Type Code Injection Vulnerability",
+      "dateAdded": "2026-12-28",
+      "dueDate": "2026-12-31",
+      "knownRansomware": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-155261",
+      "product": "Rocket Terminal Emulator",
+      "vendor": "Rocket Software",
+      "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+      "dateAdded": "2026-12-28",
+      "dueDate": "2026-12-31",
+      "knownRansomware": "Unknown"
+    },
     {
       "cve": "CVE-2026-156442",
       "product": "CatDV",
@@ -99,33 +126,6 @@
       "dateAdded": "2026-12-18",
       "dueDate": "2026-12-21",
       "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-146859",
-      "product": "MiCollab",
-      "vendor": "Mitel",
-      "name": "Mitel MiCollab OS Command Injection Vulnerability",
-      "dateAdded": "2026-12-18",
-      "dueDate": "2026-12-21",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-146857",
-      "product": "MiCollab",
-      "vendor": "Mitel",
-      "name": "Mitel MiCollab SQL Injection Vulnerability",
-      "dateAdded": "2026-12-18",
-      "dueDate": "2026-12-21",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-155117",
-      "product": "MiCollab",
-      "vendor": "Mitel",
-      "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
-      "dateAdded": "2026-12-18",
-      "dueDate": "2026-12-21",
-      "knownRansomware": "Unknown"
     }
   ],
   "cves": [
@@ -220,7 +220,7 @@
       "domain": "leaked.cx",
       "date": "2026-12-27",
       "count": 327296,
-      "data": "Email addresses, Geographic locations, IP addresses, Passwords, Private messages"
+      "data": "Email addresses, Geographic locations, Passwords, Private messages, Usernames"
     },
     {
       "name": "MR",
