@@ -1,20 +1,20 @@
 {
   "source": "pwn.watch",
-  "updatedAt": "2026-12-27T19:20:00Z",
-  "generatedAt": "2026-12-27T19:34:59Z",
+  "updatedAt": "2026-12-28T01:15:00Z",
+  "generatedAt": "2026-12-28T02:05:01Z",
   "stats": {
-    "total": 1380,
-    "live": 680,
-    "patchLive": 408,
-    "breachLive": 224,
+    "total": 1400,
+    "live": 700,
+    "patchLive": 426,
+    "breachLive": 226,
     "supplyLive": 48,
-    "criticalLive": 264,
-    "unpatchedLive": 55,
-    "partialLive": 159,
-    "patchedLive": 357,
-    "patchCriticalLive": 228,
-    "patchUnpatchedLive": 36,
-    "patchPartialLive": 39
+    "criticalLive": 269,
+    "unpatchedLive": 56,
+    "partialLive": 165,
+    "patchedLive": 370,
+    "patchCriticalLive": 233,
+    "patchUnpatchedLive": 37,
+    "patchPartialLive": 43
   },
   "supply": [
     {
@@ -219,6 +219,48 @@
   ],
   "patch": [
     {
+      "slug": "easypanel-wordpress-trpc-cmdi-cve-2026-160325",
+      "title": "Easypanel WordPress tRPC OS command injection with public exploit, fixed in 2.32.2 (CVE-2026-160325)",
+      "url": "https://pwn.watch/i/easypanel-wordpress-trpc-cmdi-cve-2026-160325",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "Easypanel",
+      "summary": "CVE-2026-160325 is a critical OS command injection vulnerability in Easypanel 2.0 through 2.32.0 affecting the WordPress tRPC procedures (`services.wordpress.activatePlugin`, `createUser`, `optionAdd`, and `installPlugin`) via the `name`, `roles`, `display_name`, and `value` para",
+      "cveIds": [
+        "CVE-2026-160325"
+      ],
+      "startedAt": "2026-12-27",
+      "updatedAt": "2026-12-28T00:18:00Z",
+      "tags": [
+        "docker",
+        "hosting",
+        "wordpress",
+        "command-injection",
+        "rce",
+        "poc"
+      ]
+    },
+    {
+      "slug": "halopsa-halo2shell-unauth-rce-zero-day-dec-2026",
+      "title": "HaloPSA 'Halo2Shell' unauthenticated RCE zero-day chain hits MSP platform (no CVE yet)",
+      "url": "https://pwn.watch/i/halopsa-halo2shell-unauth-rce-zero-day-dec-2026",
+      "severity": "critical",
+      "patchStatus": "partial",
+      "product": "HaloPSA",
+      "summary": "On December 27, 2026 (~20:35 UTC), an independent researcher published a working unauthenticated exploit chain dubbed 'Halo2Shell' targeting HaloPSA (tested against 2.250.112; no CVE assigned yet). An anonymous POST to /api/tickets with Slack-import flags (_importtype=slack) bypa",
+      "cveIds": [],
+      "startedAt": "2026-12-27",
+      "updatedAt": "2026-12-28T01:15:00Z",
+      "tags": [
+        "hosting",
+        "dotnet",
+        "msp",
+        "zero-day",
+        "rce",
+        "sql-injection"
+      ]
+    },
+    {
       "slug": "easydiscuss-joomla-sqli-admin-bypass-cve-2026-156692-155584",
       "title": "EasyDiscuss (Joomla): unauthenticated SQL injection and admin controller access (CVE-2026-156692, CVE-2026-155584)",
       "url": "https://pwn.watch/i/easydiscuss-joomla-sqli-admin-bypass-cve-2026-156692-155584",
@@ -305,50 +347,6 @@
         "account-takeover",
         "unauthenticated",
         "hardcoded-credentials"
-      ]
-    },
-    {
-      "slug": "portabase-legacy-backup-master-key-cve-2026-160449",
-      "title": "Portabase 1.38.0–1.39.2 exposes instance master key via legacy backup restore (CVE-2026-160449)",
-      "url": "https://pwn.watch/i/portabase-legacy-backup-master-key-cve-2026-160449",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "Portabase (Portabase/portabase)",
-      "summary": "Portabase 1.38.0 before 1.39.3 sends the instance master key to backup agents (encrypted with the agent's own key) when restoring backups encrypted before 1.38.0. Because an organization manager can view their own agent key, a manager in one tenant can recover the shared instance",
-      "cveIds": [
-        "CVE-2026-160449"
-      ],
-      "startedAt": "2026-12-26",
-      "updatedAt": "2026-12-27T05:15:00Z",
-      "tags": [
-        "node",
-        "docker",
-        "hosting",
-        "database",
-        "backup",
-        "self-hosted"
-      ]
-    },
-    {
-      "slug": "pruvasoft-apinizer-api-gw-auth-bypass-cve-2026-160189-160191",
-      "title": "PruvaSoft Apinizer API Gateway: three critical authentication bypass flaws (CVE-2026-160189–160191)",
-      "url": "https://pwn.watch/i/pruvasoft-apinizer-api-gw-auth-bypass-cve-2026-160189-160191",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "PruvaSoft Apinizer API Gateway",
-      "summary": "Turkey's national CERT (TR-CERT / USOM, advisory TR-26-1820) published three critical authentication bypass vulnerabilities affecting PruvaSoft Apinizer API Gateway versions before 2027.01.02: a hard-coded cryptographic key in the Manager (CVE-2026-160191, CVSS 9.8), missing auth",
-      "cveIds": [
-        "CVE-2026-160189",
-        "CVE-2026-160190",
-        "CVE-2026-160191"
-      ],
-      "startedAt": "2026-12-26",
-      "updatedAt": "2026-12-26T14:20:00Z",
-      "tags": [
-        "api",
-        "auth-bypass",
-        "hardcoded-credentials",
-        "unauthenticated"
       ]
     }
   ]

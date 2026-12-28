@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:34:59Z",
+  "updatedAt": "2026-12-28T02:05:01Z",
   "kev": [
     {
       "cve": "CVE-2026-156442",
@@ -130,88 +130,88 @@
   ],
   "cves": [
     {
-      "id": "CVE-2026-110683",
+      "id": "CVE-2026-144285",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "description": "Netis Systems MW5360 Router contains a hidden, undocumented function in its web management interface, which could allow an unauthenticated remote attacker to gain full administrative control of the device, execute arbitr",
+      "published": "2026-12-18T00:17:47.107"
+    },
+    {
+      "id": "CVE-2026-155178",
+      "severity": "CRITICAL",
+      "score": 9.9,
+      "description": "A vulnerability was found in DrayTek Vigor2960 1.5.1.6. This vulnerability affects the function app_guest_export of the file /cgi-bin/mainfunction.cgi. Performing a manipulation of the argument filename results in heap-b",
+      "published": "2026-12-18T00:17:47.677"
+    },
+    {
+      "id": "CVE-2026-155036",
       "severity": "CRITICAL",
       "score": 9.8,
-      "description": "The RSVPMaker plugin for WordPress is vulnerable to unauthorized modification of data that can lead to privilege escalation due to a missing capability check in all versions up to, and including, 12.3.7 This makes it pos",
-      "published": "2026-12-17T15:21:18.517"
+      "description": "Template::Plugin::String versions before 3.107 for Perl allow request data passed to String() to select output filters that run code. Template::Plugin::String provides an object interface for string manipulation in templ",
+      "published": "2026-12-18T01:17:49.830"
     },
     {
-      "id": "CVE-2026-149334",
+      "id": "CVE-2026-155035",
       "severity": "CRITICAL",
-      "score": 9.2,
-      "description": "Joomla Extension - joomboost.com - SQL injection in lead notifier in JoomCRM extension 1.0.0-6.4.9 - The lead notifier used form field values in SQL statements.",
-      "published": "2026-12-17T00:18:41.343"
+      "score": 9.8,
+      "description": "Template::Provider versions before 3.107 for Perl write and load compiled templates outside COMPILE_DIR via parent-directory elements in a template name. Template::Provider loads and compiles templates. The compiled file",
+      "published": "2026-12-18T01:17:49.720"
     },
     {
-      "id": "CVE-2026-114738",
+      "id": "CVE-2026-134911",
+      "severity": "CRITICAL",
+      "score": 9.8,
+      "description": "DPS Telecom NetGuardian 832A G5 associates web administrative authorization with the apparent source network address rather than a unique authenticated session. Another client whose requests appear to originate from an a",
+      "published": "2026-12-18T01:17:46.360"
+    },
+    {
+      "id": "CVE-2026-134905",
+      "severity": "CRITICAL",
+      "score": 9.8,
+      "description": "Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT ships with hard-coded credentials for the administrative interface, including the super-user credential and the administrator credential. An attacker who knows or guesses these crede",
+      "published": "2026-12-18T00:17:46.133"
+    },
+    {
+      "id": "CVE-2026-155037",
+      "severity": "CRITICAL",
+      "score": 9.1,
+      "description": "Template::App::ttree versions before 3.107 for Perl keep the setuid bit after a failed chown with --preserve and write through destination symlinks with --link. Template::App::ttree is the backend of the ttree command, w",
+      "published": "2026-12-18T01:17:49.933"
+    },
+    {
+      "id": "CVE-2026-155034",
+      "severity": "CRITICAL",
+      "score": 9.1,
+      "description": "Template::Stash::XS versions before 3.107 for Perl read freed memory when code run during a variable lookup frees the value being read. Template::Stash::XS is the default XS implementation of the Template Toolkit variabl",
+      "published": "2026-12-18T01:17:49.600"
+    },
+    {
+      "id": "CVE-2026-149190",
       "severity": "HIGH",
       "score": 8.8,
-      "description": "A flaw was found in the tackle2-hub component of the Migration Toolkit for Applications. The bucket content API does not validate that user-supplied paths remain inside the bucket directory. An authenticated user with lo",
-      "published": "2026-12-17T15:21:21.283"
+      "description": "DPS Telecom NetGuardian 832A G5 does not cryptographically verify the authenticity of firmware images before installation. An authenticated attacker with firmware update privileges could install a modified firmware image",
+      "published": "2026-12-18T01:17:49.420"
     },
     {
-      "id": "CVE-2024-8928",
+      "id": "CVE-2026-142704",
       "severity": "HIGH",
       "score": 8.7,
-      "description": "Temporary files left behind by aborted requests can fill the disk. PHP stores uploaded files and buffered request bodies in temporary files before the script starts. The CGI, FPM and LiteSpeed SAPIs skip request shutdown",
-      "published": "2026-12-17T15:21:11.203"
+      "description": "The VQL function collect_client() accepts org_id. When set, it calls SwitchDefaultOrg() on the query's shared ServerACLManager before any validation and never restores it. Every later permission check in the same query (",
+      "published": "2026-12-18T01:17:47.250"
     },
     {
-      "id": "CVE-2026-149339",
+      "id": "CVE-2026-142705",
       "severity": "HIGH",
-      "score": 8.6,
-      "description": "Joomla Extension - joomboost.com - Stored XSS in names, descriptions, social links and custom fields in JoomCRM extension 1.0.0-6.4.9 - Names, descriptions and social links in item headers, lists, print views and reports",
-      "published": "2026-12-17T00:18:41.583"
+      "score": 8.7,
+      "description": "Release 0.77.4 added two gRPC methods for the remote filestore, FSWriteBuffer and FSDelete. Their permission check lists READ_RESULTS next to DATASTORE_ACCESS, and checkToken treats the listed permissions as alternatives",
+      "published": "2026-12-18T00:17:46.687"
     },
     {
-      "id": "CVE-2025-71501",
+      "id": "CVE-2026-144495",
       "severity": "HIGH",
-      "score": 7.8,
-      "description": "Graphviz through 16.1.3 contains a heap-based buffer overflow vulnerability in the ortho edge router that allows attackers to write out of bounds via invalid trapezoids. Attackers can supply a crafted DOT file with splin",
-      "published": "2026-12-17T15:21:16.430"
-    },
-    {
-      "id": "CVE-2025-71500",
-      "severity": "HIGH",
-      "score": 7.8,
-      "description": "Graphviz before 16.1.1 contains a heap-based buffer overflow in the ortho edge router, where make_new_monotone_poly writes past fixed four-element vnext and vpos arrays. Attackers can supply a crafted DOT graph with spli",
-      "published": "2026-12-17T15:21:16.227"
-    },
-    {
-      "id": "CVE-2025-71499",
-      "severity": "HIGH",
-      "score": 7.8,
-      "description": "Graphviz before 16.1.1 contains a heap-based buffer overflow vulnerability in the dot layout engine because make_aux_edge in lib/dotgen/position.c clamps overlong auxiliary edge lengths instead of failing. Attackers can ",
-      "published": "2026-12-17T15:21:16.027"
-    },
-    {
-      "id": "CVE-2025-71496",
-      "severity": "HIGH",
-      "score": 7.8,
-      "description": "Graphviz before 16.1.1 contains a heap buffer overflow vulnerability in deriveClusters in lib/pack/ccomps.c that reuses an ordinary node when a cluster shares its name. Attackers can supply a crafted DOT graph with packm",
-      "published": "2026-12-17T15:21:15.430"
-    },
-    {
-      "id": "CVE-2025-71493",
-      "severity": "HIGH",
-      "score": 7.8,
-      "description": "Graphviz through 16.1.3 contains a use-after-free vulnerability in the collapse_sets function in lib/dotgen/rank.c that mishandles ordering of clusters and rank sets sharing a node. Attackers can supply a crafted DOT gra",
-      "published": "2026-12-17T15:21:14.840"
-    },
-    {
-      "id": "CVE-2025-71490",
-      "severity": "HIGH",
-      "score": 7.8,
-      "description": "Graphviz before 14.1.4 contains a use-after-free vulnerability in dot_position in lib/dotgen/position.c that ignores dot_concentrate failures and continues positioning with inconsistent rank lists. Attackers can supply a",
-      "published": "2026-12-17T15:21:14.223"
-    },
-    {
-      "id": "CVE-2025-71488",
-      "severity": "HIGH",
-      "score": 7.8,
-      "description": "Graphviz before 16.1.1 contains a use-after-free vulnerability in the flat_edges function of lib/dotgen/flat.c that allows attackers to access freed heap memory through inconsistent rank creation. Attackers can supply a ",
-      "published": "2026-12-17T15:21:13.827"
+      "score": 8.2,
+      "description": "DPS Telecom NetGuardian 832A G5 contains a stack based buffer overflow in its HTTP request processing. An unauthenticated remote attacker could submit a crafted request to corrupt stack memory and restart the device. The",
+      "published": "2026-12-18T01:17:47.790"
     }
   ],
   "breaches": [
