@@ -1,19 +1,19 @@
 {
   "source": "pwn.watch",
-  "updatedAt": "2026-12-28T01:15:00Z",
-  "generatedAt": "2026-12-28T02:05:01Z",
+  "updatedAt": "2026-12-28T08:20:00Z",
+  "generatedAt": "2026-12-28T08:34:59Z",
   "stats": {
-    "total": 1400,
-    "live": 700,
-    "patchLive": 426,
-    "breachLive": 226,
-    "supplyLive": 48,
-    "criticalLive": 269,
-    "unpatchedLive": 56,
-    "partialLive": 165,
-    "patchedLive": 370,
-    "patchCriticalLive": 233,
-    "patchUnpatchedLive": 37,
+    "total": 1426,
+    "live": 726,
+    "patchLive": 450,
+    "breachLive": 227,
+    "supplyLive": 49,
+    "criticalLive": 280,
+    "unpatchedLive": 58,
+    "partialLive": 166,
+    "patchedLive": 393,
+    "patchCriticalLive": 244,
+    "patchUnpatchedLive": 38,
     "patchPartialLive": 43
   },
   "supply": [
@@ -219,6 +219,48 @@
   ],
   "patch": [
     {
+      "slug": "thinkm-miaps-hybrid-path-traversal-sqli-cve-2026-157206-157205",
+      "title": "thinkm MiAPS Hybrid unauthenticated path traversal, SQL injection, and directory listing (CVE-2026-157206, CVE-2026-157205)",
+      "url": "https://pwn.watch/i/thinkm-miaps-hybrid-path-traversal-sqli-cve-2026-157206-157205",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "thinkm MiAPS Hybrid (MiAPS Enterprise Server)",
+      "summary": "Two critical and high-severity unauthenticated vulnerabilities assigned by South Korea's Financial Security Institute (FSI) affect thinkm MiAPS Hybrid (MiAPS Enterprise Server 5.0.0 before 5.1.0). CVE-2026-157206 (CVSS 4.0: 9.3 Critical) combines absolute path traversal (CWE-37) ",
+      "cveIds": [
+        "CVE-2026-157206",
+        "CVE-2026-157205"
+      ],
+      "startedAt": "2026-12-28",
+      "updatedAt": "2026-12-28T07:15:00Z",
+      "tags": [
+        "path-traversal",
+        "sql-injection",
+        "unauthenticated",
+        "information-disclosure",
+        "south-korea"
+      ]
+    },
+    {
+      "slug": "cacti-nginx-auth-bypass-admin-account-ghsa-qpc4-4j9q-wc9g",
+      "title": "Cacti 1.2.0–1.2.31 unauthenticated auth bypass lets attackers create admin accounts on nginx + PHP-FPM",
+      "url": "https://pwn.watch/i/cacti-nginx-auth-bypass-admin-account-ghsa-qpc4-4j9q-wc9g",
+      "severity": "critical",
+      "patchStatus": "unpatched",
+      "product": "Cacti (with nginx + PHP-FPM without file existence check)",
+      "summary": "A critical authentication bypass (GHSA-qpc4-4j9q-wc9g, CVSS 3.1: 9.8) in Cacti 1.2.0 through 1.2.31 (and develop) allows an unauthenticated remote attacker to create a permanent administrator account and read monitored devices' SNMP community strings when Cacti runs behind nginx ",
+      "cveIds": [],
+      "startedAt": "2026-12-27",
+      "updatedAt": "2026-12-28T06:20:00Z",
+      "tags": [
+        "php",
+        "linux",
+        "cacti",
+        "nginx",
+        "auth-bypass",
+        "snmp"
+      ]
+    },
+    {
       "slug": "easypanel-wordpress-trpc-cmdi-cve-2026-160325",
       "title": "Easypanel WordPress tRPC OS command injection with public exploit, fixed in 2.32.2 (CVE-2026-160325)",
       "url": "https://pwn.watch/i/easypanel-wordpress-trpc-cmdi-cve-2026-160325",
@@ -250,7 +292,7 @@
       "summary": "On December 27, 2026 (~20:35 UTC), an independent researcher published a working unauthenticated exploit chain dubbed 'Halo2Shell' targeting HaloPSA (tested against 2.250.112; no CVE assigned yet). An anonymous POST to /api/tickets with Slack-import flags (_importtype=slack) bypa",
       "cveIds": [],
       "startedAt": "2026-12-27",
-      "updatedAt": "2026-12-28T01:15:00Z",
+      "updatedAt": "2026-12-28T08:20:00Z",
       "tags": [
         "hosting",
         "dotnet",
@@ -258,6 +300,28 @@
         "zero-day",
         "rce",
         "sql-injection"
+      ]
+    },
+    {
+      "slug": "magic-change-password-root-ato-cve-2026-160675",
+      "title": "Magic before 24.5.19 allows unauthenticated root account takeover via change-password endpoint (CVE-2026-160675)",
+      "url": "https://pwn.watch/i/magic-change-password-root-ato-cve-2026-160675",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "Magic (`polterguy/magic`)",
+      "summary": "In Magic (`polterguy/magic`) before 24.5.19, the `magic.auth.change-password` slot resets passwords without verifying the current password or role. Attackers can self-register as `root` to obtain a server-signed token and call `PUT /magic/system/auth/change-password` to take over",
+      "cveIds": [
+        "CVE-2026-160675"
+      ],
+      "startedAt": "2026-12-27",
+      "updatedAt": "2026-12-28T03:18:00Z",
+      "tags": [
+        "dotnet",
+        "ai",
+        "account-takeover",
+        "auth-bypass",
+        "password-reset",
+        "unauthenticated"
       ]
     },
     {
@@ -282,71 +346,6 @@
         "auth-bypass",
         "unauthenticated",
         "incomplete-fix"
-      ]
-    },
-    {
-      "slug": "js-jobs-joomla-sqli-resume-takeover-cve-2026-156691-156686",
-      "title": "JS Jobs (Joomla): unauthenticated SQL injection and resume takeover (CVE-2026-156691, CVE-2026-156687, CVE-2026-156686, CVE-2026-156685)",
-      "url": "https://pwn.watch/i/js-jobs-joomla-sqli-resume-takeover-cve-2026-156691-156686",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "JS Jobs Joomla extension (Joomsky)",
-      "summary": "NVD published four high- and critical-severity vulnerabilities in Joomsky's JS Jobs Joomla extension versions 1.0.0 through 1.5.9 (137,666 downloads listed on the vendor page): unauthenticated SQL injection in checkbox and multi-select custom job field filters on PHP below 8.1 (C",
-      "cveIds": [
-        "CVE-2026-156691",
-        "CVE-2026-156687",
-        "CVE-2026-156685",
-        "CVE-2026-156686"
-      ],
-      "startedAt": "2026-12-26",
-      "updatedAt": "2026-12-26T20:18:00Z",
-      "tags": [
-        "php",
-        "joomla",
-        "sql-injection",
-        "unauthenticated",
-        "idor"
-      ]
-    },
-    {
-      "slug": "kotori-http-export-eval-rce-cve-2026-160222",
-      "title": "Kotori: unauthenticated Python RCE via eval injection in HTTP export API (CVE-2026-160222)",
-      "url": "https://pwn.watch/i/kotori-http-export-eval-rce-cve-2026-160222",
-      "severity": "critical",
-      "patchStatus": "partial",
-      "product": "Kotori (daq-tools/kotori)",
-      "summary": "Kotori (daq-tools/kotori) through 0.29.1 contains an unauthenticated eval injection vulnerability (CVE-2026-160222, CWE-95) in get_timedelta(). Supplying crafted non-date values in the from or to query parameters of the HTTP export data endpoint—or via the PNG plot theme paramete",
-      "cveIds": [
-        "CVE-2026-160222"
-      ],
-      "startedAt": "2026-12-26",
-      "updatedAt": "2026-12-26T15:20:00Z",
-      "tags": [
-        "python",
-        "rce",
-        "unauthenticated",
-        "iot"
-      ]
-    },
-    {
-      "slug": "opensign-email-default-password-ato-cve-2026-160414",
-      "title": "OpenSign through 3.3.3 allows unauthenticated contact account takeover using email as default password (CVE-2026-160414)",
-      "url": "https://pwn.watch/i/opensign-email-default-password-ato-cve-2026-160414",
-      "severity": "critical",
-      "patchStatus": "unpatched",
-      "product": "OpenSign (contact login / loginuser)",
-      "summary": "On Dec 26, 2026, VulnCheck and NVD published CVE-2026-160414 (CVSS 4.0 9.3 / 3.1 9.1 Critical) affecting OpenSign through 3.3.3. Contact-creation and editing handlers set a contact's default password to their own email address, allowing unauthenticated attackers to sign in via /a",
-      "cveIds": [
-        "CVE-2026-160414"
-      ],
-      "startedAt": "2026-12-26",
-      "updatedAt": "2026-12-26T23:20:00Z",
-      "tags": [
-        "node",
-        "auth-bypass",
-        "account-takeover",
-        "unauthenticated",
-        "hardcoded-credentials"
       ]
     }
   ]
