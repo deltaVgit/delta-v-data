@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T09:30:34Z",
+  "updated_at": "2026-12-28T09:45:35Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "SKY",
-        "name": "Sky",
-        "price": 0.044951,
-        "change_24h": 1.11,
+        "symbol": "LEO",
+        "name": "LEO Token",
+        "price": 8.98,
+        "change_24h": 0.93,
         "asset": "crypto"
       },
       {
-        "symbol": "LEO",
-        "name": "LEO Token",
-        "price": 8.99,
-        "change_24h": 0.96,
+        "symbol": "SKY",
+        "name": "Sky",
+        "price": 0.044676,
+        "change_24h": 0.55,
         "asset": "crypto"
       },
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 84.31,
-        "change_24h": 0.26,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "USD0",
-        "name": "Usual USD",
-        "price": 0.998589,
-        "change_24h": 0.06,
+        "price": 84.3,
+        "change_24h": 0.42,
         "asset": "crypto"
       },
       {
         "symbol": "USDD",
         "name": "USDD",
-        "price": 0.996662,
-        "change_24h": 0.02,
+        "price": 0.996402,
+        "change_24h": 0.1,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "USD0",
+        "name": "Usual USD",
+        "price": 0.998551,
+        "change_24h": 0.06,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.056047,
-        "change_24h": -12.0,
+        "price": 0.055897,
+        "change_24h": -13.11,
         "asset": "crypto"
       },
       {
         "symbol": "ARB",
         "name": "Arbitrum",
-        "price": 0.096313,
-        "change_24h": -8.55,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.022714,
-        "change_24h": -7.34,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "price": 1.33,
-        "change_24h": -7.13,
+        "price": 0.095807,
+        "change_24h": -8.93,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.12122,
-        "change_24h": -6.88,
+        "price": 0.120727,
+        "change_24h": -7.54,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "price": 0.022713,
+        "change_24h": -7.16,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.08527,
+        "change_24h": -6.8,
         "asset": "crypto"
       }
     ]
