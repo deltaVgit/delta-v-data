@@ -1,78 +1,78 @@
 {
-  "updated_at": "2026-12-29T16:00:26Z",
+  "updated_at": "2026-12-29T16:15:23Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "IONQ",
         "name": "IonQ, Inc.",
-        "price": 32.93,
-        "change_24h": 11.36,
+        "price": 32.8,
+        "change_24h": 10.93,
         "asset": "equity"
       },
       {
-        "symbol": "TXG",
-        "name": "10x Genomics, Inc.",
-        "price": 75.95,
-        "change_24h": 7.3,
+        "symbol": "NGL",
+        "name": "NGL ENERGY PARTNERS LP",
+        "price": 16.65,
+        "change_24h": 8.19,
         "asset": "equity"
       },
       {
         "symbol": "USAR",
         "name": "USA Rare Earth, Inc.",
-        "price": 7.3399,
-        "change_24h": 6.46,
+        "price": 7.365,
+        "change_24h": 6.82,
         "asset": "equity"
       },
       {
-        "symbol": "RGTI",
-        "name": "Rigetti Computing, Inc.",
-        "price": 10.87,
-        "change_24h": 6.22,
+        "symbol": "TXG",
+        "name": "10x Genomics, Inc.",
+        "price": 75.08,
+        "change_24h": 6.06,
         "asset": "equity"
       },
       {
-        "symbol": "NLST",
-        "name": "Netlist, Inc.",
-        "price": 6.59,
-        "change_24h": 5.44,
+        "symbol": "MRNA",
+        "name": "Moderna, Inc.",
+        "price": 248.95,
+        "change_24h": 6.02,
         "asset": "equity"
       }
     ],
     "losers": [
       {
+        "symbol": "MAAS",
+        "name": "Maase Inc.",
+        "price": 13.39,
+        "change_24h": -34.14,
+        "asset": "equity"
+      },
+      {
         "symbol": "AGLT",
         "name": "Agility Robotics, Inc.",
-        "price": 14.84,
-        "change_24h": -6.41,
+        "price": 14.95,
+        "change_24h": -5.77,
         "asset": "equity"
       },
       {
         "symbol": "SITM",
         "name": "SiTime Corporation",
-        "price": 150.29,
-        "change_24h": -4.97,
+        "price": 150.02,
+        "change_24h": -5.14,
         "asset": "equity"
       },
       {
         "symbol": "ALAB",
         "name": "Astera Labs, Inc.",
-        "price": 199.6,
-        "change_24h": -4.43,
+        "price": 198.1,
+        "change_24h": -5.15,
         "asset": "equity"
       },
       {
-        "symbol": "FIGR",
-        "name": "Figure Technology Solutions, In",
-        "price": 25.05,
-        "change_24h": -4.19,
-        "asset": "equity"
-      },
-      {
-        "symbol": "BILI",
-        "name": "Bilibili Inc.",
-        "price": 11.8,
-        "change_24h": -4.07,
+        "symbol": "CIFR",
+        "name": "Cipher Digital Inc.",
+        "price": 6.97,
+        "change_24h": -4.26,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.095181,
-        "change_24h": 10.46,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 37.2,
-        "change_24h": 10.34,
+        "price": 0.096067,
+        "change_24h": 13.25,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.98,
-        "change_24h": 9.09,
+        "price": 4.99,
+        "change_24h": 9.34,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 36.67,
+        "change_24h": 9.01,
         "asset": "crypto"
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.003437,
-        "change_24h": 8.84,
+        "price": 0.003434,
+        "change_24h": 8.7,
         "asset": "crypto"
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.059273,
-        "change_24h": 7.72,
+        "price": 0.058939,
+        "change_24h": 6.93,
         "asset": "crypto"
       }
     ],
@@ -120,35 +120,35 @@
         "symbol": "RAIN",
         "name": "Rain",
         "price": 0.001532,
-        "change_24h": -5.08,
+        "change_24h": -5.07,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 2.46,
-        "change_24h": -3.32,
+        "change_24h": -3.1,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.022062,
-        "change_24h": -2.31,
+        "price": 0.022021,
+        "change_24h": -2.59,
         "asset": "crypto"
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price": 0.046129,
-        "change_24h": -1.88,
+        "price": 0.045845,
+        "change_24h": -2.52,
         "asset": "crypto"
       },
       {
-        "symbol": "SKY",
-        "name": "Sky",
-        "price": 0.043682,
-        "change_24h": -1.7,
+        "symbol": "FIGR_HELOC",
+        "name": "Figure Heloc",
+        "price": 1.02,
+        "change_24h": -1.68,
         "asset": "crypto"
       }
     ]
