@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:00:26Z",
+  "updated_at": "2026-12-29T12:15:20Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.003488,
-        "change_24h": 12.68,
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.096063,
+        "change_24h": 11.82,
         "asset": "crypto"
       },
       {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.095777,
-        "change_24h": 11.14,
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "price": 0.00348,
+        "change_24h": 11.69,
         "asset": "crypto"
       },
       {
         "symbol": "JST",
         "name": "JUST",
-        "price": 0.178055,
-        "change_24h": 5.81,
+        "price": 0.178282,
+        "change_24h": 5.78,
         "asset": "crypto"
       },
       {
         "symbol": "UNI",
         "name": "Uniswap",
         "price": 4.65,
-        "change_24h": 5.8,
+        "change_24h": 5.59,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 2.23,
-        "change_24h": 5.51,
+        "price": 2.24,
+        "change_24h": 5.28,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 2.47,
-        "change_24h": -3.12,
+        "symbol": "SKY",
+        "name": "Sky",
+        "price": 0.043649,
+        "change_24h": -3.49,
         "asset": "crypto"
       },
       {
-        "symbol": "SKY",
-        "name": "Sky",
-        "price": 0.043669,
-        "change_24h": -3.03,
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 2.47,
+        "change_24h": -2.91,
         "asset": "crypto"
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.054256,
-        "change_24h": -2.88,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LTC",
-        "name": "Litecoin",
-        "price": 39.82,
-        "change_24h": -1.73,
+        "price": 0.053872,
+        "change_24h": -2.59,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001563,
-        "change_24h": -1.4,
+        "price": 0.001554,
+        "change_24h": -2.08,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "XRP",
+        "name": "XRP",
+        "price": 0.753747,
+        "change_24h": -1.5,
         "asset": "crypto"
       }
     ]
