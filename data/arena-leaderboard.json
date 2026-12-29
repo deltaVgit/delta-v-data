@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "source": "lmarena-mirror+openrouter",
   "perf_meta": {
     "arena_pub": "2026-12-24",
@@ -96,70 +96,70 @@
       "rank": 1,
       "name": "DeepSeek V4.1 Flash 1214",
       "vendor": "deepseek",
-      "score": "118T",
+      "score": "125T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 2,
       "name": "DeepSeek V4.1 Flash 1017",
       "vendor": "deepseek",
-      "score": "29.1T",
+      "score": "27.6T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 3,
       "name": "Hy4.1 flash",
       "vendor": "tencent",
-      "score": "13.9T",
+      "score": "18.2T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 4,
       "name": "DeepSeek V4.1 Flash",
       "vendor": "deepseek",
-      "score": "10.4T",
+      "score": "9.95T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 5,
       "name": "GPT-6 Luna",
       "vendor": "openai",
-      "score": "7.69T",
+      "score": "7.54T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 6,
       "name": "GLM 5.3 Flash",
       "vendor": "z-ai",
-      "score": "6.52T",
+      "score": "6.59T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 7,
       "name": "Muse Ember 1.1",
       "vendor": "meta",
-      "score": "6.51T",
+      "score": "6.32T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 8,
       "name": "Kimi K3.1 Pro",
       "vendor": "moonshotai",
-      "score": "5.2T",
+      "score": "5.67T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 9,
       "name": "Claude Opus 5.5",
       "vendor": "anthropic",
-      "score": "4.98T",
+      "score": "4.58T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 10,
       "name": "Nemotron 3.5 Super VL (free)",
       "vendor": "nvidia",
-      "score": "3.56T",
+      "score": "3.41T",
       "metric": "usage_tokens_7d"
     }
   ]
