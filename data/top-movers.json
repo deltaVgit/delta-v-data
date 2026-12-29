@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T13:45:20Z",
+  "updated_at": "2026-12-29T14:00:24Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.003431,
-        "change_24h": 9.15,
+        "price": 0.003437,
+        "change_24h": 10.01,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.094057,
-        "change_24h": 8.68,
+        "price": 0.093174,
+        "change_24h": 7.44,
         "asset": "crypto"
       },
       {
         "symbol": "JST",
         "name": "JUST",
-        "price": 0.179102,
-        "change_24h": 5.15,
+        "price": 0.179006,
+        "change_24h": 5.25,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 2.24,
-        "change_24h": 4.46,
+        "price": 2.23,
+        "change_24h": 5.06,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.04011,
-        "change_24h": 4.4,
+        "price": 0.039991,
+        "change_24h": 4.97,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
+        "symbol": "FIGR_HELOC",
+        "name": "Figure Heloc",
+        "price": 1.011,
+        "change_24h": -6.06,
+        "asset": "crypto"
+      },
+      {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.043573,
-        "change_24h": -3.91,
+        "price": 0.043568,
+        "change_24h": -3.55,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 2.48,
-        "change_24h": -3.07,
+        "change_24h": -2.59,
         "asset": "crypto"
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price": 0.046128,
-        "change_24h": -2.73,
+        "price": 0.046153,
+        "change_24h": -2.09,
         "asset": "crypto"
       },
       {
         "symbol": "XRP",
         "name": "XRP",
-        "price": 0.751683,
-        "change_24h": -2.41,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "price": 67.46,
-        "change_24h": -2.38,
+        "price": 0.752513,
+        "change_24h": -1.78,
         "asset": "crypto"
       }
     ]
