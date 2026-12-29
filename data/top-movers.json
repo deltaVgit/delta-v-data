@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T09:15:33Z",
+  "updated_at": "2026-12-29T09:30:33Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.003443,
-        "change_24h": 12.5,
+        "price": 0.003455,
+        "change_24h": 11.97,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "UNI",
+        "name": "Uniswap",
+        "price": 4.69,
+        "change_24h": 5.67,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "price": 2.23,
-        "change_24h": 6.29,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "UNI",
-        "name": "Uniswap",
-        "price": 4.68,
-        "change_24h": 6.2,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "OKB",
-        "name": "OKB",
-        "price": 88.59,
-        "change_24h": 6.03,
+        "change_24h": 5.39,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.487516,
-        "change_24h": 5.85,
+        "price": 0.487569,
+        "change_24h": 5.21,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "JST",
+        "name": "JUST",
+        "price": 0.17717,
+        "change_24h": 5.16,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.06396,
-        "change_24h": -2.49,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "price": 0.054623,
-        "change_24h": -1.95,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.022137,
-        "change_24h": -1.73,
+        "price": 0.063618,
+        "change_24h": -4.07,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.04385,
-        "change_24h": -1.69,
+        "price": 0.043705,
+        "change_24h": -2.72,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.054791,
+        "change_24h": -2.24,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "price": 0.022239,
+        "change_24h": -2.12,
         "asset": "crypto"
       },
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 39.84,
-        "change_24h": -1.65,
+        "price": 39.92,
+        "change_24h": -2.05,
         "asset": "crypto"
       }
     ]
