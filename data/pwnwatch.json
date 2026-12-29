@@ -1,19 +1,19 @@
 {
   "source": "pwn.watch",
-  "updatedAt": "2026-12-28T21:15:00Z",
-  "generatedAt": "2026-12-28T21:34:59Z",
+  "updatedAt": "2026-12-29T03:20:00Z",
+  "generatedAt": "2026-12-29T04:05:03Z",
   "stats": {
-    "total": 1477,
-    "live": 777,
-    "patchLive": 490,
-    "breachLive": 236,
+    "total": 1493,
+    "live": 792,
+    "patchLive": 501,
+    "breachLive": 240,
     "supplyLive": 51,
-    "criticalLive": 297,
-    "unpatchedLive": 64,
+    "criticalLive": 301,
+    "unpatchedLive": 65,
     "partialLive": 169,
-    "patchedLive": 428,
-    "patchCriticalLive": 261,
-    "patchUnpatchedLive": 42,
+    "patchedLive": 438,
+    "patchCriticalLive": 265,
+    "patchUnpatchedLive": 43,
     "patchPartialLive": 45
   },
   "supply": [
@@ -219,6 +219,28 @@
   ],
   "patch": [
     {
+      "slug": "drytrix-timetracker-saml-auth-bypass-cve-2026-161356",
+      "title": "DRYTRIX TimeTracker 5.20.0–5.22.x SAML login authentication bypass (CVE-2026-161356)",
+      "url": "https://pwn.watch/i/drytrix-timetracker-saml-auth-bypass-cve-2026-161356",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "DRYTRIX TimeTracker",
+      "summary": "On Dec 29, 2026, VulnCheck, CVE.org, and NVD published CVE-2026-161356 (CVSS 4.0 9.3 Critical, CWE-288), an unauthenticated authentication bypass in the `login()` view of `app/routes/auth.py` in DRYTRIX TimeTracker 5.20.0 before 5.23.0 when `AUTH_METHOD` is set to `saml`. Remote ",
+      "cveIds": [
+        "CVE-2026-161356"
+      ],
+      "startedAt": "2026-12-29",
+      "updatedAt": "2026-12-29T03:20:00Z",
+      "tags": [
+        "python",
+        "auth-bypass",
+        "saml",
+        "unauthenticated",
+        "self-hosted",
+        "open-source"
+      ]
+    },
+    {
       "slug": "hitachi-content-platform-mqe-search-rce-cve-2026-160357",
       "title": "Hitachi Content Platform (HCP) unauthenticated RCE via MQE Search and Apache Solr (CVE-2026-160357)",
       "url": "https://pwn.watch/i/hitachi-content-platform-mqe-search-rce-cve-2026-160357",
@@ -230,7 +252,7 @@
         "CVE-2026-160357"
       ],
       "startedAt": "2026-12-28",
-      "updatedAt": "2026-12-28T21:15:00Z",
+      "updatedAt": "2026-12-29T00:18:00Z",
       "tags": [
         "java",
         "rce",
@@ -328,30 +350,6 @@
         "unauthenticated",
         "information-disclosure",
         "south-korea"
-      ]
-    },
-    {
-      "slug": "tz-portfolio-joomla-unauth-sqli-cve-2026-157923-157948",
-      "title": "TZ Portfolio / TZ Portfolio+ (Joomla): critical unauthenticated SQL injection and backend code execution (CVE-2026-157923, CVE-2026-157948, CVE-2026-157926)",
-      "url": "https://pwn.watch/i/tz-portfolio-joomla-unauth-sqli-cve-2026-157923-157948",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "TZ Portfolio+ and TZ Portfolio Joomla extensions (TemPlaza)",
-      "summary": "On December 28, 2026, Joomla's security team published advisories for TemPlaza's TZ Portfolio+ (1.0.0–2.7.5) and TZ Portfolio (4.0.0–5.0.1) extensions. CVE-2026-157923 (CVSS 4.0 9.3 Critical, TZ Portfolio+) and CVE-2026-157948 (CVSS 4.0 9.3 Critical, TZ Portfolio) are unauthentic",
-      "cveIds": [
-        "CVE-2026-157923",
-        "CVE-2026-157948",
-        "CVE-2026-157926"
-      ],
-      "startedAt": "2026-12-28",
-      "updatedAt": "2026-12-28T15:18:00Z",
-      "tags": [
-        "php",
-        "joomla",
-        "sql-injection",
-        "unauthenticated",
-        "authz-bypass",
-        "rce"
       ]
     }
   ]
