@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-29T14:45:22Z",
+  "updated_at": "2026-12-29T15:00:29Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "IONQ",
         "name": "IonQ, Inc.",
-        "price": 33.41,
-        "change_24h": 13.07,
+        "price": 34.12,
+        "change_24h": 15.39,
         "asset": "equity"
       },
       {
         "symbol": "USAR",
         "name": "USA Rare Earth, Inc.",
-        "price": 7.5797,
-        "change_24h": 9.93,
+        "price": 7.7482,
+        "change_24h": 12.37,
         "asset": "equity"
       },
       {
         "symbol": "RGTI",
         "name": "Rigetti Computing, Inc.",
-        "price": 11.07,
-        "change_24h": 8.26,
+        "price": 11.24,
+        "change_24h": 9.87,
         "asset": "equity"
       },
       {
-        "symbol": "YOU",
-        "name": "Clear Secure, Inc.",
-        "price": 61.66,
-        "change_24h": 6.1,
+        "symbol": "QBTS",
+        "name": "D-Wave Quantum Inc.",
+        "price": 9.43,
+        "change_24h": 8.14,
         "asset": "equity"
       },
       {
-        "symbol": "IREN",
-        "name": "IREN LIMITED",
-        "price": 14.88,
-        "change_24h": 6.51,
+        "symbol": "NGL",
+        "name": "NGL ENERGY PARTNERS LP",
+        "price": 16.25,
+        "change_24h": 5.59,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "MAAS",
         "name": "Maase Inc.",
-        "price": 14.7,
-        "change_24h": -27.69,
-        "asset": "equity"
-      },
-      {
-        "symbol": "MTSI",
-        "name": "MACOM Technology Solutions Hold",
-        "price": 226.94,
-        "change_24h": -5.32,
+        "price": 13.69,
+        "change_24h": -32.66,
         "asset": "equity"
       },
       {
         "symbol": "SITM",
         "name": "SiTime Corporation",
-        "price": 151.02,
-        "change_24h": -4.51,
+        "price": 150.28,
+        "change_24h": -4.98,
         "asset": "equity"
       },
       {
-        "symbol": "WEGZY",
-        "name": "Weg SA",
-        "price": 8.26,
-        "change_24h": 1.63,
+        "symbol": "LBTYA",
+        "name": "Liberty Global Ltd.",
+        "price": 11.86,
+        "change_24h": -4.16,
         "asset": "equity"
       },
       {
-        "symbol": "AGLT",
-        "name": "Agility Robotics, Inc.",
-        "price": 15.32,
-        "change_24h": -3.4,
+        "symbol": "LBTYK",
+        "name": "Liberty Global Ltd.",
+        "price": 11.72,
+        "change_24h": -4.09,
+        "asset": "equity"
+      },
+      {
+        "symbol": "MTSI",
+        "name": "MACOM Technology Solutions Hold",
+        "price": 230.12,
+        "change_24h": -3.98,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 37.72,
-        "change_24h": 14.8,
+        "price": 37.86,
+        "change_24h": 14.49,
         "asset": "crypto"
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.00344,
-        "change_24h": 9.12,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.094156,
-        "change_24h": 7.72,
+        "price": 0.00343,
+        "change_24h": 9.07,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 838.43,
-        "change_24h": 6.85,
+        "price": 841.34,
+        "change_24h": 6.95,
         "asset": "crypto"
       },
       {
-        "symbol": "JST",
-        "name": "JUST",
-        "price": 0.180279,
-        "change_24h": 6.23,
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.093634,
+        "change_24h": 6.9,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.040246,
+        "change_24h": 6.31,
         "asset": "crypto"
       }
     ],
@@ -127,28 +127,28 @@
         "symbol": "RAIN",
         "name": "Rain",
         "price": 0.001555,
-        "change_24h": -3.27,
+        "change_24h": -3.55,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.043521,
-        "change_24h": -3.18,
+        "price": 0.043517,
+        "change_24h": -2.89,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 2.46,
-        "change_24h": -2.7,
+        "change_24h": -2.84,
         "asset": "crypto"
       },
       {
         "symbol": "GRAM",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.695895,
-        "change_24h": -2.28,
+        "price": 0.693354,
+        "change_24h": -2.57,
         "asset": "crypto"
       }
     ]
