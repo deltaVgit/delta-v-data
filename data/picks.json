@@ -1,29 +1,101 @@
 {
-  "picks": [
-    {
-      "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
-      "source": "Decrypt",
-      "category": "macro",
-      "url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
-      "published_at": "Mon, 28 Dec 2026 17:50:47 +0000",
-      "score": 141.0
-    },
-    {
-      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-      "source": "BleepingComputer",
-      "category": "cyber",
-      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-      "published_at": "Mon, 28 Dec 2026 14:59:35 -0500",
-      "score": 135.0
-    },
-    {
-      "title": "Beijing would see a US slowdown as evidence of AI risk",
-      "source": "LessWrong",
-      "category": "macro",
-      "url": "https://www.lesswrong.com/posts/awzE4Phstto7ebMJQ/beijing-would-see-a-us-slowdown-as-evidence-of-ai-risk",
-      "published_at": "Mon, 28 Dec 2026 18:53:20 GMT",
-      "score": 120.0
-    }
-  ],
-  "updatedAt": "2026-12-29T03:47:24.566208+00:00"
+ "picks": [
+  {
+   "title": "[high] MikoPBX unauthenticated path traversal actively exploited in /pbxcore/api/cdr/v2/playback (CVE-2026-160790)",
+   "url": "https://pwn.watch/i/mikopbx-cdr-v2-playback-path-traversal-cve-2026-160790",
+   "source": "pwn.watch · Patch now",
+   "published_at": "Tue, 29 Dec 2026 00:18:00 GMT",
+   "summary": "VulnCheck disclosed CVE-2026-160790 (CVSS 4.0: 8.7 High; CVSS 3.1: 7.5 High), an actively exploited unauthenticated path traversal vulnerability affecting MikoPBX through stable release 2026.11.1. The nginx location handler for /pbxcore/api/cdr/v2/playback validates the view parameter before removin",
+   "score": 68
+  },
+  {
+   "title": "[medium] Belgian political party Mouvement Réformateur (MR) breached; 57,678 emails and member bank details leaked online",
+   "url": "https://pwn.watch/i/mouvement-reformateur-mr-data-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Mon, 28 Dec 2026 13:15:00 GMT",
+   "summary": "On Christmas Day (December 25, 2026), Belgian political party Mouvement Réformateur (MR) suffered a cyberattack and data breach. Attackers calling themselves GoonSec sent taunting emails directly from an official MR mail server address and launched a website publishing internal documents and persona",
+   "score": 54
+  },
+  {
+   "title": "[high] Endowus customer data exposed in Nightfall third-party vendor breach",
+   "url": "https://pwn.watch/i/endowus-customer-data-breach-nightfall-vendor-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Tue, 29 Dec 2026 03:20:00 GMT",
+   "summary": "Singapore wealth management platform Endowus notified affected customers on Dec 29, 2026 that an unauthorized party exploited a security incident at third-party data-protection vendor Nightfall to download files from Endowus internal document storage on Dec 24. Endowus said the incident also affecte",
+   "score": 38
+  },
+  {
+   "title": "Japan suspends some online services after My Number Portal breach",
+   "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+   "source": "BleepingComputer",
+   "published_at": "Mon, 28 Dec 2026 17:51:08 -0500",
+   "summary": "Japan s Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+   "score": 38
+  },
+  {
+   "title": "Major Breach of Ansible s Official Registry",
+   "url": "https://lava.security/blog/ansible-galaxy-compromise",
+   "source": "Y Combinator News",
+   "published_at": "Mon, 28 Dec 2026 17:00:54 +0000",
+   "summary": "Comments",
+   "score": 38
+  },
+  {
+   "title": "Blackboard confirms security breach behind global LMS outage",
+   "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "source": "BleepingComputer",
+   "published_at": "Mon, 28 Dec 2026 16:37:41 -0500",
+   "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+   "score": 38
+  },
+  {
+   "title": "[medium] Leaked.cx forum shuts down permanently after full database breach exposes 327,296 accounts and private messages",
+   "url": "https://pwn.watch/i/leaked-cx-forum-database-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Mon, 28 Dec 2026 16:18:00 GMT",
+   "summary": "On the night of December 26–27, 2026, attackers breached the unreleased-music forum Leaked.cx and copied its entire database, which was subsequently circulated online. Have I Been Pwned verified the breach on December 28, cataloging 327,296 unique email addresses along with usernames, IP addresses, ",
+   "score": 38
+  },
+  {
+   "title": "[high] BGF Retail (CU) suffers second December breach: 48,469 store owners and workers exposed via CU School app",
+   "url": "https://pwn.watch/i/bgf-retail-cu-school-app-data-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Mon, 28 Dec 2026 15:18:00 GMT",
+   "summary": "On December 28, 2026, BGF Retail—operator of South Korea s CU convenience store chain—disclosed an external intrusion into the server of CU School, a third-party-operated store management app used to track employee attendance and calculate wages. The breach exposed or allowed viewing of personal dat",
+   "score": 38
+  },
+  {
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "source": "BleepingComputer",
+   "published_at": "Mon, 28 Dec 2026 10:45:22 -0500",
+   "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+   "score": 38
+  },
+  {
+   "title": "A Tour of Hacktivism in the United States",
+   "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+   "source": "Dark Reading",
+   "published_at": "Mon, 28 Dec 2026 14:30:00 GMT",
+   "summary": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn t hacktivism, and who needs to care about it.",
+   "score": 34
+  },
+  {
+   "title": "[high] node-forge 1.4.5 fixes 16 TLS, X.509, ASN.1, and PKCS#12 vulnerabilities (published to NVD Dec 28)",
+   "url": "https://pwn.watch/i/node-forge-1-4-5-tls-x509-asn1-security-fixes-dec-2026",
+   "source": "pwn.watch · Patch now",
+   "published_at": "Tue, 29 Dec 2026 00:18:00 GMT",
+   "summary": "On December 28, 2026 (23:18 UTC), NVD published 16 CVEs fixed in Digital Bazaar s node-forge 1.4.5 (released December 14, 2026). Eight advisories carry High severity (CVSS 3.1 7.4–7.5): three unauthenticated synchronous event-loop denial-of-service flaws in asn1.fromDer() BIT STRING parsing (CVE-202",
+   "score": 30
+  },
+  {
+   "title": "[high] City of Lausanne hit by cyberattack taking lausanne.ch and Vélobox offline; Le Temps subscriber data stolen separately",
+   "url": "https://pwn.watch/i/city-of-lausanne-le-temps-cyberattack-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Mon, 28 Dec 2026 21:15:00 GMT",
+   "summary": "The City of Lausanne (Switzerland) detected a cyberattack on Dec 27, 2026, standing up a municipal crisis cell with Vaud s cantonal cybersecurity intervention force and taking lausanne.ch and Vélobox bike-locker infrastructure offline on Dec 28. Separately, Swiss daily Le Temps disclosed a Dec 27 cy",
+   "score": 30
+  }
+ ],
+ "updatedAt": "2026-12-29T03:57:14.319515+00:00"
 }
