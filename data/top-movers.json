@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-29T19:45:21Z",
+  "updated_at": "2026-12-29T20:00:23Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "NGL",
         "name": "NGL ENERGY PARTNERS LP",
-        "price": 16.73,
-        "change_24h": 8.67,
+        "price": 16.76,
+        "change_24h": 8.9,
         "asset": "equity"
       },
       {
         "symbol": "IONQ",
         "name": "IonQ, Inc.",
-        "price": 31.65,
-        "change_24h": 7.03,
+        "price": 31.69,
+        "change_24h": 7.16,
         "asset": "equity"
       },
       {
         "symbol": "MRNA",
         "name": "Moderna, Inc.",
-        "price": 249.28,
-        "change_24h": 6.16,
+        "price": 250.28,
+        "change_24h": 6.58,
         "asset": "equity"
       },
       {
         "symbol": "PBF",
         "name": "PBF Energy Inc.",
-        "price": 64.72,
-        "change_24h": 5.66,
+        "price": 64.82,
+        "change_24h": 5.83,
         "asset": "equity"
       },
       {
-        "symbol": "BEP",
-        "name": "Brookfield Renewable Partners I",
-        "price": 36.56,
-        "change_24h": 5.47,
+        "symbol": "INSW",
+        "name": "International Seaways, Inc.",
+        "price": 117.73,
+        "change_24h": 5.72,
         "asset": "equity"
       }
     ],
@@ -43,22 +43,22 @@
       {
         "symbol": "PLBL",
         "name": "Polibeli Group Ltd",
-        "price": 6.8,
-        "change_24h": -13.49,
+        "price": 6.769,
+        "change_24h": -13.88,
         "asset": "equity"
       },
       {
         "symbol": "PURR",
         "name": "Hyperliquid Strategies Inc",
-        "price": 7.48,
-        "change_24h": -8.33,
+        "price": 7.515,
+        "change_24h": -7.9,
         "asset": "equity"
       },
       {
         "symbol": "AGLT",
         "name": "Agility Robotics, Inc.",
-        "price": 14.75,
-        "change_24h": -7.0,
+        "price": 14.71,
+        "change_24h": -7.25,
         "asset": "equity"
       },
       {
@@ -71,8 +71,8 @@
       {
         "symbol": "SITM",
         "name": "SiTime Corporation",
-        "price": 148.17,
-        "change_24h": -6.31,
+        "price": 148.05,
+        "change_24h": -6.39,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.059198,
-        "change_24h": 9.83,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.585154,
-        "change_24h": 8.74,
+        "price": 0.059049,
+        "change_24h": 10.14,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.96,
-        "change_24h": 8.32,
+        "price": 4.98,
+        "change_24h": 9.75,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.112923,
-        "change_24h": 7.94,
+        "price": 0.11311,
+        "change_24h": 8.79,
         "asset": "crypto"
       },
       {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 844.35,
-        "change_24h": 6.48,
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.584549,
+        "change_24h": 8.51,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 2.26,
+        "change_24h": 6.27,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.19,
-        "change_24h": -13.7,
+        "price": 2.25,
+        "change_24h": -11.39,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001487,
-        "change_24h": -6.36,
+        "price": 0.00149,
+        "change_24h": -5.21,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 63.95,
-        "change_24h": -6.32,
+        "price": 64.94,
+        "change_24h": -4.87,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.021883,
-        "change_24h": -4.19,
+        "price": 0.021914,
+        "change_24h": -3.29,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.117473,
-        "change_24h": -2.95,
+        "price": 0.117894,
+        "change_24h": -2.66,
         "asset": "crypto"
       }
     ]
