@@ -1,20 +1,20 @@
 {
   "source": "pwn.watch",
-  "updatedAt": "2026-12-29T09:18:00Z",
-  "generatedAt": "2026-12-29T10:34:50Z",
+  "updatedAt": "2026-12-29T15:20:00Z",
+  "generatedAt": "2026-12-29T17:04:51Z",
   "stats": {
-    "total": 1513,
-    "live": 812,
-    "patchLive": 518,
-    "breachLive": 241,
-    "supplyLive": 53,
-    "criticalLive": 307,
-    "unpatchedLive": 68,
-    "partialLive": 171,
-    "patchedLive": 453,
-    "patchCriticalLive": 270,
-    "patchUnpatchedLive": 45,
-    "patchPartialLive": 46
+    "total": 1538,
+    "live": 837,
+    "patchLive": 534,
+    "breachLive": 249,
+    "supplyLive": 54,
+    "criticalLive": 313,
+    "unpatchedLive": 69,
+    "partialLive": 172,
+    "patchedLive": 469,
+    "patchCriticalLive": 276,
+    "patchUnpatchedLive": 46,
+    "patchPartialLive": 47
   },
   "supply": [
     {
@@ -241,6 +241,69 @@
       ]
     },
     {
+      "slug": "hamastar-meetinghub-auth-sqli-key-cves-2026-161467-161469",
+      "title": "HAMASTAR MeetingHub v2.1 exposes plaintext admin and user passwords via hard-coded key, SQLi, and exposed config (CVE-2026-161467–161469)",
+      "url": "https://pwn.watch/i/hamastar-meetinghub-auth-sqli-key-cves-2026-161467-161469",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "HAMASTAR Technology MeetingHub",
+      "summary": "On Dec 29, 2026, TWCERT/CC published TVN-202612015 covering three unauthenticated vulnerabilities in HAMASTAR Technology MeetingHub v2.1, discovered by Linwz (DEVCORE). Most severe is CVE-2026-161469 (CVSS 3.1 9.8 / CVSS 4.0 9.3 Critical, CWE-321): a hard-coded cryptographic key ",
+      "cveIds": [
+        "CVE-2026-161467",
+        "CVE-2026-161468",
+        "CVE-2026-161469"
+      ],
+      "startedAt": "2026-12-29",
+      "updatedAt": "2026-12-29T10:15:00Z",
+      "tags": [
+        "sql-injection",
+        "hardcoded-credentials",
+        "information-disclosure",
+        "unauthenticated"
+      ]
+    },
+    {
+      "slug": "laravel-livewire-withpagination-unauth-rce-ghsa-cj62-77f8-5j8p",
+      "title": "Laravel Livewire 4.3.2–4.4.13 unauthenticated RCE via WithPagination (GHSA-cj62-77f8-5j8p)",
+      "url": "https://pwn.watch/i/laravel-livewire-withpagination-unauth-rce-ghsa-cj62-77f8-5j8p",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "Laravel Livewire (composer: livewire/livewire)",
+      "summary": "Laravel Livewire 4.3.2 through 4.4.13 lets unauthenticated attackers get the server to sign crafted data that Livewire later trusts as type information during a component update, allowing arbitrary PHP class instantiation. Using classes bundled with Laravel, attackers can leak AP",
+      "cveIds": [],
+      "startedAt": "2026-12-29",
+      "updatedAt": "2026-12-29T13:15:00Z",
+      "tags": [
+        "php",
+        "laravel",
+        "rce",
+        "unauthenticated",
+        "deserialization"
+      ]
+    },
+    {
+      "slug": "multica-desktop-html-preview-local-file-read-cve-2026-161556",
+      "title": "Multica Desktop through 0.19.0 allows local file read & token theft via HTML preview (CVE-2026-161556)",
+      "url": "https://pwn.watch/i/multica-desktop-html-preview-local-file-read-cve-2026-161556",
+      "severity": "critical",
+      "patchStatus": "unpatched",
+      "product": "Multica Desktop (`multica-ai/multica`)",
+      "summary": "Multica Desktop (`multica-ai/multica`) through v0.19.0 intentionally leaves `webSecurity: false` in `createRendererWebPreferences()` for `file://` renderer windows (CWE-942). An authenticated workspace guest can post a comment containing an HTML code block whose script runs insid",
+      "cveIds": [
+        "CVE-2026-161556"
+      ],
+      "startedAt": "2026-12-29",
+      "updatedAt": "2026-12-29T13:15:00Z",
+      "tags": [
+        "node",
+        "ai",
+        "electron",
+        "local-file-read",
+        "token-theft",
+        "account-takeover"
+      ]
+    },
+    {
       "slug": "hitachi-content-platform-mqe-search-rce-cve-2026-160357",
       "title": "Hitachi Content Platform (HCP) unauthenticated RCE via MQE Search and Apache Solr (CVE-2026-160357)",
       "url": "https://pwn.watch/i/hitachi-content-platform-mqe-search-rce-cve-2026-160357",
@@ -282,74 +345,6 @@
         "iot",
         "command-injection",
         "unauthenticated"
-      ]
-    },
-    {
-      "slug": "nokia-cmm-key-mgmt-lpe-creds-cve-2026-61395-61393-61394",
-      "title": "Nokia Cloud Mobility Manager key management flaw enables unauthenticated session compromise (CVE-2026-61395, CVSS 9.8)",
-      "url": "https://pwn.watch/i/nokia-cmm-key-mgmt-lpe-creds-cve-2026-61395-61393-61394",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "Nokia Cloud Mobility Manager (CMM)",
-      "summary": "Nokia published three security advisories for Cloud Mobility Manager (CMM) on Dec 28, 2026, headlined by CVE-2026-61395 (CVSS 3.1 9.8 Critical, unauthenticated network), a key management weakness that can disclose or modify administrative session content in versions before CMM25.",
-      "cveIds": [
-        "CVE-2026-61395",
-        "CVE-2026-61393",
-        "CVE-2026-61394"
-      ],
-      "startedAt": "2026-12-28",
-      "updatedAt": "2026-12-28T11:18:00Z",
-      "tags": [
-        "telecom",
-        "auth",
-        "privilege-escalation",
-        "credential-theft",
-        "information-disclosure"
-      ]
-    },
-    {
-      "slug": "systancia-cyberelements-gate-cleanroom-rce-chain-cve-2026-145722",
-      "title": "Systancia CyberElements Gate and Cleanroom actively exploited pre-auth RCE-to-root chain (CVE-2026-145722, CVE-2026-145723)",
-      "url": "https://pwn.watch/i/systancia-cyberelements-gate-cleanroom-rce-chain-cve-2026-145722",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "Systancia CyberElements Gate (IPdiva) & Cleanroom",
-      "summary": "Systancia disclosed an actively exploited vulnerability chain affecting CyberElements Gate (formerly IPdiva) through 8.9.1 and CyberElements Cleanroom through 4.6.1. A pre-authentication local file inclusion (LFI) flaw in the mediation server (CVE-2026-145722, CWE-829, NVD CVSS 4",
-      "cveIds": [
-        "CVE-2026-145722",
-        "CVE-2026-145723"
-      ],
-      "startedAt": "2026-12-28",
-      "updatedAt": "2026-12-28T17:15:00Z",
-      "tags": [
-        "linux",
-        "actively-exploited",
-        "rce",
-        "unauthenticated",
-        "pre-auth",
-        "privilege-escalation"
-      ]
-    },
-    {
-      "slug": "thinkm-miaps-hybrid-path-traversal-sqli-cve-2026-157206-157205",
-      "title": "thinkm MiAPS Hybrid unauthenticated path traversal, SQL injection, and directory listing (CVE-2026-157206, CVE-2026-157205)",
-      "url": "https://pwn.watch/i/thinkm-miaps-hybrid-path-traversal-sqli-cve-2026-157206-157205",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "thinkm MiAPS Hybrid (MiAPS Enterprise Server)",
-      "summary": "Two critical and high-severity unauthenticated vulnerabilities assigned by South Korea's Financial Security Institute (FSI) affect thinkm MiAPS Hybrid (MiAPS Enterprise Server 5.0.0 before 5.1.0). CVE-2026-157206 (CVSS 4.0: 9.3 Critical) combines absolute path traversal (CWE-37) ",
-      "cveIds": [
-        "CVE-2026-157206",
-        "CVE-2026-157205"
-      ],
-      "startedAt": "2026-12-28",
-      "updatedAt": "2026-12-28T07:15:00Z",
-      "tags": [
-        "path-traversal",
-        "sql-injection",
-        "unauthenticated",
-        "information-disclosure",
-        "south-korea"
       ]
     }
   ]
