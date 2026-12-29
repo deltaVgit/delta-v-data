@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T06:15:32Z",
+  "updated_at": "2026-12-29T06:30:33Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 37.51,
-        "change_24h": 12.97,
+        "price": 37.69,
+        "change_24h": 12.98,
         "asset": "crypto"
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.003485,
-        "change_24h": 10.7,
+        "price": 0.003461,
+        "change_24h": 9.77,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.489956,
+        "change_24h": 6.81,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.109954,
-        "change_24h": 6.27,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.24,
-        "change_24h": 5.87,
+        "price": 0.110024,
+        "change_24h": 6.75,
         "asset": "crypto"
       },
       {
         "symbol": "UNI",
         "name": "Uniswap",
-        "price": 4.72,
-        "change_24h": 5.78,
+        "price": 4.71,
+        "change_24h": 5.74,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 39.69,
-        "change_24h": -3.91,
+        "price": 39.68,
+        "change_24h": -4.08,
         "asset": "crypto"
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.055337,
-        "change_24h": -2.9,
+        "price": 0.055109,
+        "change_24h": -3.13,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.022395,
-        "change_24h": -1.98,
+        "price": 0.022161,
+        "change_24h": -2.98,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.064405,
+        "change_24h": -1.92,
         "asset": "crypto"
       },
       {
         "symbol": "XRP",
         "name": "XRP",
-        "price": 0.767619,
-        "change_24h": -1.43,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001571,
-        "change_24h": -1.3,
+        "price": 0.766464,
+        "change_24h": -1.7,
         "asset": "crypto"
       }
     ]
