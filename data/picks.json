@@ -1,101 +1,29 @@
 {
- "picks": [
-  {
-   "title": "[critical] Citrix Endpoint Management cloud breached via CVE-2026-90436; customer data stolen, all secrets deemed exposed",
-   "url": "https://pwn.watch/i/citrix-endpoint-management-cloud-breach-dec-2026",
-   "source": "pwn.watch · Breaches",
-   "published_at": "Tue, 29 Dec 2026 05:22:00 GMT",
-   "summary": "On December 29, 2026 (Dec 28 US), Citrix disclosed a December 24 intrusion into its hosted Citrix Endpoint Management (CEM) cloud service. An attacker exploited CVE-2026-90436 — a CVSS 9.8 Apache Axis 1.4 SOAP-fault deserialization flaw publicly disclosed on November 6 and added to CISA s KEV catalo",
-   "score": 96
-  },
-  {
-   "title": "CertiK Links Swerve Exploit Wallet to About a Dozen Hacks",
-   "url": "https://thedefiant.io/news/hacks/certik-links-swerve-exploit-wallet-to-about-a-dozen-hacks",
-   "source": "The Defiant",
-   "published_at": "Tue, 29 Dec 2026 08:53:48 GMT",
-   "summary": "Two of the incidents involved losses above $1 million. The wallet sent what GoPlus identified as the first transaction in Monday’s Swerve Finance exploit.",
-   "score": 74
-  },
-  {
-   "title": "NORTH KOREAN HACKERS BREACHED AT LEAST 5 BINANCE STAFF, EXPOSING KEYS TO INSTITUTIONAL ASSET-MANAGEMENT SYSTEM",
-   "url": "https://www.tradingview.com/news/bloomingbit:43e47cae7094b:0-north-korean-hackers-breached-at-least-5-binance-staff-exposing-keys-to-institutional-asset-management-system/",
-   "source": "MarketNewsFeed [CRYPTO]",
-   "published_at": "2026-12-29T09:26:00Z",
-   "summary": "",
-   "score": 72
-  },
-  {
-   "title": "[critical] ByteDance UI-TARS-desktop MCP servers: exploited CVSS 10.0 RCE still unpatched on npm (CVE-2026-81735)",
-   "url": "https://pwn.watch/i/ui-tars-desktop-mcp-http-server-unauth-rce-cve-2026-81735",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Tue, 29 Dec 2026 09:18:00 GMT",
-   "summary": "On Dec 28, 2026, Pluto Security warned that CVE-2026-81735 (CVSS 4.0/3.1 10.0 Critical) — a missing-authentication flaw in the HTTP MCP servers shipped with ByteDance s archived UI-TARS-desktop repository (39.6k GitHub stars) — is under active exploitation in the wild and was added to VulnCheck s KE",
-   "score": 68
-  },
-  {
-   "title": "[critical] Citrix XenMobile Server actively exploited via Apache Axis 1.4 RCE (CVE-2026-90436, CTX697472)",
-   "url": "https://pwn.watch/i/citrix-xenmobile-server-axis-rce-cve-2026-90436",
-   "source": "pwn.watch · Patch now",
-   "published_at": "Tue, 29 Dec 2026 05:22:00 GMT",
-   "summary": "On December 28, 2026, Cloud Software Group published security bulletin CTX697472 confirming active exploitation of CVE-2026-90436 (CVSS 3.1 9.8 Critical, CWE-470) against unmitigated on-premises Citrix Endpoint Management (XenMobile Server) deployments — the same end-of-life Apache Axis 1.4 SOAP-fau",
-   "score": 68
-  },
-  {
-   "title": "[medium] Belgian political party Mouvement Réformateur (MR) breached; 57,678 emails and member bank details leaked online",
-   "url": "https://pwn.watch/i/mouvement-reformateur-mr-data-breach-dec-2026",
-   "source": "pwn.watch · Breaches",
-   "published_at": "Mon, 28 Dec 2026 13:15:00 GMT",
-   "summary": "On Christmas Day (December 25, 2026), Belgian political party Mouvement Réformateur (MR) suffered a cyberattack and data breach. Attackers calling themselves GoonSec sent taunting emails directly from an official MR mail server address and launched a website publishing internal documents and persona",
-   "score": 54
-  },
-  {
-   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "published_at": "Tue, 29 Dec 2026 04:16:32 -0500",
-   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
-   "score": 40
-  },
-  {
-   "title": "[high] Lantern VPN breach exposes Android, Linux repo & Spark module signing keys; direct APKs still use exposed key",
-   "url": "https://pwn.watch/i/lantern-vpn-breach-signing-keys-exposed-dec-2026",
-   "source": "pwn.watch · Supply chain",
-   "published_at": "Tue, 29 Dec 2026 05:22:00 GMT",
-   "summary": "In mid-December 2026, an attacker compromised an employee s machine at censorship-circumvention nonprofit Lantern VPN (Dec 15–16), reached internal cloud systems and Vault secrets, and accessed the user database (reportedly exposing email addresses, internal account IDs, subscription status, languag",
-   "score": 38
-  },
-  {
-   "title": "[high] Endowus customer data exposed in Nightfall third-party vendor breach",
-   "url": "https://pwn.watch/i/endowus-customer-data-breach-nightfall-vendor-dec-2026",
-   "source": "pwn.watch · Breaches",
-   "published_at": "Tue, 29 Dec 2026 03:20:00 GMT",
-   "summary": "Singapore wealth management platform Endowus notified affected customers on Dec 29, 2026 that an unauthorized party exploited a security incident at third-party data-protection vendor Nightfall to download files from Endowus internal document storage on Dec 24. Endowus said the incident also affecte",
-   "score": 38
-  },
-  {
-   "title": "Citrix discloses breach, urges customers to rotate credentials",
-   "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-   "source": "BleepingComputer",
-   "published_at": "Tue, 29 Dec 2026 03:14:58 -0500",
-   "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
-   "score": 38
-  },
-  {
-   "title": "Japan suspends some online services after My Number Portal breach",
-   "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-   "source": "BleepingComputer",
-   "published_at": "Mon, 28 Dec 2026 17:51:08 -0500",
-   "summary": "Japan s Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
-   "score": 38
-  },
-  {
-   "title": "Major Breach of Ansible s Official Registry",
-   "url": "https://lava.security/blog/ansible-galaxy-compromise",
-   "source": "Y Combinator News",
-   "published_at": "Mon, 28 Dec 2026 17:00:54 +0000",
-   "summary": "Comments",
-   "score": 38
-  }
- ],
- "updatedAt": "2026-12-29T10:37:48.455717+00:00"
+  "picks": [
+    {
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "source": "BleepingComputer",
+      "category": "macro",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "published_at": "Tue, 29 Dec 2026 04:16:32 -0500",
+      "score": 210.0
+    },
+    {
+      "title": "Four predictions for cybersecurity in 2027",
+      "source": "MIT Technology Review",
+      "category": "macro",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "published_at": "Tue, 29 Dec 2026 10:00:00 +0000",
+      "score": 150.0
+    },
+    {
+      "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+      "source": "Decrypt",
+      "category": "macro",
+      "url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+      "published_at": "Mon, 28 Dec 2026 17:50:47 +0000",
+      "score": 141.0
+    }
+  ],
+  "updatedAt": "2026-12-29T10:46:59.538035+00:00"
 }
