@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-29T14:15:22Z",
+  "updated_at": "2026-12-29T14:30:26Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "NLST",
         "name": "Netlist, Inc.",
-        "price": 6.25,
-        "change_24h": 17.04,
+        "price": 6.44,
+        "change_24h": 3.04,
         "asset": "equity"
       },
       {
         "symbol": "USAR",
         "name": "USA Rare Earth, Inc.",
-        "price": 6.895,
-        "change_24h": 13.13,
+        "price": 7.13,
+        "change_24h": 3.41,
         "asset": "equity"
       },
       {
         "symbol": "PLBL",
         "name": "Polibeli Group Ltd",
-        "price": 7.86,
-        "change_24h": 8.26,
+        "price": 7.83,
+        "change_24h": -0.38,
         "asset": "equity"
       },
       {
         "symbol": "YOU",
         "name": "Clear Secure, Inc.",
-        "price": 58.12,
-        "change_24h": 6.54,
+        "price": 61.85,
+        "change_24h": 6.43,
         "asset": "equity"
       },
       {
         "symbol": "CIFR",
         "name": "Cipher Digital Inc.",
-        "price": 7.28,
-        "change_24h": 5.66,
+        "price": 7.325,
+        "change_24h": 0.62,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "MAAS",
         "name": "Maase Inc.",
-        "price": 20.33,
-        "change_24h": -16.34,
+        "price": 20.14,
+        "change_24h": -0.93,
         "asset": "equity"
       },
       {
         "symbol": "AGLT",
         "name": "Agility Robotics, Inc.",
-        "price": 15.86,
-        "change_24h": -11.2,
+        "price": 16.21,
+        "change_24h": 2.2,
         "asset": "equity"
       },
       {
         "symbol": "BILI",
         "name": "Bilibili Inc.",
-        "price": 12.3,
-        "change_24h": -8.14,
+        "price": 12.16,
+        "change_24h": -1.1,
         "asset": "equity"
       },
       {
         "symbol": "QNT",
         "name": "Quantinuum Inc.",
-        "price": 59.36,
-        "change_24h": -7.28,
+        "price": 61.3,
+        "change_24h": 3.27,
         "asset": "equity"
       },
       {
         "symbol": "DAVE",
         "name": "Dave Inc.",
-        "price": 222.27,
-        "change_24h": -6.59,
+        "price": 222.0,
+        "change_24h": -0.12,
         "asset": "equity"
       }
     ]
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 38.55,
-        "change_24h": 14.76,
-        "asset": "crypto"
-      },
-      {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.003457,
-        "change_24h": 10.44,
+        "price": 0.003456,
+        "change_24h": 10.49,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.093504,
-        "change_24h": 7.21,
+        "price": 0.094502,
+        "change_24h": 8.76,
         "asset": "crypto"
       },
       {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.040273,
-        "change_24h": 5.8,
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.05827,
+        "change_24h": 6.15,
         "asset": "crypto"
       },
       {
         "symbol": "JST",
         "name": "JUST",
-        "price": 0.179448,
-        "change_24h": 5.6,
+        "price": 0.180007,
+        "change_24h": 6.05,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.040334,
+        "change_24h": 5.96,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "FIGR_HELOC",
         "name": "Figure Heloc",
-        "price": 1.016,
-        "change_24h": -5.53,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "SKY",
-        "name": "Sky",
-        "price": 0.043619,
-        "change_24h": -3.8,
+        "price": 1.022,
+        "change_24h": -4.43,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
         "price": 0.001554,
-        "change_24h": -3.13,
+        "change_24h": -3.41,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "SKY",
+        "name": "Sky",
+        "price": 0.043611,
+        "change_24h": -3.29,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 2.47,
-        "change_24h": -2.93,
+        "change_24h": -2.85,
         "asset": "crypto"
       },
       {
-        "symbol": "DOGE",
-        "name": "Dogecoin",
-        "price": 0.046159,
-        "change_24h": -2.16,
+        "symbol": "GRAM",
+        "name": "Gram (prev. Toncoin)",
+        "price": 0.698469,
+        "change_24h": -1.57,
         "asset": "crypto"
       }
     ]
