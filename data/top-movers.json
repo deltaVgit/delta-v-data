@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-29T18:00:24Z",
+  "updated_at": "2026-12-29T18:15:21Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
+        "symbol": "NGL",
+        "name": "NGL ENERGY PARTNERS LP",
+        "price": 16.68,
+        "change_24h": 8.38,
+        "asset": "equity"
+      },
+      {
         "symbol": "IONQ",
         "name": "IonQ, Inc.",
-        "price": 32.05,
-        "change_24h": 8.37,
+        "price": 32.03,
+        "change_24h": 8.32,
         "asset": "equity"
       },
       {
         "symbol": "MRNA",
         "name": "Moderna, Inc.",
-        "price": 249.62,
-        "change_24h": 6.3,
+        "price": 249.35,
+        "change_24h": 6.19,
         "asset": "equity"
       },
       {
         "symbol": "BEP",
         "name": "Brookfield Renewable Partners I",
-        "price": 36.53,
-        "change_24h": 5.36,
+        "price": 36.58,
+        "change_24h": 5.51,
         "asset": "equity"
       },
       {
         "symbol": "PBF",
         "name": "PBF Energy Inc.",
-        "price": 64.55,
-        "change_24h": 5.39,
-        "asset": "equity"
-      },
-      {
-        "symbol": "NMM",
-        "name": "Navios Maritime Partners LP",
-        "price": 99.55,
-        "change_24h": 4.9,
+        "price": 64.72,
+        "change_24h": 5.66,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "PLBL",
         "name": "Polibeli Group Ltd",
-        "price": 7.22,
-        "change_24h": -8.14,
+        "price": 7.205,
+        "change_24h": -8.33,
         "asset": "equity"
       },
       {
         "symbol": "AGLT",
         "name": "Agility Robotics, Inc.",
-        "price": 14.83,
-        "change_24h": -6.49,
-        "asset": "equity"
-      },
-      {
-        "symbol": "AVRX",
-        "name": "Avere Therapeutics, Inc.",
-        "price": 24.47,
-        "change_24h": -5.41,
+        "price": 14.9,
+        "change_24h": -6.05,
         "asset": "equity"
       },
       {
         "symbol": "PURR",
         "name": "Hyperliquid Strategies Inc",
-        "price": 7.71,
-        "change_24h": -5.51,
+        "price": 7.675,
+        "change_24h": -5.94,
         "asset": "equity"
       },
       {
         "symbol": "SITM",
         "name": "SiTime Corporation",
-        "price": 150.26,
-        "change_24h": -4.99,
+        "price": 149.11,
+        "change_24h": -5.72,
+        "asset": "equity"
+      },
+      {
+        "symbol": "AVRX",
+        "name": "Avere Therapeutics, Inc.",
+        "price": 24.5,
+        "change_24h": -5.32,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.06062,
-        "change_24h": 11.1,
+        "price": 0.061049,
+        "change_24h": 11.38,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.11488,
-        "change_24h": 10.68,
+        "price": 0.114575,
+        "change_24h": 9.76,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 864.81,
-        "change_24h": 9.28,
+        "price": 862.77,
+        "change_24h": 9.12,
         "asset": "crypto"
       },
       {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.003442,
-        "change_24h": 9.01,
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.583925,
+        "change_24h": 8.46,
         "asset": "crypto"
       },
       {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.091702,
-        "change_24h": 8.99,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.99,
+        "change_24h": 8.05,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.32,
-        "change_24h": -7.58,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "price": 65.21,
-        "change_24h": -4.04,
+        "price": 2.33,
+        "change_24h": -7.62,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001532,
-        "change_24h": -3.22,
+        "price": 0.001497,
+        "change_24h": -5.7,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "price": 65.0,
+        "change_24h": -4.21,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.022005,
-        "change_24h": -2.86,
+        "price": 0.021892,
+        "change_24h": -3.36,
         "asset": "crypto"
       },
       {
-        "symbol": "DOGE",
-        "name": "Dogecoin",
-        "price": 0.046081,
-        "change_24h": -2.17,
+        "symbol": "GRAM",
+        "name": "Gram (prev. Toncoin)",
+        "price": 0.684404,
+        "change_24h": -2.62,
         "asset": "crypto"
       }
     ]
