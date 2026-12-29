@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T00:00:38Z",
+  "updated_at": "2026-12-29T00:15:32Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 36.82,
-        "change_24h": 14.28,
+        "price": 36.56,
+        "change_24h": 14.64,
         "asset": "crypto"
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.003497,
-        "change_24h": 4.36,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.040835,
-        "change_24h": 4.26,
+        "price": 0.003468,
+        "change_24h": 5.18,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.106749,
-        "change_24h": 4.18,
+        "price": 0.106649,
+        "change_24h": 4.75,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.065146,
+        "change_24h": 4.05,
         "asset": "crypto"
       },
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 87.45,
-        "change_24h": 4.09,
+        "price": 86.74,
+        "change_24h": 3.59,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.054482,
-        "change_24h": -7.16,
+        "price": 0.054309,
+        "change_24h": -5.66,
         "asset": "crypto"
       },
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 39.79,
-        "change_24h": -4.79,
+        "price": 39.64,
+        "change_24h": -4.96,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.459633,
-        "change_24h": -3.96,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PI",
-        "name": "Pi Network",
-        "price": 0.054054,
-        "change_24h": -3.5,
+        "price": 0.455852,
+        "change_24h": -4.91,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.536998,
-        "change_24h": -2.64,
+        "price": 0.531617,
+        "change_24h": -4.0,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PI",
+        "name": "Pi Network",
+        "price": 0.053809,
+        "change_24h": -3.44,
         "asset": "crypto"
       }
     ]
