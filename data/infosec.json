@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-29T17:04:51Z",
+  "updatedAt": "2026-12-29T23:34:52Z",
   "kev": [
+    {
+      "cve": "CVE-2026-161211",
+      "product": "Nu.Validator",
+      "vendor": "Validator",
+      "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "dateAdded": "2026-12-29",
+      "dueDate": "2027-01-01",
+      "knownRansomware": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-52728",
+      "product": "GenericObject",
+      "vendor": "pluginsGLPI",
+      "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+      "dateAdded": "2026-12-29",
+      "dueDate": "2027-01-01",
+      "knownRansomware": "Unknown"
+    },
+    {
+      "cve": "CVE-2020-15175",
+      "product": "GLPI",
+      "vendor": "GLPI Project / Teclib",
+      "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+      "dateAdded": "2026-12-29",
+      "dueDate": "2027-01-01",
+      "knownRansomware": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-149358",
+      "product": "boss Supervisors",
+      "vendor": "CAREL",
+      "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+      "dateAdded": "2026-12-29",
+      "dueDate": "2027-01-01",
+      "knownRansomware": "Unknown"
+    },
     {
       "cve": "CVE-2026-152654",
       "product": "SMA1000 Appliances",
@@ -89,42 +125,6 @@
       "name": "Acronis Backup Improper Authorization Vulnerability",
       "dateAdded": "2026-12-18",
       "dueDate": "2027-01-01",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-152079",
-      "product": "Acronis Backup",
-      "vendor": "Acronis",
-      "name": "Acronis Backup OS Command Injection Vulnerability",
-      "dateAdded": "2026-12-18",
-      "dueDate": "2027-01-01",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-146888",
-      "product": "MiCollab",
-      "vendor": "Mitel",
-      "name": "Mitel MiCollab OS Command Injection Vulnerability",
-      "dateAdded": "2026-12-18",
-      "dueDate": "2026-12-21",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-146879",
-      "product": "MiCollab",
-      "vendor": "Mitel",
-      "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-      "dateAdded": "2026-12-18",
-      "dueDate": "2026-12-21",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-146868",
-      "product": "MiCollab and MiVoice",
-      "vendor": "Mitel",
-      "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "dateAdded": "2026-12-18",
-      "dueDate": "2026-12-21",
       "knownRansomware": "Unknown"
     }
   ],
