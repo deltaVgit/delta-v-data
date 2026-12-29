@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T23:00:28Z",
+  "updated_at": "2026-12-29T23:15:21Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.058357,
-        "change_24h": 9.62,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.580732,
-        "change_24h": 7.6,
+        "price": 0.058385,
+        "change_24h": 9.17,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 865.81,
-        "change_24h": 7.47,
+        "price": 869.57,
+        "change_24h": 7.57,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.577315,
+        "change_24h": 7.08,
         "asset": "crypto"
       },
       {
         "symbol": "JST",
         "name": "JUST",
-        "price": 0.181869,
-        "change_24h": 6.46,
+        "price": 0.181926,
+        "change_24h": 6.78,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 2.28,
-        "change_24h": 5.88,
+        "price": 2.3,
+        "change_24h": 6.46,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.17,
-        "change_24h": -14.02,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "SKY",
-        "name": "Sky",
-        "price": 0.042258,
-        "change_24h": -5.37,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.00149,
-        "change_24h": -5.28,
+        "price": 2.18,
+        "change_24h": -13.89,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 64.98,
-        "change_24h": -4.93,
+        "price": 64.91,
+        "change_24h": -5.19,
         "asset": "crypto"
       },
       {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.021615,
-        "change_24h": -4.14,
+        "symbol": "SKY",
+        "name": "Sky",
+        "price": 0.042615,
+        "change_24h": -4.77,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001489,
+        "change_24h": -4.75,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ENA",
+        "name": "Ethena",
+        "price": 0.117463,
+        "change_24h": -4.16,
         "asset": "crypto"
       }
     ]
