@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T11:15:21Z",
+  "updated_at": "2026-12-29T11:30:26Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.003506,
-        "change_24h": 12.7,
+        "price": 0.003508,
+        "change_24h": 12.54,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.095022,
-        "change_24h": 9.91,
+        "price": 0.095183,
+        "change_24h": 10.74,
         "asset": "crypto"
       },
       {
         "symbol": "JST",
         "name": "JUST",
-        "price": 0.177747,
-        "change_24h": 5.35,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.22,
-        "change_24h": 5.3,
+        "price": 0.177429,
+        "change_24h": 5.63,
         "asset": "crypto"
       },
       {
         "symbol": "UNI",
         "name": "Uniswap",
-        "price": 4.65,
-        "change_24h": 4.79,
+        "price": 4.66,
+        "change_24h": 5.27,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 2.23,
+        "change_24h": 5.07,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.054485,
+        "change_24h": -2.69,
+        "asset": "crypto"
+      },
+      {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.043653,
-        "change_24h": -2.83,
+        "price": 0.043809,
+        "change_24h": -2.54,
         "asset": "crypto"
       },
       {
         "symbol": "GRAM",
         "name": "Gram (prev. Toncoin)",
-        "price": 0.691921,
-        "change_24h": -2.44,
+        "price": 0.692645,
+        "change_24h": -2.5,
         "asset": "crypto"
       },
       {
         "symbol": "LTC",
         "name": "Litecoin",
-        "price": 39.56,
-        "change_24h": -2.43,
+        "price": 39.71,
+        "change_24h": -2.35,
         "asset": "crypto"
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price": 0.046101,
-        "change_24h": -2.34,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 2.49,
-        "change_24h": -2.27,
+        "price": 0.046257,
+        "change_24h": -1.91,
         "asset": "crypto"
       }
     ]
