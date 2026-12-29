@@ -1,29 +1,101 @@
 {
-  "picks": [
-    {
-      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-      "source": "BleepingComputer",
-      "category": "macro",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-      "published_at": "Tue, 29 Dec 2026 04:16:32 -0500",
-      "score": 210.0
-    },
-    {
-      "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
-      "source": "The Block",
-      "category": "macro",
-      "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
-      "published_at": "Tue, 29 Dec 2026 18:54:26 +0000",
-      "score": 180.0
-    },
-    {
-      "title": "Consensus Layer upgrade for January 7, 2027: temporarily pausing automatic attester slashings",
-      "source": "Ethereum Foundation Blog",
-      "category": "market",
-      "url": "https://blog.ethereum.org/en/2026/12/29/cl-upgrade-jan727",
-      "published_at": "Tue, 29 Dec 2026 00:00:00 GMT",
-      "score": 162.0
-    }
-  ],
-  "updatedAt": "2026-12-29T19:17:00.688210+00:00"
+ "picks": [
+  {
+   "title": "GOOGLE IN FOCUS – CYBERSECURITY BREACHHACKER BREACHES GOOGLE'S CLOUD-TESTING ENVIRONMENT AND STEALS SOURCE CODE FROM GEMINI AI MODELS.STOLEN CODE INCLUDES VERSIONS OF GEMINI 4 HYDROGEN AND GEMINI 4 CA",
+   "url": "https://x.com/FirstSquawk/status/2137985405479997598",
+   "source": "MarketNewsFeed [STOCKS]",
+   "published_at": "2026-12-29T18:53:56Z",
+   "summary": "",
+   "score": 110
+  },
+  {
+   "title": "[critical] Citrix Endpoint Management cloud breached via CVE-2026-90436; customer data stolen, all secrets deemed exposed",
+   "url": "https://pwn.watch/i/citrix-endpoint-management-cloud-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Tue, 29 Dec 2026 05:22:00 GMT",
+   "summary": "On December 29, 2026 (Dec 28 US), Citrix disclosed a December 24 intrusion into its hosted Citrix Endpoint Management (CEM) cloud service. An attacker exploited CVE-2026-90436 — a CVSS 9.8 Apache Axis 1.4 SOAP-fault deserialization flaw publicly disclosed on November 6 and added to CISA s KEV catalo",
+   "score": 96
+  },
+  {
+   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "source": "BleepingComputer",
+   "published_at": "Tue, 29 Dec 2026 10:00:16 -0500",
+   "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+   "score": 80
+  },
+  {
+   "title": "SAVE FINANCE SUFFERS $10,000 EXPLOIT, TEMPORARILY HALTS DEPOSITS AND NEW LOANS",
+   "url": "https://www.tradingview.com/news/bloomingbit:512594bc4094b:0-save-finance-suffers-10-000-exploit-temporarily-halts-deposits-and-new-loans/",
+   "source": "MarketNewsFeed [OTHER]",
+   "published_at": "2026-12-29T18:37:48Z",
+   "summary": "",
+   "score": 40
+  },
+  {
+   "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+   "source": "The Block",
+   "published_at": "Tue, 29 Dec 2026 16:17:58 +0000",
+   "summary": "Initia is shutting down its blockchain after three exploits cost the network roughly $6.8 million.",
+   "score": 40
+  },
+  {
+   "title": "Hobbyists run neural networks and DOOM inside 1985 s Super Mario Bros. game — controller-only memory exploit injects code right into NES RAM",
+   "url": "https://www.tomshardware.com/software/programming/hobbyists-run-neural-networks-and-doom-inside-1985s-super-mario-bros-game-controller-only-memory-exploit-injects-code-right-into-nes-ram",
+   "source": "Tom's Hardware",
+   "published_at": "Tue, 29 Dec 2026 14:46:22 +0000",
+   "summary": "A tool-assisted speedrun uncovered a new arbitrary code execution method in Super Mario Bros., letting players inject 6502 instructions with controller inputs alone. Hobbyists are now using the exploit to run neural networks, miniature language models, Pong, and DOOM in the 1985 classic.",
+   "score": 40
+  },
+  {
+   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "published_at": "Tue, 29 Dec 2026 04:16:32 -0500",
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+   "score": 40
+  },
+  {
+   "title": "[high] Singapore Pools discloses breach of Customer Onboarding Module exposing ~494,000 individuals data",
+   "url": "https://pwn.watch/i/singapore-pools-customer-onboarding-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Tue, 29 Dec 2026 14:15:00 GMT",
+   "summary": "On December 29, 2026, Singapore Pools announced that a cybersecurity incident detected on December 26 compromised its standalone Customer Onboarding Module, affecting approximately 494,000 individuals who verified their identities manually at branches or via online video verification. Customers who ",
+   "score": 38
+  },
+  {
+   "title": "[medium] Hong Kong s Matilda International Hospital hit by third-party website data breach; eHealth link suspended",
+   "url": "https://pwn.watch/i/matilda-international-hospital-hong-kong-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Tue, 29 Dec 2026 14:15:00 GMT",
+   "summary": "On December 29, 2026, Hong Kong s Department of Health announced an investigation into unauthorized access to patient personal data on Matilda International Hospital s website on December 27, reportedly involving a system maintained by a third-party service provider. Exposed data includes patients n",
+   "score": 38
+  },
+  {
+   "title": "[high] CleverReach email marketing platform breached via zero-day; customer data, DKIM keys, OAuth tokens, and mailing lists exposed",
+   "url": "https://pwn.watch/i/cleverreach-security-incident-data-breach-dec-2026",
+   "source": "pwn.watch · Breaches",
+   "published_at": "Tue, 29 Dec 2026 12:15:00 GMT",
+   "summary": "On December 22, 2026, German email marketing and newsletter provider CleverReach (Rastede, Lower Saxony) suffered a breach in which attackers exploited a previously unknown vulnerability to gain access to parts of its systems between 06:02 and 06:52 CET, according to CleverReach s incident update qu",
+   "score": 38
+  },
+  {
+   "title": "Red Hat takes Ansible Galaxy offline following security breach",
+   "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+   "source": "BleepingComputer",
+   "published_at": "Tue, 29 Dec 2026 07:28:42 -0500",
+   "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+   "score": 38
+  },
+  {
+   "title": "[high] Lantern VPN breach exposes Android, Linux repo & Spark module signing keys; direct APKs still use exposed key",
+   "url": "https://pwn.watch/i/lantern-vpn-breach-signing-keys-exposed-dec-2026",
+   "source": "pwn.watch · Supply chain",
+   "published_at": "Tue, 29 Dec 2026 05:22:00 GMT",
+   "summary": "In mid-December 2026, an attacker compromised an employee s machine at censorship-circumvention nonprofit Lantern VPN (Dec 15–16), reached internal cloud systems and Vault secrets, and accessed the user database (reportedly exposing email addresses, internal account IDs, subscription status, languag",
+   "score": 38
+  }
+ ],
+ "updatedAt": "2026-12-29T19:18:23.393673+00:00"
 }
