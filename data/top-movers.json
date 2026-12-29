@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T04:30:32Z",
+  "updated_at": "2026-12-29T04:45:32Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.003486,
-        "change_24h": 8.26,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "OKB",
-        "name": "OKB",
-        "price": 89.51,
-        "change_24h": 8.09,
+        "price": 0.003511,
+        "change_24h": 9.14,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.11163,
-        "change_24h": 7.97,
+        "price": 0.111379,
+        "change_24h": 7.41,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "OKB",
+        "name": "OKB",
+        "price": 89.29,
+        "change_24h": 7.19,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.041148,
-        "change_24h": 5.82,
+        "price": 0.041053,
+        "change_24h": 5.56,
         "asset": "crypto"
       },
       {
-        "symbol": "UNI",
-        "name": "Uniswap",
-        "price": 4.79,
-        "change_24h": 5.57,
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 828.82,
+        "change_24h": 5.09,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.529403,
-        "change_24h": -4.62,
+        "symbol": "LTC",
+        "name": "Litecoin",
+        "price": 39.7,
+        "change_24h": -4.59,
         "asset": "crypto"
       },
       {
-        "symbol": "LTC",
-        "name": "Litecoin",
-        "price": 39.91,
-        "change_24h": -3.79,
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.531117,
+        "change_24h": -4.41,
         "asset": "crypto"
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.055871,
-        "change_24h": -3.06,
+        "price": 0.055589,
+        "change_24h": -3.54,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.456912,
-        "change_24h": -2.99,
+        "price": 0.456003,
+        "change_24h": -1.55,
         "asset": "crypto"
       },
       {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 2.52,
-        "change_24h": -1.68,
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "price": 0.022519,
+        "change_24h": -1.44,
         "asset": "crypto"
       }
     ]
