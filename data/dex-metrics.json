@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T03:06:22Z",
+  "updated_at": "2026-12-30T04:06:21Z",
   "source": "https://api.llama.fi/overview/dexs",
   "weekly": [
     {
@@ -1258,26 +1258,26 @@
     },
     {
       "week": "2026-W53",
-      "curated": 14700640069.02,
-      "filtered": 14700640069.02,
-      "raw": 14700640069.02
+      "curated": 15055718360.130001,
+      "filtered": 15055718360.130001,
+      "raw": 15055718360.130001
     }
   ],
   "chains": [
-    {
-      "chain": "Raydium AMM",
-      "volume_24h": 145334896.0,
-      "delta_pct": 6.82
-    },
     {
       "chain": "Orca DEX",
       "volume_24h": 141843940.0,
       "delta_pct": 8.15
     },
     {
+      "chain": "Raydium AMM",
+      "volume_24h": 140175460.0,
+      "delta_pct": 3.03
+    },
+    {
       "chain": "Curve DEX",
-      "volume_24h": 50706867.0,
-      "delta_pct": -15.41
+      "volume_24h": 50697537.0,
+      "delta_pct": -15.43
     },
     {
       "chain": "PancakeSwap AMM",
@@ -1286,8 +1286,8 @@
     },
     {
       "chain": "SushiSwap",
-      "volume_24h": 1575871.0,
-      "delta_pct": -28.07
+      "volume_24h": 1487373.0,
+      "delta_pct": -32.11
     },
     {
       "chain": "DODO AMM",
@@ -1296,28 +1296,28 @@
     },
     {
       "chain": "Quickswap Dex",
-      "volume_24h": 1186703.0,
-      "delta_pct": -15.96
+      "volume_24h": 1188514.0,
+      "delta_pct": -15.83
     },
     {
       "chain": "Bancor V2.1",
-      "volume_24h": 43180.0,
-      "delta_pct": -86.3
+      "volume_24h": 41521.0,
+      "delta_pct": -86.82
     },
     {
       "chain": "Balancer V1",
-      "volume_24h": 40174.0,
-      "delta_pct": 6.8
+      "volume_24h": 36813.0,
+      "delta_pct": -2.13
     },
     {
       "chain": "Pangolin V2",
-      "volume_24h": 32300.0,
-      "delta_pct": 37.96
+      "volume_24h": 31807.0,
+      "delta_pct": 35.85
     },
     {
       "chain": "Defi Swap",
-      "volume_24h": 23614.0,
-      "delta_pct": 1.96
+      "volume_24h": 26485.0,
+      "delta_pct": 14.36
     },
     {
       "chain": "Nerve",
