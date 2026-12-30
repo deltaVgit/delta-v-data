@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T21:30:23Z",
+  "updated_at": "2026-12-30T21:45:22Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.52,
-        "change_24h": 11.96,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MAGMA",
-        "name": "Magma Finance",
-        "price": 3.73,
-        "change_24h": 11.45,
-        "asset": "crypto"
-      },
-      {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 954.21,
-        "change_24h": 10.78,
+        "price": 963.47,
+        "change_24h": 12.05,
         "asset": "crypto"
       },
       {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.095464,
-        "change_24h": 7.96,
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 2.51,
+        "change_24h": 11.52,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.36,
-        "change_24h": 7.85,
+        "price": 2.42,
+        "change_24h": 9.88,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.09589,
+        "change_24h": 9.66,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "UNI",
+        "name": "Uniswap",
+        "price": 4.88,
+        "change_24h": 7.74,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "TAO",
-        "name": "Bittensor",
-        "price": 151.23,
-        "change_24h": -13.98,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.26,
+        "change_24h": -14.11,
         "asset": "crypto"
       },
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.33,
-        "change_24h": -13.12,
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "price": 153.14,
+        "change_24h": -12.63,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
         "price": 0.02261,
-        "change_24h": -3.83,
+        "change_24h": -3.84,
         "asset": "crypto"
       },
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.17763,
-        "change_24h": -3.03,
+        "price": 0.179133,
+        "change_24h": -2.19,
         "asset": "crypto"
       },
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 35.42,
-        "change_24h": -2.89,
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "price": 0.021361,
+        "change_24h": -2.07,
         "asset": "crypto"
       }
     ]
