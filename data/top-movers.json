@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T21:45:22Z",
+  "updated_at": "2026-12-30T22:00:25Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 963.47,
-        "change_24h": 12.05,
+        "price": 964.09,
+        "change_24h": 11.56,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 2.51,
-        "change_24h": 11.52,
+        "price": 2.52,
+        "change_24h": 11.23,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.096455,
+        "change_24h": 10.04,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 2.42,
-        "change_24h": 9.88,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.09589,
-        "change_24h": 9.66,
+        "change_24h": 8.65,
         "asset": "crypto"
       },
       {
         "symbol": "UNI",
         "name": "Uniswap",
-        "price": 4.88,
-        "change_24h": 7.74,
+        "price": 4.86,
+        "change_24h": 7.1,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.26,
-        "change_24h": -14.11,
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "price": 152.13,
+        "change_24h": -13.33,
         "asset": "crypto"
       },
       {
-        "symbol": "TAO",
-        "name": "Bittensor",
-        "price": 153.14,
-        "change_24h": -12.63,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.3,
+        "change_24h": -12.25,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.02261,
-        "change_24h": -3.84,
+        "price": 0.022643,
+        "change_24h": -3.68,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MAGMA",
+        "name": "Magma Finance",
+        "price": 3.52,
+        "change_24h": -2.69,
         "asset": "crypto"
       },
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.179133,
-        "change_24h": -2.19,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.021361,
-        "change_24h": -2.07,
+        "price": 0.178665,
+        "change_24h": -2.63,
         "asset": "crypto"
       }
     ]
