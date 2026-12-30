@@ -1,20 +1,20 @@
 {
   "source": "pwn.watch",
-  "updatedAt": "2026-12-29T15:20:00Z",
-  "generatedAt": "2026-12-30T06:04:49Z",
+  "updatedAt": "2026-12-30T07:23:06Z",
+  "generatedAt": "2026-12-30T12:34:52Z",
   "stats": {
-    "total": 1538,
-    "live": 837,
-    "patchLive": 534,
-    "breachLive": 249,
-    "supplyLive": 54,
-    "criticalLive": 313,
-    "unpatchedLive": 69,
-    "partialLive": 172,
-    "patchedLive": 469,
-    "patchCriticalLive": 276,
-    "patchUnpatchedLive": 46,
-    "patchPartialLive": 47
+    "total": 1567,
+    "live": 866,
+    "patchLive": 559,
+    "breachLive": 250,
+    "supplyLive": 57,
+    "criticalLive": 327,
+    "unpatchedLive": 74,
+    "partialLive": 176,
+    "patchedLive": 488,
+    "patchCriticalLive": 290,
+    "patchUnpatchedLive": 48,
+    "patchPartialLive": 51
   },
   "supply": [
     {
@@ -219,6 +219,49 @@
   ],
   "patch": [
     {
+      "slug": "cohere-terrarium-escape-cve-2026-61522",
+      "title": "Cohere Terrarium sandbox escape allows code execution on the host",
+      "url": "https://pwn.watch/i/cohere-terrarium-escape-cve-2026-61522",
+      "severity": "critical",
+      "patchStatus": "unpatched",
+      "product": "cohere-terrarium",
+      "summary": "Untrusted Python submitted to the Pyodide sandbox can execute JavaScript inside the host Node.js process. The project is archived. Stop running untrusted workloads and move them to a maintained isolation system.",
+      "cveIds": [
+        "CVE-2026-61522"
+      ],
+      "startedAt": "2026-12-29",
+      "updatedAt": "2026-12-30T07:23:06Z",
+      "tags": [
+        "node",
+        "python",
+        "ai",
+        "sandboxes",
+        "sandbox-escape",
+        "unpatched"
+      ]
+    },
+    {
+      "slug": "draytek-vigorap-cve-2026-89014",
+      "title": "DrayTek VigorAP flaws expose root commands and administrator access",
+      "url": "https://pwn.watch/i/draytek-vigorap-cve-2026-89014",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "DrayTek VigorAP",
+      "summary": "Two flaws in the management interface allow attackers to run commands as root or obtain an administrator session without a password. Restrict management access and check for unauthorized changes to wireless and administrator settings.",
+      "cveIds": [
+        "CVE-2026-89014",
+        "CVE-2026-89015"
+      ],
+      "startedAt": "2026-12-29",
+      "updatedAt": "2026-12-30T07:23:06Z",
+      "tags": [
+        "draytek",
+        "firmware",
+        "auth-bypass",
+        "command-injection"
+      ]
+    },
+    {
       "slug": "drytrix-timetracker-saml-auth-bypass-cve-2026-161356",
       "title": "DRYTRIX TimeTracker 5.20.0–5.22.x SAML login authentication bypass (CVE-2026-161356)",
       "url": "https://pwn.watch/i/drytrix-timetracker-saml-auth-bypass-cve-2026-161356",
@@ -263,87 +306,44 @@
       ]
     },
     {
-      "slug": "laravel-livewire-withpagination-unauth-rce-ghsa-cj62-77f8-5j8p",
-      "title": "Laravel Livewire 4.3.2–4.4.13 unauthenticated RCE via WithPagination (GHSA-cj62-77f8-5j8p)",
-      "url": "https://pwn.watch/i/laravel-livewire-withpagination-unauth-rce-ghsa-cj62-77f8-5j8p",
+      "slug": "jiuwenbox-unauthenticated-access-cve-2026-162065",
+      "title": "JiuwenBox can expose sandbox controls without authentication",
+      "url": "https://pwn.watch/i/jiuwenbox-unauthenticated-access-cve-2026-162065",
+      "severity": "critical",
+      "patchStatus": "unpatched",
+      "product": "JiuwenBox in jiuwenswarm",
+      "summary": "When the API token is unset, the server listens on all interfaces and accepts unauthenticated sandbox management requests, including file transfers and command execution. Set a strong JIUWENBOX_API_TOKEN and limit access to trusted clients.",
+      "cveIds": [
+        "CVE-2026-162065"
+      ],
+      "startedAt": "2026-12-29",
+      "updatedAt": "2026-12-30T07:23:06Z",
+      "tags": [
+        "ai",
+        "sandboxes",
+        "unauthenticated",
+        "rce"
+      ]
+    },
+    {
+      "slug": "joomla-fabrik-sql-injection-cve-2026-155580",
+      "title": "Fabrik list filters expose Joomla sites to unauthenticated SQL injection",
+      "url": "https://pwn.watch/i/joomla-fabrik-sql-injection-cve-2026-155580",
       "severity": "critical",
       "patchStatus": "patched",
-      "product": "Laravel Livewire (composer: livewire/livewire)",
-      "summary": "Laravel Livewire 4.3.2 through 4.4.13 lets unauthenticated attackers get the server to sign crafted data that Livewire later trusts as type information during a component update, allowing arbitrary PHP class instantiation. Using classes bundled with Laravel, attackers can leak AP",
-      "cveIds": [],
+      "product": "Fabrik for Joomla",
+      "summary": "Visitors can inject SQL through filters on lists they are allowed to view. One flaw bypasses an earlier fix for CVE-2026-76571. Upgrade the extension to the fixed version for your release line.",
+      "cveIds": [
+        "CVE-2026-155580",
+        "CVE-2026-155583"
+      ],
       "startedAt": "2026-12-29",
-      "updatedAt": "2026-12-29T13:15:00Z",
+      "updatedAt": "2026-12-30T07:23:06Z",
       "tags": [
         "php",
-        "laravel",
-        "rce",
-        "unauthenticated",
-        "deserialization"
-      ]
-    },
-    {
-      "slug": "multica-desktop-html-preview-local-file-read-cve-2026-161556",
-      "title": "Multica Desktop through 0.19.0 allows local file read & token theft via HTML preview (CVE-2026-161556)",
-      "url": "https://pwn.watch/i/multica-desktop-html-preview-local-file-read-cve-2026-161556",
-      "severity": "critical",
-      "patchStatus": "unpatched",
-      "product": "Multica Desktop (`multica-ai/multica`)",
-      "summary": "Multica Desktop (`multica-ai/multica`) through v0.19.0 intentionally leaves `webSecurity: false` in `createRendererWebPreferences()` for `file://` renderer windows (CWE-942). An authenticated workspace guest can post a comment containing an HTML code block whose script runs insid",
-      "cveIds": [
-        "CVE-2026-161556"
-      ],
-      "startedAt": "2026-12-29",
-      "updatedAt": "2026-12-29T13:15:00Z",
-      "tags": [
-        "node",
-        "ai",
-        "electron",
-        "local-file-read",
-        "token-theft",
-        "account-takeover"
-      ]
-    },
-    {
-      "slug": "hitachi-content-platform-mqe-search-rce-cve-2026-160357",
-      "title": "Hitachi Content Platform (HCP) unauthenticated RCE via MQE Search and Apache Solr (CVE-2026-160357)",
-      "url": "https://pwn.watch/i/hitachi-content-platform-mqe-search-rce-cve-2026-160357",
-      "severity": "critical",
-      "patchStatus": "unpatched",
-      "product": "Hitachi Content Platform (HCP) MQE Search",
-      "summary": "Hitachi Vantara disclosed an unauthenticated remote code execution vulnerability (CVSS 4.0 9.3) in Hitachi Content Platform (HCP) versions 9.7.x through 10.1.1.14. Combining an authentication bypass in the metadata query (MQE Search) interface with Apache Solr CoreAdmin functiona",
-      "cveIds": [
-        "CVE-2026-160357"
-      ],
-      "startedAt": "2026-12-28",
-      "updatedAt": "2026-12-29T00:18:00Z",
-      "tags": [
-        "java",
-        "rce",
-        "unauthenticated",
-        "auth-bypass",
-        "unpatched",
-        "apache"
-      ]
-    },
-    {
-      "slug": "mercury-max1500g-dms-unauth-cmdi-cve-2026-160603",
-      "title": "Mercury MAX1500G router unauthenticated root OS command injection in /bin/dms (CVE-2026-160603)",
-      "url": "https://pwn.watch/i/mercury-max1500g-dms-unauth-cmdi-cve-2026-160603",
-      "severity": "critical",
-      "patchStatus": "unpatched",
-      "product": "Mercury MAX1500G",
-      "summary": "CVE-2026-160603 (CWE-78) discloses an unauthenticated OS command injection vulnerability in the `/bin/dms` device-management service of the Mercury MAX1500G AX1500 router (tested firmware V1.0_1.0.3_Build_20240624_Rel.41062). According to researchers at Northwestern Polytechnical",
-      "cveIds": [
-        "CVE-2026-160603"
-      ],
-      "startedAt": "2026-12-28",
-      "updatedAt": "2026-12-28T11:18:00Z",
-      "tags": [
-        "router",
-        "firmware",
-        "embedded",
-        "iot",
-        "command-injection",
+        "joomla",
+        "joomla-fabrik",
+        "sql-injection",
         "unauthenticated"
       ]
     }
