@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-30T20:30:24Z",
+  "updated_at": "2026-12-30T20:45:22Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "RGC",
         "name": "Regencell Bioscience Holdings L",
-        "price": 5.25,
-        "change_24h": 14.29,
+        "price": 5.27,
+        "change_24h": 14.81,
         "asset": "equity"
       },
       {
         "symbol": "AVPT",
         "name": "AvePoint, Inc.",
-        "price": 21.95,
-        "change_24h": 13.03,
+        "price": 21.93,
+        "change_24h": 12.95,
         "asset": "equity"
       },
       {
         "symbol": "BB",
         "name": "BlackBerry Limited",
-        "price": 14.34,
-        "change_24h": 10.76,
+        "price": 14.44,
+        "change_24h": 11.51,
         "asset": "equity"
       },
       {
         "symbol": "RBRK",
         "name": "Rubrik, Inc.",
-        "price": 164.48,
-        "change_24h": 10.08,
+        "price": 164.27,
+        "change_24h": 9.94,
         "asset": "equity"
       },
       {
-        "symbol": "NTSK",
-        "name": "Netskope, Inc.",
-        "price": 44.9,
-        "change_24h": 8.22,
+        "symbol": "S",
+        "name": "SentinelOne, Inc.",
+        "price": 39.55,
+        "change_24h": 8.13,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "MAAS",
         "name": "Maase Inc.",
-        "price": 10.54,
-        "change_24h": -12.63,
-        "asset": "equity"
-      },
-      {
-        "symbol": "AGLT",
-        "name": "Agility Robotics, Inc.",
-        "price": 13.36,
-        "change_24h": -9.18,
+        "price": 10.52,
+        "change_24h": -12.88,
         "asset": "equity"
       },
       {
         "symbol": "PLBL",
         "name": "Polibeli Group Ltd",
-        "price": 6.085,
-        "change_24h": -8.5,
+        "price": 5.98,
+        "change_24h": -10.08,
+        "asset": "equity"
+      },
+      {
+        "symbol": "AGLT",
+        "name": "Agility Robotics, Inc.",
+        "price": 13.37,
+        "change_24h": -9.15,
         "asset": "equity"
       },
       {
         "symbol": "USAR",
         "name": "USA Rare Earth, Inc.",
-        "price": 6.665,
-        "change_24h": -7.89,
+        "price": 6.67,
+        "change_24h": -7.82,
         "asset": "equity"
       },
       {
         "symbol": "ELVN",
         "name": "Enliven Therapeutics, Inc.",
-        "price": 44.66,
-        "change_24h": -7.92,
+        "price": 44.82,
+        "change_24h": -7.59,
         "asset": "equity"
       }
     ]
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "MAGMA",
-        "name": "Magma Finance",
-        "price": 3.87,
-        "change_24h": 13.35,
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 2.54,
+        "change_24h": 13.28,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 955.67,
-        "change_24h": 12.81,
+        "price": 953.21,
+        "change_24h": 12.08,
         "asset": "crypto"
       },
       {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.51,
-        "change_24h": 11.37,
+        "symbol": "MAGMA",
+        "name": "Magma Finance",
+        "price": 3.88,
+        "change_24h": 10.26,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.093397,
-        "change_24h": 8.44,
+        "price": 0.093932,
+        "change_24h": 9.4,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.4,
-        "change_24h": 8.09,
+        "price": 2.39,
+        "change_24h": 8.8,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.33,
-        "change_24h": -13.67,
+        "price": 4.35,
+        "change_24h": -12.6,
         "asset": "crypto"
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 152.77,
-        "change_24h": -11.76,
+        "price": 154.66,
+        "change_24h": -10.92,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.022608,
-        "change_24h": -3.64,
+        "price": 0.022621,
+        "change_24h": -3.78,
         "asset": "crypto"
       },
       {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.021096,
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 35.02,
         "change_24h": -3.23,
         "asset": "crypto"
       },
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.176686,
-        "change_24h": -3.15,
+        "price": 0.177257,
+        "change_24h": -2.95,
         "asset": "crypto"
       }
     ]
