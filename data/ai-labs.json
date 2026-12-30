@@ -1,6 +1,78 @@
 {
-  "updated": "2026-12-29T23:34:46Z",
+  "updated": "2026-12-30T06:04:44Z",
   "items": [
+    {
+      "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+      "url": "https://arxiv.org/abs/2612.45468",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "summary": "arXiv:2612.45468v1 Announce Type: new Abstract: Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed before the elicitation starts, and the answers serve only to",
+      "tag": "ai"
+    },
+    {
+      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+      "url": "https://arxiv.org/abs/2612.45484",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "summary": "arXiv:2612.45484v1 Announce Type: new Abstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native function-calling interface or prompts fails at ",
+      "tag": "ai"
+    },
+    {
+      "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+      "url": "https://arxiv.org/abs/2612.45506",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "summary": "arXiv:2612.45506v1 Announce Type: new Abstract: Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents. We study whether these judges can distinguish successful outcomes from compliance with standard operating proce",
+      "tag": "ai"
+    },
+    {
+      "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+      "url": "https://arxiv.org/abs/2612.45519",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "summary": "arXiv:2612.45519v1 Announce Type: new Abstract: Pocket-conditioned diffusion models such as DiffSBDD generate atomic coordinates and atom types before covalent bonds are assigned. We introduce ScattSBDD, which uses geometric scattering to supervise ligand geometry during denoisin",
+      "tag": "ai"
+    },
+    {
+      "title": "Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right",
+      "url": "https://arxiv.org/abs/2612.45520",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "summary": "arXiv:2612.45520v1 Announce Type: new Abstract: What can a teacher still improve when the student already gets every answer right? Drawing on gifted education, we study how sparse in-context teaching changes the efficiency and solution strategies of large language models (LLMs) w",
+      "tag": "ai"
+    },
+    {
+      "title": "Steering with a Single Token Can Change a Language Model's Choice of Strategy",
+      "url": "https://arxiv.org/abs/2612.45557",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "summary": "arXiv:2612.45557v1 Announce Type: new Abstract: Can steering with a single token change a language model's choice of strategy without prescribing a method? We select 30 feed-forward channels by their alignment with the token's output vector and apply fixed offsets only during thi",
+      "tag": "ai"
+    },
+    {
+      "title": "BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression",
+      "url": "https://arxiv.org/abs/2612.45573",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "summary": "arXiv:2612.45573v1 Announce Type: new Abstract: KV-cache memory is a major bottleneck for long-context LLM inference. Most existing KV-cache compression methods assign a fixed cache budget to all requests, resulting in either overallocation, which wastes KV cache, or underallocat",
+      "tag": "ai"
+    },
+    {
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "source": "Simon Willison",
+      "published_at": "2026-12-30T01:28:11+00:00",
+      "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+      "tag": "ai"
+    },
+    {
+      "title": "Quoting Amos Wenger",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "source": "Simon Willison",
+      "published_at": "2026-12-30T01:19:23+00:00",
+      "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a n",
+      "tag": "ai"
+    },
     {
       "title": "2026 Interconnects year in review",
       "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
@@ -58,30 +130,6 @@
       "tag": "ai"
     },
     {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source": "Google DeepMind",
-      "published_at": "2026-12-27T14:50:31+00:00",
-      "summary": "",
-      "tag": "ai"
-    },
-    {
-      "title": "Publishing Git repos with a static site generator",
-      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-      "source": "Simon Willison",
-      "published_at": "2026-12-27T12:25:25+00:00",
-      "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static fil",
-      "tag": "ai"
-    },
-    {
-      "title": "Endings and Beginnings",
-      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-      "source": "Simon Willison",
-      "published_at": "2026-12-27T11:54:04+00:00",
-      "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices a",
-      "tag": "ai"
-    },
-    {
       "title": "Elasticity of substitution: an extremely underrated concept",
       "url": "https://www.lesswrong.com/posts/4rhgwcagJwQGnEhhq/elasticity-of-substitution-an-extremely-underrated-concept",
       "source": "LessWrong",
@@ -111,14 +159,6 @@
       "source": "Alignment Forum",
       "published_at": "2026-12-22T23:39:44+00:00",
       "summary": "Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4) Scope: Anthropic agreed to a scope broader than the full scope of our alignment assessment proposal ; for this report, we elected to focus on the scope of our proposal ( details ). Access: Anthropi",
-      "tag": "ai"
-    },
-    {
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "Google DeepMind",
-      "published_at": "2026-12-22T14:02:46+00:00",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
       "tag": "ai"
     },
     {
@@ -183,22 +223,6 @@
       "source": "Meta Engineering",
       "published_at": "2026-12-17T00:30:37+00:00",
       "summary": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an external intruder or",
-      "tag": "ai"
-    },
-    {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "Google DeepMind",
-      "published_at": "2026-12-16T20:03:38+00:00",
-      "summary": "",
-      "tag": "ai"
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "source": "Google DeepMind",
-      "published_at": "2026-12-16T16:00:35+00:00",
-      "summary": "",
       "tag": "ai"
     },
     {
@@ -295,14 +319,6 @@
       "source": "Qwen (Alibaba)",
       "published_at": "2025-08-04T14:08:30+00:00",
       "summary": "GITHUB HUGGING FACE MODELSCOPE DEMO DISCORD We are thrilled to release Qwen-Image, a 20B MMDiT image foundation model that achieves significant advances in complex text rendering and precise image editing. To try the latest model, feel free to visit Qwen Chat and choose “Image Ge",
-      "tag": "ai"
-    },
-    {
-      "title": "GSPO: Towards Scalable Reinforcement Learning for Language Models",
-      "url": "https://qwenlm.github.io/blog/gspo/",
-      "source": "Qwen (Alibaba)",
-      "published_at": "2025-07-27T07:00:00+00:00",
-      "summary": "PAPER DISCORD Introduction Reinforcement Learning (RL) has emerged as a pivotal paradigm for scaling language models and enhancing their deep reasoning and problem-solving capabilities. To scale RL, the foremost prerequisite is maintaining stable and robust training dynamics. How",
       "tag": "ai"
     }
   ],
