@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T12:15:21Z",
+  "updated_at": "2026-12-30T12:30:23Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 946.86,
-        "change_24h": 16.07,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.46,
-        "change_24h": 10.02,
+        "price": 947.3,
+        "change_24h": 16.06,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.118867,
-        "change_24h": 9.47,
+        "price": 0.118622,
+        "change_24h": 9.38,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 2.43,
+        "change_24h": 8.86,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.043611,
-        "change_24h": 8.98,
+        "price": 0.043325,
+        "change_24h": 8.42,
         "asset": "crypto"
       },
       {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.509474,
-        "change_24h": 7.69,
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "price": 1.43,
+        "change_24h": 7.6,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "TAO",
-        "name": "Bittensor",
-        "price": 154.96,
-        "change_24h": -11.03,
-        "asset": "crypto"
-      },
-      {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 2.22,
-        "change_24h": -10.21,
+        "change_24h": -10.0,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "price": 159.35,
+        "change_24h": -9.38,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
         "price": 0.001463,
-        "change_24h": -5.85,
+        "change_24h": -5.82,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 36.52,
-        "change_24h": -4.28,
+        "price": 36.46,
+        "change_24h": -4.22,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.022886,
-        "change_24h": -3.55,
+        "price": 0.022881,
+        "change_24h": -3.67,
         "asset": "crypto"
       }
     ]
