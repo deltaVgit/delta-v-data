@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T01:15:21Z",
+  "updated_at": "2026-12-30T01:30:22Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,35 +82,35 @@
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.584818,
-        "change_24h": 10.41,
+        "price": 0.586262,
+        "change_24h": 10.84,
         "asset": "crypto"
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.060157,
-        "change_24h": 8.55,
+        "price": 0.060765,
+        "change_24h": 9.95,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 869.88,
-        "change_24h": 6.69,
+        "price": 873.44,
+        "change_24h": 7.21,
         "asset": "crypto"
       },
       {
         "symbol": "JST",
         "name": "JUST",
-        "price": 0.182498,
-        "change_24h": 6.62,
+        "price": 0.182611,
+        "change_24h": 6.55,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 2.32,
+        "price": 2.33,
         "change_24h": 5.57,
         "asset": "crypto"
       }
@@ -119,36 +119,36 @@
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.19,
-        "change_24h": -12.67,
+        "price": 2.2,
+        "change_24h": -12.34,
         "asset": "crypto"
       },
       {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "price": 64.82,
-        "change_24h": -6.38,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ENA",
-        "name": "Ethena",
-        "price": 0.116679,
-        "change_24h": -6.08,
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001464,
+        "change_24h": -6.79,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.021302,
-        "change_24h": -6.02,
+        "price": 0.021261,
+        "change_24h": -6.33,
         "asset": "crypto"
       },
       {
-        "symbol": "AAVE",
-        "name": "Aave",
-        "price": 91.19,
-        "change_24h": -5.8,
+        "symbol": "ENA",
+        "name": "Ethena",
+        "price": 0.117157,
+        "change_24h": -6.25,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "price": 65.07,
+        "change_24h": -6.09,
         "asset": "crypto"
       }
     ]
