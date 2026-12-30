@@ -1,14 +1,7 @@
 {
-  "updated": "2026-12-29T23:45:21.352029Z",
-  "period": "2026-12-29 \u2192 2027-02-12",
+  "updated": "2026-12-30T00:00:27.849116Z",
+  "period": "2026-12-30 \u2192 2027-02-13",
   "events": [
-    {
-      "date": "2026-12-29",
-      "label": "US Consumer Confidence",
-      "currency": "USD",
-      "impact": "medium",
-      "country": "US"
-    },
     {
       "date": "2026-12-30",
       "label": "US Treasury Auction",
@@ -281,6 +274,13 @@
       "currency": "USD",
       "impact": "low",
       "country": "US"
+    },
+    {
+      "date": "2027-01-28",
+      "label": "China Trade Balance",
+      "currency": "CNY",
+      "impact": "medium",
+      "country": "CN"
     }
   ]
 }
