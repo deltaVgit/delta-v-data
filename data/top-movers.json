@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T00:45:21Z",
+  "updated_at": "2026-12-30T01:00:25Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.58286,
-        "change_24h": 9.2,
+        "price": 0.583145,
+        "change_24h": 10.61,
         "asset": "crypto"
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.059217,
-        "change_24h": 8.16,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.35,
-        "change_24h": 6.54,
+        "price": 0.05942,
+        "change_24h": 8.71,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 867.5,
-        "change_24h": 6.48,
+        "price": 869.27,
+        "change_24h": 6.99,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 2.33,
+        "change_24h": 6.76,
         "asset": "crypto"
       },
       {
         "symbol": "JST",
         "name": "JUST",
-        "price": 0.181655,
-        "change_24h": 6.19,
+        "price": 0.182683,
+        "change_24h": 6.71,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.19,
-        "change_24h": -12.51,
+        "price": 2.2,
+        "change_24h": -12.43,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 64.9,
-        "change_24h": -6.23,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "AAVE",
-        "name": "Aave",
-        "price": 91.32,
-        "change_24h": -5.22,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ENA",
-        "name": "Ethena",
-        "price": 0.117242,
-        "change_24h": -5.04,
+        "price": 65.02,
+        "change_24h": -5.89,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
         "price": 0.00149,
-        "change_24h": -4.96,
+        "change_24h": -5.01,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "KAS",
+        "name": "Kaspa",
+        "price": 0.021506,
+        "change_24h": -4.93,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "AAVE",
+        "name": "Aave",
+        "price": 91.51,
+        "change_24h": -4.92,
         "asset": "crypto"
       }
     ]
