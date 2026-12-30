@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:34:52Z",
+  "updatedAt": "2026-12-30T06:04:49Z",
   "kev": [
     {
       "cve": "CVE-2026-161211",
@@ -137,39 +137,11 @@
       "published": "2026-12-20T20:14:21.467"
     },
     {
-      "id": "CVE-2026-152009",
-      "severity": "CRITICAL",
-      "score": 9.4,
-      "description": "Budibase is an open-source low-code platform. In affected versions before 4.0.0, the datasource plugin loader in packages/server/src/utilities/fileSystem/plugin.ts uses Node.js require() to load a plugin in the main serv",
-      "published": "2026-12-19T06:38:47.637"
-    },
-    {
-      "id": "CVE-2026-155716",
-      "severity": "CRITICAL",
-      "score": 9.1,
-      "description": "A vulnerability in HPE Integrated Lights-Out 7 (iLO 7) Firmware Update Manager (FUM) may allow an authenticated privileged user to cause memory corruption, potentially leading to arbitrary code execution or denial of ser",
-      "published": "2026-12-19T06:41:31.747"
-    },
-    {
       "id": "CVE-2026-107374",
       "severity": "HIGH",
       "score": 8.8,
       "description": "IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a remote authenticated attacker to read and write arbitrary files due to improper limitation of a pathname to a restricted directory.",
       "published": "2026-12-20T20:13:20.587"
-    },
-    {
-      "id": "CVE-2026-155715",
-      "severity": "HIGH",
-      "score": 8.8,
-      "description": "A security vulnerability in HPE Integrated Lights-Out 7 (iLO 7) in webserver privilege management may allow to potentially execute code with elevated permissions.",
-      "published": "2026-12-19T06:41:31.583"
-    },
-    {
-      "id": "CVE-2026-155714",
-      "severity": "HIGH",
-      "score": 8.8,
-      "description": "A security vulnerability in HPE Integrated Lights-Out 7 (iLO 7) SSH configuration access controls may allow to potentially execute code with elevated permissions.",
-      "published": "2026-12-19T06:41:31.410"
     },
     {
       "id": "CVE-2026-102575",
@@ -193,11 +165,25 @@
       "published": "2026-12-20T20:05:13.073"
     },
     {
-      "id": "CVE-2026-128977",
+      "id": "CVE-2026-112220",
       "severity": "HIGH",
-      "score": 7.8,
-      "description": "Use-after-free in the NXP Vivante/Galcore GPU kernel driver's DRM/Galcore bridge may allow a local low-privileged attacker to release video memory prematurely through the DRM interface, potentially resulting in arbitrary",
-      "published": "2026-12-19T06:07:42.990"
+      "score": 7.5,
+      "description": "The Elementor Agent Ready Website Builder WordPress plugin before 4.4.1 does not properly sanitize attacker-controlled data carried in a specially crafted link that can be placed in a comment before passing it to a clien",
+      "published": "2026-12-20T20:21:54.180"
+    },
+    {
+      "id": "CVE-2026-111954",
+      "severity": "HIGH",
+      "score": 7.5,
+      "description": "When resetting the request state between two requests, the function does not properly clear the pending rewind flag, which leaves an outdated client reader stack attached to the session handle. If a redirected request fa",
+      "published": "2026-12-20T20:21:09.030"
+    },
+    {
+      "id": "CVE-2026-111953",
+      "severity": "HIGH",
+      "score": 7.5,
+      "description": "When curl is built with GnuTLS and Apple SecTrust, a flaw in the OCSP stapling logic makes curl accept some staples as fine when it should not.",
+      "published": "2026-12-20T20:21:08.930"
     },
     {
       "id": "CVE-2026-111952",
@@ -212,6 +198,20 @@
       "score": 7.5,
       "description": "When `curl -O -J` encounters a `Content-Disposition:` header lacking a usable `filename=`, it can prematurely open and truncate an existing file whose name matches the URL-derived output filename. If a later `Content-Dis",
       "published": "2026-12-20T20:21:08.667"
+    },
+    {
+      "id": "CVE-2026-111950",
+      "severity": "HIGH",
+      "score": 7.5,
+      "description": "curl can reuse a TLS session created for a transfer using a particular scheme when opening a new connection to the same hostname and port using a different scheme. The TLS session-cache key contains the hostname, port, t",
+      "published": "2026-12-20T20:21:08.567"
+    },
+    {
+      "id": "CVE-2026-111878",
+      "severity": "HIGH",
+      "score": 7.5,
+      "description": "A mistake in libcurl made it do a Use-After-Free in some circumstances with the libcurl multi interface when tearing down a connection that used an OpenSSL provider.",
+      "published": "2026-12-20T20:21:01.300"
     }
   ],
   "breaches": [
