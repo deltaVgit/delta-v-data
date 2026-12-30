@@ -1,0 +1,258 @@
+{
+  "updated_at": "2026-12-30T10:00:40Z",
+  "source": "Hyperliquid \u00b7 Binance \u00b7 Bybit \u00b7 Lighter public APIs",
+  "baseline_apr": 10.95,
+  "summary": {
+    "markets": 177,
+    "at_baseline": 139,
+    "negative": 30,
+    "gap_rows": 12,
+    "hip3_markets": 75,
+    "widest_gap": {
+      "coin": "AAVE",
+      "hl_apr": -40.19,
+      "bin_apr": -1.17,
+      "gap_pp": -39.02,
+      "oi_usd": 19827537
+    }
+  },
+  "gaps": [
+    {
+      "coin": "AAVE",
+      "hl_apr": -40.19,
+      "bin_apr": -1.17,
+      "bybit_apr": 3.47,
+      "oi_usd": 19827537,
+      "vol24_usd": 5327371,
+      "premium": -0.00067,
+      "gap_pp": -39.02,
+      "lighter_apr": -29.78
+    },
+    {
+      "coin": "STRK",
+      "hl_apr": -21.95,
+      "bin_apr": 10.95,
+      "bybit_apr": -6.13,
+      "oi_usd": 10217610,
+      "vol24_usd": 25483697,
+      "premium": -0.00062,
+      "gap_pp": -32.9,
+      "lighter_apr": -7.01
+    },
+    {
+      "coin": "SUI",
+      "hl_apr": -15.02,
+      "bin_apr": 10.95,
+      "bybit_apr": 10.95,
+      "oi_usd": 6138186,
+      "vol24_usd": 2904699,
+      "premium": -0.0005,
+      "gap_pp": -25.97,
+      "lighter_apr": 10.51
+    },
+    {
+      "coin": "AVAX",
+      "hl_apr": -22.29,
+      "bin_apr": -2.1,
+      "bybit_apr": 10.95,
+      "oi_usd": 5318545,
+      "vol24_usd": 2486493,
+      "premium": -0.00059,
+      "gap_pp": -20.19,
+      "lighter_apr": 8.76
+    },
+    {
+      "coin": "TAO",
+      "hl_apr": 10.95,
+      "bin_apr": -4.98,
+      "bybit_apr": -182.75,
+      "oi_usd": 9544074,
+      "vol24_usd": 65097913,
+      "premium": 0.0,
+      "gap_pp": 15.93,
+      "lighter_apr": 10.51
+    },
+    {
+      "coin": "ONDO",
+      "hl_apr": -4.46,
+      "bin_apr": -19.49,
+      "bybit_apr": 10.95,
+      "oi_usd": 6327161,
+      "vol24_usd": 6185683,
+      "premium": -6e-05,
+      "gap_pp": 15.03,
+      "lighter_apr": 2.63
+    },
+    {
+      "coin": "ETH",
+      "hl_apr": -3.35,
+      "bin_apr": 10.95,
+      "bybit_apr": 10.95,
+      "oi_usd": 521035677,
+      "vol24_usd": 482714347,
+      "premium": -0.00043,
+      "gap_pp": -14.3,
+      "lighter_apr": 10.51
+    },
+    {
+      "coin": "kPEPE",
+      "hl_apr": 10.95,
+      "bin_apr": -0.53,
+      "bybit_apr": 5.73,
+      "oi_usd": 8650131,
+      "vol24_usd": 5889424,
+      "premium": 0.0,
+      "gap_pp": 11.48,
+      "lighter_apr": null
+    },
+    {
+      "coin": "WLD",
+      "hl_apr": -1.72,
+      "bin_apr": 9.13,
+      "bybit_apr": 10.95,
+      "oi_usd": 12719816,
+      "vol24_usd": 5677032,
+      "premium": -0.00012,
+      "gap_pp": -10.85,
+      "lighter_apr": 4.38
+    },
+    {
+      "coin": "XRP",
+      "hl_apr": -6.71,
+      "bin_apr": 4.03,
+      "bybit_apr": -6.04,
+      "oi_usd": 32074918,
+      "vol24_usd": 22157823,
+      "premium": -0.00047,
+      "gap_pp": -10.74,
+      "lighter_apr": 10.51
+    },
+    {
+      "coin": "BNB",
+      "hl_apr": -9.64,
+      "bin_apr": 0.0,
+      "bybit_apr": 6.4,
+      "oi_usd": 9575747,
+      "vol24_usd": 2462149,
+      "premium": -0.00049,
+      "gap_pp": -9.64,
+      "lighter_apr": 10.51
+    },
+    {
+      "coin": "DOGE",
+      "hl_apr": 4.28,
+      "bin_apr": 10.95,
+      "bybit_apr": 3.58,
+      "oi_usd": 8010063,
+      "vol24_usd": 8487165,
+      "premium": -0.00045,
+      "gap_pp": -6.67,
+      "lighter_apr": 0.0
+    }
+  ],
+  "hip3": [
+    {
+      "coin": "xyz:SHAZ",
+      "dex": "xyz",
+      "hl_apr": -88.89,
+      "oi_usd": 1374491,
+      "vol24_usd": 761609,
+      "premium": -0.00176
+    },
+    {
+      "coin": "xyz:CXMT",
+      "dex": "xyz",
+      "hl_apr": -46.39,
+      "oi_usd": 4186980,
+      "vol24_usd": 10868834,
+      "premium": -0.00113
+    },
+    {
+      "coin": "xyz:ANT",
+      "dex": "xyz",
+      "hl_apr": -39.07,
+      "oi_usd": 332295239,
+      "vol24_usd": 287408927,
+      "premium": -0.00121
+    },
+    {
+      "coin": "xyz:MRNA",
+      "dex": "xyz",
+      "hl_apr": -29.01,
+      "oi_usd": 2159830,
+      "vol24_usd": 4895446,
+      "premium": -0.00057
+    },
+    {
+      "coin": "xyz:PLTR",
+      "dex": "xyz",
+      "hl_apr": -28.37,
+      "oi_usd": 7219176,
+      "vol24_usd": 4807429,
+      "premium": -0.00103
+    },
+    {
+      "coin": "io:ANTH",
+      "dex": "io",
+      "hl_apr": -27.37,
+      "oi_usd": 16117704,
+      "vol24_usd": 3049345,
+      "premium": -0.0007
+    },
+    {
+      "coin": "xyz:SKHX",
+      "dex": "xyz",
+      "hl_apr": -20.34,
+      "oi_usd": 83871578,
+      "vol24_usd": 90230414,
+      "premium": -0.00055
+    },
+    {
+      "coin": "xyz:SMSN",
+      "dex": "xyz",
+      "hl_apr": -19.93,
+      "oi_usd": 17682889,
+      "vol24_usd": 44930147,
+      "premium": -0.00106
+    },
+    {
+      "coin": "xyz:KIOXIA",
+      "dex": "xyz",
+      "hl_apr": -16.37,
+      "oi_usd": 3905133,
+      "vol24_usd": 5961704,
+      "premium": -0.00044
+    },
+    {
+      "coin": "xyz:COST",
+      "dex": "xyz",
+      "hl_apr": -15.06,
+      "oi_usd": 2238561,
+      "vol24_usd": 201802,
+      "premium": -0.00055
+    },
+    {
+      "coin": "xyz:SOXS",
+      "dex": "xyz",
+      "hl_apr": -15.05,
+      "oi_usd": 2633270,
+      "vol24_usd": 9416683,
+      "premium": -0.00058
+    },
+    {
+      "coin": "xyz:BE",
+      "dex": "xyz",
+      "hl_apr": -13.32,
+      "oi_usd": 1415407,
+      "vol24_usd": 3957114,
+      "premium": -0.00051
+    }
+  ],
+  "docs": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding",
+  "attribution": {
+    "name": "UnderHyper",
+    "url": "https://underhyper.com/data/funding/",
+    "license": "CC BY 4.0"
+  },
+  "notes": "APR % = funding rate annualised from the interval quoted by each venue (HL hourly; Binance/Bybit per their published interval; Lighter 8h basis). Open interest is one side (Hyperliquid API openInterest x mark / 2). gap_pp = HL APR minus Binance APR in percentage points. HIP-3 markets are separate Hyperliquid perp dexes (own order book and margin). Negative APR = perp below the index: shorts pay longs."
+}
