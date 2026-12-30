@@ -1,8 +1,15 @@
 {
-  "updated_at": "2026-12-30T01:30:22Z",
+  "updated_at": "2026-12-30T01:45:21Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
+      {
+        "symbol": "NGL",
+        "name": "NGL ENERGY PARTNERS LP",
+        "price": 17.29,
+        "change_24h": 12.35,
+        "asset": "equity"
+      },
       {
         "symbol": "IONQ",
         "name": "IonQ, Inc.",
@@ -29,13 +36,6 @@
         "name": "International Seaways, Inc.",
         "price": 118.14,
         "change_24h": 6.09,
-        "asset": "equity"
-      },
-      {
-        "symbol": "PBF",
-        "name": "PBF Energy Inc.",
-        "price": 64.79,
-        "change_24h": 5.78,
         "asset": "equity"
       }
     ],
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.586262,
-        "change_24h": 10.84,
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.06161,
+        "change_24h": 12.59,
         "asset": "crypto"
       },
       {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "price": 0.060765,
-        "change_24h": 9.95,
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.583341,
+        "change_24h": 10.08,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 873.44,
-        "change_24h": 7.21,
+        "price": 876.26,
+        "change_24h": 7.47,
         "asset": "crypto"
       },
       {
         "symbol": "JST",
         "name": "JUST",
-        "price": 0.182611,
+        "price": 0.182709,
         "change_24h": 6.55,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 2.33,
-        "change_24h": 5.57,
+        "price": 2.34,
+        "change_24h": 5.88,
         "asset": "crypto"
       }
     ],
@@ -120,35 +120,35 @@
         "symbol": "LIT",
         "name": "Lighter",
         "price": 2.2,
-        "change_24h": -12.34,
+        "change_24h": -11.96,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001464,
-        "change_24h": -6.79,
+        "price": 0.001462,
+        "change_24h": -6.84,
         "asset": "crypto"
       },
       {
         "symbol": "KAS",
         "name": "Kaspa",
-        "price": 0.021261,
-        "change_24h": -6.33,
+        "price": 0.021292,
+        "change_24h": -5.94,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.117157,
-        "change_24h": -6.25,
+        "price": 0.117398,
+        "change_24h": -5.68,
         "asset": "crypto"
       },
       {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "price": 65.07,
-        "change_24h": -6.09,
+        "symbol": "AAVE",
+        "name": "Aave",
+        "price": 91.35,
+        "change_24h": -5.63,
         "asset": "crypto"
       }
     ]
