@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T06:45:21Z",
+  "updated_at": "2026-12-30T07:00:28Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.621832,
-        "change_24h": 13.98,
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.063189,
+        "change_24h": 14.75,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 932.89,
-        "change_24h": 13.31,
+        "price": 936.93,
+        "change_24h": 13.93,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+        "price": 0.616393,
+        "change_24h": 12.75,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.097304,
-        "change_24h": 9.31,
+        "price": 0.098251,
+        "change_24h": 10.53,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.04331,
-        "change_24h": 8.31,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "JST",
-        "name": "JUST",
-        "price": 0.188582,
-        "change_24h": 7.81,
+        "price": 0.043474,
+        "change_24h": 8.71,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.19,
-        "change_24h": -12.76,
+        "price": 2.2,
+        "change_24h": -12.31,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
         "price": 0.001408,
-        "change_24h": -10.38,
+        "change_24h": -10.35,
         "asset": "crypto"
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 166.72,
-        "change_24h": -6.34,
+        "price": 166.59,
+        "change_24h": -6.43,
         "asset": "crypto"
       },
       {
         "symbol": "AAVE",
         "name": "Aave",
-        "price": 91.17,
-        "change_24h": -5.51,
+        "price": 91.41,
+        "change_24h": -5.2,
         "asset": "crypto"
       },
       {
-        "symbol": "KAS",
-        "name": "Kaspa",
-        "price": 0.021037,
-        "change_24h": -5.08,
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 36.16,
+        "change_24h": -5.13,
         "asset": "crypto"
       }
     ]
