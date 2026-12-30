@@ -1,78 +1,78 @@
 {
-  "updated_at": "2026-12-30T14:15:22Z",
+  "updated_at": "2026-12-30T14:30:28Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "IONQ",
         "name": "IonQ, Inc.",
-        "price": 32.05,
-        "change_24h": 8.39,
+        "price": 32.5,
+        "change_24h": 1.28,
         "asset": "equity"
       },
       {
         "symbol": "BEP",
         "name": "Brookfield Renewable Partners I",
-        "price": 37.07,
-        "change_24h": 6.92,
+        "price": 36.67,
+        "change_24h": -0.91,
         "asset": "equity"
       },
       {
         "symbol": "MRNA",
         "name": "Moderna, Inc.",
-        "price": 251.0,
-        "change_24h": 6.89,
+        "price": 253.06,
+        "change_24h": 0.82,
         "asset": "equity"
       },
       {
         "symbol": "INSW",
         "name": "International Seaways, Inc.",
-        "price": 118.14,
-        "change_24h": 6.09,
+        "price": 117.7,
+        "change_24h": -0.37,
         "asset": "equity"
       },
       {
         "symbol": "PBF",
         "name": "PBF Energy Inc.",
-        "price": 64.79,
-        "change_24h": 5.78,
+        "price": 64.31,
+        "change_24h": -0.73,
         "asset": "equity"
       }
     ],
     "losers": [
       {
+        "symbol": "MAAS",
+        "name": "Maase Inc.",
+        "price": 10.5,
+        "change_24h": -12.99,
+        "asset": "equity"
+      },
+      {
         "symbol": "PLBL",
         "name": "Polibeli Group Ltd",
-        "price": 6.65,
-        "change_24h": -15.39,
+        "price": 6.56,
+        "change_24h": -1.35,
         "asset": "equity"
       },
       {
         "symbol": "PURR",
         "name": "Hyperliquid Strategies Inc",
-        "price": 7.47,
-        "change_24h": -8.46,
+        "price": 7.73,
+        "change_24h": 3.48,
         "asset": "equity"
       },
       {
         "symbol": "AGLT",
         "name": "Agility Robotics, Inc.",
-        "price": 14.71,
-        "change_24h": -7.25,
+        "price": 14.31,
+        "change_24h": -2.71,
         "asset": "equity"
       },
       {
         "symbol": "GLXY",
         "name": "Galaxy Digital Inc.",
-        "price": 9.98,
-        "change_24h": -6.29,
-        "asset": "equity"
-      },
-      {
-        "symbol": "CIFR",
-        "name": "Cipher Digital Inc.",
-        "price": 6.85,
-        "change_24h": -5.91,
+        "price": 9.95,
+        "change_24h": -0.3,
         "asset": "equity"
       }
     ]
@@ -82,36 +82,36 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 958.33,
-        "change_24h": 16.04,
+        "price": 970.01,
+        "change_24h": 17.42,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 2.45,
-        "change_24h": 10.23,
+        "price": 2.49,
+        "change_24h": 11.28,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.117828,
-        "change_24h": 9.3,
+        "price": 0.118341,
+        "change_24h": 9.17,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.505648,
-        "change_24h": 8.84,
+        "price": 0.50647,
+        "change_24h": 8.17,
         "asset": "crypto"
       },
       {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.100496,
-        "change_24h": 7.32,
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.043044,
+        "change_24h": 6.68,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 156.61,
-        "change_24h": -10.93,
+        "price": 157.62,
+        "change_24h": -10.33,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 2.27,
-        "change_24h": -8.19,
+        "change_24h": -8.21,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 36.49,
-        "change_24h": -5.25,
+        "price": 36.16,
+        "change_24h": -4.92,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.022993,
-        "change_24h": -3.25,
+        "price": 0.023016,
+        "change_24h": -3.19,
         "asset": "crypto"
       },
       {
         "symbol": "NEXO",
         "name": "NEXO",
-        "price": 0.496921,
-        "change_24h": -2.95,
+        "price": 0.497659,
+        "change_24h": -2.86,
         "asset": "crypto"
       }
     ]
