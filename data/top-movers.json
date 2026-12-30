@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T13:45:24Z",
+  "updated_at": "2026-12-30T14:00:26Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 954.76,
-        "change_24h": 16.6,
+        "price": 954.58,
+        "change_24h": 16.23,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "price": 2.44,
-        "change_24h": 9.4,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.101419,
-        "change_24h": 8.11,
+        "change_24h": 9.97,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.116789,
-        "change_24h": 8.02,
+        "price": 0.117454,
+        "change_24h": 8.95,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.101293,
+        "change_24h": 8.73,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.043276,
-        "change_24h": 7.59,
+        "price": 0.043124,
+        "change_24h": 7.76,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 156.64,
-        "change_24h": -11.04,
+        "price": 155.9,
+        "change_24h": -11.43,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.21,
-        "change_24h": -10.85,
+        "price": 2.22,
+        "change_24h": -10.38,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001454,
-        "change_24h": -6.49,
+        "price": 0.001449,
+        "change_24h": -6.73,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 36.51,
-        "change_24h": -5.11,
+        "price": 36.59,
+        "change_24h": -4.65,
         "asset": "crypto"
       },
       {
-        "symbol": "NEXO",
-        "name": "NEXO",
-        "price": 0.494925,
-        "change_24h": -3.33,
+        "symbol": "XDC",
+        "name": "XDC Network",
+        "price": 0.022997,
+        "change_24h": -3.24,
         "asset": "crypto"
       }
     ]
