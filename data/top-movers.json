@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T11:15:22Z",
+  "updated_at": "2026-12-31T11:30:23Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 2.55,
-        "change_24h": 14.56,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "DASH",
-        "name": "Dash",
-        "price": 36.12,
-        "change_24h": 13.65,
-        "asset": "crypto"
-      },
-      {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 1065.21,
-        "change_24h": 13.14,
+        "price": 1059.02,
+        "change_24h": 11.98,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 71.12,
-        "change_24h": 9.89,
+        "price": 71.53,
+        "change_24h": 9.61,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.105882,
+        "change_24h": 8.98,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 2.65,
-        "change_24h": 9.81,
+        "price": 2.64,
+        "change_24h": 7.91,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "UNI",
+        "name": "Uniswap",
+        "price": 4.98,
+        "change_24h": 6.86,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "MAGMA",
-        "name": "Magma Finance",
-        "price": 3.49,
-        "change_24h": -13.15,
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.4419,
+        "change_24h": -12.44,
         "asset": "crypto"
       },
       {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.441909,
-        "change_24h": -12.3,
+        "symbol": "MAGMA",
+        "name": "Magma Finance",
+        "price": 3.5,
+        "change_24h": -7.18,
         "asset": "crypto"
       },
       {
         "symbol": "JST",
         "name": "JUST",
-        "price": 0.17901,
-        "change_24h": -7.32,
+        "price": 0.179099,
+        "change_24h": -6.89,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.116314,
-        "change_24h": -4.71,
+        "price": 0.116225,
+        "change_24h": -4.62,
         "asset": "crypto"
       },
       {
-        "symbol": "SHIB",
-        "name": "Shiba Inu",
-        "price": 3e-06,
-        "change_24h": -2.76,
+        "symbol": "MNT",
+        "name": "Mantle",
+        "price": 0.178504,
+        "change_24h": -3.63,
         "asset": "crypto"
       }
     ]
