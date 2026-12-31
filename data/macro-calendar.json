@@ -1,14 +1,7 @@
 {
-  "updated": "2026-12-30T23:45:22.274479Z",
-  "period": "2026-12-30 \u2192 2027-02-13",
+  "updated": "2026-12-31T00:00:30.006080Z",
+  "period": "2026-12-31 \u2192 2027-02-14",
   "events": [
-    {
-      "date": "2026-12-30",
-      "label": "US Treasury Auction",
-      "currency": "USD",
-      "impact": "low",
-      "country": "US"
-    },
     {
       "date": "2026-12-31",
       "label": "US Initial Jobless Claims",
@@ -281,6 +274,13 @@
       "currency": "CNY",
       "impact": "medium",
       "country": "CN"
+    },
+    {
+      "date": "2027-02-03",
+      "label": "US Treasury Auction",
+      "currency": "USD",
+      "impact": "low",
+      "country": "US"
     }
   ]
 }
