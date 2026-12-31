@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "source": "lmarena-mirror+openrouter",
   "perf_meta": {
     "arena_pub": "2026-12-29",
@@ -96,70 +96,70 @@
       "rank": 1,
       "name": "DeepSeek V4.1 Flash 1214",
       "vendor": "deepseek",
-      "score": "121T",
+      "score": "125T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 2,
       "name": "DeepSeek V4.1 Flash 1017",
       "vendor": "deepseek",
-      "score": "26.9T",
+      "score": "26.7T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 3,
       "name": "Hy4.1 flash",
       "vendor": "tencent",
-      "score": "21.6T",
+      "score": "24.9T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 4,
       "name": "DeepSeek V4.1 Flash",
       "vendor": "deepseek",
-      "score": "9.56T",
+      "score": "9.26T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 5,
       "name": "GPT-6 Luna",
       "vendor": "openai",
-      "score": "7.32T",
+      "score": "7.06T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 6,
       "name": "GLM 5.3 Flash",
       "vendor": "z-ai",
-      "score": "6.5T",
+      "score": "6.46T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 7,
-      "name": "Muse Ember 1.1",
-      "vendor": "meta",
-      "score": "5.93T",
+      "name": "Kimi K3.1 Pro",
+      "vendor": "moonshotai",
+      "score": "5.83T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 8,
-      "name": "Kimi K3.1 Pro",
-      "vendor": "moonshotai",
-      "score": "5.82T",
+      "name": "Muse Ember 1.1",
+      "vendor": "meta",
+      "score": "5.61T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 9,
-      "name": "Claude Opus 5.5",
-      "vendor": "anthropic",
-      "score": "4.21T",
+      "name": "MiniMax M4",
+      "vendor": "minimax",
+      "score": "4.38T",
       "metric": "usage_tokens_7d"
     },
     {
       "rank": 10,
-      "name": "MiniMax M4",
-      "vendor": "minimax",
-      "score": "3.55T",
+      "name": "Claude Opus 5.5",
+      "vendor": "anthropic",
+      "score": "4.05T",
       "metric": "usage_tokens_7d"
     }
   ]
