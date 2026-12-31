@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T00:15:22Z",
+  "updated_at": "2026-12-31T00:30:25Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,59 +82,66 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 970.27,
-        "change_24h": 11.93,
+        "price": 978.86,
+        "change_24h": 13.3,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.45,
-        "change_24h": 11.5,
+        "price": 2.49,
+        "change_24h": 13.18,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
-        "price": 2.55,
-        "change_24h": 10.88,
+        "price": 2.57,
+        "change_24h": 11.03,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.128478,
-        "change_24h": 10.16,
+        "price": 0.129404,
+        "change_24h": 10.32,
         "asset": "crypto"
       },
       {
         "symbol": "UNI",
         "name": "Uniswap",
-        "price": 4.93,
-        "change_24h": 9.02,
+        "price": 4.97,
+        "change_24h": 9.47,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.27,
-        "change_24h": -11.56,
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "price": 158.53,
+        "change_24h": -11.18,
         "asset": "crypto"
       },
       {
-        "symbol": "TAO",
-        "name": "Bittensor",
-        "price": 156.79,
-        "change_24h": -11.51,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.31,
+        "change_24h": -10.26,
         "asset": "crypto"
       },
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.02265,
-        "change_24h": -3.51,
+        "price": 0.022653,
+        "change_24h": -3.56,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MAGMA",
+        "name": "Magma Finance",
+        "price": 3.6,
+        "change_24h": -2.92,
         "asset": "crypto"
       },
       {
@@ -142,13 +149,6 @@
         "name": "Figure Heloc",
         "price": 1.008,
         "change_24h": -2.56,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "XLM",
-        "name": "Stellar",
-        "price": 0.108088,
-        "change_24h": -2.07,
         "asset": "crypto"
       }
     ]
