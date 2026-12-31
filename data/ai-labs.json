@@ -1,68 +1,92 @@
 {
-  "updated": "2026-12-31T01:34:45Z",
+  "updated": "2026-12-31T08:04:44Z",
   "items": [
+    {
+      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+      "url": "https://arxiv.org/abs/2612.47202",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "summary": "arXiv:2612.47202v1 Announce Type: new Abstract: Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems. We assess the capabilities needed in computational condensed-m",
+      "tag": "ai"
+    },
+    {
+      "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+      "url": "https://arxiv.org/abs/2612.47203",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "summary": "arXiv:2612.47203v1 Announce Type: new Abstract: How does the requirement of semantic minimality constrain the probabilistic representation of decision systems? We investigate this question using a shared-resource decision model in which different preparation procedures can have i",
+      "tag": "ai"
+    },
+    {
+      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+      "url": "https://arxiv.org/abs/2612.47207",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "summary": "arXiv:2612.47207v1 Announce Type: new Abstract: Objective: To evaluate how large language models translate clinical knowledge into case-specific assessments and management recommendations, and whether executable guideline support improves this knowledge-to-action fidelity. Method",
+      "tag": "ai"
+    },
+    {
+      "title": "Machine Studying",
+      "url": "https://arxiv.org/abs/2612.47254",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "summary": "arXiv:2612.47254v1 Announce Type: new Abstract: We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using nothing but a raw corpus, and is then tested open-book. Agents can always use inference scaling to turn more compute into higher ",
+      "tag": "ai"
+    },
+    {
+      "title": "Rotary Transformers Recognize No New Regular Languages",
+      "url": "https://arxiv.org/abs/2612.47198",
+      "source": "arXiv cs.LG",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "summary": "arXiv:2612.47198v1 Announce Type: new Abstract: We prove that rotary position embeddings do not change the class of regular languages that a causal Transformer of fixed numerical precision can recognize. This holds for every schedule of algebraic frequencies, and therefore for th",
+      "tag": "ai"
+    },
+    {
+      "title": "EchoVerse: Learning a Probabilistic Volume-Time Analog for Echocardiographic Ejection Fraction",
+      "url": "https://arxiv.org/abs/2612.47216",
+      "source": "arXiv cs.LG",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "summary": "arXiv:2612.47216v1 Announce Type: new Abstract: Bedside diagnosis is probabilistic: how much a finding should revise a prior belief depends not only on its value but on the reliability of the process that produced it. Automated echocardiography often returns left ventricular ejec",
+      "tag": "ai"
+    },
+    {
+      "title": "CrashBoxNet and CrashBoxSim: A Neural Full-Field Surrogate and an Open Dataset for Progressive Crushing",
+      "url": "https://arxiv.org/abs/2612.47239",
+      "source": "arXiv cs.LG",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "summary": "arXiv:2612.47239v1 Announce Type: new Abstract: Resource-efficient representation of transient dynamic structural response under axial crushing is challenging for simulations and data-driven models. Nonlinear deformations, progressive folding, and contact are difficult for full-f",
+      "tag": "ai"
+    },
+    {
+      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+      "url": "https://arxiv.org/abs/2612.47240",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "summary": "arXiv:2612.47240v1 Announce Type: new Abstract: We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared recurrent bloc",
+      "tag": "ai"
+    },
+    {
+      "title": "LLM Extractor Errors Are Not Random: Protagonist Bias in Knowledge Graph Extraction",
+      "url": "https://arxiv.org/abs/2612.47326",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "summary": "arXiv:2612.47326v1 Announce Type: new Abstract: Large language models have become the prevalent tool for building knowledge graphs from scientific literature. It turns unstructured text into entity-relation graphs which enhance literature-based discovery, biomedical question answ",
+      "tag": "ai"
+    },
+    {
+      "title": "Updated Facts Answer the Wrong Questions: Knowledge Editing Across Text and Speech",
+      "url": "https://arxiv.org/abs/2612.47343",
+      "source": "arXiv cs.CL",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "summary": "arXiv:2612.47343v1 Announce Type: new Abstract: Speech language models process factual queries across both typed and spoken inputs, yet how weight-based knowledge updates transfer and interfere across modalities remains insufficiently understood. Rather than treating cross-modal ",
+      "tag": "ai"
+    },
     {
       "title": "Quoting Helen Toner",
       "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
       "source": "Simon Willison",
       "published_at": "2026-12-30T12:44:22+00:00",
       "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , respon",
-      "tag": "ai"
-    },
-    {
-      "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
-      "url": "https://arxiv.org/abs/2612.45468",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "summary": "arXiv:2612.45468v1 Announce Type: new Abstract: Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed before the elicitation starts, and the answers serve only to",
-      "tag": "ai"
-    },
-    {
-      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
-      "url": "https://arxiv.org/abs/2612.45484",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "summary": "arXiv:2612.45484v1 Announce Type: new Abstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native function-calling interface or prompts fails at ",
-      "tag": "ai"
-    },
-    {
-      "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-      "url": "https://arxiv.org/abs/2612.45506",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "summary": "arXiv:2612.45506v1 Announce Type: new Abstract: Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents. We study whether these judges can distinguish successful outcomes from compliance with standard operating proce",
-      "tag": "ai"
-    },
-    {
-      "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
-      "url": "https://arxiv.org/abs/2612.45519",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "summary": "arXiv:2612.45519v1 Announce Type: new Abstract: Pocket-conditioned diffusion models such as DiffSBDD generate atomic coordinates and atom types before covalent bonds are assigned. We introduce ScattSBDD, which uses geometric scattering to supervise ligand geometry during denoisin",
-      "tag": "ai"
-    },
-    {
-      "title": "Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right",
-      "url": "https://arxiv.org/abs/2612.45520",
-      "source": "arXiv cs.CL",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "summary": "arXiv:2612.45520v1 Announce Type: new Abstract: What can a teacher still improve when the student already gets every answer right? Drawing on gifted education, we study how sparse in-context teaching changes the efficiency and solution strategies of large language models (LLMs) w",
-      "tag": "ai"
-    },
-    {
-      "title": "Steering with a Single Token Can Change a Language Model's Choice of Strategy",
-      "url": "https://arxiv.org/abs/2612.45557",
-      "source": "arXiv cs.CL",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "summary": "arXiv:2612.45557v1 Announce Type: new Abstract: Can steering with a single token change a language model's choice of strategy without prescribing a method? We select 30 feed-forward channels by their alignment with the token's output vector and apply fixed offsets only during thi",
-      "tag": "ai"
-    },
-    {
-      "title": "BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression",
-      "url": "https://arxiv.org/abs/2612.45573",
-      "source": "arXiv cs.CL",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "summary": "arXiv:2612.45573v1 Announce Type: new Abstract: KV-cache memory is a major bottleneck for long-context LLM inference. Most existing KV-cache compression methods assign a fixed cache budget to all requests, resulting in either overallocation, which wastes KV cache, or underallocat",
       "tag": "ai"
     },
     {
@@ -295,30 +319,6 @@
       "source": "NVIDIA AI",
       "published_at": "2026-01-05T23:30:18+00:00",
       "summary": "Editor’s note: The name of NVIDIA DRIVE Hyperion was changed to NVIDIA Hyperion in September 2026. All references to the name have been updated in this blog. NVIDIA founder and CEO Jensen Huang took the stage at the Fontainebleau Las Vegas to open CES 2026, declaring that AI is s",
-      "tag": "ai"
-    },
-    {
-      "title": "Qwen3Guard: Real-time Safety for Your Token Stream",
-      "url": "https://qwenlm.github.io/blog/qwen3guard/",
-      "source": "Qwen (Alibaba)",
-      "published_at": "2025-09-22T20:00:00+00:00",
-      "summary": "Tech Report GitHub Hugging Face ModelScope DISCORD Introduction We are excited to introduce Qwen3Guard, the first safety guardrail model in the Qwen family. Built upon the powerful Qwen3 foundation models and fine-tuned specifically for safety classificatoin, Qwen3Guard ensures r",
-      "tag": "ai"
-    },
-    {
-      "title": "Qwen-Image-Edit: Image Editing with Higher Quality and Efficiency",
-      "url": "https://qwenlm.github.io/blog/qwen-image-edit/",
-      "source": "Qwen (Alibaba)",
-      "published_at": "2025-08-18T17:30:00+00:00",
-      "summary": "QWEN CHAT GITHUB HUGGING FACE MODELSCOPE DISCORD We are excited to introduce Qwen-Image-Edit, the image editing version of Qwen-Image. Built upon our 20B Qwen-Image model, Qwen-Image-Edit successfully extends Qwen-Image’s unique text rendering capabilities to image editing tasks,",
-      "tag": "ai"
-    },
-    {
-      "title": "Qwen-Image: Crafting with Native Text Rendering",
-      "url": "https://qwenlm.github.io/blog/qwen-image/",
-      "source": "Qwen (Alibaba)",
-      "published_at": "2025-08-04T14:08:30+00:00",
-      "summary": "GITHUB HUGGING FACE MODELSCOPE DEMO DISCORD We are thrilled to release Qwen-Image, a 20B MMDiT image foundation model that achieves significant advances in complex text rendering and precise image editing. To try the latest model, feel free to visit Qwen Chat and choose “Image Ge",
       "tag": "ai"
     }
   ],
