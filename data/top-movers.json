@@ -1,78 +1,78 @@
 {
-  "updated_at": "2026-12-31T16:30:28Z",
+  "updated_at": "2026-12-31T16:45:22Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "TGB",
         "name": "Trekor Metals Limited",
-        "price": 7.175,
-        "change_24h": 23.9,
-        "asset": "equity"
-      },
-      {
-        "symbol": "FCX",
-        "name": "Freeport-McMoRan, Inc.",
-        "price": 56.55,
-        "change_24h": 13.04,
+        "price": 7.195,
+        "change_24h": 24.27,
         "asset": "equity"
       },
       {
         "symbol": "HBM",
         "name": "Hudbay Minerals Inc.",
-        "price": 20.34,
-        "change_24h": 12.5,
+        "price": 20.38,
+        "change_24h": 12.69,
+        "asset": "equity"
+      },
+      {
+        "symbol": "FCX",
+        "name": "Freeport-McMoRan, Inc.",
+        "price": 56.23,
+        "change_24h": 12.39,
         "asset": "equity"
       },
       {
         "symbol": "ERO",
         "name": "Ero Copper Corp.",
-        "price": 20.36,
-        "change_24h": 5.88,
+        "price": 20.32,
+        "change_24h": 5.67,
         "asset": "equity"
       },
       {
         "symbol": "SCCO",
         "name": "Southern Copper Corporation",
-        "price": 147.07,
-        "change_24h": 5.35,
+        "price": 146.78,
+        "change_24h": 5.14,
         "asset": "equity"
       }
     ],
     "losers": [
       {
-        "symbol": "FTAI",
-        "name": "FTAI Aviation Ltd.",
-        "price": 180.46,
-        "change_24h": -6.65,
-        "asset": "equity"
-      },
-      {
-        "symbol": "RGC",
-        "name": "Regencell Bioscience Holdings L",
-        "price": 5.005,
-        "change_24h": -6.27,
-        "asset": "equity"
-      },
-      {
         "symbol": "ANT",
         "name": "Anthropic, PBC",
-        "price": 143.74,
-        "change_24h": -6.28,
+        "price": 142.53,
+        "change_24h": -7.07,
         "asset": "equity"
       },
       {
-        "symbol": "LBRT",
-        "name": "Liberty Energy Inc.",
-        "price": 12.3,
-        "change_24h": -5.78,
+        "symbol": "FTAI",
+        "name": "FTAI Aviation Ltd.",
+        "price": 180.31,
+        "change_24h": -6.73,
         "asset": "equity"
       },
       {
         "symbol": "YOU",
         "name": "Clear Secure, Inc.",
-        "price": 54.87,
-        "change_24h": -5.79,
+        "price": 54.4,
+        "change_24h": -6.59,
+        "asset": "equity"
+      },
+      {
+        "symbol": "ALGT",
+        "name": "Allegiant Travel Company",
+        "price": 80.62,
+        "change_24h": -5.82,
+        "asset": "equity"
+      },
+      {
+        "symbol": "ALK",
+        "name": "Alaska Air Group, Inc.",
+        "price": 34.59,
+        "change_24h": -5.72,
         "asset": "equity"
       }
     ]
@@ -82,73 +82,73 @@
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 69.61,
-        "change_24h": 6.94,
+        "price": 69.65,
+        "change_24h": 7.1,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 1006.78,
-        "change_24h": 6.88,
+        "price": 1010.62,
+        "change_24h": 7.08,
         "asset": "crypto"
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.076535,
-        "change_24h": 6.76,
+        "price": 0.07543,
+        "change_24h": 5.94,
         "asset": "crypto"
       },
       {
         "symbol": "OKB",
         "name": "OKB",
-        "price": 90.79,
-        "change_24h": 4.75,
+        "price": 90.78,
+        "change_24h": 5.11,
         "asset": "crypto"
       },
       {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.52,
-        "change_24h": 4.09,
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.098918,
+        "change_24h": 4.69,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.13,
-        "change_24h": -10.83,
-        "asset": "crypto"
-      },
-      {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.225906,
-        "change_24h": -10.39,
+        "price": 0.227166,
+        "change_24h": -10.07,
         "asset": "crypto"
       },
       {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.109916,
-        "change_24h": -7.85,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.09,
+        "change_24h": -9.9,
         "asset": "crypto"
       },
       {
         "symbol": "JST",
         "name": "JUST",
-        "price": 0.173953,
-        "change_24h": -7.54,
+        "price": 0.174466,
+        "change_24h": -7.68,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.108804,
+        "change_24h": -7.59,
         "asset": "crypto"
       },
       {
         "symbol": "ONDO",
         "name": "Ondo",
-        "price": 0.134112,
-        "change_24h": -7.43,
+        "price": 0.1344,
+        "change_24h": -6.89,
         "asset": "crypto"
       }
     ]
