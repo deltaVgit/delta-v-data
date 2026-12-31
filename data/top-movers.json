@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T19:15:23Z",
+  "updated_at": "2026-12-31T19:30:25Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -7,21 +7,21 @@
         "symbol": "TGB",
         "name": "Trekor Metals Limited",
         "price": 7.22,
-        "change_24h": 24.7,
-        "asset": "equity"
-      },
-      {
-        "symbol": "FCX",
-        "name": "Freeport-McMoRan, Inc.",
-        "price": 56.47,
-        "change_24h": 12.86,
+        "change_24h": 24.68,
         "asset": "equity"
       },
       {
         "symbol": "HBM",
         "name": "Hudbay Minerals Inc.",
-        "price": 20.36,
-        "change_24h": 12.58,
+        "price": 20.32,
+        "change_24h": 12.36,
+        "asset": "equity"
+      },
+      {
+        "symbol": "FCX",
+        "name": "Freeport-McMoRan, Inc.",
+        "price": 56.15,
+        "change_24h": 12.23,
         "asset": "equity"
       },
       {
@@ -32,10 +32,10 @@
         "asset": "equity"
       },
       {
-        "symbol": "SCCO",
-        "name": "Southern Copper Corporation",
-        "price": 147.2,
-        "change_24h": 5.44,
+        "symbol": "PSLV",
+        "name": "\"Sprott Physical Silver Trust\"",
+        "price": 13.6,
+        "change_24h": 5.26,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "FTAI",
         "name": "FTAI Aviation Ltd.",
-        "price": 179.92,
-        "change_24h": -6.93,
+        "price": 180.01,
+        "change_24h": -6.88,
+        "asset": "equity"
+      },
+      {
+        "symbol": "RGC",
+        "name": "Regencell Bioscience Holdings L",
+        "price": 5.0,
+        "change_24h": -6.36,
         "asset": "equity"
       },
       {
         "symbol": "RGTI",
         "name": "Rigetti Computing, Inc.",
-        "price": 9.7883,
-        "change_24h": -6.51,
-        "asset": "equity"
-      },
-      {
-        "symbol": "SNAP",
-        "name": "Snap Inc.",
-        "price": 5.5401,
-        "change_24h": -6.1,
+        "price": 9.8006,
+        "change_24h": -6.39,
         "asset": "equity"
       },
       {
         "symbol": "ALK",
         "name": "Alaska Air Group, Inc.",
-        "price": 34.43,
-        "change_24h": -6.16,
+        "price": 34.4,
+        "change_24h": -6.24,
         "asset": "equity"
       },
       {
-        "symbol": "ANT",
-        "name": "Anthropic, PBC",
-        "price": 144.08,
-        "change_24h": -6.06,
+        "symbol": "SNAP",
+        "name": "Snap Inc.",
+        "price": 5.5428,
+        "change_24h": -6.05,
         "asset": "equity"
       }
     ]
@@ -82,73 +82,73 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 1022.76,
-        "change_24h": 8.5,
+        "price": 1031.48,
+        "change_24h": 9.53,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 69.87,
-        "change_24h": 7.84,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ATOM",
-        "name": "Cosmos Hub",
-        "price": 0.951351,
-        "change_24h": 5.46,
+        "price": 70.42,
+        "change_24h": 9.0,
         "asset": "crypto"
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.003608,
-        "change_24h": 5.2,
+        "price": 0.003652,
+        "change_24h": 6.48,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ATOM",
+        "name": "Cosmos Hub",
+        "price": 0.954369,
+        "change_24h": 6.1,
         "asset": "crypto"
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.074967,
-        "change_24h": 4.72,
+        "price": 0.07422,
+        "change_24h": 4.66,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.12,
-        "change_24h": -8.49,
-        "asset": "crypto"
-      },
-      {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.224629,
-        "change_24h": -8.47,
+        "price": 0.228783,
+        "change_24h": -6.86,
         "asset": "crypto"
       },
       {
-        "symbol": "JST",
-        "name": "JUST",
-        "price": 0.175629,
-        "change_24h": -5.16,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.1,
+        "change_24h": -6.2,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.039953,
-        "change_24h": -4.94,
+        "price": 0.040047,
+        "change_24h": -5.02,
         "asset": "crypto"
       },
       {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.0014,
-        "change_24h": -4.6,
+        "symbol": "JST",
+        "name": "JUST",
+        "price": 0.176338,
+        "change_24h": -4.95,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "price": 0.135179,
+        "change_24h": -4.91,
         "asset": "crypto"
       }
     ]
