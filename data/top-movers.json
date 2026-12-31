@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T02:15:22Z",
+  "updated_at": "2026-12-31T02:30:23Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.63,
-        "change_24h": 13.82,
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 2.52,
+        "change_24h": 14.37,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 988.73,
-        "change_24h": 13.71,
+        "price": 997.03,
+        "change_24h": 13.76,
         "asset": "crypto"
       },
       {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 2.48,
-        "change_24h": 13.1,
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 2.61,
+        "change_24h": 13.31,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.130616,
-        "change_24h": 12.02,
+        "price": 0.130088,
+        "change_24h": 10.6,
         "asset": "crypto"
       },
       {
         "symbol": "UNI",
         "name": "Uniswap",
         "price": 4.99,
-        "change_24h": 10.73,
+        "change_24h": 10.12,
         "asset": "crypto"
       }
     ],
@@ -119,15 +119,15 @@
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 156.43,
-        "change_24h": -12.39,
+        "price": 157.5,
+        "change_24h": -12.08,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
         "price": 4.39,
-        "change_24h": -9.54,
+        "change_24h": -9.13,
         "asset": "crypto"
       },
       {
@@ -140,15 +140,15 @@
       {
         "symbol": "XDC",
         "name": "XDC Network",
-        "price": 0.023305,
-        "change_24h": -0.71,
+        "price": 0.023315,
+        "change_24h": -0.66,
         "asset": "crypto"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 395.71,
-        "change_24h": -0.59,
+        "price": 396.21,
+        "change_24h": -0.53,
         "asset": "crypto"
       }
     ]
