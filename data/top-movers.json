@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-31T14:15:22Z",
+  "updated_at": "2026-12-31T14:30:24Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
       {
         "symbol": "RGC",
         "name": "Regencell Bioscience Holdings L",
-        "price": 5.34,
-        "change_24h": 16.34,
+        "price": 5.31,
+        "change_24h": -0.56,
         "asset": "equity"
       },
       {
         "symbol": "AVPT",
         "name": "AvePoint, Inc.",
-        "price": 22.04,
-        "change_24h": 13.49,
+        "price": 22.1,
+        "change_24h": 0.27,
         "asset": "equity"
       },
       {
         "symbol": "BB",
         "name": "BlackBerry Limited",
-        "price": 14.46,
-        "change_24h": 11.66,
+        "price": 14.57,
+        "change_24h": 0.83,
         "asset": "equity"
       },
       {
         "symbol": "RBRK",
         "name": "Rubrik, Inc.",
-        "price": 164.62,
-        "change_24h": 10.17,
+        "price": 169.76,
+        "change_24h": 3.14,
         "asset": "equity"
       },
       {
         "symbol": "NTSK",
         "name": "Netskope, Inc.",
-        "price": 44.88,
-        "change_24h": 8.17,
+        "price": 44.87,
+        "change_24h": -0.02,
         "asset": "equity"
       }
     ],
@@ -43,36 +43,36 @@
       {
         "symbol": "PLBL",
         "name": "Polibeli Group Ltd",
-        "price": 5.985,
-        "change_24h": -10.0,
+        "price": 5.96,
+        "change_24h": -0.42,
         "asset": "equity"
       },
       {
         "symbol": "MAAS",
         "name": "Maase Inc.",
-        "price": 10.91,
-        "change_24h": -9.61,
+        "price": 10.69,
+        "change_24h": -2.02,
         "asset": "equity"
       },
       {
         "symbol": "AGLT",
         "name": "Agility Robotics, Inc.",
-        "price": 13.3,
-        "change_24h": -9.59,
+        "price": 13.43,
+        "change_24h": 0.98,
         "asset": "equity"
       },
       {
         "symbol": "USAR",
         "name": "USA Rare Earth, Inc.",
-        "price": 6.63,
-        "change_24h": -8.38,
+        "price": 6.635,
+        "change_24h": 0.08,
         "asset": "equity"
       },
       {
         "symbol": "ETSY",
         "name": "Etsy, Inc.",
-        "price": 68.84,
-        "change_24h": -7.97,
+        "price": 69.01,
+        "change_24h": 0.22,
         "asset": "equity"
       }
     ]
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
+        "symbol": "MAGMA",
+        "name": "Magma Finance",
+        "price": 4.83,
+        "change_24h": 12.56,
+        "asset": "crypto"
+      },
+      {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 1065.37,
-        "change_24h": 11.3,
+        "price": 1056.49,
+        "change_24h": 8.97,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.49,
-        "change_24h": 9.38,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "DASH",
-        "name": "Dash",
-        "price": 36.11,
-        "change_24h": 8.61,
+        "price": 2.47,
+        "change_24h": 8.88,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 71.16,
-        "change_24h": 8.29,
+        "price": 70.9,
+        "change_24h": 7.75,
         "asset": "crypto"
       },
       {
         "symbol": "ATOM",
         "name": "Cosmos Hub",
-        "price": 0.988814,
-        "change_24h": 7.85,
+        "price": 0.983081,
+        "change_24h": 6.54,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.05,
-        "change_24h": -10.92,
+        "price": 4.08,
+        "change_24h": -11.54,
         "asset": "crypto"
       },
       {
         "symbol": "JST",
         "name": "JUST",
-        "price": 0.175005,
-        "change_24h": -8.37,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001448,
-        "change_24h": -3.98,
+        "price": 0.174484,
+        "change_24h": -8.96,
         "asset": "crypto"
       },
       {
         "symbol": "ONDO",
         "name": "Ondo",
-        "price": 0.141862,
-        "change_24h": -3.53,
+        "price": 0.141423,
+        "change_24h": -4.92,
         "asset": "crypto"
       },
       {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.577066,
-        "change_24h": -3.45,
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001449,
+        "change_24h": -4.86,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "price": 0.245394,
+        "change_24h": -3.85,
         "asset": "crypto"
       }
     ]
