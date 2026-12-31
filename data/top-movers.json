@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T02:30:23Z",
+  "updated_at": "2026-12-31T02:45:22Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "price": 2.52,
-        "change_24h": 14.37,
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 2.64,
+        "change_24h": 14.8,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 997.03,
-        "change_24h": 13.76,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.61,
-        "change_24h": 13.31,
+        "price": 999.81,
+        "change_24h": 14.2,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.130088,
-        "change_24h": 10.6,
+        "price": 0.130244,
+        "change_24h": 11.46,
         "asset": "crypto"
       },
       {
         "symbol": "UNI",
         "name": "Uniswap",
-        "price": 4.99,
-        "change_24h": 10.12,
+        "price": 5.0,
+        "change_24h": 10.79,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.103212,
+        "change_24h": 10.62,
         "asset": "crypto"
       }
     ],
@@ -119,15 +119,15 @@
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 157.5,
-        "change_24h": -12.08,
+        "price": 157.34,
+        "change_24h": -12.16,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.39,
-        "change_24h": -9.13,
+        "price": 4.37,
+        "change_24h": -9.22,
         "asset": "crypto"
       },
       {
@@ -138,17 +138,17 @@
         "asset": "crypto"
       },
       {
-        "symbol": "XDC",
-        "name": "XDC Network",
-        "price": 0.023315,
-        "change_24h": -0.66,
+        "symbol": "EURC",
+        "name": "EURC",
+        "price": 1.059,
+        "change_24h": -0.37,
         "asset": "crypto"
       },
       {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 396.21,
-        "change_24h": -0.53,
+        "symbol": "EUTBL",
+        "name": "Spiko EU T-Bills Money Market Fund",
+        "price": 1.13,
+        "change_24h": -0.35,
         "asset": "crypto"
       }
     ]
