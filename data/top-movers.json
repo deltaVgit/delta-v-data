@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T10:45:23Z",
+  "updated_at": "2026-12-31T11:00:28Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "DASH",
-        "name": "Dash",
-        "price": 36.03,
-        "change_24h": 14.56,
-        "asset": "crypto"
-      },
-      {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 2.55,
-        "change_24h": 14.2,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.66,
-        "change_24h": 11.63,
+        "change_24h": 13.46,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 1054.86,
-        "change_24h": 11.41,
+        "price": 1051.37,
+        "change_24h": 11.09,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 2.65,
+        "change_24h": 9.84,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 70.76,
-        "change_24h": 9.31,
+        "price": 70.77,
+        "change_24h": 9.37,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "UNI",
+        "name": "Uniswap",
+        "price": 4.99,
+        "change_24h": 7.69,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.45261,
-        "change_24h": -11.16,
+        "price": 0.446752,
+        "change_24h": -12.36,
         "asset": "crypto"
       },
       {
         "symbol": "JST",
         "name": "JUST",
-        "price": 0.181184,
-        "change_24h": -6.67,
+        "price": 0.17912,
+        "change_24h": -7.82,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.116544,
-        "change_24h": -3.93,
+        "price": 0.116555,
+        "change_24h": -4.39,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.577022,
-        "change_24h": -3.05,
+        "price": 0.576196,
+        "change_24h": -3.43,
         "asset": "crypto"
       },
       {
-        "symbol": "SHIB",
-        "name": "Shiba Inu",
-        "price": 3e-06,
-        "change_24h": -1.95,
+        "symbol": "SKY",
+        "name": "Sky",
+        "price": 0.043715,
+        "change_24h": -2.65,
         "asset": "crypto"
       }
     ]
