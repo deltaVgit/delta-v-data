@@ -1,101 +1,29 @@
 {
- "picks": [
-  {
-   "title": "Zoho confirms data breach after hackers compromise employee accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
-   "source": "BleepingComputer",
-   "published_at": "Thu, 31 Dec 2026 09:45:30 -0500",
-   "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
-   "score": 72
-  },
-  {
-   "title": "Security Vulnerabilities, Vibe Coding & Arch Linux Malware Topping 2026 Open-Source News",
-   "url": "https://www.phoronix.com/news/Top-Linux-News-2026",
-   "source": "Phoronix",
-   "published_at": "Thu, 31 Dec 2026 09:35:38 -0500",
-   "summary": "With 3,505 original news articles published so far this year on Phoronix, here is a look back at the most popular open-source and Linux news for the year. This year was dominated by AI-driven security vulnerabilities, debates over AI usage and vibe coding in the open-source world, Arch Linux malware",
-   "score": 56
-  },
-  {
-   "title": "Arisk Links Wallet to 10 DeFi Attacks After WhaleBit Exploit",
-   "url": "https://thedefiant.io/news/hacks/arisk-links-wallet-to-10-defi-attacks-after-whalebit-exploit",
-   "source": "The Defiant",
-   "published_at": "Thu, 31 Dec 2026 13:55:23 GMT",
-   "summary": "The firm put five months of net inflows at about $544,000 across six blockchains, including activity it has not classified as attacks.",
-   "score": 40
-  },
-  {
-   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
-   "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
-   "source": "BleepingComputer",
-   "published_at": "Thu, 31 Dec 2026 11:14:11 -0500",
-   "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
-   "score": 38
-  },
-  {
-   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
-   "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
-   "source": "BleepingComputer",
-   "published_at": "Thu, 31 Dec 2026 10:49:47 -0500",
-   "summary": "Nearly 9 million email addresses from Vail Resorts systems have been leaked after the Inception extortion gang published stolen data. [...]",
-   "score": 38
-  },
-  {
-   "title": "[high] Three Oscar Health breaches affect over 8.1 million people",
-   "url": "https://pwn.watch/i/oscar-health-member-data-dec-2026",
-   "source": "pwn.watch · Breaches",
-   "published_at": "Thu, 31 Dec 2026 07:24:32 GMT",
-   "summary": "Oscar identified unauthorized use of an employee account, fraudulent provider registrations and logins with compromised credentials. Depending on the incident, exposed records included Social Security numbers, diagnoses and insurance claims. Oscar reversed fraudulent claims filed through the provide",
-   "score": 38
-  },
-  {
-   "title": "[high] ezTaxReturn breach exposes tax documents for about 2.6 million customers",
-   "url": "https://pwn.watch/i/eztaxreturn-tax-records-dec-2026",
-   "source": "pwn.watch · Breaches",
-   "published_at": "Thu, 31 Dec 2026 07:24:32 GMT",
-   "summary": "Wisconsin’s consumer protection agency lists names, Social Security numbers, W-2 wage and income information and other tax documents among the data accessed on December 10. Customer notification began December 21. Status: live · Patch: no-fix-needed Latest updates: 2026-12-30: SecurityWeek reports t",
-   "score": 38
-  },
-  {
-   "title": "AI #201: DeepMind Hacked",
-   "url": "https://www.lesswrong.com/posts/9tjCe6KaNbzgeKYY8/ai-201-deepmind-hacked",
-   "source": "LessWrong",
-   "published_at": "Thu, 31 Dec 2026 15:51:02 GMT",
-   "summary": "With one exception, we ended 2026 with an actually quiet week. This gave me the opportunity to catch up on the avalanche from before Christmas, and also find a slot for the monthly non-AI roundup . I got to dig into the two METR reports from inside Anthropic. The first dealt with control , and the s",
-   "score": 34
-  },
-  {
-   "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
-   "source": "The Block",
-   "published_at": "Thu, 31 Dec 2026 14:54:45 +0000",
-   "summary": "Kaspersky said it uncovered an Android backdoor disguised as a VPN application that can allow hackers steal crypto wallet keys.",
-   "score": 34
-  },
-  {
-   "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
-   "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
-   "source": "Decrypt",
-   "published_at": "Wed, 30 Dec 2026 16:36:58 +0000",
-   "summary": "An attacker exploited a bug in the company s Solana deposit software to withdraw the funds, Coinbase says.",
-   "score": 34
-  },
-  {
-   "title": "Anthropic hacks Millions of Claude users [video]",
-   "url": "https://www.youtube.com/watch?v=sp4F6ydX6oc",
-   "source": "Hacker News Frontpage",
-   "published_at": "Wed, 30 Dec 2026 14:52:32 +0000",
-   "summary": "Comments URL: Points: 6",
-   "score": 34
-  },
-  {
-   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-   "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-   "source": "BleepingComputer",
-   "published_at": "Wed, 30 Dec 2026 10:26:18 -0500",
-   "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
-   "score": 34
-  }
- ],
- "updatedAt": "2026-12-31T16:47:36.041556+00:00"
+  "picks": [
+    {
+      "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
+      "source": "The Block",
+      "category": "macro",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+      "published_at": "Wed, 30 Dec 2026 22:00:42 +0000",
+      "score": 222.0
+    },
+    {
+      "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+      "source": "Decrypt",
+      "category": "market",
+      "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+      "published_at": "Wed, 30 Dec 2026 17:01:02 +0000",
+      "score": 216.0
+    },
+    {
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "source": "BleepingComputer",
+      "category": "cyber",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "published_at": "Thu, 31 Dec 2026 09:45:30 -0500",
+      "score": 135.0
+    }
+  ],
+  "updatedAt": "2026-12-31T17:01:54.939807+00:00"
 }
