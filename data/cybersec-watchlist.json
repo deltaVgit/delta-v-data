@@ -1,11 +1,27 @@
 [
   {
+    "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+    "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+    "source": "The Hacker News",
+    "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness tha",
+    "added": "2026-12-31T01:14:13+00:00",
+    "expires": "2027-01-14T01:34:49Z"
+  },
+  {
+    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+    "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+    "source": "BleepingComputer",
+    "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote log",
+    "added": "2026-12-30T22:47:28+00:00",
+    "expires": "2027-01-14T01:34:49Z"
+  },
+  {
     "title": "Princess Cruises phishing emails use real customer booking data",
     "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
     "source": "BleepingComputer",
     "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
     "added": "2026-12-30T16:31:42+00:00",
-    "expires": "2027-01-13T19:04:48Z"
+    "expires": "2027-01-14T01:34:49Z"
   },
   {
     "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
@@ -13,7 +29,7 @@
     "source": "BleepingComputer",
     "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
     "added": "2026-12-30T15:26:18+00:00",
-    "expires": "2027-01-13T19:04:48Z"
+    "expires": "2027-01-14T01:34:49Z"
   },
   {
     "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
@@ -21,7 +37,7 @@
     "source": "The Hacker News",
     "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on Decemb",
     "added": "2026-12-30T15:18:58+00:00",
-    "expires": "2027-01-13T19:04:49Z"
+    "expires": "2027-01-14T01:34:49Z"
   },
   {
     "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
@@ -29,7 +45,7 @@
     "source": "The Hacker News",
     "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-seve",
     "added": "2026-12-30T15:07:26+00:00",
-    "expires": "2027-01-13T19:04:49Z"
+    "expires": "2027-01-14T01:34:49Z"
   },
   {
     "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
@@ -37,7 +53,7 @@
     "source": "Dark Reading",
     "summary": "The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week.",
     "added": "2026-12-30T14:00:00+00:00",
-    "expires": "2027-01-13T19:04:49Z"
+    "expires": "2027-01-14T01:34:49Z"
   },
   {
     "title": "Apache Software Foundation discloses breach, resets credentials",
@@ -45,7 +61,7 @@
     "source": "BleepingComputer",
     "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
     "added": "2026-12-30T13:58:29+00:00",
-    "expires": "2027-01-13T19:04:48Z"
+    "expires": "2027-01-14T01:34:49Z"
   },
   {
     "title": "Webinar: Why protecting passwords is no longer enough",
@@ -53,15 +69,7 @@
     "source": "BleepingComputer",
     "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
     "added": "2026-12-30T13:10:18+00:00",
-    "expires": "2027-01-13T19:04:48Z"
-  },
-  {
-    "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-    "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-    "source": "BleepingComputer",
-    "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
-    "added": "2026-12-30T12:51:52+00:00",
-    "expires": "2027-01-13T19:04:48Z"
+    "expires": "2027-01-14T01:34:49Z"
   },
   {
     "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
@@ -69,7 +77,7 @@
     "source": "The Hacker News",
     "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat ",
     "added": "2026-12-30T11:42:48+00:00",
-    "expires": "2027-01-13T19:04:49Z"
+    "expires": "2027-01-14T01:34:49Z"
   },
   {
     "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
@@ -77,15 +85,7 @@
     "source": "The Hacker News",
     "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and terr",
     "added": "2026-12-30T07:57:59+00:00",
-    "expires": "2027-01-13T19:04:49Z"
-  },
-  {
-    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-    "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-    "source": "The Hacker News",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities ",
-    "added": "2026-12-30T05:18:45+00:00",
-    "expires": "2027-01-13T19:04:49Z"
+    "expires": "2027-01-14T01:34:49Z"
   },
   {
     "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
@@ -93,7 +93,7 @@
     "source": "Dark Reading",
     "summary": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.",
     "added": "2026-12-30T02:00:00+00:00",
-    "expires": "2027-01-13T19:04:49Z"
+    "expires": "2027-01-14T01:34:49Z"
   },
   {
     "title": "Happy 17th Birthday to KrebsOnSecurity.com",
@@ -101,7 +101,7 @@
     "source": "Krebs on Security",
     "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far few",
     "added": "2026-12-29T23:17:21+00:00",
-    "expires": "2027-01-13T19:04:48Z"
+    "expires": "2027-01-14T01:34:49Z"
   },
   {
     "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
@@ -109,7 +109,7 @@
     "source": "Dark Reading",
     "summary": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
     "added": "2026-12-29T14:30:00+00:00",
-    "expires": "2027-01-13T19:04:49Z"
+    "expires": "2027-01-14T01:34:49Z"
   },
   {
     "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
@@ -117,7 +117,7 @@
     "source": "Dark Reading",
     "summary": "Y2K’s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum transition now calls for that same discipline.",
     "added": "2026-12-29T14:00:00+00:00",
-    "expires": "2027-01-13T19:04:49Z"
+    "expires": "2027-01-14T01:34:49Z"
   },
   {
     "title": "A Tour of Hacktivism in the United States",
@@ -125,6 +125,6 @@
     "source": "Dark Reading",
     "summary": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.",
     "added": "2026-12-28T14:30:00+00:00",
-    "expires": "2027-01-13T19:04:49Z"
+    "expires": "2027-01-14T01:34:49Z"
   }
 ]

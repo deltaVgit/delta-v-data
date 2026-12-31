@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T19:04:49Z",
+  "updatedAt": "2026-12-31T01:34:50Z",
   "kev": [
     {
       "cve": "CVE-2026-107105",
@@ -130,88 +130,88 @@
   ],
   "cves": [
     {
-      "id": "CVE-2026-108370",
+      "id": "CVE-2026-156212",
       "severity": "CRITICAL",
-      "score": 9.8,
-      "description": "IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a remote unauthenticated attacker to execute arbitrary code on the system due to the deserialization of untrusted data.",
-      "published": "2026-12-20T20:14:21.467"
+      "score": 10.0,
+      "description": "A vulnerability was found in TOTOLINK A7100RU up to 7.4cu.2313_B20191024. Affected by this issue is the function setDiagnosisCfg of the file /cgi-bin/cstecgi.cgi. Performing a manipulation of the argument ip results in s",
+      "published": "2026-12-21T09:50:31.483"
     },
     {
-      "id": "CVE-2026-107374",
+      "id": "CVE-2026-156211",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "description": "A vulnerability has been found in TOTOLINK X5000R 9.1.0cu.2350_B20230313/9.1.0cu.2415_B20250515. Affected by this vulnerability is an unknown functionality of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argum",
+      "published": "2026-12-21T09:50:31.110"
+    },
+    {
+      "id": "CVE-2026-156196",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "description": "A security vulnerability has been detected in TOTOLINK A720R 4.1.5cu.532_B20210610. The affected element is the function UploadCustomModule of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argument File leads t",
+      "published": "2026-12-21T09:50:28.300"
+    },
+    {
+      "id": "CVE-2026-156216",
+      "severity": "CRITICAL",
+      "score": 9.9,
+      "description": "A weakness has been identified in D-Link DAP-2310 1.00_o772. Impacted is the function ExeShell of the file /sbin/atp of the component Web Backend. This manipulation of the argument exeshell causes os command injection. T",
+      "published": "2026-12-21T09:50:32.590"
+    },
+    {
+      "id": "CVE-2026-156215",
+      "severity": "CRITICAL",
+      "score": 9.9,
+      "description": "A security flaw has been discovered in D-Link DIR-1260 up to 4.5.2. This issue affects the function action_ping/action_traceroute of the component anweb. The manipulation of the argument I/s results in os command injecti",
+      "published": "2026-12-21T09:50:32.313"
+    },
+    {
+      "id": "CVE-2026-156197",
+      "severity": "CRITICAL",
+      "score": 9.9,
+      "description": "A vulnerability was detected in TOTOLINK N600R 4.3.0cu.7866_B20220506. The impacted element is the function setDiagnosisCfg of the component Validity_check. Performing a manipulation of the argument ipDoamin results in o",
+      "published": "2026-12-21T09:50:28.680"
+    },
+    {
+      "id": "CVE-2026-144471",
+      "severity": "CRITICAL",
+      "score": 9.1,
+      "description": "dcm4che through 5.35.2 contains a path traversal vulnerability in the StoreSCP tool (org.dcm4che3.tool.storescp.StoreSCP in dcm4che-tool-storescp) that, when no --filepath format is configured, uses the Affected SOP Inst",
+      "published": "2026-12-21T09:37:40.833"
+    },
+    {
+      "id": "CVE-2026-154918",
       "severity": "HIGH",
       "score": 8.8,
-      "description": "IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a remote authenticated attacker to read and write arbitrary files due to improper limitation of a pathname to a restricted directory.",
-      "published": "2026-12-20T20:13:20.587"
+      "description": "In the Eclipse iceoryx-gateway-dds repository (main), DDS->iceoryx data readers access the 4-element [EndianessString[]](https://github.com/eclipse-iceoryx/iceoryx-gateway-dds/blob/27fea32e4f412678e217919d546371d4c9ccb2a",
+      "published": "2026-12-21T09:49:19.813"
     },
     {
-      "id": "CVE-2026-102575",
+      "id": "CVE-2026-151683",
       "severity": "HIGH",
       "score": 8.7,
-      "description": "IBM Sterling B2B Integrator 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2, and IBM Sterling File Gateway 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2 could allow a remote authenticated attacker to execute ar",
-      "published": "2026-12-20T20:07:59.603"
+      "description": "In Eclipse Ditto versions 3.2.0 to 3.8.16 and 3.9.0 to 3.9.11, the things service can authorize commands on a Thing against the wrong policy. In versions 3.8.7 to 3.8.16 and 3.9.0 to 3.9.11, the policy ID of a rejected \"",
+      "published": "2026-12-21T09:47:12.637"
     },
     {
-      "id": "CVE-2026-107236",
+      "id": "CVE-2026-149145",
       "severity": "HIGH",
-      "score": 8.1,
-      "description": "The Backup and Staging by WP Time Capsule WordPress plugin before 1.22.30 does not prevent unauthenticated access to a restore helper it copies into the web root during a restore, and it builds a PHP configuration file f",
-      "published": "2026-12-20T20:13:09.067"
+      "score": 8.7,
+      "description": "Velociraptor allows a child org's administrator to impersonate any user in their own org. This allows the child org administrator to impersonate an org administrator, and then further escalate access to other orgs which ",
+      "published": "2026-12-21T09:42:34.267"
     },
     {
-      "id": "CVE-2026-100742",
+      "id": "CVE-2026-151685",
       "severity": "HIGH",
-      "score": 8.1,
-      "description": "The miniOrange OTP Login, Verification and SMS Notifications WordPress plugin before 5.5.8 does not require any password or one-time-code verification on one of its passwordless login flows, allowing unauthenticated atta",
-      "published": "2026-12-20T20:05:13.073"
+      "score": 8.4,
+      "description": "In Eclipse Ditto versions 3.1.0 to 3.8.16 and 3.9.0 to 3.9.11, the Ditto Explorer UI inserts untrusted data unescaped into its HTML: in versions 3.5.0 and later, the attribute keys and feature IDs of the selected Thing i",
+      "published": "2026-12-21T09:47:12.783"
     },
     {
-      "id": "CVE-2026-112220",
+      "id": "CVE-2026-155500",
       "severity": "HIGH",
-      "score": 7.5,
-      "description": "The Elementor Agent Ready Website Builder WordPress plugin before 4.4.1 does not properly sanitize attacker-controlled data carried in a specially crafted link that can be placed in a comment before passing it to a clien",
-      "published": "2026-12-20T20:21:54.180"
-    },
-    {
-      "id": "CVE-2026-111954",
-      "severity": "HIGH",
-      "score": 7.5,
-      "description": "When resetting the request state between two requests, the function does not properly clear the pending rewind flag, which leaves an outdated client reader stack attached to the session handle. If a redirected request fa",
-      "published": "2026-12-20T20:21:09.030"
-    },
-    {
-      "id": "CVE-2026-111953",
-      "severity": "HIGH",
-      "score": 7.5,
-      "description": "When curl is built with GnuTLS and Apple SecTrust, a flaw in the OCSP stapling logic makes curl accept some staples as fine when it should not.",
-      "published": "2026-12-20T20:21:08.930"
-    },
-    {
-      "id": "CVE-2026-111952",
-      "severity": "HIGH",
-      "score": 7.5,
-      "description": "When performing transfers using OpenSSL 3 providers, libcurl can cache a CA certificate store on the multi handle. Certificates loaded under a provider library context can remain in this shared store after the context is",
-      "published": "2026-12-20T20:21:08.813"
-    },
-    {
-      "id": "CVE-2026-111951",
-      "severity": "HIGH",
-      "score": 7.5,
-      "description": "When `curl -O -J` encounters a `Content-Disposition:` header lacking a usable `filename=`, it can prematurely open and truncate an existing file whose name matches the URL-derived output filename. If a later `Content-Dis",
-      "published": "2026-12-20T20:21:08.667"
-    },
-    {
-      "id": "CVE-2026-111950",
-      "severity": "HIGH",
-      "score": 7.5,
-      "description": "curl can reuse a TLS session created for a transfer using a particular scheme when opening a new connection to the same hostname and port using a different scheme. The TLS session-cache key contains the hostname, port, t",
-      "published": "2026-12-20T20:21:08.567"
-    },
-    {
-      "id": "CVE-2026-111878",
-      "severity": "HIGH",
-      "score": 7.5,
-      "description": "A mistake in libcurl made it do a Use-After-Free in some circumstances with the libcurl multi interface when tearing down a connection that used an OpenSSL provider.",
-      "published": "2026-12-20T20:21:01.300"
+      "score": 8.2,
+      "description": "In Eclipse Ditto versions 2.2.0 to 3.8.16 and 3.9.0 to 3.9.11, the CommonJS require() function available to JavaScript payload mapping scripts of the connectivity service loads a module before checking whether it is loca",
+      "published": "2026-12-21T09:49:43.600"
     }
   ],
   "breaches": [
