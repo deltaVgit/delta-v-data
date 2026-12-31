@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T14:34:46Z",
+  "updated": "2026-12-31T21:04:46Z",
   "items": [
     {
       "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
@@ -106,6 +106,14 @@
       "tag": "ai"
     },
     {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
       "title": "2026 Interconnects year in review",
       "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
       "source": "Interconnects",
@@ -154,14 +162,6 @@
       "tag": "ai"
     },
     {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source": "Google DeepMind",
-      "published_at": "2026-12-27T14:50:31+00:00",
-      "summary": "",
-      "tag": "ai"
-    },
-    {
       "title": "Elasticity of substitution: an extremely underrated concept",
       "url": "https://www.lesswrong.com/posts/4rhgwcagJwQGnEhhq/elasticity-of-substitution-an-extremely-underrated-concept",
       "source": "LessWrong",
@@ -191,14 +191,6 @@
       "source": "Alignment Forum",
       "published_at": "2026-12-22T23:39:44+00:00",
       "summary": "Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4) Scope: Anthropic agreed to a scope broader than the full scope of our alignment assessment proposal ; for this report, we elected to focus on the scope of our proposal ( details ). Access: Anthropi",
-      "tag": "ai"
-    },
-    {
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "Google DeepMind",
-      "published_at": "2026-12-22T14:02:46+00:00",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
       "tag": "ai"
     },
     {
@@ -250,35 +242,11 @@
       "tag": "ai"
     },
     {
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-17T19:24:18+00:00",
-      "summary": "",
-      "tag": "ai"
-    },
-    {
       "title": "A Framework for Anonymizing Unstructured Data",
       "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
       "source": "Meta Engineering",
       "published_at": "2026-12-17T00:30:37+00:00",
       "summary": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an external intruder or",
-      "tag": "ai"
-    },
-    {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "Google DeepMind",
-      "published_at": "2026-12-16T20:03:38+00:00",
-      "summary": "",
-      "tag": "ai"
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "source": "Google DeepMind",
-      "published_at": "2026-12-16T16:00:35+00:00",
-      "summary": "",
       "tag": "ai"
     },
     {
@@ -319,6 +287,38 @@
       "source": "EleutherAI",
       "published_at": "2026-10-25T00:00:00+00:00",
       "summary": "Cross-model distillation shows subliminal learning survives differences in initialization, data order, corpus, size, and architecture — and that transmitting and acquiring a preference are separable abilities.",
+      "tag": "ai"
+    },
+    {
+      "title": "Open From Data Center to Desktop: NVIDIA Expands Nemotron Family With Highest Efficiency Super VL and Bolt Models",
+      "url": "https://blogs.nvidia.com/blog/nemotron-3-5-super-vl/",
+      "source": "NVIDIA AI",
+      "published_at": "2026-10-15T15:00:24+00:00",
+      "summary": "NVIDIA today released Nemotron 3.5 Super VL, an open 120-billion-parameter model that delivers the fastest task completion and highest accuracy for specialized always-on agents. Joining it are two new edge models: Nemotron 3.5 Bolt 74B-A9B 24GB, optimized to balance intelligence ",
+      "tag": "ai"
+    },
+    {
+      "title": "Investigating the Stability of Natural Language Autoencoders",
+      "url": "https://blog.eleuther.ai/nla-stability/",
+      "source": "EleutherAI",
+      "published_at": "2026-09-22T00:00:00+00:00",
+      "summary": "Testing how robust Natural Language Autoencoder verbalizations are to changes in training seed, paraphrasing, and targeted text edits. Work done during SOAR 2026, by Kaylee, Daniel and Abhinav, with author order randomized.",
+      "tag": "ai"
+    },
+    {
+      "title": "NVIDIA Nemotron Achieves Benchmark-Leading Performance With LangChain Deep Agents Harness",
+      "url": "https://blogs.nvidia.com/blog/nemotron-langchain-agents-open-stack/",
+      "source": "NVIDIA AI",
+      "published_at": "2026-07-08T15:00:27+00:00",
+      "summary": "NVIDIA Nemotron 3 Ultra is offering leading performance at lower cost than top closed models with the largest and most widely adopted AI agent orchestration platform. LangChain tuned its Deep Agents harness for NVIDIA Nemotron 3 Ultra, achieving the highest accuracy among open mo",
+      "tag": "ai"
+    },
+    {
+      "title": "NVIDIA Rubin Platform, Open Models, Autonomous Driving: NVIDIA Presents Blueprint for the Future at CES",
+      "url": "https://blogs.nvidia.com/blog/2026-ces-special-presentation/",
+      "source": "NVIDIA AI",
+      "published_at": "2026-01-05T23:30:18+00:00",
+      "summary": "Editor’s note: The name of NVIDIA DRIVE Hyperion was changed to NVIDIA Hyperion in September 2026. All references to the name have been updated in this blog. NVIDIA founder and CEO Jensen Huang took the stage at the Fontainebleau Las Vegas to open CES 2026, declaring that AI is s",
       "tag": "ai"
     }
   ],
