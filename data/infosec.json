@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-31T14:34:50Z",
+  "updatedAt": "2026-12-31T21:04:51Z",
   "kev": [
+    {
+      "cve": "CVE-2026-160777",
+      "product": "HaloPSA",
+      "vendor": "Halo Service Solutions",
+      "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "dateAdded": "2026-12-31",
+      "dueDate": "2027-01-03",
+      "knownRansomware": "Unknown"
+    },
     {
       "cve": "CVE-2026-107105",
       "product": "Trellix HX Console",
@@ -114,15 +123,6 @@
       "product": "SMA1000 Appliances",
       "vendor": "SonicWall",
       "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "dateAdded": "2026-12-28",
-      "dueDate": "2026-12-31",
-      "knownRansomware": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-139968",
-      "product": "Movable Type",
-      "vendor": "Six Apart",
-      "name": "Six Apart Movable Type Code Injection Vulnerability",
       "dateAdded": "2026-12-28",
       "dueDate": "2026-12-31",
       "knownRansomware": "Unknown"
