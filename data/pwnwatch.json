@@ -1,20 +1,20 @@
 {
   "source": "pwn.watch",
-  "updatedAt": "2026-12-30T07:23:06Z",
-  "generatedAt": "2026-12-31T01:34:49Z",
+  "updatedAt": "2026-12-31T07:24:32Z",
+  "generatedAt": "2026-12-31T08:04:49Z",
   "stats": {
-    "total": 1567,
-    "live": 866,
-    "patchLive": 559,
-    "breachLive": 250,
-    "supplyLive": 57,
-    "criticalLive": 327,
-    "unpatchedLive": 74,
-    "partialLive": 176,
-    "patchedLive": 488,
-    "patchCriticalLive": 290,
-    "patchUnpatchedLive": 48,
-    "patchPartialLive": 51
+    "total": 1612,
+    "live": 912,
+    "patchLive": 593,
+    "breachLive": 260,
+    "supplyLive": 59,
+    "criticalLive": 350,
+    "unpatchedLive": 77,
+    "partialLive": 177,
+    "patchedLive": 520,
+    "patchCriticalLive": 313,
+    "patchUnpatchedLive": 49,
+    "patchPartialLive": 52
   },
   "supply": [
     {
@@ -219,132 +219,126 @@
   ],
   "patch": [
     {
-      "slug": "cohere-terrarium-escape-cve-2026-61522",
-      "title": "Cohere Terrarium sandbox escape allows code execution on the host",
-      "url": "https://pwn.watch/i/cohere-terrarium-escape-cve-2026-61522",
+      "slug": "baarai-artex-cve-2026-162819",
+      "title": "ARTEX shared browser tools allow sandbox escape and remote code execution",
+      "url": "https://pwn.watch/i/baarai-artex-cve-2026-162819",
       "severity": "critical",
-      "patchStatus": "unpatched",
-      "product": "cohere-terrarium",
-      "summary": "Untrusted Python submitted to the Pyodide sandbox can execute JavaScript inside the host Node.js process. The project is archived. Stop running untrusted workloads and move them to a maintained isolation system.",
+      "patchStatus": "patched",
+      "product": "BaaRai ARTEX",
+      "summary": "Untrusted pages can steer an agent into unsafe browser operations. The flaws expose other engagements’ files and can lead to code execution on the panel or executor.",
       "cveIds": [
-        "CVE-2026-61522"
+        "CVE-2026-162819",
+        "CVE-2026-162826"
       ],
-      "startedAt": "2026-12-29",
-      "updatedAt": "2026-12-30T07:23:06Z",
+      "startedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T07:24:32Z",
       "tags": [
-        "node",
-        "python",
         "ai",
-        "sandboxes",
+        "mcp",
         "sandbox-escape",
-        "unpatched"
-      ]
-    },
-    {
-      "slug": "draytek-vigorap-cve-2026-89014",
-      "title": "DrayTek VigorAP flaws expose root commands and administrator access",
-      "url": "https://pwn.watch/i/draytek-vigorap-cve-2026-89014",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "DrayTek VigorAP",
-      "summary": "Two flaws in the management interface allow attackers to run commands as root or obtain an administrator session without a password. Restrict management access and check for unauthorized changes to wireless and administrator settings.",
-      "cveIds": [
-        "CVE-2026-89014",
-        "CVE-2026-89015"
-      ],
-      "startedAt": "2026-12-29",
-      "updatedAt": "2026-12-30T07:23:06Z",
-      "tags": [
-        "draytek",
-        "firmware",
-        "auth-bypass",
-        "command-injection"
-      ]
-    },
-    {
-      "slug": "drytrix-timetracker-saml-auth-bypass-cve-2026-161356",
-      "title": "DRYTRIX TimeTracker 5.20.0–5.22.x SAML login authentication bypass (CVE-2026-161356)",
-      "url": "https://pwn.watch/i/drytrix-timetracker-saml-auth-bypass-cve-2026-161356",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "DRYTRIX TimeTracker",
-      "summary": "On Dec 29, 2026, VulnCheck, CVE.org, and NVD published CVE-2026-161356 (CVSS 4.0 9.3 Critical, CWE-288), an unauthenticated authentication bypass in the `login()` view of `app/routes/auth.py` in DRYTRIX TimeTracker 5.20.0 before 5.23.0 when `AUTH_METHOD` is set to `saml`. Remote ",
-      "cveIds": [
-        "CVE-2026-161356"
-      ],
-      "startedAt": "2026-12-29",
-      "updatedAt": "2026-12-29T03:20:00Z",
-      "tags": [
-        "python",
-        "auth-bypass",
-        "saml",
-        "unauthenticated",
-        "self-hosted",
-        "open-source"
-      ]
-    },
-    {
-      "slug": "hamastar-meetinghub-auth-sqli-key-cves-2026-161467-161469",
-      "title": "HAMASTAR MeetingHub v2.1 exposes plaintext admin and user passwords via hard-coded key, SQLi, and exposed config (CVE-2026-161467–161469)",
-      "url": "https://pwn.watch/i/hamastar-meetinghub-auth-sqli-key-cves-2026-161467-161469",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "HAMASTAR Technology MeetingHub",
-      "summary": "On Dec 29, 2026, TWCERT/CC published TVN-202612015 covering three unauthenticated vulnerabilities in HAMASTAR Technology MeetingHub v2.1, discovered by Linwz (DEVCORE). Most severe is CVE-2026-161469 (CVSS 3.1 9.8 / CVSS 4.0 9.3 Critical, CWE-321): a hard-coded cryptographic key ",
-      "cveIds": [
-        "CVE-2026-161467",
-        "CVE-2026-161468",
-        "CVE-2026-161469"
-      ],
-      "startedAt": "2026-12-29",
-      "updatedAt": "2026-12-29T10:15:00Z",
-      "tags": [
-        "sql-injection",
-        "hardcoded-credentials",
-        "information-disclosure",
-        "unauthenticated"
-      ]
-    },
-    {
-      "slug": "jiuwenbox-unauthenticated-access-cve-2026-162065",
-      "title": "JiuwenBox can expose sandbox controls without authentication",
-      "url": "https://pwn.watch/i/jiuwenbox-unauthenticated-access-cve-2026-162065",
-      "severity": "critical",
-      "patchStatus": "unpatched",
-      "product": "JiuwenBox in jiuwenswarm",
-      "summary": "When the API token is unset, the server listens on all interfaces and accepts unauthenticated sandbox management requests, including file transfers and command execution. Set a strong JIUWENBOX_API_TOKEN and limit access to trusted clients.",
-      "cveIds": [
-        "CVE-2026-162065"
-      ],
-      "startedAt": "2026-12-29",
-      "updatedAt": "2026-12-30T07:23:06Z",
-      "tags": [
-        "ai",
-        "sandboxes",
-        "unauthenticated",
         "rce"
       ]
     },
     {
-      "slug": "joomla-fabrik-sql-injection-cve-2026-155580",
-      "title": "Fabrik list filters expose Joomla sites to unauthenticated SQL injection",
-      "url": "https://pwn.watch/i/joomla-fabrik-sql-injection-cve-2026-155580",
+      "slug": "kroki-server-cve-2026-162920",
+      "title": "Kroki’s default TikZ renderer allows unauthenticated command execution",
+      "url": "https://pwn.watch/i/kroki-server-cve-2026-162920",
       "severity": "critical",
       "patchStatus": "patched",
-      "product": "Fabrik for Joomla",
-      "summary": "Visitors can inject SQL through filters on lists they are allowed to view. One flaw bypasses an earlier fix for CVE-2026-76571. Upgrade the extension to the fixed version for your release line.",
+      "product": "Kroki Server",
+      "summary": "A crafted diagram can bypass rendering restrictions and execute commands as the container user. The advisory does not establish a container escape.",
       "cveIds": [
-        "CVE-2026-155580",
-        "CVE-2026-155583"
+        "CVE-2026-162920"
       ],
-      "startedAt": "2026-12-29",
-      "updatedAt": "2026-12-30T07:23:06Z",
+      "startedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T07:24:32Z",
+      "tags": [
+        "docker",
+        "rce",
+        "unauthenticated",
+        "self-hosted"
+      ]
+    },
+    {
+      "slug": "librechat-cve-2026-162891",
+      "title": "LibreChat social login can hand over administrator accounts",
+      "url": "https://pwn.watch/i/librechat-cve-2026-162891",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "LibreChat",
+      "summary": "LibreChat trusts unverified email addresses from Discord and OpenID. A matching address can grant access to someone else’s Discord account in LibreChat or an unbound, pre-created OpenID account, including an administrator’s.",
+      "cveIds": [
+        "CVE-2026-162891"
+      ],
+      "startedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T07:24:32Z",
+      "tags": [
+        "ai",
+        "node",
+        "auth-bypass",
+        "account-takeover",
+        "social-login"
+      ]
+    },
+    {
+      "slug": "magic-download-cve-2026-162879",
+      "title": "Magic document downloads expose secrets and allow root-level API access",
+      "url": "https://pwn.watch/i/magic-download-cve-2026-162879",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "Magic",
+      "summary": "Unauthenticated file downloads can expose the application’s token signing secret. An attacker can impersonate a root user and execute code in the application.",
+      "cveIds": [
+        "CVE-2026-162879"
+      ],
+      "startedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T07:24:32Z",
+      "tags": [
+        "dotnet",
+        "path-traversal",
+        "rce",
+        "secrets"
+      ]
+    },
+    {
+      "slug": "mikopbx-cve-2026-162911",
+      "title": "MikoPBX incoming calls can trigger commands as root",
+      "url": "https://pwn.watch/i/mikopbx-cve-2026-162911",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "MikoPBX",
+      "summary": "Untrusted call data reaching the dialplan through a SIP trunk can trigger operating system commands without authentication. A second flaw lets an authenticated extension run scripts in an administrator’s browser.",
+      "cveIds": [
+        "CVE-2026-162911",
+        "CVE-2026-162910"
+      ],
+      "startedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T07:24:32Z",
       "tags": [
         "php",
-        "joomla",
-        "joomla-fabrik",
-        "sql-injection",
-        "unauthenticated"
+        "rce",
+        "xss",
+        "voip"
+      ]
+    },
+    {
+      "slug": "oauth2-proxy-cve-2026-162896",
+      "title": "OAuth2 Proxy path exemptions can expose protected routes",
+      "url": "https://pwn.watch/i/oauth2-proxy-cve-2026-162896",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "OAuth2 Proxy",
+      "summary": "The proxy and the upstream application can interpret the same path differently. Requests matching a skip-auth exemption can reach protected resources without a login.",
+      "cveIds": [
+        "CVE-2026-162896"
+      ],
+      "startedAt": "2026-12-31",
+      "updatedAt": "2026-12-31T07:24:32Z",
+      "tags": [
+        "go",
+        "auth-bypass",
+        "reverse-proxy",
+        "oauth"
       ]
     }
   ]
