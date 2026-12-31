@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:00:26Z",
+  "updated_at": "2026-12-31T12:15:22Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 2.53,
+        "change_24h": 14.34,
+        "asset": "crypto"
+      },
+      {
         "symbol": "DASH",
         "name": "Dash",
-        "price": 36.24,
-        "change_24h": 11.95,
+        "price": 36.14,
+        "change_24h": 11.75,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 1053.63,
-        "change_24h": 11.44,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.106795,
-        "change_24h": 9.73,
+        "price": 1049.77,
+        "change_24h": 10.88,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
         "price": 71.21,
-        "change_24h": 9.63,
+        "change_24h": 9.34,
         "asset": "crypto"
       },
       {
-        "symbol": "ATOM",
-        "name": "Cosmos Hub",
-        "price": 0.998475,
-        "change_24h": 9.23,
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.106144,
+        "change_24h": 8.09,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.442092,
-        "change_24h": -12.95,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "JST",
-        "name": "JUST",
-        "price": 0.178871,
-        "change_24h": -5.53,
+        "price": 0.433771,
+        "change_24h": -14.79,
         "asset": "crypto"
       },
       {
         "symbol": "MAGMA",
         "name": "Magma Finance",
-        "price": 3.71,
-        "change_24h": -4.3,
+        "price": 3.8,
+        "change_24h": -9.21,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "JST",
+        "name": "JUST",
+        "price": 0.178016,
+        "change_24h": -6.0,
         "asset": "crypto"
       },
       {
         "symbol": "MNT",
         "name": "Mantle",
-        "price": 0.17901,
-        "change_24h": -2.86,
+        "price": 0.178602,
+        "change_24h": -3.19,
         "asset": "crypto"
       },
       {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "price": 0.042878,
-        "change_24h": -2.33,
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "price": 0.143038,
+        "change_24h": -3.09,
         "asset": "crypto"
       }
     ]
