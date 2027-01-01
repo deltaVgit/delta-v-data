@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T15:00:30Z",
+  "updated_at": "2027-01-01T15:15:23Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.061134,
-        "change_24h": 7.67,
+        "price": 0.06209,
+        "change_24h": 9.4,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 36.85,
-        "change_24h": 6.31,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.003766,
-        "change_24h": 3.03,
+        "price": 36.9,
+        "change_24h": 6.87,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "price": 2.67,
-        "change_24h": 2.59,
+        "change_24h": 3.39,
         "asset": "crypto"
       },
       {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "price": 71.81,
-        "change_24h": 2.1,
+        "symbol": "GT",
+        "name": "Gate",
+        "price": 6.51,
+        "change_24h": 3.37,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "price": 0.003761,
+        "change_24h": 2.97,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "price": 0.076532,
-        "change_24h": -3.86,
-        "asset": "crypto"
-      },
-      {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.4,
-        "change_24h": -3.78,
+        "change_24h": -4.04,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": -3.41,
+        "change_24h": -3.93,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.357449,
+        "change_24h": -3.9,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ATOM",
+        "name": "Cosmos Hub",
+        "price": 0.951752,
+        "change_24h": -2.92,
         "asset": "crypto"
       },
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 48890.0,
-        "change_24h": -3.32,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LTC",
-        "name": "Litecoin",
-        "price": 39.68,
-        "change_24h": -3.21,
+        "price": 49007.0,
+        "change_24h": -2.87,
         "asset": "crypto"
       }
     ]
