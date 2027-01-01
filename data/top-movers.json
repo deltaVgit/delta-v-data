@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T22:00:27Z",
+  "updated_at": "2027-01-01T22:15:25Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "QNT",
-        "name": "Quant",
-        "price": 124.26,
-        "change_24h": 8.73,
+        "symbol": "MAGMA",
+        "name": "Magma Finance",
+        "price": 3.32,
+        "change_24h": 9.72,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 37.28,
-        "change_24h": 8.09,
+        "price": 37.06,
+        "change_24h": 6.8,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "QNT",
+        "name": "Quant",
+        "price": 120.83,
+        "change_24h": 5.33,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.372993,
+        "change_24h": 3.95,
         "asset": "crypto"
       },
       {
         "symbol": "FIGR_HELOC",
         "name": "Figure Heloc",
         "price": 1.068,
-        "change_24h": 3.89,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PI",
-        "name": "Pi Network",
-        "price": 0.059423,
-        "change_24h": 3.58,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.59,
-        "change_24h": 3.28,
+        "change_24h": 3.88,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 146.01,
-        "change_24h": -6.99,
+        "price": 146.08,
+        "change_24h": -6.66,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": -5.28,
+        "change_24h": -5.52,
         "asset": "crypto"
       },
       {
         "symbol": "ARB",
         "name": "Arbitrum",
-        "price": 0.091274,
-        "change_24h": -4.16,
+        "price": 0.091029,
+        "change_24h": -4.8,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.564253,
-        "change_24h": -4.13,
+        "price": 0.564095,
+        "change_24h": -4.43,
         "asset": "crypto"
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price": 0.044305,
-        "change_24h": -3.83,
+        "price": 0.044293,
+        "change_24h": -4.29,
         "asset": "crypto"
       }
     ]
