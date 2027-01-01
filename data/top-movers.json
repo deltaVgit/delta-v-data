@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T00:15:23Z",
+  "updated_at": "2027-01-01T00:30:25Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.10502,
-        "change_24h": 7.57,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "price": 0.077817,
-        "change_24h": 6.39,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.003683,
-        "change_24h": 5.89,
+        "price": 0.104727,
+        "change_24h": 6.67,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 70.2,
-        "change_24h": 5.87,
+        "price": 70.08,
+        "change_24h": 4.75,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "price": 0.003687,
+        "change_24h": 4.44,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PI",
+        "name": "Pi Network",
+        "price": 0.058732,
+        "change_24h": 3.78,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 1016.54,
-        "change_24h": 4.78,
+        "price": 1010.1,
+        "change_24h": 3.33,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.226544,
-        "change_24h": -12.38,
+        "price": 0.226491,
+        "change_24h": -13.16,
         "asset": "crypto"
       },
       {
         "symbol": "ONDO",
         "name": "Ondo",
-        "price": 0.134601,
-        "change_24h": -8.66,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001388,
-        "change_24h": -6.77,
+        "price": 0.135929,
+        "change_24h": -8.62,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": -6.17,
+        "change_24h": -8.43,
         "asset": "crypto"
       },
       {
-        "symbol": "JST",
-        "name": "JUST",
-        "price": 0.175954,
-        "change_24h": -5.82,
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001393,
+        "change_24h": -6.74,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "price": 0.040547,
+        "change_24h": -6.41,
         "asset": "crypto"
       }
     ]
