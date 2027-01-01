@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:30:23Z",
+  "updated_at": "2027-01-01T02:45:23Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.105022,
-        "change_24h": 2.46,
-        "asset": "crypto"
-      },
-      {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.057789,
-        "change_24h": 2.45,
+        "price": 0.058137,
+        "change_24h": 3.06,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 70.08,
-        "change_24h": 2.05,
+        "price": 70.17,
+        "change_24h": 2.18,
         "asset": "crypto"
       },
       {
         "symbol": "ATOM",
         "name": "Cosmos Hub",
-        "price": 0.953225,
-        "change_24h": 1.66,
+        "price": 0.95559,
+        "change_24h": 1.93,
         "asset": "crypto"
       },
       {
-        "symbol": "FIGR_HELOC",
-        "name": "Figure Heloc",
-        "price": 1.039,
-        "change_24h": 1.25,
+        "symbol": "OKB",
+        "name": "OKB",
+        "price": 90.13,
+        "change_24h": 1.71,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.104985,
+        "change_24h": 1.65,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.230332,
-        "change_24h": -11.17,
+        "price": 0.230988,
+        "change_24h": -10.7,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.110672,
-        "change_24h": -9.0,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "PEPE",
-        "name": "Pepe",
-        "price": 4e-06,
-        "change_24h": -7.56,
+        "price": 0.110961,
+        "change_24h": -8.75,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.040554,
-        "change_24h": -7.43,
+        "price": 0.040617,
+        "change_24h": -7.29,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
         "price": 0.001397,
-        "change_24h": -7.0,
+        "change_24h": -7.1,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PEPE",
+        "name": "Pepe",
+        "price": 4e-06,
+        "change_24h": -7.01,
         "asset": "crypto"
       }
     ]
