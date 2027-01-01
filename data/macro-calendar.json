@@ -1,14 +1,7 @@
 {
-  "updated": "2026-12-31T23:45:22.966610Z",
-  "period": "2026-12-31 \u2192 2027-02-14",
+  "updated": "2027-01-01T00:00:34.416238Z",
+  "period": "2027-01-01 \u2192 2027-02-15",
   "events": [
-    {
-      "date": "2026-12-31",
-      "label": "US Initial Jobless Claims",
-      "currency": "USD",
-      "impact": "medium",
-      "country": "US"
-    },
     {
       "date": "2027-01-01",
       "label": "US Non-Farm Payrolls",
@@ -179,14 +172,14 @@
     },
     {
       "date": "2027-01-21",
-      "label": "US Initial Jobless Claims",
+      "label": "US ISM Services PMI",
       "currency": "USD",
       "impact": "medium",
       "country": "US"
     },
     {
       "date": "2027-01-21",
-      "label": "US ISM Services PMI",
+      "label": "US Initial Jobless Claims",
       "currency": "USD",
       "impact": "medium",
       "country": "US"
@@ -228,13 +221,6 @@
     },
     {
       "date": "2027-01-27",
-      "label": "US Treasury Auction",
-      "currency": "USD",
-      "impact": "low",
-      "country": "US"
-    },
-    {
-      "date": "2027-01-27",
       "label": "US GDP (QoQ advance)",
       "currency": "USD",
       "impact": "high",
@@ -249,6 +235,13 @@
     },
     {
       "date": "2027-01-27",
+      "label": "US Treasury Auction",
+      "currency": "USD",
+      "impact": "low",
+      "country": "US"
+    },
+    {
+      "date": "2027-01-27",
       "label": "EU Industrial Production",
       "currency": "EUR",
       "impact": "low",
@@ -256,16 +249,16 @@
     },
     {
       "date": "2027-01-28",
-      "label": "US Initial Jobless Claims",
+      "label": "US New Home Sales",
       "currency": "USD",
-      "impact": "medium",
+      "impact": "low",
       "country": "US"
     },
     {
       "date": "2027-01-28",
-      "label": "US New Home Sales",
+      "label": "US Initial Jobless Claims",
       "currency": "USD",
-      "impact": "low",
+      "impact": "medium",
       "country": "US"
     },
     {
@@ -281,6 +274,13 @@
       "currency": "USD",
       "impact": "low",
       "country": "US"
+    },
+    {
+      "date": "2027-02-03",
+      "label": "Swiss CPI (YoY)",
+      "currency": "CHF",
+      "impact": "medium",
+      "country": "CH"
     }
   ]
 }
