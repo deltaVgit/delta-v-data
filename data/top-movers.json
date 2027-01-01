@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T14:30:31Z",
+  "updated_at": "2027-01-01T14:45:23Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.060203,
-        "change_24h": 5.34,
+        "price": 0.060447,
+        "change_24h": 6.23,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 37.78,
-        "change_24h": 4.97,
+        "price": 37.69,
+        "change_24h": 4.56,
         "asset": "crypto"
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.003832,
-        "change_24h": 3.71,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.71,
-        "change_24h": 2.44,
+        "price": 0.003793,
+        "change_24h": 2.92,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 72.35,
-        "change_24h": 1.92,
+        "price": 72.45,
+        "change_24h": 2.1,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "FIGR_HELOC",
+        "name": "Figure Heloc",
+        "price": 1.039,
+        "change_24h": 1.24,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "price": 0.076052,
-        "change_24h": -6.58,
-        "asset": "crypto"
-      },
-      {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": -4.16,
+        "change_24h": -5.48,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.076455,
+        "change_24h": -5.21,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "price": 48953.0,
+        "change_24h": -3.99,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.49,
+        "change_24h": -3.95,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.4,
-        "change_24h": -3.65,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 1019.49,
-        "change_24h": -3.54,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.5,
-        "change_24h": -3.4,
+        "change_24h": -3.83,
         "asset": "crypto"
       }
     ]
