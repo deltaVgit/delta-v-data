@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T12:30:26Z",
+  "updated_at": "2027-01-01T12:45:23Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.060074,
-        "change_24h": 5.03,
+        "price": 0.060609,
+        "change_24h": 5.39,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.06,
-        "change_24h": 2.43,
+        "price": 4.04,
+        "change_24h": 2.27,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "price": 2.71,
-        "change_24h": 2.07,
+        "change_24h": 1.65,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.04426,
-        "change_24h": 1.71,
+        "price": 0.044435,
+        "change_24h": 1.58,
         "asset": "crypto"
       },
       {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 402.56,
-        "change_24h": 1.47,
+        "symbol": "FIGR_HELOC",
+        "name": "Figure Heloc",
+        "price": 1.04,
+        "change_24h": 1.24,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "MAGMA",
-        "name": "Magma Finance",
-        "price": 3.06,
-        "change_24h": -13.83,
-        "asset": "crypto"
-      },
-      {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.234698,
-        "change_24h": -7.65,
+        "price": 0.236314,
+        "change_24h": -7.23,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.110324,
-        "change_24h": -5.18,
+        "price": 0.110464,
+        "change_24h": -5.21,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": -4.87,
+        "change_24h": -5.13,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.38,
-        "change_24h": -4.19,
+        "change_24h": -5.05,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 2.45,
+        "change_24h": -3.98,
         "asset": "crypto"
       }
     ]
