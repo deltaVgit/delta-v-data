@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T10:30:25Z",
+  "updated_at": "2027-01-01T10:45:23Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,22 +82,22 @@
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.060107,
-        "change_24h": 5.64,
+        "price": 0.059876,
+        "change_24h": 5.15,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.05,
-        "change_24h": 3.42,
+        "price": 4.09,
+        "change_24h": 4.15,
         "asset": "crypto"
       },
       {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "price": 71.14,
-        "change_24h": 1.76,
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001472,
+        "change_24h": 1.82,
         "asset": "crypto"
       },
       {
@@ -108,10 +108,10 @@
         "asset": "crypto"
       },
       {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.00363,
-        "change_24h": 1.07,
+        "symbol": "ENA",
+        "name": "Ethena",
+        "price": 0.128117,
+        "change_24h": 1.04,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.236635,
-        "change_24h": -6.63,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "INJ",
-        "name": "Injective",
-        "price": 4.98,
-        "change_24h": -5.02,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "JST",
-        "name": "JUST",
-        "price": 0.171967,
-        "change_24h": -4.96,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.110564,
-        "change_24h": -4.92,
+        "price": 0.236179,
+        "change_24h": -6.96,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "price": 2.39,
-        "change_24h": -4.74,
+        "change_24h": -6.2,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "JST",
+        "name": "JUST",
+        "price": 0.171963,
+        "change_24h": -4.99,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "INJ",
+        "name": "Injective",
+        "price": 4.99,
+        "change_24h": -4.91,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.110962,
+        "change_24h": -4.88,
         "asset": "crypto"
       }
     ]
