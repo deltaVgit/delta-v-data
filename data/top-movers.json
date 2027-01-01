@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:15:23Z",
+  "updated_at": "2027-01-01T19:30:24Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "QNT",
         "name": "Quant",
-        "price": 125.12,
-        "change_24h": 9.97,
+        "price": 126.95,
+        "change_24h": 10.79,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 38.1,
-        "change_24h": 9.83,
+        "price": 38.42,
+        "change_24h": 10.12,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.371559,
-        "change_24h": 8.25,
+        "price": 0.373742,
+        "change_24h": 9.18,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.131155,
-        "change_24h": 7.91,
+        "price": 0.131221,
+        "change_24h": 7.46,
         "asset": "crypto"
       },
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.42,
-        "change_24h": 7.39,
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.079025,
+        "change_24h": 6.5,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.570236,
-        "change_24h": -3.47,
+        "price": 0.57055,
+        "change_24h": -3.82,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.39,
-        "change_24h": -2.34,
+        "change_24h": -2.47,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "price": 152.63,
+        "change_24h": -2.06,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": -1.85,
+        "change_24h": -1.81,
         "asset": "crypto"
       },
       {
-        "symbol": "TAO",
-        "name": "Bittensor",
-        "price": 152.53,
-        "change_24h": -1.83,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "BDX",
-        "name": "Beldex",
-        "price": 0.065549,
-        "change_24h": -1.45,
+        "symbol": "JST",
+        "name": "JUST",
+        "price": 0.174469,
+        "change_24h": -1.04,
         "asset": "crypto"
       }
     ]
