@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T06:15:23Z",
+  "updated_at": "2027-01-01T06:30:26Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,8 +82,15 @@
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.058095,
-        "change_24h": 2.55,
+        "price": 0.058264,
+        "change_24h": 3.0,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "price": 1.41,
+        "change_24h": 1.35,
         "asset": "crypto"
       },
       {
@@ -94,24 +101,17 @@
         "asset": "crypto"
       },
       {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 400.09,
-        "change_24h": 0.56,
-        "asset": "crypto"
-      },
-      {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 70.28,
-        "change_24h": 0.21,
+        "price": 70.42,
+        "change_24h": 0.77,
         "asset": "crypto"
       },
       {
-        "symbol": "XAUT",
-        "name": "Tether Gold",
-        "price": 3563.65,
-        "change_24h": 0.19,
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 400.31,
+        "change_24h": 0.53,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.231793,
-        "change_24h": -9.71,
+        "price": 0.232542,
+        "change_24h": -9.27,
         "asset": "crypto"
       },
       {
         "symbol": "ARB",
         "name": "Arbitrum",
-        "price": 0.093632,
-        "change_24h": -7.28,
+        "price": 0.093918,
+        "change_24h": -6.57,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.46,
-        "change_24h": -7.12,
+        "change_24h": -6.49,
         "asset": "crypto"
       },
       {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "price": 0.077272,
-        "change_24h": -6.48,
+        "symbol": "HBAR",
+        "name": "Hedera",
+        "price": 0.04335,
+        "change_24h": -5.61,
         "asset": "crypto"
       },
       {
         "symbol": "INJ",
         "name": "Injective",
-        "price": 4.96,
-        "change_24h": -5.91,
+        "price": 4.98,
+        "change_24h": -5.61,
         "asset": "crypto"
       }
     ]
