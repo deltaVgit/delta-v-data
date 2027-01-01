@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T11:15:23Z",
+  "updated_at": "2027-01-01T11:30:25Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,75 +80,75 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "PI",
-        "name": "Pi Network",
-        "price": 0.06008,
-        "change_24h": 5.44,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.11,
+        "change_24h": 6.1,
         "asset": "crypto"
       },
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.07,
-        "change_24h": 4.81,
+        "symbol": "PI",
+        "name": "Pi Network",
+        "price": 0.060144,
+        "change_24h": 5.18,
         "asset": "crypto"
       },
       {
         "symbol": "SKY",
         "name": "Sky",
-        "price": 0.044174,
-        "change_24h": 1.51,
+        "price": 0.044284,
+        "change_24h": 2.21,
         "asset": "crypto"
       },
       {
-        "symbol": "SHIB",
-        "name": "Shiba Inu",
-        "price": 3e-06,
-        "change_24h": 1.45,
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "price": 0.003686,
+        "change_24h": 1.88,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "price": 2.68,
-        "change_24h": 1.29,
+        "change_24h": 1.51,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "MAGMA",
-        "name": "Magma Finance",
-        "price": 3.0,
-        "change_24h": -13.01,
-        "asset": "crypto"
-      },
-      {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.236885,
-        "change_24h": -7.08,
+        "price": 0.235263,
+        "change_24h": -7.4,
         "asset": "crypto"
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
-        "price": 2.4,
-        "change_24h": -5.83,
+        "price": 2.42,
+        "change_24h": -5.25,
         "asset": "crypto"
       },
       {
-        "symbol": "INJ",
-        "name": "Injective",
-        "price": 5.01,
-        "change_24h": -4.87,
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "price": 1.38,
+        "change_24h": -4.78,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.49,
-        "change_24h": -4.48,
+        "change_24h": -4.58,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "INJ",
+        "name": "Injective",
+        "price": 5.03,
+        "change_24h": -4.21,
         "asset": "crypto"
       }
     ]
