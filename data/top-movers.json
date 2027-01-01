@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T05:30:24Z",
+  "updated_at": "2027-01-01T05:45:23Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.058087,
-        "change_24h": 2.85,
+        "price": 0.058352,
+        "change_24h": 3.16,
         "asset": "crypto"
       },
       {
         "symbol": "FIGR_HELOC",
         "name": "Figure Heloc",
         "price": 1.04,
-        "change_24h": 1.25,
+        "change_24h": 1.26,
         "asset": "crypto"
       },
       {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 398.98,
-        "change_24h": 0.43,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "price": 70.15,
-        "change_24h": 0.28,
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.103398,
+        "change_24h": 0.63,
         "asset": "crypto"
       },
       {
         "symbol": "XAUT",
         "name": "Tether Gold",
-        "price": 3563.38,
-        "change_24h": 0.27,
+        "price": 3563.63,
+        "change_24h": 0.33,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PAXG",
+        "name": "PAX Gold",
+        "price": 3553.41,
+        "change_24h": 0.3,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.229649,
-        "change_24h": -11.63,
+        "price": 0.231685,
+        "change_24h": -9.79,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.111436,
-        "change_24h": -8.26,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ARB",
-        "name": "Arbitrum",
-        "price": 0.093494,
-        "change_24h": -7.33,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001398,
-        "change_24h": -7.27,
+        "price": 0.111845,
+        "change_24h": -7.38,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.45,
-        "change_24h": -7.27,
+        "change_24h": -7.22,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.077331,
+        "change_24h": -7.14,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ARB",
+        "name": "Arbitrum",
+        "price": 0.09352,
+        "change_24h": -6.95,
         "asset": "crypto"
       }
     ]
