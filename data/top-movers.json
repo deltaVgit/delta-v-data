@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T14:00:33Z",
+  "updated_at": "2027-01-01T14:15:23Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.060207,
-        "change_24h": 5.3,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 37.05,
-        "change_24h": 2.62,
+        "price": 0.060239,
+        "change_24h": 5.2,
         "asset": "crypto"
       },
       {
         "symbol": "PUMP",
         "name": "Pump.fun",
-        "price": 0.00383,
-        "change_24h": 2.29,
+        "price": 0.003829,
+        "change_24h": 3.26,
         "asset": "crypto"
       },
       {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "price": 72.46,
-        "change_24h": 1.87,
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 37.07,
+        "change_24h": 2.83,
         "asset": "crypto"
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "price": 2.7,
-        "change_24h": 1.79,
+        "change_24h": 2.27,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "price": 72.35,
+        "change_24h": 1.61,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.075914,
+        "change_24h": -8.59,
+        "asset": "crypto"
+      },
+      {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.236533,
-        "change_24h": -5.06,
+        "price": 0.23521,
+        "change_24h": -4.87,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": -4.55,
+        "change_24h": -4.51,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.39,
-        "change_24h": -3.65,
+        "change_24h": -4.29,
         "asset": "crypto"
       },
       {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "price": 0.079726,
-        "change_24h": -3.63,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "LTC",
-        "name": "Litecoin",
-        "price": 40.11,
-        "change_24h": -3.61,
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 1021.86,
+        "change_24h": -4.07,
         "asset": "crypto"
       }
     ]
