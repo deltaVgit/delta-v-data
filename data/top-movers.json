@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T09:15:23Z",
+  "updated_at": "2027-01-01T09:30:25Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.058722,
-        "change_24h": 3.95,
+        "price": 0.059525,
+        "change_24h": 5.94,
         "asset": "crypto"
       },
       {
-        "symbol": "BDX",
-        "name": "Beldex",
-        "price": 0.06753,
-        "change_24h": 1.77,
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.078807,
+        "change_24h": 2.09,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 70.57,
-        "change_24h": 1.64,
+        "price": 70.61,
+        "change_24h": 1.76,
         "asset": "crypto"
       },
       {
-        "symbol": "FIGR_HELOC",
-        "name": "Figure Heloc",
-        "price": 1.04,
-        "change_24h": 1.26,
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "price": 155.36,
+        "change_24h": 1.72,
         "asset": "crypto"
       },
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.09,
-        "change_24h": 0.86,
+        "symbol": "BDX",
+        "name": "Beldex",
+        "price": 0.067509,
+        "change_24h": 1.45,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.234185,
-        "change_24h": -8.72,
+        "price": 0.235033,
+        "change_24h": -7.54,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ATOM",
+        "name": "Cosmos Hub",
+        "price": 0.952903,
+        "change_24h": -5.97,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.46,
-        "change_24h": -6.47,
+        "change_24h": -5.83,
         "asset": "crypto"
       },
       {
         "symbol": "INJ",
         "name": "Injective",
-        "price": 4.95,
-        "change_24h": -5.92,
+        "price": 4.96,
+        "change_24h": -5.37,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.11025,
-        "change_24h": -5.85,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ONDO",
-        "name": "Ondo",
-        "price": 0.136925,
-        "change_24h": -5.5,
+        "price": 0.110687,
+        "change_24h": -5.28,
         "asset": "crypto"
       }
     ]
