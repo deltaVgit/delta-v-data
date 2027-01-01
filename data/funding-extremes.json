@@ -1,251 +1,251 @@
 {
-  "updated_at": "2027-01-01T06:06:21Z",
+  "updated_at": "2027-01-01T07:06:22Z",
   "source": "Hyperliquid \u00b7 Binance \u00b7 Bybit \u00b7 Lighter public APIs",
   "baseline_apr": 10.95,
   "summary": {
     "markets": 177,
-    "at_baseline": 131,
-    "negative": 38,
+    "at_baseline": 133,
+    "negative": 28,
     "gap_rows": 12,
     "hip3_markets": 77,
     "widest_gap": {
       "coin": "WLD",
-      "hl_apr": -20.99,
-      "bin_apr": -107.62,
-      "gap_pp": 86.63,
-      "oi_usd": 13492157
+      "hl_apr": 10.95,
+      "bin_apr": -87.06,
+      "gap_pp": 98.01,
+      "oi_usd": 13766487
     }
   },
   "gaps": [
     {
       "coin": "WLD",
-      "hl_apr": -20.99,
-      "bin_apr": -107.62,
-      "bybit_apr": -90.42,
-      "oi_usd": 13492157,
-      "vol24_usd": 15790973,
-      "premium": -0.00065,
-      "gap_pp": 86.63,
-      "lighter_apr": -54.31
-    },
-    {
-      "coin": "TAO",
-      "hl_apr": -62.81,
-      "bin_apr": 5.09,
-      "bybit_apr": 10.95,
-      "oi_usd": 14008971,
-      "vol24_usd": 14334909,
-      "premium": -0.00163,
-      "gap_pp": -67.9,
-      "lighter_apr": -47.3
-    },
-    {
-      "coin": "UNI",
-      "hl_apr": -18.99,
-      "bin_apr": 3.72,
-      "bybit_apr": -9.47,
-      "oi_usd": 8446757,
-      "vol24_usd": 6212482,
-      "premium": -0.00063,
-      "gap_pp": -22.71,
-      "lighter_apr": 10.51
+      "hl_apr": 10.95,
+      "bin_apr": -87.06,
+      "bybit_apr": -64.0,
+      "oi_usd": 13766487,
+      "vol24_usd": 15965489,
+      "premium": 0.0,
+      "gap_pp": 98.01,
+      "lighter_apr": -34.16
     },
     {
       "coin": "kPEPE",
-      "hl_apr": -74.1,
-      "bin_apr": -53.23,
-      "bybit_apr": -29.23,
-      "oi_usd": 6909639,
-      "vol24_usd": 8781415,
-      "premium": -0.00107,
-      "gap_pp": -20.87,
+      "hl_apr": -74.35,
+      "bin_apr": -44.4,
+      "bybit_apr": -27.43,
+      "oi_usd": 6993303,
+      "vol24_usd": 8563642,
+      "premium": -0.00133,
+      "gap_pp": -29.95,
       "lighter_apr": null
+    },
+    {
+      "coin": "ZRO",
+      "hl_apr": 34.85,
+      "bin_apr": 10.95,
+      "bybit_apr": 10.95,
+      "oi_usd": 8217174,
+      "vol24_usd": 2277221,
+      "premium": 0.00108,
+      "gap_pp": 23.9,
+      "lighter_apr": 56.06
+    },
+    {
+      "coin": "TAO",
+      "hl_apr": -19.53,
+      "bin_apr": 2.85,
+      "bybit_apr": 10.95,
+      "oi_usd": 14135721,
+      "vol24_usd": 13529721,
+      "premium": -0.00053,
+      "gap_pp": -22.38,
+      "lighter_apr": -25.4
+    },
+    {
+      "coin": "MON",
+      "hl_apr": -17.05,
+      "bin_apr": 0.12,
+      "bybit_apr": -7.52,
+      "oi_usd": 11999828,
+      "vol24_usd": 2982772,
+      "premium": -0.00065,
+      "gap_pp": -17.17,
+      "lighter_apr": -76.21
+    },
+    {
+      "coin": "LIT",
+      "hl_apr": -5.67,
+      "bin_apr": 10.95,
+      "bybit_apr": 10.95,
+      "oi_usd": 31630529,
+      "vol24_usd": 11549395,
+      "premium": -0.00021,
+      "gap_pp": -16.62,
+      "lighter_apr": -24.53
+    },
+    {
+      "coin": "AAVE",
+      "hl_apr": -12.34,
+      "bin_apr": 3.13,
+      "bybit_apr": -11.56,
+      "oi_usd": 20537777,
+      "vol24_usd": 3563677,
+      "premium": -0.00059,
+      "gap_pp": -15.47,
+      "lighter_apr": -27.16
+    },
+    {
+      "coin": "DOGE",
+      "hl_apr": -6.18,
+      "bin_apr": 7.15,
+      "bybit_apr": -8.54,
+      "oi_usd": 8079036,
+      "vol24_usd": 5778613,
+      "premium": -0.00041,
+      "gap_pp": -13.33,
+      "lighter_apr": 0.0
     },
     {
       "coin": "STRK",
       "hl_apr": 10.95,
-      "bin_apr": -8.87,
-      "bybit_apr": -3.0,
-      "oi_usd": 11502934,
-      "vol24_usd": 27289212,
+      "bin_apr": -2.24,
+      "bybit_apr": 6.92,
+      "oi_usd": 11876184,
+      "vol24_usd": 26132406,
       "premium": 0.0,
-      "gap_pp": 19.82,
+      "gap_pp": 13.19,
       "lighter_apr": 10.51
     },
     {
-      "coin": "ADA",
-      "hl_apr": -5.38,
-      "bin_apr": 9.44,
+      "coin": "VVV",
+      "hl_apr": 10.95,
+      "bin_apr": 21.82,
       "bybit_apr": 10.95,
-      "oi_usd": 8645439,
-      "vol24_usd": 5639942,
-      "premium": -0.00056,
-      "gap_pp": -14.82,
+      "oi_usd": 35895603,
+      "vol24_usd": 18294298,
+      "premium": 0.00024,
+      "gap_pp": -10.87,
       "lighter_apr": 10.51
-    },
-    {
-      "coin": "AAVE",
-      "hl_apr": -12.01,
-      "bin_apr": 2.38,
-      "bybit_apr": -13.18,
-      "oi_usd": 20400928,
-      "vol24_usd": 3635945,
-      "premium": -0.00061,
-      "gap_pp": -14.39,
-      "lighter_apr": -18.4
     },
     {
       "coin": "SUI",
       "hl_apr": 10.95,
-      "bin_apr": -2.64,
-      "bybit_apr": -0.63,
-      "oi_usd": 6977015,
-      "vol24_usd": 5556773,
-      "premium": -0.00027,
-      "gap_pp": 13.59,
-      "lighter_apr": 2.63
-    },
-    {
-      "coin": "XRP",
-      "hl_apr": -8.94,
-      "bin_apr": 4.06,
-      "bybit_apr": -10.2,
-      "oi_usd": 29616426,
-      "vol24_usd": 22065544,
-      "premium": -0.00063,
-      "gap_pp": -13.0,
-      "lighter_apr": -14.89
-    },
-    {
-      "coin": "DOGE",
-      "hl_apr": -4.74,
-      "bin_apr": 7.72,
-      "bybit_apr": -9.63,
-      "oi_usd": 7927189,
-      "vol24_usd": 6079400,
-      "premium": -0.00054,
-      "gap_pp": -12.46,
-      "lighter_apr": -2.63
-    },
-    {
-      "coin": "ENA",
-      "hl_apr": 10.95,
-      "bin_apr": -0.6,
-      "bybit_apr": -10.03,
-      "oi_usd": 19240993,
-      "vol24_usd": 14402324,
-      "premium": -0.00037,
-      "gap_pp": 11.55,
+      "bin_apr": 1.22,
+      "bybit_apr": 4.58,
+      "oi_usd": 7042544,
+      "vol24_usd": 5183561,
+      "premium": -7e-05,
+      "gap_pp": 9.73,
       "lighter_apr": 10.51
     },
     {
       "coin": "BTC",
       "hl_apr": 10.95,
-      "bin_apr": 0.07,
-      "bybit_apr": -0.96,
-      "oi_usd": 1368544820,
-      "vol24_usd": 3108342430,
-      "premium": -0.00034,
-      "gap_pp": 10.88,
+      "bin_apr": 1.6,
+      "bybit_apr": -0.35,
+      "oi_usd": 1372266477,
+      "vol24_usd": 3070835180,
+      "premium": -0.00029,
+      "gap_pp": 9.35,
       "lighter_apr": 10.51
     }
   ],
   "hip3": [
     {
-      "coin": "xyz:BOT",
-      "dex": "xyz",
-      "hl_apr": -53.11,
-      "oi_usd": 1050752,
-      "vol24_usd": 292909,
-      "premium": -0.0012
-    },
-    {
-      "coin": "xyz:NVDA",
-      "dex": "xyz",
-      "hl_apr": -41.51,
-      "oi_usd": 142354430,
-      "vol24_usd": 44558199,
-      "premium": -0.00141
-    },
-    {
       "coin": "xyz:SOXL",
       "dex": "xyz",
-      "hl_apr": -35.5,
-      "oi_usd": 24599616,
-      "vol24_usd": 128700769,
-      "premium": -0.00186
+      "hl_apr": -125.79,
+      "oi_usd": 24399012,
+      "vol24_usd": 125687028,
+      "premium": -0.00273
     },
     {
-      "coin": "xyz:NET",
+      "coin": "xyz:PURRDAT",
       "dex": "xyz",
-      "hl_apr": -35.29,
-      "oi_usd": 3528132,
-      "vol24_usd": 2444795,
-      "premium": -0.0017
-    },
-    {
-      "coin": "xyz:SPCX",
-      "dex": "xyz",
-      "hl_apr": -31.65,
-      "oi_usd": 80513390,
-      "vol24_usd": 42742515,
-      "premium": -0.00144
-    },
-    {
-      "coin": "xyz:XYZ100",
-      "dex": "xyz",
-      "hl_apr": -23.21,
-      "oi_usd": 259005008,
-      "vol24_usd": 482261615,
-      "premium": -0.00085
+      "hl_apr": -57.69,
+      "oi_usd": 11712775,
+      "vol24_usd": 5044169,
+      "premium": -0.00128
     },
     {
       "coin": "xyz:ANT",
       "dex": "xyz",
-      "hl_apr": -22.7,
-      "oi_usd": 288824163,
-      "vol24_usd": 243833647,
-      "premium": -0.00172
+      "hl_apr": -39.77,
+      "oi_usd": 287476587,
+      "vol24_usd": 241876523,
+      "premium": -0.00052
     },
     {
-      "coin": "xyz:PANW",
+      "coin": "xyz:SMH",
       "dex": "xyz",
-      "hl_apr": -21.6,
-      "oi_usd": 1169641,
-      "vol24_usd": 3019596,
-      "premium": -0.00139
+      "hl_apr": -37.43,
+      "oi_usd": 1215356,
+      "vol24_usd": 589133,
+      "premium": -0.00097
     },
     {
-      "coin": "xyz:CRWD",
+      "coin": "xyz:NET",
       "dex": "xyz",
-      "hl_apr": -21.19,
-      "oi_usd": 1314551,
-      "vol24_usd": 2979423,
-      "premium": -0.00113
-    },
-    {
-      "coin": "xyz:NBIS",
-      "dex": "xyz",
-      "hl_apr": -19.76,
-      "oi_usd": 23286331,
-      "vol24_usd": 7704448,
-      "premium": -0.00133
+      "hl_apr": -26.0,
+      "oi_usd": 3525947,
+      "vol24_usd": 2267903,
+      "premium": -0.00055
     },
     {
       "coin": "xyz:INTC",
       "dex": "xyz",
-      "hl_apr": -17.67,
-      "oi_usd": 18386880,
-      "vol24_usd": 6767132,
-      "premium": -0.00124
+      "hl_apr": -24.85,
+      "oi_usd": 18350199,
+      "vol24_usd": 6608064,
+      "premium": -0.00103
     },
     {
-      "coin": "xyz:SNDK",
+      "coin": "xyz:AVGO",
       "dex": "xyz",
-      "hl_apr": -14.77,
-      "oi_usd": 20630348,
-      "vol24_usd": 40274975,
-      "premium": -0.0017
+      "hl_apr": -21.72,
+      "oi_usd": 2192965,
+      "vol24_usd": 5066421,
+      "premium": -0.00065
+    },
+    {
+      "coin": "xyz:SKHX",
+      "dex": "xyz",
+      "hl_apr": -21.16,
+      "oi_usd": 88376102,
+      "vol24_usd": 35754109,
+      "premium": -0.00056
+    },
+    {
+      "coin": "xyz:PANW",
+      "dex": "xyz",
+      "hl_apr": -20.89,
+      "oi_usd": 1171071,
+      "vol24_usd": 2982388,
+      "premium": -0.0006
+    },
+    {
+      "coin": "xyz:BE",
+      "dex": "xyz",
+      "hl_apr": -20.84,
+      "oi_usd": 1341321,
+      "vol24_usd": 2119229,
+      "premium": -0.00071
+    },
+    {
+      "coin": "xyz:LITE",
+      "dex": "xyz",
+      "hl_apr": -18.59,
+      "oi_usd": 2435851,
+      "vol24_usd": 1084558,
+      "premium": -0.00078
+    },
+    {
+      "coin": "xyz:MRVL",
+      "dex": "xyz",
+      "hl_apr": -16.94,
+      "oi_usd": 2865721,
+      "vol24_usd": 1871684,
+      "premium": -0.00078
     }
   ],
   "docs": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding",
