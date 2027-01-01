@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:00:26Z",
+  "updated_at": "2027-01-01T01:15:23Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.10463,
-        "change_24h": 5.4,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "price": 69.8,
-        "change_24h": 3.21,
+        "price": 0.104705,
+        "change_24h": 4.03,
         "asset": "crypto"
       },
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.058382,
-        "change_24h": 3.11,
+        "price": 0.058253,
+        "change_24h": 2.82,
         "asset": "crypto"
       },
       {
         "symbol": "ATOM",
         "name": "Cosmos Hub",
-        "price": 0.948208,
-        "change_24h": 2.75,
+        "price": 0.950477,
+        "change_24h": 2.15,
         "asset": "crypto"
       },
       {
-        "symbol": "OKB",
-        "name": "OKB",
-        "price": 90.71,
-        "change_24h": 1.34,
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "price": 69.65,
+        "change_24h": 2.03,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.077587,
+        "change_24h": 1.91,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.227582,
-        "change_24h": -13.14,
+        "price": 0.228514,
+        "change_24h": -13.31,
         "asset": "crypto"
       },
       {
         "symbol": "ONDO",
         "name": "Ondo",
-        "price": 0.136694,
-        "change_24h": -8.9,
+        "price": 0.137153,
+        "change_24h": -8.98,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": -7.92,
+        "change_24h": -8.18,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "HBAR",
+        "name": "Hedera",
+        "price": 0.042908,
+        "change_24h": -7.75,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.121912,
-        "change_24h": -7.01,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001398,
-        "change_24h": -6.73,
+        "price": 0.122239,
+        "change_24h": -7.65,
         "asset": "crypto"
       }
     ]
