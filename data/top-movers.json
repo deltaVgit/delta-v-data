@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:00:30Z",
+  "updated_at": "2027-01-01T23:15:23Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,22 +82,29 @@
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 36.85,
-        "change_24h": 5.9,
+        "price": 36.6,
+        "change_24h": 5.34,
         "asset": "crypto"
       },
       {
         "symbol": "QNT",
         "name": "Quant",
-        "price": 121.03,
-        "change_24h": 5.02,
+        "price": 120.21,
+        "change_24h": 4.85,
         "asset": "crypto"
       },
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.366867,
-        "change_24h": 4.05,
+        "price": 0.368259,
+        "change_24h": 4.78,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.31,
+        "change_24h": 4.43,
         "asset": "crypto"
       },
       {
@@ -106,49 +113,42 @@
         "price": 1.068,
         "change_24h": 3.88,
         "asset": "crypto"
-      },
-      {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001437,
-        "change_24h": 3.45,
-        "asset": "crypto"
       }
     ],
     "losers": [
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "price": 143.63,
-        "change_24h": -8.52,
+        "price": 144.14,
+        "change_24h": -7.53,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 3e-06,
-        "change_24h": -6.32,
+        "change_24h": -6.3,
         "asset": "crypto"
       },
       {
         "symbol": "ALGO",
         "name": "Algorand",
-        "price": 0.106033,
-        "change_24h": -6.03,
+        "price": 0.106133,
+        "change_24h": -5.63,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "price": 0.214598,
+        "change_24h": -5.44,
         "asset": "crypto"
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price": 0.043761,
-        "change_24h": -5.6,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ATOM",
-        "name": "Cosmos Hub",
-        "price": 0.909108,
-        "change_24h": -5.19,
+        "price": 0.043652,
+        "change_24h": -5.33,
         "asset": "crypto"
       }
     ]
