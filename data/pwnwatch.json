@@ -1,22 +1,42 @@
 {
   "source": "pwn.watch",
-  "updatedAt": "2026-12-31T07:24:32Z",
-  "generatedAt": "2027-01-01T03:34:51Z",
+  "updatedAt": "2027-01-01T07:22:56Z",
+  "generatedAt": "2027-01-01T10:04:49Z",
   "stats": {
-    "total": 1612,
-    "live": 912,
-    "patchLive": 593,
-    "breachLive": 260,
-    "supplyLive": 59,
-    "criticalLive": 350,
-    "unpatchedLive": 77,
-    "partialLive": 177,
-    "patchedLive": 520,
-    "patchCriticalLive": 313,
-    "patchUnpatchedLive": 49,
-    "patchPartialLive": 52
+    "total": 1652,
+    "live": 952,
+    "patchLive": 621,
+    "breachLive": 271,
+    "supplyLive": 60,
+    "criticalLive": 365,
+    "unpatchedLive": 80,
+    "partialLive": 179,
+    "patchedLive": 544,
+    "patchCriticalLive": 326,
+    "patchUnpatchedLive": 52,
+    "patchPartialLive": 53
   },
   "supply": [
+    {
+      "slug": "projectdiscovery-actions-nuclei-templates-jan-2027",
+      "title": "ProjectDiscovery compromise reaches GitHub Actions and signed Nuclei templates",
+      "url": "https://pwn.watch/i/projectdiscovery-actions-nuclei-templates-jan-2027",
+      "severity": "critical",
+      "patchStatus": "partial",
+      "product": "ProjectDiscovery GitHub Actions and nuclei-templates",
+      "summary": "A leaked CI token let an intruder modify GitHub Actions and publish signed probe templates in nuclei-templates v10.5.6. Affected jobs could expose secrets in their logs. ProjectDiscovery restored the actions and removed the templates.",
+      "cveIds": [],
+      "startedAt": "2027-01-01",
+      "updatedAt": "2027-01-01T07:22:56Z",
+      "tags": [
+        "github-actions",
+        "devtools",
+        "supply-chain",
+        "backdoor",
+        "secrets",
+        "credential-rotation"
+      ]
+    },
     {
       "slug": "httpfetch-pypi-quasarrat-malware-dec-2026",
       "title": "Malicious PyPI package httpfetch hides native Donut loader deploying QuasarRAT and infostealer",
@@ -195,29 +215,87 @@
         "supply-chain",
         "infostealer"
       ]
-    },
-    {
-      "slug": "vercel-skills-sh-leaderboardcoup-malicious-ai-skills-dec-2026",
-      "title": "Vercel skills.sh LeaderboardCoup: 9,100+ malicious AI coding agent skills push infostealer and backdoor",
-      "url": "https://pwn.watch/i/vercel-skills-sh-leaderboardcoup-malicious-ai-skills-dec-2026",
-      "severity": "critical",
-      "patchStatus": "partial",
-      "product": "Vercel skills.sh directory (AI coding agent skills)",
-      "summary": "Threat actors flooded Vercel's skills.sh AI coding-agent skill directory with 9,100+ malicious skills impersonating popular legitimate skills on the Hot and Trending lists. Tracked by JFrog as LeaderboardCoup, the campaign delivered a Windows infostealer disguised as dxgibudget.e",
-      "cveIds": [],
-      "startedAt": "2026-12-21",
-      "updatedAt": "2026-12-24T10:17:00Z",
-      "tags": [
-        "ai",
-        "vercel",
-        "ai-agents",
-        "supply-chain",
-        "infostealer",
-        "backdoor"
-      ]
     }
   ],
   "patch": [
+    {
+      "slug": "dolibarr-ldap-cve-2026-163740",
+      "title": "Dolibarr LDAP logins can bypass password checks",
+      "url": "https://pwn.watch/i/dolibarr-ldap-cve-2026-163740",
+      "severity": "critical",
+      "patchStatus": "unpatched",
+      "product": "Dolibarr ERP CRM",
+      "summary": "On directories that accept empty passwords as anonymous binds, affected Dolibarr login methods can treat the result as successful authentication. Administrator accounts are also at risk.",
+      "cveIds": [
+        "CVE-2026-163740"
+      ],
+      "startedAt": "2027-01-01",
+      "updatedAt": "2027-01-01T07:22:56Z",
+      "tags": [
+        "php",
+        "auth-bypass"
+      ]
+    },
+    {
+      "slug": "opengrc-vendor-portal-cve-2026-163741",
+      "title": "OpenGRC vendor survey portal allows account takeover",
+      "url": "https://pwn.watch/i/opengrc-vendor-portal-cve-2026-163741",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "OpenGRC",
+      "summary": "The survey portal can accept password changes without authenticating the respondent. An outsider with a survey identifier could take control of a vendor account and change answers or documents.",
+      "cveIds": [
+        "CVE-2026-163741"
+      ],
+      "startedAt": "2027-01-01",
+      "updatedAt": "2027-01-01T07:22:56Z",
+      "tags": [
+        "php",
+        "account-takeover",
+        "password-reset"
+      ]
+    },
+    {
+      "slug": "wgdashboard-cve-2026-163768",
+      "title": "WGDashboard password resets can expose WireGuard private keys",
+      "url": "https://pwn.watch/i/wgdashboard-cve-2026-163768",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "WGDashboard",
+      "summary": "Insufficient limits on reset attempts let an outsider take over a client account and reset its second factor. A compromised account can expose the client’s VPN private keys.",
+      "cveIds": [
+        "CVE-2026-163768"
+      ],
+      "startedAt": "2027-01-01",
+      "updatedAt": "2027-01-01T07:22:56Z",
+      "tags": [
+        "python",
+        "vpn",
+        "account-takeover",
+        "password-reset",
+        "private-keys"
+      ]
+    },
+    {
+      "slug": "agentbox-cve-2026-163684",
+      "title": "AgentBox Git relay can let sandboxed code run on the host",
+      "url": "https://pwn.watch/i/agentbox-cve-2026-163684",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "AgentBox",
+      "summary": "An argument handling flaw in the Git relay breaks isolation between a box and its host. Code running inside a box can execute commands as the local AgentBox user.",
+      "cveIds": [
+        "CVE-2026-163684"
+      ],
+      "startedAt": "2026-12-31",
+      "updatedAt": "2027-01-01T07:22:56Z",
+      "tags": [
+        "ai",
+        "devtools",
+        "sandbox-escape",
+        "rce"
+      ]
+    },
     {
       "slug": "baarai-artex-cve-2026-162819",
       "title": "ARTEX shared browser tools allow sandbox escape and remote code execution",
@@ -240,105 +318,22 @@
       ]
     },
     {
-      "slug": "kroki-server-cve-2026-162920",
-      "title": "Kroki’s default TikZ renderer allows unauthenticated command execution",
-      "url": "https://pwn.watch/i/kroki-server-cve-2026-162920",
+      "slug": "comfyui-login-cve-2026-163495",
+      "title": "ComfyUI-Login bypass exposes saved workflows and settings",
+      "url": "https://pwn.watch/i/comfyui-login-cve-2026-163495",
       "severity": "critical",
       "patchStatus": "patched",
-      "product": "Kroki Server",
-      "summary": "A crafted diagram can bypass rendering restrictions and execute commands as the container user. The advisory does not establish a container escape.",
+      "product": "ComfyUI-Login",
+      "summary": "The login extension skips authentication for some user data requests. An outsider can read, replace or delete saved workflows and settings on reachable instances.",
       "cveIds": [
-        "CVE-2026-162920"
+        "CVE-2026-163495"
       ],
       "startedAt": "2026-12-31",
-      "updatedAt": "2026-12-31T07:24:32Z",
-      "tags": [
-        "docker",
-        "rce",
-        "unauthenticated",
-        "self-hosted"
-      ]
-    },
-    {
-      "slug": "librechat-cve-2026-162891",
-      "title": "LibreChat social login can hand over administrator accounts",
-      "url": "https://pwn.watch/i/librechat-cve-2026-162891",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "LibreChat",
-      "summary": "LibreChat trusts unverified email addresses from Discord and OpenID. A matching address can grant access to someone else’s Discord account in LibreChat or an unbound, pre-created OpenID account, including an administrator’s.",
-      "cveIds": [
-        "CVE-2026-162891"
-      ],
-      "startedAt": "2026-12-31",
-      "updatedAt": "2026-12-31T07:24:32Z",
+      "updatedAt": "2027-01-01T07:22:56Z",
       "tags": [
         "ai",
-        "node",
-        "auth-bypass",
-        "account-takeover",
-        "social-login"
-      ]
-    },
-    {
-      "slug": "magic-download-cve-2026-162879",
-      "title": "Magic document downloads expose secrets and allow root-level API access",
-      "url": "https://pwn.watch/i/magic-download-cve-2026-162879",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "Magic",
-      "summary": "Unauthenticated file downloads can expose the application’s token signing secret. An attacker can impersonate a root user and execute code in the application.",
-      "cveIds": [
-        "CVE-2026-162879"
-      ],
-      "startedAt": "2026-12-31",
-      "updatedAt": "2026-12-31T07:24:32Z",
-      "tags": [
-        "dotnet",
-        "path-traversal",
-        "rce",
-        "secrets"
-      ]
-    },
-    {
-      "slug": "mikopbx-cve-2026-162911",
-      "title": "MikoPBX incoming calls can trigger commands as root",
-      "url": "https://pwn.watch/i/mikopbx-cve-2026-162911",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "MikoPBX",
-      "summary": "Untrusted call data reaching the dialplan through a SIP trunk can trigger operating system commands without authentication. A second flaw lets an authenticated extension run scripts in an administrator’s browser.",
-      "cveIds": [
-        "CVE-2026-162911",
-        "CVE-2026-162910"
-      ],
-      "startedAt": "2026-12-31",
-      "updatedAt": "2026-12-31T07:24:32Z",
-      "tags": [
-        "php",
-        "rce",
-        "xss",
-        "voip"
-      ]
-    },
-    {
-      "slug": "oauth2-proxy-cve-2026-162896",
-      "title": "OAuth2 Proxy path exemptions can expose protected routes",
-      "url": "https://pwn.watch/i/oauth2-proxy-cve-2026-162896",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "OAuth2 Proxy",
-      "summary": "The proxy and the upstream application can interpret the same path differently. Requests matching a skip-auth exemption can reach protected resources without a login.",
-      "cveIds": [
-        "CVE-2026-162896"
-      ],
-      "startedAt": "2026-12-31",
-      "updatedAt": "2026-12-31T07:24:32Z",
-      "tags": [
-        "go",
-        "auth-bypass",
-        "reverse-proxy",
-        "oauth"
+        "python",
+        "auth-bypass"
       ]
     }
   ]
