@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T06:06:31Z",
+  "updated_at": "2027-01-01T07:06:32Z",
   "source": "https://api.llama.fi/overview/dexs",
   "weekly": [
     {
@@ -1258,9 +1258,9 @@
     },
     {
       "week": "2026-W53",
-      "curated": 28205346362.709995,
-      "filtered": 28205346362.709995,
-      "raw": 28205346362.709995
+      "curated": 28175888724.179996,
+      "filtered": 28175888724.179996,
+      "raw": 28175888724.179996
     }
   ],
   "chains": [
@@ -1271,13 +1271,13 @@
     },
     {
       "chain": "Raydium AMM",
-      "volume_24h": 152962548.0,
-      "delta_pct": 4.68
+      "volume_24h": 160693035.0,
+      "delta_pct": 9.97
     },
     {
       "chain": "Curve DEX",
-      "volume_24h": 48044836.0,
-      "delta_pct": 14.95
+      "volume_24h": 45867014.0,
+      "delta_pct": 9.74
     },
     {
       "chain": "Pancake AMM",
@@ -1286,33 +1286,33 @@
     },
     {
       "chain": "SushiSwap",
-      "volume_24h": 2676481.0,
-      "delta_pct": 2.08
+      "volume_24h": 2528006.0,
+      "delta_pct": -3.59
     },
     {
       "chain": "DODO AMM",
-      "volume_24h": 2018165.0,
-      "delta_pct": 41.51
+      "volume_24h": 2034498.0,
+      "delta_pct": 42.66
     },
     {
       "chain": "Quickswap Dex",
-      "volume_24h": 955959.0,
-      "delta_pct": -36.71
+      "volume_24h": 969207.0,
+      "delta_pct": -35.83
     },
     {
       "chain": "Bancor V2.1",
-      "volume_24h": 83999.0,
-      "delta_pct": 8.47
+      "volume_24h": 83890.0,
+      "delta_pct": 8.33
     },
     {
       "chain": "Balancer V1",
-      "volume_24h": 33518.0,
-      "delta_pct": -16.42
+      "volume_24h": 33432.0,
+      "delta_pct": -16.64
     },
     {
       "chain": "Pangolin V2",
-      "volume_24h": 21735.0,
-      "delta_pct": -42.44
+      "volume_24h": 21652.0,
+      "delta_pct": -42.66
     },
     {
       "chain": "WanSwap Dex",
@@ -1321,8 +1321,8 @@
     },
     {
       "chain": "Defi Swap",
-      "volume_24h": 19299.0,
-      "delta_pct": -52.17
+      "volume_24h": 18562.0,
+      "delta_pct": -54.0
     }
   ]
 }
