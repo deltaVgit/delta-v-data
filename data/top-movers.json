@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T10:00:34Z",
+  "updated_at": "2027-01-01T10:15:23Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,15 +82,22 @@
       {
         "symbol": "PI",
         "name": "Pi Network",
-        "price": 0.059488,
-        "change_24h": 5.05,
+        "price": 0.059744,
+        "change_24h": 5.33,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "price": 0.003653,
+        "change_24h": 1.69,
         "asset": "crypto"
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
         "price": 71.09,
-        "change_24h": 1.87,
+        "change_24h": 1.68,
         "asset": "crypto"
       },
       {
@@ -101,17 +108,10 @@
         "asset": "crypto"
       },
       {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "price": 0.003654,
-        "change_24h": 0.98,
-        "asset": "crypto"
-      },
-      {
         "symbol": "BDX",
         "name": "Beldex",
-        "price": 0.067264,
-        "change_24h": 0.86,
+        "price": 0.067503,
+        "change_24h": 1.22,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.236511,
-        "change_24h": -7.3,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.46,
-        "change_24h": -5.74,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.110719,
-        "change_24h": -5.54,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ATOM",
-        "name": "Cosmos Hub",
-        "price": 0.952079,
-        "change_24h": -5.48,
+        "price": 0.236085,
+        "change_24h": -7.26,
         "asset": "crypto"
       },
       {
         "symbol": "INJ",
         "name": "Injective",
-        "price": 4.97,
-        "change_24h": -5.43,
+        "price": 4.98,
+        "change_24h": -5.23,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.110545,
+        "change_24h": -5.18,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.47,
+        "change_24h": -5.12,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 2.38,
+        "change_24h": -5.03,
         "asset": "crypto"
       }
     ]
