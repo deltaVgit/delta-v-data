@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T21:04:51Z",
+  "updatedAt": "2027-01-01T03:34:51Z",
   "kev": [
     {
       "cve": "CVE-2026-160777",
@@ -130,88 +130,88 @@
   ],
   "cves": [
     {
-      "id": "CVE-2026-156212",
+      "id": "CVE-2026-156603",
       "severity": "CRITICAL",
       "score": 10.0,
-      "description": "A vulnerability was found in TOTOLINK A7100RU up to 7.4cu.2313_B20191024. Affected by this issue is the function setDiagnosisCfg of the file /cgi-bin/cstecgi.cgi. Performing a manipulation of the argument ip results in s",
-      "published": "2026-12-21T09:50:31.483"
+      "description": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1360_B20241207. Affected is an unknown function of the file /usr/sbin/cloudupdate_check. Such manipulation leads to os command injection. It is possib",
+      "published": "2026-12-22T04:18:00.973"
     },
     {
-      "id": "CVE-2026-156211",
+      "id": "CVE-2026-156590",
       "severity": "CRITICAL",
       "score": 10.0,
-      "description": "A vulnerability has been found in TOTOLINK X5000R 9.1.0cu.2350_B20230313/9.1.0cu.2415_B20250515. Affected by this vulnerability is an unknown functionality of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argum",
-      "published": "2026-12-21T09:50:31.110"
+      "description": "A security vulnerability has been detected in D-Link DIR-868L 2.03B01/2.05B02. Affected by this issue is some unknown functionality of the file IPV4.DSLITE.php of the component DS-Lite DHCPv6 AFTR Configuration Scripts. ",
+      "published": "2026-12-22T02:19:13.243"
     },
     {
-      "id": "CVE-2026-156196",
+      "id": "CVE-2026-156589",
       "severity": "CRITICAL",
       "score": 10.0,
-      "description": "A security vulnerability has been detected in TOTOLINK A720R 4.1.5cu.532_B20210610. The affected element is the function UploadCustomModule of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argument File leads t",
-      "published": "2026-12-21T09:50:28.300"
+      "description": "A weakness has been identified in TRENDnet TV-IP751WIC 1.03.03. Affected by this vulnerability is the function landap_authentication of the file /bin/lanconfig. Executing a manipulation can lead to stack-based buffer ove",
+      "published": "2026-12-22T01:18:08.760"
     },
     {
-      "id": "CVE-2026-156216",
+      "id": "CVE-2026-156588",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "description": "A security flaw has been discovered in TRENDnet TEW-751DR 1.03B03. Affected is the function genacgi_main of the file /htdocs/cgibin of the component UPnP Event Handler. Performing a manipulation of the argument service r",
+      "published": "2026-12-22T01:18:08.493"
+    },
+    {
+      "id": "CVE-2026-156587",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "description": "A vulnerability was identified in TRENDnet TV-IP121W 1.1.1 Build 36. This impacts an unknown function. Such manipulation leads to hard-coded credentials. The attack may be performed from remote. The exploit is publicly a",
+      "published": "2026-12-22T01:18:08.230"
+    },
+    {
+      "id": "CVE-2026-156591",
       "severity": "CRITICAL",
       "score": 9.9,
-      "description": "A weakness has been identified in D-Link DAP-2310 1.00_o772. Impacted is the function ExeShell of the file /sbin/atp of the component Web Backend. This manipulation of the argument exeshell causes os command injection. T",
-      "published": "2026-12-21T09:50:32.590"
+      "description": "A vulnerability was detected in D-Link DCS-1100 and DCS-1130L 1.08.8707. This affects the function doIt of the file /var/www/infMain.sh of the component Web Interface. The manipulation of the argument QUERY_STRING result",
+      "published": "2026-12-22T02:19:13.507"
     },
     {
-      "id": "CVE-2026-156215",
+      "id": "CVE-2026-156586",
       "severity": "CRITICAL",
       "score": 9.9,
-      "description": "A security flaw has been discovered in D-Link DIR-1260 up to 4.5.2. This issue affects the function action_ping/action_traceroute of the component anweb. The manipulation of the argument I/s results in os command injecti",
-      "published": "2026-12-21T09:50:32.313"
+      "description": "A vulnerability was determined in TOTOLINK A3700R 9.1.2u.6322_20220609. This affects the function setWiFiScheduleCfg of the file /www/cgi-bin/cstecgi.cgi. This manipulation causes stack-based buffer overflow. The attack ",
+      "published": "2026-12-22T01:18:07.983"
     },
     {
-      "id": "CVE-2026-156197",
+      "id": "CVE-2026-156584",
       "severity": "CRITICAL",
       "score": 9.9,
-      "description": "A vulnerability was detected in TOTOLINK N600R 4.3.0cu.7866_B20220506. The impacted element is the function setDiagnosisCfg of the component Validity_check. Performing a manipulation of the argument ipDoamin results in o",
-      "published": "2026-12-21T09:50:28.680"
+      "description": "A vulnerability has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. The affected element is the function mac_del_split of the file /www/cgi-bin/cstecgi.cgi. The manipulation leads to out-of-bounds write. Remote explo",
+      "published": "2026-12-22T00:20:13.757"
     },
     {
-      "id": "CVE-2026-144471",
+      "id": "CVE-2026-156581",
       "severity": "CRITICAL",
-      "score": 9.1,
-      "description": "dcm4che through 5.35.2 contains a path traversal vulnerability in the StoreSCP tool (org.dcm4che3.tool.storescp.StoreSCP in dcm4che-tool-storescp) that, when no --filepath format is configured, uses the Affected SOP Inst",
-      "published": "2026-12-21T09:37:40.833"
+      "score": 9.9,
+      "description": "A vulnerability was detected in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects the function main of the file infostat.cgi. Performing a manipulation results in stack-based buffer overflow. The attack may be ini",
+      "published": "2026-12-22T00:20:13.233"
     },
     {
-      "id": "CVE-2026-154918",
-      "severity": "HIGH",
-      "score": 8.8,
-      "description": "In the Eclipse iceoryx-gateway-dds repository (main), DDS->iceoryx data readers access the 4-element [EndianessString[]](https://github.com/eclipse-iceoryx/iceoryx-gateway-dds/blob/27fea32e4f412678e217919d546371d4c9ccb2a",
-      "published": "2026-12-21T09:49:19.813"
+      "id": "CVE-2026-157039",
+      "severity": "CRITICAL",
+      "score": 9.8,
+      "description": "The Zone Wallet App developed by ZONE Wallet has a Use of Weak Credentials vulnerability. Unauthenticated remote attackers can forge user identity credentials to replace a target user's biometric verification data, obtai",
+      "published": "2026-12-22T03:18:04.220"
     },
     {
-      "id": "CVE-2026-151683",
-      "severity": "HIGH",
-      "score": 8.7,
-      "description": "In Eclipse Ditto versions 3.2.0 to 3.8.16 and 3.9.0 to 3.9.11, the things service can authorize commands on a Thing against the wrong policy. In versions 3.8.7 to 3.8.16 and 3.9.0 to 3.9.11, the policy ID of a rejected \"",
-      "published": "2026-12-21T09:47:12.637"
+      "id": "CVE-2026-157037",
+      "severity": "CRITICAL",
+      "score": 9.8,
+      "description": "The Zone Wallet App developed by ZONE Wallet has a Missing Authorization vulnerability. Unauthenticated remote attackers can forge identity credentials and invoke functions not intended for them to change account binding",
+      "published": "2026-12-22T03:18:03.877"
     },
     {
-      "id": "CVE-2026-149145",
-      "severity": "HIGH",
-      "score": 8.7,
-      "description": "Velociraptor allows a child org's administrator to impersonate any user in their own org. This allows the child org administrator to impersonate an org administrator, and then further escalate access to other orgs which ",
-      "published": "2026-12-21T09:42:34.267"
-    },
-    {
-      "id": "CVE-2026-151685",
-      "severity": "HIGH",
-      "score": 8.4,
-      "description": "In Eclipse Ditto versions 3.1.0 to 3.8.16 and 3.9.0 to 3.9.11, the Ditto Explorer UI inserts untrusted data unescaped into its HTML: in versions 3.5.0 and later, the attribute keys and feature IDs of the selected Thing i",
-      "published": "2026-12-21T09:47:12.783"
-    },
-    {
-      "id": "CVE-2026-155500",
-      "severity": "HIGH",
-      "score": 8.2,
-      "description": "In Eclipse Ditto versions 2.2.0 to 3.8.16 and 3.9.0 to 3.9.11, the CommonJS require() function available to JavaScript payload mapping scripts of the connectivity service loads a module before checking whether it is loca",
-      "published": "2026-12-21T09:49:43.600"
+      "id": "CVE-2026-157031",
+      "severity": "CRITICAL",
+      "score": 9.8,
+      "description": "Redis-commander 0.7.0 before 1.0.2 contains a missing authentication vulnerability in createApp() that disables authentication when only SSO JWT sign-in is configured without static HTTP Basic credentials. Unauthenticate",
+      "published": "2026-12-22T03:18:02.717"
     }
   ],
   "breaches": [
