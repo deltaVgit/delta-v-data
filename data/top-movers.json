@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T21:00:28Z",
+  "updated_at": "2027-01-01T21:15:23Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,36 +82,36 @@
       {
         "symbol": "QNT",
         "name": "Quant",
-        "price": 129.47,
-        "change_24h": 14.43,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.367989,
-        "change_24h": 8.55,
+        "price": 127.0,
+        "change_24h": 11.55,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 37.84,
-        "change_24h": 8.36,
+        "price": 37.55,
+        "change_24h": 8.44,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.128942,
-        "change_24h": 5.99,
+        "price": 0.127582,
+        "change_24h": 4.71,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "M",
+        "name": "MemeCore",
+        "price": 0.364967,
+        "change_24h": 4.66,
         "asset": "crypto"
       },
       {
         "symbol": "NIGHT",
         "name": "Midnight",
-        "price": 0.042288,
-        "change_24h": 5.26,
+        "price": 0.042,
+        "change_24h": 4.34,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.570774,
-        "change_24h": -3.24,
+        "price": 0.569418,
+        "change_24h": -3.45,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "price": 150.63,
+        "change_24h": -3.33,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 4e-06,
-        "change_24h": -1.9,
+        "change_24h": -3.31,
         "asset": "crypto"
       },
       {
-        "symbol": "BDX",
-        "name": "Beldex",
-        "price": 0.065687,
-        "change_24h": -1.87,
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "price": 0.044828,
+        "change_24h": -2.26,
         "asset": "crypto"
       },
       {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.110306,
-        "change_24h": -1.8,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "TAO",
-        "name": "Bittensor",
-        "price": 152.24,
-        "change_24h": -1.7,
+        "symbol": "ARB",
+        "name": "Arbitrum",
+        "price": 0.09237,
+        "change_24h": -2.15,
         "asset": "crypto"
       }
     ]
