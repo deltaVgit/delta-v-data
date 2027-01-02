@@ -1,6 +1,14 @@
 {
-  "updated": "2027-01-02T05:34:47Z",
+  "updated": "2027-01-02T12:04:47Z",
   "items": [
+    {
+      "title": "No more trivial problems",
+      "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "source": "Simon Willison",
+      "published_at": "2027-01-02T09:01:52+00:00",
+      "summary": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that",
+      "tag": "ai"
+    },
     {
       "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
       "url": "https://arxiv.org/abs/2612.49216",
@@ -55,14 +63,6 @@
       "source": "Simon Willison",
       "published_at": "2027-01-01T01:39:12+00:00",
       "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It al",
-      "tag": "ai"
-    },
-    {
-      "title": "unkernel",
-      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
-      "source": "Simon Willison",
-      "published_at": "2026-12-31T23:47:39+00:00",
-      "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssem",
       "tag": "ai"
     },
     {
