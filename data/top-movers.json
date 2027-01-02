@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T03:45:23Z",
+  "updated_at": "2027-01-02T04:00:31Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,29 +82,22 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.36678,
-        "change_24h": 5.0,
+        "price": 0.368573,
+        "change_24h": 4.97,
         "asset": "crypto"
       },
       {
         "symbol": "QNT",
         "name": "Quant",
-        "price": 117.18,
-        "change_24h": 3.17,
+        "price": 118.51,
+        "change_24h": 4.29,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 36.65,
-        "change_24h": 3.16,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.57,
-        "change_24h": 2.92,
+        "price": 36.51,
+        "change_24h": 4.0,
         "asset": "crypto"
       },
       {
@@ -113,42 +106,49 @@
         "price": 1.068,
         "change_24h": 2.75,
         "asset": "crypto"
+      },
+      {
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 2.56,
+        "change_24h": 2.5,
+        "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.102999,
-        "change_24h": -7.23,
+        "symbol": "ATOM",
+        "name": "Cosmos Hub",
+        "price": 0.883812,
+        "change_24h": -7.41,
         "asset": "crypto"
       },
       {
-        "symbol": "ATOM",
-        "name": "Cosmos Hub",
-        "price": 0.886034,
-        "change_24h": -7.2,
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.102901,
+        "change_24h": -7.27,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 3e-06,
-        "change_24h": -6.92,
+        "change_24h": -7.06,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "price": 0.215294,
+        "change_24h": -6.65,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.37,
-        "change_24h": -6.47,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.097428,
-        "change_24h": -6.43,
+        "change_24h": -6.57,
         "asset": "crypto"
       }
     ]
