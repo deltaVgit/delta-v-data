@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T07:45:24Z",
+  "updated_at": "2027-01-02T08:00:29Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -90,28 +90,28 @@
         "symbol": "PIEVERSE",
         "name": "Pieverse",
         "price": 4.28,
-        "change_24h": 1.9,
+        "change_24h": 2.4,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001427,
-        "change_24h": 1.67,
+        "price": 0.001433,
+        "change_24h": 1.87,
         "asset": "crypto"
       },
       {
         "symbol": "QNT",
         "name": "Quant",
-        "price": 114.71,
-        "change_24h": 1.02,
+        "price": 114.48,
+        "change_24h": 0.63,
         "asset": "crypto"
       },
       {
         "symbol": "EURCV",
         "name": "EUR CoinVertible",
-        "price": 1.053,
-        "change_24h": 0.1,
+        "price": 1.054,
+        "change_24h": 0.13,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 895.0,
-        "change_24h": -11.96,
+        "price": 883.62,
+        "change_24h": -13.21,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 3e-06,
-        "change_24h": -10.15,
+        "change_24h": -10.32,
         "asset": "crypto"
       },
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.212846,
-        "change_24h": -10.09,
+        "price": 0.212517,
+        "change_24h": -10.24,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "INJ",
+        "name": "Injective",
+        "price": 4.52,
+        "change_24h": -9.55,
         "asset": "crypto"
       },
       {
         "symbol": "ICP",
         "name": "Internet Computer",
-        "price": 1.31,
-        "change_24h": -7.86,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ATOM",
-        "name": "Cosmos Hub",
-        "price": 0.884101,
-        "change_24h": -7.82,
+        "price": 1.3,
+        "change_24h": -8.46,
         "asset": "crypto"
       }
     ]
