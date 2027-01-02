@@ -1,101 +1,29 @@
 {
- "picks": [
-  {
-   "title": "Zoho confirms data breach after hackers compromise employee accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
-   "source": "BleepingComputer",
-   "published_at": "Thu, 31 Dec 2026 09:45:30 -0500",
-   "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
-   "score": 72
-  },
-  {
-   "title": "Security Vulnerabilities, Vibe Coding & Arch Linux Malware Topping 2026 Open-Source News",
-   "url": "https://www.phoronix.com/news/Top-Linux-News-2026",
-   "source": "Phoronix",
-   "published_at": "Thu, 31 Dec 2026 09:35:38 -0500",
-   "summary": "With 3,505 original news articles published so far this year on Phoronix, here is a look back at the most popular open-source and Linux news for the year. This year was dominated by AI-driven security vulnerabilities, debates over AI usage and vibe coding in the open-source world, Arch Linux malware",
-   "score": 56
-  },
-  {
-   "title": "New iOS exploit kit d0wnp0ur targets iPhones to steal session cookies",
-   "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
-   "source": "BleepingComputer",
-   "published_at": "Fri, 01 Jan 2027 08:31:39 -0500",
-   "summary": "A new iOS 27 exploit kit named d0wnp0ur is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
-   "score": 40
-  },
-  {
-   "title": "[high] Zapier breach puts credentials embedded in Zap steps at risk",
-   "url": "https://pwn.watch/i/zapier-analytics-dec-2026",
-   "source": "pwn.watch · Breaches",
-   "published_at": "Fri, 01 Jan 2027 07:22:56 GMT",
-   "summary": "An intruder used a staff account to query customer records and Zap configurations in Looker between March 30 and July 27. Zapier found no evidence of exposure for credentials stored only in standard App Connections. Status: live · Patch: no-fix-needed Latest updates: 2026-12-31: Zapier discloses una",
-   "score": 38
-  },
-  {
-   "title": "[high] French land registry breach exposes account and property records",
-   "url": "https://pwn.watch/i/france-dgfip-land-registry-dec-2026",
-   "source": "pwn.watch · Breaches",
-   "published_at": "Fri, 01 Jan 2027 07:22:56 GMT",
-   "summary": "DGFiP confirmed that an intrusion detected on December 23 compromised account details and records of parcels, buildings and owners. The agency said personal and business tax accounts were unaffected. It separately suspended online tax services as a precaution. Status: live · Patch: no-fix-needed Lat",
-   "score": 38
-  },
-  {
-   "title": "[critical] Foxit reports unauthorized Entra sign-ins after Admin Console breach",
-   "url": "https://pwn.watch/i/foxit-admin-console-dec-2026",
-   "source": "pwn.watch · Breaches",
-   "published_at": "Fri, 01 Jan 2027 07:22:56 GMT",
-   "summary": "An intruder accessed SAML single sign-on credentials and some Microsoft Entra ID client secrets used for directory synchronization. Foxit patched the service on December 30. Customers still need to revoke the secrets. Status: live · Patch: no-fix-needed Latest updates: 2026-12-31: Foxit confirms una",
-   "score": 38
-  },
-  {
-   "title": "systemd s Security Model Documented With What Constitutes A Security Vulnerability",
-   "url": "https://www.phoronix.com/news/systemd-Security-Model",
-   "source": "Phoronix",
-   "published_at": "Fri, 01 Jan 2027 06:58:05 -0500",
-   "summary": "Lennart Poettering has kicked off the New Year with some new documentation for systemd...",
-   "score": 38
-  },
-  {
-   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
-   "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
-   "source": "BleepingComputer",
-   "published_at": "Thu, 31 Dec 2026 11:14:11 -0500",
-   "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
-   "score": 38
-  },
-  {
-   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
-   "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
-   "source": "BleepingComputer",
-   "published_at": "Thu, 31 Dec 2026 10:49:47 -0500",
-   "summary": "Nearly 9 million email addresses from Vail Resorts systems have been leaked after the Inception extortion gang published stolen data. [...]",
-   "score": 38
-  },
-  {
-   "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
-   "source": "The Block",
-   "published_at": "Thu, 31 Dec 2026 14:54:45 +0000",
-   "summary": "Kaspersky said it uncovered an Android backdoor disguised as a VPN application that can allow hackers steal crypto wallet keys.",
-   "score": 34
-  },
-  {
-   "title": "Ethereum Foundation researcher warns crypto privacy pools with half a billion dollars are ticking time bombs — claims pools could be drained in days, BN254 hashing cooked, even burnt to a crisp",
-   "url": "https://www.tomshardware.com/tech-industry/cyber-security/ethereum-foundation-researcher-warns-crypto-privacy-pools-with-half-a-billion-dollars-are-ticking-time-bombs-claims-pools-could-be-drained-in-days-bn254-hashing-cooked-even-burnt-to-a-crisp",
-   "source": "Tom's Hardware",
-   "published_at": "Fri, 01 Jan 2027 13:20:00 +0000",
-   "summary": "Ethereum developer advises users of Tornado Cash, Railgun, and Privacy Pools to withdraw their funds — BN254 hashing cooked, even burnt to a crisp.",
-   "score": 26
-  },
-  {
-   "title": "[high] Cyberattack on CSE interrupts online banking for millions in Italy",
-   "url": "https://pwn.watch/i/cse-italian-banking-dec-2026",
-   "source": "pwn.watch · Breaches",
-   "published_at": "Fri, 01 Jan 2027 07:22:56 GMT",
-   "summary": "A Christmas cyberattack on Italian banking technology provider CSE disrupted online services for about five million customers. CSE’s chief executive said no money or customer data had been stolen. Status: live · Patch: no-fix-needed Latest updates: 2026-12-31: The Record reports the scale of disrupt",
-   "score": 16
-  }
- ],
- "updatedAt": "2027-01-02T00:30:54.511352+00:00"
+  "picks": [
+    {
+      "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+      "source": "Decrypt",
+      "category": "macro",
+      "url": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+      "published_at": "Fri, 01 Jan 2027 14:01:03 +0000",
+      "score": 141.0
+    },
+    {
+      "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+      "source": "The Block",
+      "category": "macro",
+      "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+      "published_at": "Thu, 31 Dec 2026 19:01:38 +0000",
+      "score": 141.0
+    },
+    {
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "source": "BleepingComputer",
+      "category": "cyber",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "published_at": "Thu, 31 Dec 2026 09:45:30 -0500",
+      "score": 135.0
+    }
+  ],
+  "updatedAt": "2027-01-02T00:32:18.523742+00:00"
 }
