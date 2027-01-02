@@ -1,38 +1,38 @@
 {
   "source": "pwn.watch",
-  "updatedAt": "2027-01-01T07:22:56Z",
-  "generatedAt": "2027-01-02T05:34:51Z",
+  "updatedAt": "2027-01-02T07:24:11Z",
+  "generatedAt": "2027-01-02T12:05:04Z",
   "stats": {
-    "total": 1652,
-    "live": 952,
-    "patchLive": 621,
-    "breachLive": 271,
-    "supplyLive": 60,
-    "criticalLive": 365,
-    "unpatchedLive": 80,
-    "partialLive": 179,
-    "patchedLive": 544,
-    "patchCriticalLive": 326,
-    "patchUnpatchedLive": 52,
+    "total": 1687,
+    "live": 987,
+    "patchLive": 648,
+    "breachLive": 276,
+    "supplyLive": 63,
+    "criticalLive": 379,
+    "unpatchedLive": 85,
+    "partialLive": 178,
+    "patchedLive": 567,
+    "patchCriticalLive": 340,
+    "patchUnpatchedLive": 57,
     "patchPartialLive": 53
   },
   "supply": [
     {
       "slug": "projectdiscovery-actions-nuclei-templates-jan-2027",
-      "title": "ProjectDiscovery compromise reaches GitHub Actions and signed Nuclei templates",
+      "title": "ProjectDiscovery rotates Nuclei signing key after internal AI test alters public releases",
       "url": "https://pwn.watch/i/projectdiscovery-actions-nuclei-templates-jan-2027",
       "severity": "critical",
-      "patchStatus": "partial",
-      "product": "ProjectDiscovery GitHub Actions and nuclei-templates",
-      "summary": "A leaked CI token let an intruder modify GitHub Actions and publish signed probe templates in nuclei-templates v10.5.6. Affected jobs could expose secrets in their logs. ProjectDiscovery restored the actions and removed the templates.",
+      "patchStatus": "patched",
+      "product": "ProjectDiscovery Nuclei, GitHub Actions and Interactsh",
+      "summary": "An internal test changed GitHub Actions and published signed probes in nuclei-templates v10.5.6. Default Nuclei scans did not run the probes. Every Nuclei client before v3.12.0 still trusts the exposed signing key.",
       "cveIds": [],
       "startedAt": "2027-01-01",
-      "updatedAt": "2027-01-01T07:22:56Z",
+      "updatedAt": "2027-01-02T07:23:03Z",
       "tags": [
         "github-actions",
         "devtools",
         "supply-chain",
-        "backdoor",
+        "key-compromise",
         "secrets",
         "credential-rotation"
       ]
@@ -219,121 +219,123 @@
   ],
   "patch": [
     {
-      "slug": "dolibarr-ldap-cve-2026-163740",
-      "title": "Dolibarr LDAP logins can bypass password checks",
-      "url": "https://pwn.watch/i/dolibarr-ldap-cve-2026-163740",
+      "slug": "trendnet-tew-752dru-cve-2026-163814",
+      "title": "TRENDnet router flaws allow command injection and file inclusion",
+      "url": "https://pwn.watch/i/trendnet-tew-752dru-cve-2026-163814",
       "severity": "critical",
       "patchStatus": "unpatched",
-      "product": "Dolibarr ERP CRM",
-      "summary": "On directories that accept empty passwords as anonymous binds, affected Dolibarr login methods can treat the result as successful authentication. Administrator accounts are also at risk.",
+      "product": "TRENDnet TEW-752DRU",
+      "summary": "A low-privilege user can run operating system commands through the WAN handler or trigger file inclusion through firmware upload. A third flaw lets an unauthenticated caller crash the web management service.",
       "cveIds": [
-        "CVE-2026-163740"
+        "CVE-2026-163814",
+        "CVE-2026-163815",
+        "CVE-2026-163816"
       ],
-      "startedAt": "2027-01-01",
-      "updatedAt": "2027-01-01T07:22:56Z",
+      "startedAt": "2027-01-02",
+      "updatedAt": "2027-01-02T07:24:11Z",
       "tags": [
-        "php",
-        "auth-bypass"
+        "router",
+        "command-injection",
+        "poc",
+        "dos"
       ]
     },
     {
-      "slug": "opengrc-vendor-portal-cve-2026-163741",
-      "title": "OpenGRC vendor survey portal allows account takeover",
-      "url": "https://pwn.watch/i/opengrc-vendor-portal-cve-2026-163741",
+      "slug": "audiobookrequest-setup-cve-2027-26759",
+      "title": "AudioBookRequest can reopen administrator setup after a restart",
+      "url": "https://pwn.watch/i/audiobookrequest-setup-cve-2027-26759",
       "severity": "critical",
       "patchStatus": "patched",
-      "product": "OpenGRC",
-      "summary": "The survey portal can accept password changes without authenticating the respondent. An outsider with a survey identifier could take control of a vendor account and change answers or documents.",
+      "product": "AudioBookRequest",
+      "summary": "During startup, a remote caller can create a root administrator or disable sign-in before the server recognizes existing users.",
       "cveIds": [
-        "CVE-2026-163741"
+        "CVE-2027-26759"
       ],
       "startedAt": "2027-01-01",
-      "updatedAt": "2027-01-01T07:22:56Z",
+      "updatedAt": "2027-01-02T07:24:11Z",
       "tags": [
-        "php",
-        "account-takeover",
-        "password-reset"
+        "auth-bypass",
+        "unauthenticated"
       ]
     },
     {
-      "slug": "wgdashboard-cve-2026-163768",
-      "title": "WGDashboard password resets can expose WireGuard private keys",
-      "url": "https://pwn.watch/i/wgdashboard-cve-2026-163768",
+      "slug": "cloud-commander-web-cve-2026-163937",
+      "title": "Cloud Commander exposes sessions to stored scripts and allows unlimited login attempts",
+      "url": "https://pwn.watch/i/cloud-commander-web-cve-2026-163937",
       "severity": "critical",
       "patchStatus": "patched",
-      "product": "WGDashboard",
-      "summary": "Insufficient limits on reset attempts let an outsider take over a client account and reset its second factor. A compromised account can expose the client’s VPN private keys.",
+      "product": "Cloud Commander",
+      "summary": "Before 19.25.3, a malicious HTML or SVG file opened in the application can perform file operations as the viewer. Versions before 19.25.2 also allow attackers to bypass login throttling.",
       "cveIds": [
-        "CVE-2026-163768"
+        "CVE-2026-163937",
+        "CVE-2026-163938"
       ],
       "startedAt": "2027-01-01",
-      "updatedAt": "2027-01-01T07:22:56Z",
+      "updatedAt": "2027-01-02T07:24:11Z",
       "tags": [
-        "python",
-        "vpn",
-        "account-takeover",
-        "password-reset",
-        "private-keys"
+        "node",
+        "npm",
+        "xss",
+        "brute-force"
       ]
     },
     {
-      "slug": "agentbox-cve-2026-163684",
-      "title": "AgentBox Git relay can let sandboxed code run on the host",
-      "url": "https://pwn.watch/i/agentbox-cve-2026-163684",
+      "slug": "codefever-disabled-accounts-cve-2026-163890",
+      "title": "Disabled CodeFever accounts can still clone and push repositories",
+      "url": "https://pwn.watch/i/codefever-disabled-accounts-cve-2026-163890",
       "severity": "critical",
       "patchStatus": "patched",
-      "product": "AgentBox",
-      "summary": "An argument handling flaw in the Git relay breaks isolation between a box and its host. Code running inside a box can execute commands as the local AgentBox user.",
+      "product": "PGYER CodeFever",
+      "summary": "Disabled users can retain API access through existing sessions and access Git over HTTP. A separate flaw allows unlimited two-factor code guesses after password authentication.",
       "cveIds": [
-        "CVE-2026-163684"
+        "CVE-2026-163890",
+        "CVE-2026-163891"
       ],
-      "startedAt": "2026-12-31",
-      "updatedAt": "2027-01-01T07:22:56Z",
+      "startedAt": "2027-01-01",
+      "updatedAt": "2027-01-02T07:24:11Z",
       "tags": [
-        "ai",
         "devtools",
-        "sandbox-escape",
-        "rce"
-      ]
-    },
-    {
-      "slug": "baarai-artex-cve-2026-162819",
-      "title": "ARTEX shared browser tools allow sandbox escape and remote code execution",
-      "url": "https://pwn.watch/i/baarai-artex-cve-2026-162819",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "BaaRai ARTEX",
-      "summary": "Untrusted pages can steer an agent into unsafe browser operations. The flaws expose other engagements’ files and can lead to code execution on the panel or executor.",
-      "cveIds": [
-        "CVE-2026-162819",
-        "CVE-2026-162826"
-      ],
-      "startedAt": "2026-12-31",
-      "updatedAt": "2026-12-31T07:24:32Z",
-      "tags": [
-        "ai",
-        "mcp",
-        "sandbox-escape",
-        "rce"
-      ]
-    },
-    {
-      "slug": "comfyui-login-cve-2026-163495",
-      "title": "ComfyUI-Login bypass exposes saved workflows and settings",
-      "url": "https://pwn.watch/i/comfyui-login-cve-2026-163495",
-      "severity": "critical",
-      "patchStatus": "patched",
-      "product": "ComfyUI-Login",
-      "summary": "The login extension skips authentication for some user data requests. An outsider can read, replace or delete saved workflows and settings on reachable instances.",
-      "cveIds": [
-        "CVE-2026-163495"
-      ],
-      "startedAt": "2026-12-31",
-      "updatedAt": "2027-01-01T07:22:56Z",
-      "tags": [
-        "ai",
-        "python",
+        "git",
+        "mfa",
         "auth-bypass"
+      ]
+    },
+    {
+      "slug": "contest-gallery-file-inclusion-cve-2026-160013",
+      "title": "Contest Gallery permits remote code inclusion",
+      "url": "https://pwn.watch/i/contest-gallery-file-inclusion-cve-2026-160013",
+      "severity": "critical",
+      "patchStatus": "patched",
+      "product": "Contest Gallery for WordPress",
+      "summary": "A signed-in WordPress user with low privileges can exploit a code injection flaw in the plugin without another user’s interaction.",
+      "cveIds": [
+        "CVE-2026-160013"
+      ],
+      "startedAt": "2027-01-01",
+      "updatedAt": "2027-01-02T07:24:11Z",
+      "tags": [
+        "wordpress",
+        "php",
+        "rce"
+      ]
+    },
+    {
+      "slug": "cozy-nest-file-access-cve-2027-26730",
+      "title": "Cozy-Nest exposes server files to unauthenticated reads and deletion",
+      "url": "https://pwn.watch/i/cozy-nest-file-access-cve-2027-26730",
+      "severity": "critical",
+      "patchStatus": "unpatched",
+      "product": "Nevysha Cozy-Nest",
+      "summary": "The image handlers accept arbitrary file paths. Anyone who can reach the extension can read or remove files accessible to the service, including files containing API credentials.",
+      "cveIds": [
+        "CVE-2027-26730"
+      ],
+      "startedAt": "2027-01-01",
+      "updatedAt": "2027-01-02T07:24:11Z",
+      "tags": [
+        "ai",
+        "unauthenticated",
+        "local-file-read"
       ]
     }
   ]
