@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T09:00:27Z",
+  "updated_at": "2027-01-02T09:15:25Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,24 +80,17 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "MAGMA",
-        "name": "Magma Finance",
-        "price": 3.33,
-        "change_24h": 5.75,
-        "asset": "crypto"
-      },
-      {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.27,
-        "change_24h": 3.92,
+        "price": 4.25,
+        "change_24h": 4.0,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001461,
-        "change_24h": 3.78,
+        "price": 0.00146,
+        "change_24h": 3.4,
         "asset": "crypto"
       },
       {
@@ -110,8 +103,15 @@
       {
         "symbol": "QNT",
         "name": "Quant",
-        "price": 115.08,
-        "change_24h": 1.1,
+        "price": 114.77,
+        "change_24h": 0.81,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "USDGO",
+        "name": "USDGO",
+        "price": 1.001,
+        "change_24h": 0.11,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 892.7,
-        "change_24h": -12.6,
+        "price": 907.26,
+        "change_24h": -11.46,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 3e-06,
-        "change_24h": -9.58,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "WLD",
-        "name": "Worldcoin",
-        "price": 0.213171,
-        "change_24h": -9.02,
+        "change_24h": -9.57,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.111844,
-        "change_24h": -8.99,
+        "price": 0.113103,
+        "change_24h": -8.52,
         "asset": "crypto"
       },
       {
-        "symbol": "ATOM",
-        "name": "Cosmos Hub",
-        "price": 0.884267,
-        "change_24h": -7.68,
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "price": 0.215445,
+        "change_24h": -7.93,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.35,
+        "change_24h": -7.56,
         "asset": "crypto"
       }
     ]
