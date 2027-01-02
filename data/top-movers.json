@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T03:00:26Z",
+  "updated_at": "2027-01-02T03:15:23Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,24 +80,24 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 36.08,
-        "change_24h": 3.23,
+        "symbol": "CRO",
+        "name": "Cronos",
+        "price": 0.032163,
+        "change_24h": 3.77,
         "asset": "crypto"
       },
       {
         "symbol": "QNT",
         "name": "Quant",
-        "price": 117.79,
-        "change_24h": 3.19,
+        "price": 117.92,
+        "change_24h": 3.54,
         "asset": "crypto"
       },
       {
-        "symbol": "CRO",
-        "name": "Cronos",
-        "price": 0.031918,
-        "change_24h": 2.91,
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 36.14,
+        "change_24h": 3.52,
         "asset": "crypto"
       },
       {
@@ -108,10 +108,10 @@
         "asset": "crypto"
       },
       {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001419,
-        "change_24h": 1.5,
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 2.54,
+        "change_24h": 1.78,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.071386,
-        "change_24h": -8.44,
+        "price": 0.071725,
+        "change_24h": -8.65,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 3e-06,
-        "change_24h": -8.13,
+        "change_24h": -7.25,
         "asset": "crypto"
       },
       {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.096241,
-        "change_24h": -8.01,
+        "price": 0.096767,
+        "change_24h": -7.24,
         "asset": "crypto"
       },
       {
         "symbol": "ATOM",
         "name": "Cosmos Hub",
-        "price": 0.885392,
-        "change_24h": -7.34,
+        "price": 0.886788,
+        "change_24h": -7.17,
         "asset": "crypto"
       },
       {
-        "symbol": "ARB",
-        "name": "Arbitrum",
-        "price": 0.087902,
-        "change_24h": -6.74,
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "price": 0.21467,
+        "change_24h": -6.48,
         "asset": "crypto"
       }
     ]
