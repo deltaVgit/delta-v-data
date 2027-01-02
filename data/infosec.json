@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:04:51Z",
+  "updatedAt": "2027-01-02T05:34:51Z",
   "kev": [
     {
       "cve": "CVE-2026-160777",
@@ -130,88 +130,88 @@
   ],
   "cves": [
     {
-      "id": "CVE-2026-156603",
+      "id": "CVE-2026-140326",
       "severity": "CRITICAL",
-      "score": 10.0,
-      "description": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1360_B20241207. Affected is an unknown function of the file /usr/sbin/cloudupdate_check. Such manipulation leads to os command injection. It is possib",
-      "published": "2026-12-22T04:18:00.973"
+      "score": 9.1,
+      "description": "CHI::Driver versions before 0.63 for Perl allow different keys to share a cache entry via inconsistent UTF-8 encoding in transform_key. CHI::Driver is the base class for all CHI cache drivers. A key is encoded as UTF-8 o",
+      "published": "2026-12-23T01:18:04.623"
     },
     {
-      "id": "CVE-2026-156590",
+      "id": "CVE-2026-158339",
       "severity": "CRITICAL",
-      "score": 10.0,
-      "description": "A security vulnerability has been detected in D-Link DIR-868L 2.03B01/2.05B02. Affected by this issue is some unknown functionality of the file IPV4.DSLITE.php of the component DS-Lite DHCPv6 AFTR Configuration Scripts. ",
-      "published": "2026-12-22T02:19:13.243"
+      "score": 9.1,
+      "description": "NASA F Prime 4.3.0 through 4.4.2 contains a path traversal vulnerability in the Svc::Ccsds::CfdpManager receive path that allows attackers to write files outside intended directories by supplying crafted destination file",
+      "published": "2026-12-23T00:19:04.230"
     },
     {
-      "id": "CVE-2026-156589",
-      "severity": "CRITICAL",
-      "score": 10.0,
-      "description": "A weakness has been identified in TRENDnet TV-IP751WIC 1.03.03. Affected by this vulnerability is the function landap_authentication of the file /bin/lanconfig. Executing a manipulation can lead to stack-based buffer ove",
-      "published": "2026-12-22T01:18:08.760"
+      "id": "CVE-2026-118520",
+      "severity": "HIGH",
+      "score": 8.8,
+      "description": "The Bookster – Appointment Booking Management System plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 3.3.0 via the ' ' parameter parameter. This is due to missing allow-l",
+      "published": "2026-12-23T03:18:18.357"
     },
     {
-      "id": "CVE-2026-156588",
-      "severity": "CRITICAL",
-      "score": 10.0,
-      "description": "A security flaw has been discovered in TRENDnet TEW-751DR 1.03B03. Affected is the function genacgi_main of the file /htdocs/cgibin of the component UPnP Event Handler. Performing a manipulation of the argument service r",
-      "published": "2026-12-22T01:18:08.493"
+      "id": "CVE-2026-158335",
+      "severity": "HIGH",
+      "score": 8.8,
+      "description": "Gravitee API Management before 4.10.35, 4.11.x before 4.11.32, 4.12.x before 4.12.26, and 4.13.x before 4.13.2 contains an expression language injection vulnerability in PlanBasedAuthenticationHandler.canHandleSelectionR",
+      "published": "2026-12-23T00:19:03.473"
     },
     {
-      "id": "CVE-2026-156587",
-      "severity": "CRITICAL",
-      "score": 10.0,
-      "description": "A vulnerability was identified in TRENDnet TV-IP121W 1.1.1 Build 36. This impacts an unknown function. Such manipulation leads to hard-coded credentials. The attack may be performed from remote. The exploit is publicly a",
-      "published": "2026-12-22T01:18:08.230"
+      "id": "CVE-2026-153412",
+      "severity": "HIGH",
+      "score": 8.7,
+      "description": "Use of hard-coded cryptographic key in ASUS ProArt PA32UCX allows remote users to obtain an HDCP 2.x receiver private key from the publicly available firmware update image. Refer to the 'Security Update for ASUS ProArt P",
+      "published": "2026-12-23T02:19:13.910"
     },
     {
-      "id": "CVE-2026-156591",
-      "severity": "CRITICAL",
-      "score": 9.9,
-      "description": "A vulnerability was detected in D-Link DCS-1100 and DCS-1130L 1.08.8707. This affects the function doIt of the file /var/www/infMain.sh of the component Web Interface. The manipulation of the argument QUERY_STRING result",
-      "published": "2026-12-22T02:19:13.507"
+      "id": "CVE-2026-158315",
+      "severity": "HIGH",
+      "score": 8.1,
+      "description": "Cube is a semantic layer for building data applications. The legacy SQL planner in versions prior to 1.4.5, 1.6.73, and 1.7.24 does not adequately validate query time-zone values before using them to generate SQL. An aut",
+      "published": "2026-12-23T00:19:03.290"
     },
     {
-      "id": "CVE-2026-156586",
-      "severity": "CRITICAL",
-      "score": 9.9,
-      "description": "A vulnerability was determined in TOTOLINK A3700R 9.1.2u.6322_20220609. This affects the function setWiFiScheduleCfg of the file /www/cgi-bin/cstecgi.cgi. This manipulation causes stack-based buffer overflow. The attack ",
-      "published": "2026-12-22T01:18:07.983"
+      "id": "CVE-2026-156512",
+      "severity": "HIGH",
+      "score": 7.5,
+      "description": "CryptX versions before 0.092_001 for Perl allow CPU exhaustion via an oversized RSA modulus in a DER, PEM or certificate key in Crypt::PK::RSA import_key. Crypt::PK::RSA provides RSA public key cryptography. A key given ",
+      "published": "2026-12-23T01:18:06.833"
     },
     {
-      "id": "CVE-2026-156584",
-      "severity": "CRITICAL",
-      "score": 9.9,
-      "description": "A vulnerability has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. The affected element is the function mac_del_split of the file /www/cgi-bin/cstecgi.cgi. The manipulation leads to out-of-bounds write. Remote explo",
-      "published": "2026-12-22T00:20:13.757"
+      "id": "CVE-2026-151777",
+      "severity": "HIGH",
+      "score": 7.5,
+      "description": "CryptX versions before 0.092_001 for Perl allow CPU exhaustion via an RSA public key modulus with all-ones low digits in Crypt::PK::RSA verify_message. Crypt::PK::RSA provides RSA public key cryptography. The bundled lib",
+      "published": "2026-12-23T01:18:06.713"
     },
     {
-      "id": "CVE-2026-156581",
-      "severity": "CRITICAL",
-      "score": 9.9,
-      "description": "A vulnerability was detected in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects the function main of the file infostat.cgi. Performing a manipulation results in stack-based buffer overflow. The attack may be ini",
-      "published": "2026-12-22T00:20:13.233"
+      "id": "CVE-2026-149788",
+      "severity": "HIGH",
+      "score": 7.5,
+      "description": "Mail::Make versions before 0.24.0 for Perl disclose the Bcc list in a nested MIME part when a single-part message is rendered before another part is added. Mail::Make is a strict, fluent MIME email builder. For a message",
+      "published": "2026-12-23T01:18:06.410"
     },
     {
-      "id": "CVE-2026-157039",
-      "severity": "CRITICAL",
-      "score": 9.8,
-      "description": "The Zone Wallet App developed by ZONE Wallet has a Use of Weak Credentials vulnerability. Unauthenticated remote attackers can forge user identity credentials to replace a target user's biometric verification data, obtai",
-      "published": "2026-12-22T03:18:04.220"
+      "id": "CVE-2026-149786",
+      "severity": "HIGH",
+      "score": 7.5,
+      "description": "Mail::Make versions before 0.24.0 for Perl disclose the Bcc list to all recipients of mail signed or encrypted with smime_sign, smime_encrypt or smime_sign_encrypt. Mail::Make is a strict, fluent MIME email builder. The ",
+      "published": "2026-12-23T01:18:06.200"
     },
     {
-      "id": "CVE-2026-157037",
-      "severity": "CRITICAL",
-      "score": 9.8,
-      "description": "The Zone Wallet App developed by ZONE Wallet has a Missing Authorization vulnerability. Unauthenticated remote attackers can forge identity credentials and invoke functions not intended for them to change account binding",
-      "published": "2026-12-22T03:18:03.877"
+      "id": "CVE-2026-149785",
+      "severity": "HIGH",
+      "score": 7.5,
+      "description": "Mail::Make versions before 0.24.0 for Perl send mail to addresses hidden in a display name in smtpsend. Mail::Make is a strict, fluent MIME email builder. smtpsend takes the envelope recipients from every in the To, Cc a",
+      "published": "2026-12-23T01:18:06.097"
     },
     {
-      "id": "CVE-2026-157031",
-      "severity": "CRITICAL",
-      "score": 9.8,
-      "description": "Redis-commander 0.7.0 before 1.0.2 contains a missing authentication vulnerability in createApp() that disables authentication when only SSO JWT sign-in is configured without static HTTP Basic credentials. Unauthenticate",
-      "published": "2026-12-22T03:18:02.717"
+      "id": "CVE-2026-140324",
+      "severity": "HIGH",
+      "score": 7.5,
+      "description": "CHI::Driver::Memory versions before 0.62 for Perl allow memory exhaustion via lookups of missing keys in a size-limited cache. CHI::Driver::Memory is the in-process memory cache driver for the CHI caching interface. When",
+      "published": "2026-12-23T01:18:04.413"
     }
   ],
   "breaches": [
