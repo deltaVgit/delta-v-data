@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T13:30:25Z",
+  "updated_at": "2027-01-02T13:45:24Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "MAGMA",
-        "name": "Magma Finance",
-        "price": 3.52,
-        "change_24h": 12.12,
-        "asset": "crypto"
-      },
-      {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
         "price": 4.44,
-        "change_24h": 11.37,
+        "change_24h": 11.63,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "MAGMA",
+        "name": "Magma Finance",
+        "price": 3.57,
+        "change_24h": 11.6,
         "asset": "crypto"
       },
       {
         "symbol": "FIGR_HELOC",
         "name": "Figure Heloc",
         "price": 1.068,
-        "change_24h": 2.75,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "OUSD",
-        "name": "Open USD",
-        "price": 1.02,
-        "change_24h": 2.03,
+        "change_24h": 2.74,
         "asset": "crypto"
       },
       {
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-        "price": 0.583842,
-        "change_24h": 1.81,
+        "price": 0.582181,
+        "change_24h": 1.46,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "price": 1.39,
+        "change_24h": 0.82,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.113292,
-        "change_24h": -11.8,
+        "price": 0.112972,
+        "change_24h": -12.2,
         "asset": "crypto"
       },
       {
         "symbol": "INJ",
         "name": "Injective",
         "price": 4.55,
-        "change_24h": -11.28,
+        "change_24h": -11.61,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 913.73,
-        "change_24h": -10.71,
+        "price": 916.28,
+        "change_24h": -10.66,
         "asset": "crypto"
       },
       {
         "symbol": "JUP",
         "name": "Jupiter",
-        "price": 0.179886,
-        "change_24h": -9.79,
+        "price": 0.1801,
+        "change_24h": -10.3,
         "asset": "crypto"
       },
       {
-        "symbol": "UNI",
-        "name": "Uniswap",
-        "price": 4.45,
-        "change_24h": -9.77,
+        "symbol": "STRK",
+        "name": "Starknet",
+        "price": 0.07213,
+        "change_24h": -9.98,
         "asset": "crypto"
       }
     ]
