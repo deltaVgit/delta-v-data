@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T08:15:24Z",
+  "updated_at": "2027-01-02T08:30:23Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,8 +82,8 @@
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.001478,
-        "change_24h": 5.03,
+        "price": 0.001461,
+        "change_24h": 3.74,
         "asset": "crypto"
       },
       {
@@ -96,22 +96,22 @@
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.27,
-        "change_24h": 2.49,
+        "price": 4.28,
+        "change_24h": 2.57,
         "asset": "crypto"
       },
       {
         "symbol": "QNT",
         "name": "Quant",
-        "price": 115.17,
-        "change_24h": 1.23,
+        "price": 115.41,
+        "change_24h": 1.36,
         "asset": "crypto"
       },
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 35.39,
-        "change_24h": 0.46,
+        "symbol": "USDGO",
+        "name": "USDGO",
+        "price": 1.001,
+        "change_24h": 0.09,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 887.46,
-        "change_24h": -13.19,
+        "price": 888.95,
+        "change_24h": -13.12,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "price": 0.212697,
+        "change_24h": -10.14,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 3e-06,
-        "change_24h": -10.02,
+        "change_24h": -9.85,
         "asset": "crypto"
       },
       {
-        "symbol": "WLD",
-        "name": "Worldcoin",
-        "price": 0.21326,
-        "change_24h": -9.92,
+        "symbol": "ENA",
+        "name": "Ethena",
+        "price": 0.111065,
+        "change_24h": -9.63,
         "asset": "crypto"
       },
       {
         "symbol": "INJ",
         "name": "Injective",
-        "price": 4.54,
-        "change_24h": -9.3,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ICP",
-        "name": "Internet Computer",
-        "price": 1.31,
-        "change_24h": -8.19,
+        "price": 4.57,
+        "change_24h": -8.39,
         "asset": "crypto"
       }
     ]
