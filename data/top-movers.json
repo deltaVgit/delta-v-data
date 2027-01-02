@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T12:00:28Z",
+  "updated_at": "2027-01-02T12:15:24Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,38 +80,38 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "M",
-        "name": "MemeCore",
-        "price": 0.343476,
-        "change_24h": 12.15,
+        "symbol": "MAGMA",
+        "name": "Magma Finance",
+        "price": 3.36,
+        "change_24h": 12.73,
         "asset": "crypto"
       },
       {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
-        "price": 4.39,
-        "change_24h": 7.0,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001458,
-        "change_24h": 1.65,
+        "price": 4.4,
+        "change_24h": 7.27,
         "asset": "crypto"
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "price": 35.74,
-        "change_24h": 1.49,
+        "price": 36.11,
+        "change_24h": 2.47,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "OUSD",
+        "name": "Open USD",
+        "price": 1.02,
+        "change_24h": 2.03,
         "asset": "crypto"
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
         "price": 1.39,
-        "change_24h": 1.45,
+        "change_24h": 0.96,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.1144,
-        "change_24h": -11.37,
+        "price": 0.114072,
+        "change_24h": -11.7,
         "asset": "crypto"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 912.03,
-        "change_24h": -11.1,
+        "price": 912.41,
+        "change_24h": -11.14,
         "asset": "crypto"
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.074496,
-        "change_24h": -10.65,
+        "price": 0.074758,
+        "change_24h": -9.59,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "JUP",
+        "name": "Jupiter",
+        "price": 0.18059,
+        "change_24h": -9.15,
         "asset": "crypto"
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
         "price": 1.36,
-        "change_24h": -9.13,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "INJ",
-        "name": "Injective",
-        "price": 4.59,
-        "change_24h": -8.82,
+        "change_24h": -9.08,
         "asset": "crypto"
       }
     ]
