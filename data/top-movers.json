@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T09:30:25Z",
+  "updated_at": "2027-01-02T09:45:24Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,8 +82,8 @@
       {
         "symbol": "MAGMA",
         "name": "Magma Finance",
-        "price": 3.26,
-        "change_24h": 10.88,
+        "price": 3.43,
+        "change_24h": 12.27,
         "asset": "crypto"
       },
       {
@@ -96,8 +96,8 @@
       {
         "symbol": "RAIN",
         "name": "Rain",
-        "price": 0.00146,
-        "change_24h": 3.26,
+        "price": 0.001461,
+        "change_24h": 3.61,
         "asset": "crypto"
       },
       {
@@ -119,36 +119,36 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 905.81,
-        "change_24h": -11.68,
+        "price": 905.47,
+        "change_24h": -11.6,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ENA",
+        "name": "Ethena",
+        "price": 0.11254,
+        "change_24h": -10.31,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 3e-06,
-        "change_24h": -9.31,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ENA",
-        "name": "Ethena",
-        "price": 0.113433,
-        "change_24h": -9.26,
+        "change_24h": -9.24,
         "asset": "crypto"
       },
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.215636,
-        "change_24h": -8.33,
+        "price": 0.215875,
+        "change_24h": -8.7,
         "asset": "crypto"
       },
       {
         "symbol": "UNI",
         "name": "Uniswap",
         "price": 4.46,
-        "change_24h": -7.5,
+        "change_24h": -7.75,
         "asset": "crypto"
       }
     ]
