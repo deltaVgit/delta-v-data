@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T05:15:24Z",
+  "updated_at": "2027-01-02T05:30:24Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,17 +80,17 @@
   "crypto": {
     "gainers": [
       {
-        "symbol": "QNT",
-        "name": "Quant",
-        "price": 117.0,
-        "change_24h": 3.4,
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.3,
+        "change_24h": 3.01,
         "asset": "crypto"
       },
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.31,
-        "change_24h": 3.37,
+        "symbol": "QNT",
+        "name": "Quant",
+        "price": 116.3,
+        "change_24h": 2.93,
         "asset": "crypto"
       },
       {
@@ -101,17 +101,17 @@
         "asset": "crypto"
       },
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 36.2,
-        "change_24h": 2.53,
-        "asset": "crypto"
-      },
-      {
         "symbol": "RAIN",
         "name": "Rain",
         "price": 0.00143,
-        "change_24h": 2.34,
+        "change_24h": 2.21,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "price": 35.93,
+        "change_24h": 2.07,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 933.73,
-        "change_24h": -7.5,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "CC",
-        "name": "Canton",
-        "price": 0.095857,
-        "change_24h": -7.46,
+        "price": 915.25,
+        "change_24h": -9.21,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 3e-06,
-        "change_24h": -7.45,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "price": 0.103596,
-        "change_24h": -7.11,
+        "change_24h": -8.13,
         "asset": "crypto"
       },
       {
         "symbol": "ATOM",
         "name": "Cosmos Hub",
-        "price": 0.877844,
-        "change_24h": -7.08,
+        "price": 0.872447,
+        "change_24h": -7.65,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "price": 0.102929,
+        "change_24h": -7.6,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "CC",
+        "name": "Canton",
+        "price": 0.095636,
+        "change_24h": -7.48,
         "asset": "crypto"
       }
     ]
