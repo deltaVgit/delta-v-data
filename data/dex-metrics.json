@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T15:06:45Z",
+  "updated_at": "2027-01-02T16:06:35Z",
   "source": "https://api.llama.fi/overview/dexs",
   "weekly": [
     {
@@ -1258,9 +1258,9 @@
     },
     {
       "week": "2026-W53",
-      "curated": 34800416646.78,
-      "filtered": 34800416646.78,
-      "raw": 34800416646.78
+      "curated": 34785715233.189995,
+      "filtered": 34785715233.189995,
+      "raw": 34785715233.189995
     }
   ],
   "chains": [
@@ -1271,13 +1271,13 @@
     },
     {
       "chain": "Raydium AMM",
-      "volume_24h": 129545996.0,
-      "delta_pct": -25.67
+      "volume_24h": 136984538.0,
+      "delta_pct": -21.4
     },
     {
       "chain": "Curve DEX",
-      "volume_24h": 32305289.0,
-      "delta_pct": -44.41
+      "volume_24h": 32116208.0,
+      "delta_pct": -44.74
     },
     {
       "chain": "Pancake AMM",
@@ -1286,43 +1286,43 @@
     },
     {
       "chain": "DODO AMM",
-      "volume_24h": 1619629.0,
-      "delta_pct": -26.69
+      "volume_24h": 1651038.0,
+      "delta_pct": -25.27
     },
     {
       "chain": "Quickswap Dex",
-      "volume_24h": 897560.0,
-      "delta_pct": -11.9
+      "volume_24h": 899723.0,
+      "delta_pct": -11.69
     },
     {
       "chain": "SushiSwap",
-      "volume_24h": 588583.0,
-      "delta_pct": -80.9
+      "volume_24h": 550993.0,
+      "delta_pct": -82.12
     },
     {
       "chain": "Bancor V2.1",
-      "volume_24h": 83187.0,
-      "delta_pct": -30.08
+      "volume_24h": 80057.0,
+      "delta_pct": -32.71
     },
     {
       "chain": "Defi Swap",
-      "volume_24h": 45923.0,
-      "delta_pct": 64.15
+      "volume_24h": 44661.0,
+      "delta_pct": 59.64
     },
     {
       "chain": "Pangolin V2",
-      "volume_24h": 44357.0,
-      "delta_pct": 68.67
+      "volume_24h": 41221.0,
+      "delta_pct": 56.75
     },
     {
       "chain": "Balancer V1",
-      "volume_24h": 38456.0,
-      "delta_pct": -0.16
+      "volume_24h": 39671.0,
+      "delta_pct": 2.99
     },
     {
       "chain": "Ellipsis Finance",
-      "volume_24h": 30367.0,
-      "delta_pct": 183.8
+      "volume_24h": 38852.0,
+      "delta_pct": 263.1
     }
   ]
 }
