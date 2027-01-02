@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:45:23Z",
+  "updated_at": "2027-01-02T01:00:27Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -82,73 +82,73 @@
       {
         "symbol": "M",
         "name": "MemeCore",
-        "price": 0.367685,
-        "change_24h": 10.06,
+        "price": 0.364382,
+        "change_24h": 8.79,
         "asset": "crypto"
       },
       {
         "symbol": "QNT",
         "name": "Quant",
-        "price": 119.32,
-        "change_24h": 4.08,
+        "price": 119.34,
+        "change_24h": 4.49,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "RAIN",
+        "name": "Rain",
+        "price": 0.001445,
+        "change_24h": 3.4,
         "asset": "crypto"
       },
       {
         "symbol": "FIGR_HELOC",
         "name": "Figure Heloc",
         "price": 1.068,
-        "change_24h": 3.76,
+        "change_24h": 3.34,
         "asset": "crypto"
       },
       {
-        "symbol": "RAIN",
-        "name": "Rain",
-        "price": 0.001444,
-        "change_24h": 3.71,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "price": 35.89,
-        "change_24h": 3.21,
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "price": 2.57,
+        "change_24h": 3.22,
         "asset": "crypto"
       }
     ],
     "losers": [
       {
-        "symbol": "TAO",
-        "name": "Bittensor",
-        "price": 143.8,
-        "change_24h": -8.01,
-        "asset": "crypto"
-      },
-      {
         "symbol": "CC",
         "name": "Canton",
-        "price": 0.096467,
-        "change_24h": -7.75,
+        "price": 0.096407,
+        "change_24h": -7.82,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 3e-06,
-        "change_24h": -7.64,
+        "change_24h": -7.62,
         "asset": "crypto"
       },
       {
-        "symbol": "ARB",
-        "name": "Arbitrum",
-        "price": 0.087988,
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "price": 144.26,
         "change_24h": -7.32,
         "asset": "crypto"
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "price": 0.071829,
-        "change_24h": -7.17,
+        "price": 0.071681,
+        "change_24h": -7.09,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "ARB",
+        "name": "Arbitrum",
+        "price": 0.088078,
+        "change_24h": -7.06,
         "asset": "crypto"
       }
     ]
