@@ -1,19 +1,11 @@
 {
-  "updated": "2027-01-01T23:04:45Z",
+  "updated": "2027-01-02T05:34:47Z",
   "items": [
-    {
-      "title": "Protecting Beliefs vs Pursuing Goals",
-      "url": "https://www.lesswrong.com/posts/hbxJHj3sAPT9LjLzJ/protecting-beliefs-vs-pursuing-goals",
-      "source": "LessWrong",
-      "published_at": "2027-01-01T19:38:22+00:00",
-      "summary": "People’s minds contain many beliefs—some of which have significant implications for our ability to get what we want. It seems to be difficult for most people to hold onto a goal without also flinching away from evidence that this goal won’t be achieved. Specifically, people often",
-      "tag": "ai"
-    },
     {
       "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
       "url": "https://arxiv.org/abs/2612.49216",
       "source": "arXiv cs.AI",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead",
       "tag": "ai"
     },
@@ -21,7 +13,7 @@
       "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
       "url": "https://arxiv.org/abs/2612.49247",
       "source": "arXiv cs.AI",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep peopl",
       "tag": "ai"
     },
@@ -29,7 +21,7 @@
       "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
       "url": "https://arxiv.org/abs/2612.49257",
       "source": "arXiv cs.AI",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the ass",
       "tag": "ai"
     },
@@ -37,32 +29,24 @@
       "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
       "url": "https://arxiv.org/abs/2612.49295",
       "source": "arXiv cs.AI",
-      "published_at": "2027-01-01T05:00:00+00:00",
+      "published_at": "2027-01-02T05:00:00+00:00",
       "summary": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source pat",
       "tag": "ai"
     },
     {
-      "title": "Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study",
-      "url": "https://arxiv.org/abs/2612.49225",
-      "source": "arXiv cs.CL",
-      "published_at": "2027-01-01T05:00:00+00:00",
-      "summary": "arXiv:2612.49225v1 Announce Type: new Abstract: We test whether asking language models to structure their explanations improves the probabilities they report for binary events. We hold news evidence fixed across prompts on 1,580 resolved Metaculus questions. Some articles describ",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "Simon Willison",
+      "published_at": "2027-01-01T23:58:18+00:00",
+      "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your co",
       "tag": "ai"
     },
     {
-      "title": "TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings",
-      "url": "https://arxiv.org/abs/2612.49230",
-      "source": "arXiv cs.CL",
-      "published_at": "2027-01-01T05:00:00+00:00",
-      "summary": "arXiv:2612.49230v1 Announce Type: new Abstract: Reducing the number of input tokens a large language model must process is necessary to control inference cost and latency. Leading selective compressors such as LLMLingua-2 rely on a supervised token classifier that costs hundreds ",
-      "tag": "ai"
-    },
-    {
-      "title": "CIMA: Toolkit for Circuit Investigation and Model Analysis",
-      "url": "https://arxiv.org/abs/2612.49266",
-      "source": "arXiv cs.CL",
-      "published_at": "2027-01-01T05:00:00+00:00",
-      "summary": "arXiv:2612.49266v1 Announce Type: new Abstract: Mechanistic investigations of language models require coordination across task construction, circuit discovery, causal validation and representation analysis. Existing tools typically address these stages independently, making syste",
+      "title": "Protecting Beliefs vs Pursuing Goals",
+      "url": "https://www.lesswrong.com/posts/hbxJHj3sAPT9LjLzJ/protecting-beliefs-vs-pursuing-goals",
+      "source": "LessWrong",
+      "published_at": "2027-01-01T19:38:22+00:00",
+      "summary": "People’s minds contain many beliefs—some of which have significant implications for our ability to get what we want. It seems to be difficult for most people to hold onto a goal without also flinching away from evidence that this goal won’t be achieved. Specifically, people often",
       "tag": "ai"
     },
     {
@@ -79,14 +63,6 @@
       "source": "Simon Willison",
       "published_at": "2026-12-31T23:47:39+00:00",
       "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssem",
-      "tag": "ai"
-    },
-    {
-      "title": "Grok 5 and River-1-Base",
-      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-      "source": "Simon Willison",
-      "published_at": "2026-12-31T23:33:36+00:00",
-      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Thei",
       "tag": "ai"
     },
     {
@@ -146,6 +122,14 @@
       "tag": "ai"
     },
     {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-27T14:50:31+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
       "title": "Elasticity of substitution: an extremely underrated concept",
       "url": "https://www.lesswrong.com/posts/4rhgwcagJwQGnEhhq/elasticity-of-substitution-an-extremely-underrated-concept",
       "source": "LessWrong",
@@ -175,6 +159,14 @@
       "source": "Alignment Forum",
       "published_at": "2026-12-22T23:39:44+00:00",
       "summary": "Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4) Scope: Anthropic agreed to a scope broader than the full scope of our alignment assessment proposal ; for this report, we elected to focus on the scope of our proposal ( details ). Access: Anthropi",
+      "tag": "ai"
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-22T14:02:46+00:00",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
       "tag": "ai"
     },
     {
@@ -223,6 +215,22 @@
       "source": "Meta Engineering",
       "published_at": "2026-12-17T00:30:37+00:00",
       "summary": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an external intruder or",
+      "tag": "ai"
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-16T20:03:38+00:00",
+      "summary": "",
+      "tag": "ai"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-16T16:00:35+00:00",
+      "summary": "",
       "tag": "ai"
     },
     {
@@ -311,14 +319,6 @@
       "source": "Qwen (Alibaba)",
       "published_at": "2025-08-18T17:30:00+00:00",
       "summary": "QWEN CHAT GITHUB HUGGING FACE MODELSCOPE DISCORD We are excited to introduce Qwen-Image-Edit, the image editing version of Qwen-Image. Built upon our 20B Qwen-Image model, Qwen-Image-Edit successfully extends Qwen-Image’s unique text rendering capabilities to image editing tasks,",
-      "tag": "ai"
-    },
-    {
-      "title": "Qwen-Image: Crafting with Native Text Rendering",
-      "url": "https://qwenlm.github.io/blog/qwen-image/",
-      "source": "Qwen (Alibaba)",
-      "published_at": "2025-08-04T14:08:30+00:00",
-      "summary": "GITHUB HUGGING FACE MODELSCOPE DEMO DISCORD We are thrilled to release Qwen-Image, a 20B MMDiT image foundation model that achieves significant advances in complex text rendering and precise image editing. To try the latest model, feel free to visit Qwen Chat and choose “Image Ge",
       "tag": "ai"
     }
   ],
