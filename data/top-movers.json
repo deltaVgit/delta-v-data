@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T15:30:24Z",
+  "updated_at": "2027-01-02T15:45:24Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -83,14 +83,7 @@
         "symbol": "PIEVERSE",
         "name": "Pieverse",
         "price": 4.38,
-        "change_24h": 4.97,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "MAGMA",
-        "name": "Magma Finance",
-        "price": 3.59,
-        "change_24h": 4.68,
+        "change_24h": 4.35,
         "asset": "crypto"
       },
       {
@@ -104,14 +97,21 @@
         "symbol": "\u5e01\u5b89\u4eba\u751f",
         "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
         "price": 0.577207,
-        "change_24h": 0.97,
+        "change_24h": 1.1,
         "asset": "crypto"
       },
       {
-        "symbol": "USD0",
-        "name": "Usual USD",
-        "price": 0.998753,
-        "change_24h": 0.04,
+        "symbol": "MAGMA",
+        "name": "Magma Finance",
+        "price": 3.59,
+        "change_24h": 1.0,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "price": 1.39,
+        "change_24h": 0.27,
         "asset": "crypto"
       }
     ],
@@ -120,35 +120,35 @@
         "symbol": "ZEC",
         "name": "Zcash",
         "price": 909.22,
-        "change_24h": -10.95,
+        "change_24h": -10.92,
         "asset": "crypto"
       },
       {
         "symbol": "INJ",
         "name": "Injective",
         "price": 4.51,
-        "change_24h": -10.85,
+        "change_24h": -10.71,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
         "price": 0.112977,
-        "change_24h": -10.09,
+        "change_24h": -9.95,
         "asset": "crypto"
       },
       {
         "symbol": "UNI",
         "name": "Uniswap",
         "price": 4.38,
-        "change_24h": -9.92,
+        "change_24h": -9.88,
         "asset": "crypto"
       },
       {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "price": 2.44,
-        "change_24h": -9.66,
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "price": 1.36,
+        "change_24h": -9.64,
         "asset": "crypto"
       }
     ]
