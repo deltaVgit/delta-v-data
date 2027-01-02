@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T08:30:23Z",
+  "updated_at": "2027-01-02T08:45:24Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,10 +80,24 @@
   "crypto": {
     "gainers": [
       {
+        "symbol": "MAGMA",
+        "name": "Magma Finance",
+        "price": 3.43,
+        "change_24h": 9.52,
+        "asset": "crypto"
+      },
+      {
         "symbol": "RAIN",
         "name": "Rain",
         "price": 0.001461,
-        "change_24h": 3.74,
+        "change_24h": 3.73,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "PIEVERSE",
+        "name": "Pieverse",
+        "price": 4.28,
+        "change_24h": 2.96,
         "asset": "crypto"
       },
       {
@@ -94,24 +108,10 @@
         "asset": "crypto"
       },
       {
-        "symbol": "PIEVERSE",
-        "name": "Pieverse",
-        "price": 4.28,
-        "change_24h": 2.57,
-        "asset": "crypto"
-      },
-      {
         "symbol": "QNT",
         "name": "Quant",
-        "price": 115.41,
-        "change_24h": 1.36,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "USDGO",
-        "name": "USDGO",
-        "price": 1.001,
-        "change_24h": 0.09,
+        "price": 114.5,
+        "change_24h": 0.48,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 888.95,
-        "change_24h": -13.12,
-        "asset": "crypto"
-      },
-      {
-        "symbol": "WLD",
-        "name": "Worldcoin",
-        "price": 0.212697,
-        "change_24h": -10.14,
+        "price": 886.01,
+        "change_24h": -13.51,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 3e-06,
-        "change_24h": -9.85,
+        "change_24h": -9.84,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.111065,
-        "change_24h": -9.63,
+        "price": 0.111201,
+        "change_24h": -9.51,
+        "asset": "crypto"
+      },
+      {
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "price": 0.211932,
+        "change_24h": -9.38,
         "asset": "crypto"
       },
       {
         "symbol": "INJ",
         "name": "Injective",
-        "price": 4.57,
-        "change_24h": -8.39,
+        "price": 4.56,
+        "change_24h": -8.19,
         "asset": "crypto"
       }
     ]
