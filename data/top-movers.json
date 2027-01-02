@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T09:15:25Z",
+  "updated_at": "2027-01-02T09:30:25Z",
   "source": "Yahoo Finance screener + CoinGecko markets",
   "equities": {
     "gainers": [
@@ -80,17 +80,24 @@
   "crypto": {
     "gainers": [
       {
+        "symbol": "MAGMA",
+        "name": "Magma Finance",
+        "price": 3.26,
+        "change_24h": 10.88,
+        "asset": "crypto"
+      },
+      {
         "symbol": "PIEVERSE",
         "name": "Pieverse",
         "price": 4.25,
-        "change_24h": 4.0,
+        "change_24h": 4.05,
         "asset": "crypto"
       },
       {
         "symbol": "RAIN",
         "name": "Rain",
         "price": 0.00146,
-        "change_24h": 3.4,
+        "change_24h": 3.26,
         "asset": "crypto"
       },
       {
@@ -101,17 +108,10 @@
         "asset": "crypto"
       },
       {
-        "symbol": "QNT",
-        "name": "Quant",
-        "price": 114.77,
-        "change_24h": 0.81,
-        "asset": "crypto"
-      },
-      {
         "symbol": "USDGO",
         "name": "USDGO",
         "price": 1.001,
-        "change_24h": 0.11,
+        "change_24h": 0.1,
         "asset": "crypto"
       }
     ],
@@ -119,36 +119,36 @@
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 907.26,
-        "change_24h": -11.46,
+        "price": 905.81,
+        "change_24h": -11.68,
         "asset": "crypto"
       },
       {
         "symbol": "PEPE",
         "name": "Pepe",
         "price": 3e-06,
-        "change_24h": -9.57,
+        "change_24h": -9.31,
         "asset": "crypto"
       },
       {
         "symbol": "ENA",
         "name": "Ethena",
-        "price": 0.113103,
-        "change_24h": -8.52,
+        "price": 0.113433,
+        "change_24h": -9.26,
         "asset": "crypto"
       },
       {
         "symbol": "WLD",
         "name": "Worldcoin",
-        "price": 0.215445,
-        "change_24h": -7.93,
+        "price": 0.215636,
+        "change_24h": -8.33,
         "asset": "crypto"
       },
       {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "price": 1.35,
-        "change_24h": -7.56,
+        "symbol": "UNI",
+        "name": "Uniswap",
+        "price": 4.46,
+        "change_24h": -7.5,
         "asset": "crypto"
       }
     ]
